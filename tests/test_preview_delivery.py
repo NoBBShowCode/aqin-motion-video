@@ -46,7 +46,7 @@ class PreviewDeliveryTests(unittest.TestCase):
              "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv",
              "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709", video])
         identity = fingerprint_file(video)
-        record = {"schema": "adu-motion-video-export/v1", "created_utc": "2026-10-03T12:00:00+08:00",
+        record = {"schema": "aqin-motion-video-export/v1", "created_utc": "2026-10-03T12:00:00+08:00",
                   "project": str(self.project), "entry": str(self.project / "index.html"), "output": str(video),
                   "output_sha256": identity["sha256"], "output_size_bytes": identity["sizeBytes"],
                   "fps": 30, "frames": 6, "width": 64, "height": 64, "duration": .2, "audio": None,

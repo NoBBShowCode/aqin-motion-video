@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@TITLE@@ · motion.md</title>
+<link rel="stylesheet" href="viewer/guide.css"><link rel="stylesheet" href="viewer/board.css">
+</head><body>
+<header class="shell">
+  <div class="wordmark"><i></i>motion<span>.md</span></div>
+  <span class="caption">动效设计规范</span>
+  <nav><button data-tab="board" aria-pressed="true">样式板</button><button data-tab="source" aria-pressed="false">motion.md</button>
+  <a href="motion.md" download>下载文档 ↗</a></nav>
+</header>
+<main id="board-view">
+  <header class="intro">
+    <div class="kicker">AQIN <span>/</span> @@SERIES@@ <span>·</span> @@COLLECTION@@</div>
+    <div class="line"><h1>@@TITLE@@</h1><button id="allPause">播放编排 ▷</button></div>
+    <p>@@INTRO@@</p>
+  </header>
+  <div class="overview">
+    <section class="tile hero">
+      <h2>构图与编排 <small id="dimensions"></small></h2>
+      <div id="sequence"></div>
+    </section>
+    <aside class="tile">
+      <h2>替换内容 <small>实时预览</small></h2>
+      <div id="inputs"></div>
+      <h2>色彩 <small>点击复制</small></h2><div id="colors"></div>
+      <h2>字形与层次</h2><strong id="typeSample"></strong><p id="typeNote"></p>
+    </aside>
+  </div>
+  <section class="tile timeline"><h2>编排节奏 <small>点击跳转到对应时刻</small></h2><div id="stages"></div></section>
+  <section class="section"><h2>参考画面 <small>默认内容 · 实测</small></h2><div id="frames"></div></section>
+  <section class="section"><h2>段落与动作</h2><div id="clips"></div></section>
+  <section class="tile rules"><h2>如何改编</h2><ol></ol><p id="notice"></p></section>
+  <footer><span>制作参数</span><a href="style.json">视觉与对象 ↗</a><a href="timeline.json">段落时序 ↗</a>
+  <a href="tracks.json">位置数据 ↗</a><a href="manifest.json">文件清单 ↗</a></footer>
+</main>
+<main id="source-view" hidden><pre>@@NOTES@@</pre></main>
+<template id="player">
+  <figure class="demo">
+    <div class="screen"><iframe title="编排演示" sandbox="allow-scripts"></iframe></div>
+    <div class="controls">
+      <button class="play" disabled>播放</button><button class="reset" aria-label="回到开头" disabled>↺</button>
+      <input class="seek" type="range" aria-label="播放进度" min="0" step="0.016666666666666666" value="0" disabled>
+      <output></output>
+      <select class="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option>
+        <option value="1.5">1.5×</option><option value="2">2×</option></select>
+    </div>
+  </figure>
+</template>
+<div id="toast" role="status"></div>
+<script type="application/json" id="guide-data">@@DATA@@</script>
+<script src="viewer/guide.js"></script><script src="viewer/board.js"></script>
+</body></html>

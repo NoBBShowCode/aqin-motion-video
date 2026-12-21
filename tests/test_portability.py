@@ -59,6 +59,7 @@ class PortabilityTests(unittest.TestCase):
                                                     '-of', 'json', str(output)], text=True))
         self.assertEqual(int(probe['streams'][0]['nb_read_frames']), 30)
         record = json.loads(Path(str(output) + '.manifest.json').read_text())
+        self.assertEqual(record['schema'], 'aqin-motion-video-export/v1')
         self.assertTrue(any('notosanssc-OFL.txt' in name for name in record['source_sha256']))
         self.assertEqual(record['output_signature']['duration'], .5)
         self.assertEqual(record['output_signature']['corner'], 'top-right')

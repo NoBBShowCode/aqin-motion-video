@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07-A　商业解说 · 暗色立体品牌屋</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#0e1116;color:#f0f2f5;font:14px/1.6 "Microsoft YaHei",sans-serif}
+header,main{width:min(1050px,94%);margin:auto}header{padding:21px 0;border-bottom:1px solid #30343c;font-size:17px;letter-spacing:.02em}strong{color:#94c6ff;margin-right:18px}main{display:grid;grid-template-columns:1fr 360px;gap:26px;padding:25px 0}
+#stage{position:relative;background:#090a0c;height:max(420px,calc(100vh - 175px));border-radius:12px;overflow:hidden}
+.row,label{display:flex;align-items:center;gap:12px;justify-content:space-between}input,button,select{font:inherit;color:inherit;background:#202630;border:1px solid #3d4654;border-radius:7px;padding:7px 12px}
+button{cursor:pointer}select{width:100%}#play{background:#c6e2ff;color:#102439;margin-top:10px}#time{font:12px Consolas,monospace}input[type=range]{flex:1;min-width:55px;accent-color:#b4d5ff}label{margin:7px 0}input[type=text]{width:61%}input[type=color]{padding:0;width:46px;height:28px}
+p,small{color:#a9b5c9}#form{max-height:calc(100vh - 395px);overflow:auto;min-height:180px;padding-right:10px}h2{font-size:18px}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:10px}#stage{height:52vh}#form{max-height:none}}
+</style>
+<header><strong>Aqin 2.0　/　07-A</strong>商业解说 · 暗色立体品牌屋</header>
+<main><section><div id="stage"></div><div class="row"><button id="play">播放</button><input id="scrub" type="range" min="0" value="0" aria-label="时间"><output id="time"></output></div></section>
+<aside><select id="units" aria-label="选镜头"></select><p id="length"></p>
+<div class="row"><h2>组件参数</h2><button id="reset">恢复默认</button></div>
+<div id="form"></div><p>从库中选择总览、独立章节或完整解说。参数修改仅在本页预览。请在 Aqin 2.0 中搜索 #07-A 创建正式工程。</p>
+<small>竖屏　1080 × 1920　60 fps　/　Three.js</small></aside></main>
+<script src="units.js"></script><script src="scene.js"></script><script>
+const $=id=>document.getElementById(id),choice=$('units'),bar=$('scrub');
+let u,instance,start,handle;
+for(const unit of catalog)choice.add(new Option(unit.title,unit.id));
+function show(f){
+  bar.value=Math.max(0,Math.min(+bar.max,Math.floor(f)));
+  instance.render(+bar.value);
+  $('time').textContent=(bar.value/60).toFixed(2)+' / '+(u.end/60).toFixed(2)+' s'
+}
+function pause(){cancelAnimationFrame(handle);handle=null;$('play').textContent='播放'}
+function tick(t){show((t-start)*.06);if(+bar.value>=+bar.max)pause();else handle=requestAnimationFrame(tick)}
+function build(){
+  pause();u=catalog.find(x=>x.id===choice.value);bar.max=u.end-1;
+  $('form').replaceChildren();
+  const props={};instance=createPerformance($('stage'),u,props);
+  $('length').textContent='共 '+u.steps.length+' 个镜头，适配 '+(u.steps.reduce((sum,s)=>sum+s.protect+40,0)/60).toFixed(2)+' 至 '+(u.steps.length*8)+' 秒的口播。';
+  for(const p of u.params){
+    const label=document.createElement('label'),el=document.createElement('input');
+    label.append(p.label,el);$('form').append(label);
+    el.type=p.type;el.value=p.value;if(p.maxLength)el.maxLength=p.maxLength;
+    el.oninput=()=>{
+      pause();props[p.key]=el.value;instance=createPerformance($('stage'),u,props);
+      const focus=u.steps.find(s=>s.kind==='chapter'&&p.key.startsWith('q'+s.number)||p.key==='foundation'&&s.kind==='return');
+      show(focus?focus.start+105:p.type==='color'?+bar.value:122)
+    }
+  }
+  show(122)
+}
+choice.onchange=$('reset').onclick=build;bar.oninput=()=>{pause();show(+bar.value)};
+$('play').onclick=()=>{if(handle)return pause();if(+bar.value>=+bar.max||+bar.value===122)show(0);
+ start=performance.now()-bar.value*1000/60;$('play').textContent='暂停';handle=requestAnimationFrame(tick)};
+build();
+</script></html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="532" viewBox="0 0 944 532">
+<rect width="944" height="532" fill="#f6f4ee"/>
+<rect width="211" height="532" fill="#eae7de"/>
+<g font-family="sans-serif" fill="#222b43"><text x="32" y="68" font-size="27" font-weight="bold">我的笔记</text>
+<text x="32" y="139" font-size="21">最近阅读</text>
+<rect x="23" y="169" width="166" height="53" rx="10" fill="#fff"/>
+<text x="36" y="204" font-size="21" fill="#2456de">读书摘录</text>
+<text x="32" y="272" font-size="21">回顾清单</text>
+<text x="276" y="108" font-size="42" font-weight="bold">如何留下读过的书</text>
+<text x="278" y="161" font-size="21" fill="#6a706f">阅读手记　·　第一章</text>
+<rect x="275" y="212" width="586" height="112" rx="12" fill="#fff"/>
+<rect x="275" y="212" width="6" height="112" rx="3" fill="#3564e9"/>
+<text x="301" y="279" font-size="27">记下值得再读的一句话。</text>
+<path d="M276 381h520m-520 46h376" stroke="#d9d7cf" stroke-width="15" stroke-linecap="round"/>
+<text x="852" y="498" font-size="22" fill="#6a706f">示意</text></g></svg>

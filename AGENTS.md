@@ -1,4 +1,6 @@
-# adu-motion-video：通用 Agent 入口
+# aqin-motion-video：通用 Agent 入口
+
+用户发来新口播并希望直接成片时，使用 Aqin 2.0 的 [口播自动成片](aqin2/README.md) 和本机 `aqin-motion-reverse` 的单视频流程。可直接运行 `python -m aqin2.autocut 视频路径 --workspace 工作区路径`。默认转写、分镜、生成独立可编辑工程并导出 MP4。按原声复核品牌、数量、字幕、真人与动画切换。已有混音用 `--keep-mix`。用户明确要求逆向复刻、只分析、指定模板或其他流程时，按当次要求执行。
 
 用户选择“模板 01 的 B 风格”或 `01-B` 等编号时，先按[模板与风格目录](references/template-catalog.md)查找一级模板、二级风格和对应版本。需要辅助动画素材时，可使用[阿杜导演公开素材 API](references/lottie-assets.md)，下载到本期工程并检查渲染与来源；素材库不代替本期真人或真实证据。
 

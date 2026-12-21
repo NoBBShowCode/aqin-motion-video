@@ -31,7 +31,7 @@ class DeliveryTests(unittest.TestCase):
         self.make_video(self.video)
         self.manifest = Path(str(self.video) + '.manifest.json')
         identity = fingerprint_file(self.video)
-        self.record = dict(schema='adu-motion-video-export/v1', created_utc='2026-10-03T12:00:00+08:00',
+        self.record = dict(schema='aqin-motion-video-export/v1', created_utc='2026-10-03T12:00:00+08:00',
                            project=str(self.project), entry=str(self.project/'index.html'), output=str(self.video),
                            output_sha256=identity['sha256'], output_size_bytes=identity['sizeBytes'],
                            fps=30, frames=6, width=64, height=64, duration=.2, audio=None,
@@ -75,6 +75,11 @@ class DeliveryTests(unittest.TestCase):
         self.assertTrue(result['importedColor']['present'])
         self.assertNotIn(str(self.base),json.dumps(result))
         self.assertNotIn('/private/',json.dumps(result))
+
+    def test_legacy_export_still_verifies(self):
+        self.record['schema'] = 'adu-motion-video-export/v1'
+        self.save()
+        self.assertEqual(verify_delivery(self.project, self.video)['status'], 'verified')
 
     def test_missing_identity_rejected_without_backfilling_old_manifest(self):
         del self.record['output_sha256']; self.save()

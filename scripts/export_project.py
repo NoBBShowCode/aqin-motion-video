@@ -21,6 +21,7 @@ from color_management import verify_color, export_plan, fingerprint_file
 
 
 SCRIPT = Path(__file__).resolve().parent
+EXPORT_SCHEMA = 'aqin-motion-video-export/v1'
 
 
 def run(args):
@@ -238,7 +239,7 @@ def main():
     audio_identity = fingerprint_file(audio) if audio else None
     k = min(args.segments, count)
     boundaries = [math.floor(count * i / k + .5) for i in range(k + 1)]
-    with tempfile.TemporaryDirectory(prefix='adu-motion-export-') as temporary:
+    with tempfile.TemporaryDirectory(prefix='aqin-motion-export-') as temporary:
         work = Path(temporary)
 
         def segment(i):
@@ -288,7 +289,7 @@ def main():
         frame_clock = verify_frame_clock(completed, count, args.fps)
         run(['ffmpeg', '-v', 'error', '-xerror', '-i', completed, '-map', '0:v:0', '-map', '0:a?', '-f', 'null', '-'])
         identity = fingerprint_file(completed)
-        report = {'schema': 'adu-motion-video-export/v1', 'created_utc': datetime.now(timezone.utc).isoformat(),
+        report = {'schema': EXPORT_SCHEMA, 'created_utc': datetime.now(timezone.utc).isoformat(),
                   'output_sha256': identity['sha256'], 'output_size_bytes': identity['sizeBytes'],
                   'project': str(project), 'entry': str(entry), 'output': str(output), 'fps': args.fps,
                   'width': args.width, 'height': args.height, 'frames': count, 'duration': duration,

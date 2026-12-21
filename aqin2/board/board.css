@@ -1,0 +1,57 @@
+.shell,.line,nav,h2,.wordmark,.kicker,footer{display:flex;align-items:center}
+.shell{background:white;border-bottom:1px solid var(--line);padding:0 max(4vw,(100vw - 1400px)/2);min-height:66px;gap:20px}
+.wordmark{font:bold 23px/1 Arial,sans-serif;letter-spacing:-1px}
+.wordmark i{display:block;width:21px;height:19px;transform:skew(-14deg);background:repeating-linear-gradient(90deg,var(--accent) 0 5px,transparent 5px 8px);margin-right:10px}
+.wordmark span,.caption,nav{color:var(--muted)}
+.caption{padding-left:20px;border-left:1px solid var(--line);font-size:13px}
+nav{margin-left:auto;gap:8px;font-size:13px}
+nav button,.line button,#inputs button{padding:7px 15px;border-radius:9px}
+nav button[aria-pressed=true]{background:#f1f2f4;color:var(--ink);font-weight:600}
+nav a{margin-left:16px}
+main{width:min(92%,1400px);margin:0 auto}
+.intro{padding:36px 0 26px}
+.kicker{gap:10px;color:var(--accent);font:600 13px/1.4 var(--mono);letter-spacing:.055em}
+.kicker span{color:#a9acb1}
+.line,h2{justify-content:space-between}
+h1{font-size:clamp(34px,3.5vw,55px);font-weight:720;letter-spacing:-.04em;line-height:1.45}
+.line button{font-size:14px;border:1px solid #cbcdc9;background:white}
+.intro p{margin-top:6px;font-size:16px}
+.overview,#clips{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(310px,1fr);gap:20px}
+.tile{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;min-width:0}
+h2{font-size:16px;margin-bottom:17px}
+h2 small{font:400 12px/1.5 system-ui,sans-serif}
+aside h2:not(:first-child){margin:22px 0 12px;padding-top:18px;border-top:1px solid #eee}
+aside p,#clips p{font-size:13px}
+#inputs{max-height:340px;overflow:auto;padding-right:5px}
+#inputs>div{display:flex;gap:8px;margin-bottom:13px}
+#inputs button{font-size:13px;background:var(--paper);padding:5px 12px}
+#inputs button[aria-pressed=true]{color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,white)}
+#inputs label{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:6px;color:#535966;font-size:13px;margin-top:8px}
+#inputs input{width:100%;min-width:0;height:32px;border-radius:7px;border:1px solid var(--line);padding:0 10px;color:var(--ink)}
+#inputs input[type=color]{padding:1px 4px;cursor:pointer;background:white}
+#colors{display:flex;gap:6px}
+#colors button{flex:1;min-width:0;font:clamp(10px,.85vw,13px) var(--mono);color:var(--muted)}
+#colors button:before{display:block;content:"";height:38px;margin-bottom:6px;background:var(--color);border:1px solid #0001;border-radius:6px}
+#typeSample{display:block;font-size:clamp(25px,2.3vw,42px);line-height:1.25;letter-spacing:-.035em;margin-bottom:8px}
+.timeline{margin-top:20px}
+#stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:4px}
+#stages button{text-align:left;padding:10px 6px;border-top:3px solid var(--line)}
+#stages button:hover,#stages .current{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 6%,white)}
+#stages span{display:block;font:12px var(--mono);margin-bottom:6px;color:var(--muted)}
+#stages strong{font-size:13px}
+.section,.rules{margin-top:38px}
+.section h2{font-size:22px}
+#frames{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#frames img{display:block;width:100%;border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+#frames button{text-align:left;font-size:14px}
+#frames button:hover img{border-color:var(--accent)}
+#frames small{float:right}
+.tall #frames{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+#clips{grid-template-columns:repeat(auto-fit,minmax(min(100%,450px),1fr))}
+#clips p{margin:10px 0 20px;min-height:42px}
+.rules ol{padding-left:22px}
+.rules li{margin-bottom:6px}
+footer{padding:30px 0 65px;gap:22px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+pre{font:14px/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:28px;border:1px solid var(--line);border-radius:16px}
+@media(max-width:1030px){.overview{grid-template-columns:1fr}.tile{padding:16px}#frames{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.caption,nav a{display:none}.wordmark{font-size:18px}.shell{gap:4px;min-height:56px}nav button{padding:6px}.intro{padding:22px 0}.intro p{font-size:14px}#frames{gap:10px}#frames small{display:block;float:none}}

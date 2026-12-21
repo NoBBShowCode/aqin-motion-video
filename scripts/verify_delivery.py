@@ -14,7 +14,7 @@ import re
 
 from color_management import (COLOR_KEYS, EXPORT_COLOR, POLICY, SOURCE_SCHEMA,
                               fingerprint_file, validate_review_evidence, verify_color)
-from export_project import run, verify, verify_frame_clock
+from export_project import EXPORT_SCHEMA, run, verify, verify_frame_clock
 
 
 def require(condition, message):
@@ -167,7 +167,8 @@ def verify_delivery(project: Path, video: Path) -> dict:
     manifest_path = Path(str(video) + '.manifest.json')
     record = read_object(manifest_path, 'Video export manifest')
     manifest_digest = hashlib.sha256(manifest_path.read_bytes()).hexdigest()
-    require(record.get('schema') == 'adu-motion-video-export/v1', 'Unsupported or missing export manifest schema')
+    require(record.get('schema') in (EXPORT_SCHEMA, 'adu-motion-video-export/v1'),
+            'Unsupported or missing export manifest schema')
     require(sha(record.get('output_sha256')), 'Export manifest output_sha256 is required; do not relabel an old export as verified')
     require(type(record.get('output_size_bytes')) is int and record['output_size_bytes'] > 0,
             'Export manifest output_size_bytes is required')

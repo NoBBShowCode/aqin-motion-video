@@ -1,0 +1,4 @@
+# The native motion proofs include hashes of source bytes.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
