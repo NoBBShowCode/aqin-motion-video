@@ -198,6 +198,17 @@ class Desktop:
                     events=studio.validate_timing(deepcopy(state)),drafts=list(review_drafts(eng)))
 
     def api(self,action,d):
+        if action=="polishCatalog":
+            from .polish import UNITS, HOME, contract
+            from .polish.proof import certified
+            from base64 import b64encode
+            proofs=certified()
+            entries=[]
+            for kind in UNITS:
+                cover=HOME/"covers"/(kind+".jpg")
+                entries.append(dict(**contract(kind),level=proofs.get(kind,{}).get("level","L2"),
+                                    cover=b64encode(cover.read_bytes()).decode() if cover.exists() else None))
+            return dict(units=entries)
         if action=="list":
             projects=[]
             for entry in self.ws.projects:
@@ -249,7 +260,10 @@ class Desktop:
                 try:
                     if d.get("autoCut") is True:
                         from .autocut import new_episode
-                        require("voice" in uploads and set(uploads)<= {"voice","music","srt"},"invalid-episode-input")
+                        extra=set(uploads)-{"voice","music","srt"}
+                        require("voice" in uploads and (not extra or
+                                (d.get("polish") is True and len(extra)<=32 and
+                                 all(re.fullmatch(r"cutaway[0-9]{1,2}",k) for k in extra))),"invalid-episode-input")
                         state=new_episode(p,d,uploads)
                     elif d.get("reuseMotion") is True:
                         from .reuse import new_motion

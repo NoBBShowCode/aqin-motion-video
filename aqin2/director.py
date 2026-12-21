@@ -7,7 +7,7 @@ from .reuse import pin
 
 NUM = {"两":2,"二":2,"三":3,"四":4,"一":1,"1":1,"2":2,"3":3,"4":4}
 STRUCTURE = re.compile(r"(?<![\d第零一二三四五六七八九十百千万])([两二三四234])(?:个|大|根|条|种|项|步|点|类|组|块|层)?(支柱|柱子|阶段|要点|步骤|方法|原则|关键|原因|维度|策略|方面|问题|部分|环节|核心|模块|因素|建议|方向|重点|条件|层次|技巧|类别|方案|误区|变化|件事|大类|类|步|点)(?!钟|半|多|[零一二三四五六七八九十\d])")
-ORDINAL = re.compile(r"^(?:接下来|然后|我们看|再看|那|这)?第([一二三四1234])(?:个|根|大|条|步|点|章|部分|阶段|项|种|[，、。:：])")
+ORDINAL = re.compile(r"^(?:接下来|然后|我们看|再看|那|这)?第([一二三四1234])(?:道坎|道关|个|根|大|条|步|点|章|部分|阶段|项|种|[，、。:：])")
 METRIC = re.compile(r"(?<![\d.])(?:百分之)?(?:\d+(?:\.\d+)?|[一二三四五六七八九十百千万]+)(?:[%％万亿]?(?:到|至|[-~—])\d+(?:\.\d+)?)?(?:平方米|平方|公里|小时|分钟|万元|亿元|万人|万家|个月|天|元|家|倍|%|％|万|亿|公斤|千克|秒|㎡|GB|MB|km)")
 RISK = re.compile(r"不是|并非|没有|不一定|不到|不超过|不能|如果|假如|可能|也许|别以为|低于|超过|至少|最多|约|大概|将近|接近|大于|小于|预算|预计|左右|以下|以上|[?？]")
 DIRECT = re.compile(r"大家好|我觉得|我认为|我自己|评论区|关注我|下期|再见|不知道大家|欢迎|谢谢")
@@ -20,6 +20,8 @@ def classify(text):
     if DIRECT.search(t) or RISK.search(text) or re.search(r"负(?:百分之|数|\d)|(?<![\d%％])[-−]\s*(?:百分之|\d)",t):
         return None
     if m:=STRUCTURE.search(t):
+        return "house",NUM[m[1]],m.group(),m[2]
+    if m:=re.search(r"(?<![第零一二三四五六七八九十百千万\d])([两二三四234])道(坎|关)(?!系)",t):
         return "house",NUM[m[1]],m.group(),m[2]
     if m:=ORDINAL.search(t):
         topic = re.sub(r"^(?:柱子|原因|问题|原则|方法|就是|是|[，、：: ])+","",t[m.end():])
@@ -74,8 +76,9 @@ def cut(lines,frames,layout,faces=()):
             continue
         match=classify(row["text"])
         linked=False
-        if not match and ORDINAL.search(row["text"]) and i+2<len(lines) and row["text"].endswith(("是","为","：")):
-            match=classify(row["text"]+lines[i+1]["text"])
+        if (not match and ORDINAL.search(row["text"]) and i+2<len(lines)
+                and row["text"].rstrip("，。 ").endswith(("是","为","：","道坎","道关"))):
+            match=classify(row["text"].rstrip("，。 ")+lines[i+1]["text"])
             linked=bool(match and match[0]=="chapter")
         if not match:
             continue

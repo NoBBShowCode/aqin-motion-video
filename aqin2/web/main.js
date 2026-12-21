@@ -103,6 +103,7 @@ function projects(q=''){
 }
 async function home(){
   shell('home',btn('legacy','登记 1.0 工程','link','','home')+btn('new','新建项目','mini','','plus')+
+    btn('polishShelf','实景精修动效','mini','','motion')+
     btn('autoCut','口播自动成片','primary','','upload'));
   const r=await call('list');list=r.projects;$('#root').textContent=r.root;
   if(page!=='home')return;
@@ -116,11 +117,34 @@ async function home(){
       `<button class="card" data-act="series" data-id="#${k}">${art(i,'#'+k)}<div class="between"><div><h3>${t}</h3><small>${desc}</small></div>${icon('arrow')}</div></button>`).join('')}</div>`;
   if(list.length){projects();$('#find').oninput=e=>projects(e.target.value)}
 }
+async function polishShelf(filter=''){
+  let {units}=await call('polishCatalog');
+  if(filter)units=units.filter(u=>filter.split(',').includes(u.unitId));
+  dialog('实景精修 · 动效库',`<div class="between"><p>按口播和素材自动选用。示例图片为演示图，横竖屏分别排版。</p>
+    ${btn('autoCut','用口播创作','primary','','upload')}</div>
+    <div class="polish-shelf">${units.map(u=>`<article>
+      ${u.cover?`<img src="data:image/jpeg;base64,${u.cover}" alt="${h(u.title)} 示例">`:''}
+      <div><strong>${h(u.title)}</strong> ${tag(u.level,u.level==='L3'?'ok':'warn')}
+      <p>${h(u.intent)}</p><small>${u.requiresVoice?'原声真人':u.cardinality.media.join('–')+' 项素材'} · ${u.minFrames/60}–${u.maxFrames/60} 秒</small></div>
+    </article>`).join('')}</div>`,true);
+}
 function autoForm(){
   dialog('口播自动成片',`<form id="autoForm">
-    <p>选择一条口播视频。自动识别台词，按内容安排真人、章节和数据镜头，创建可编辑工程并导出 MP4。</p>
+    <p>识别口播，按台词安排真人、实拍与动效。原声完整保留，生成可编辑工程和 MP4。</p>
     ${input('口播视频','voice','','file','required accept="video/*"')}
-    ${input('项目名称','name','','text','placeholder="默认沿用视频名"')}
+    <div class="pair">${input('项目名称','name','','text','placeholder="默认沿用视频名"')}
+      <label>剪辑方式<select name="mode"><option value="polish">实景精修 · 自动匹配</option><option value="standard">标准剪辑</option></select></label>
+    </div>
+    <details id="footagePanel"><summary>实拍素材与来源 · 可选</summary>
+      <p>默认按台词匹配已保存的同主体素材。没有合适素材时用真人或图解，保留原声。</p>
+      ${input('主体或品牌','subject','','text','maxlength="72" placeholder="留空时按口播里的名称匹配"')}
+      <label><input type="checkbox" name="library" checked> 匹配本机已保存素材</label>
+      ${input('本期照片或短视频','cutaways','','file','multiple accept=".png,.jpg,.jpeg,.webp,.mp4,.mov,.webm,.mkv"')}
+      <div id="cutawayList"></div>
+      <label><input type="checkbox" name="remember"> 按主体保存上传的实拍，供后续口播使用</label>
+      ${input('公开产品或活动页面','sourcePage','','url','placeholder="https://…  仅访问填写的页面及相关媒体"')}
+      <small>不会上传口播。公开页面只作素材候选，发布前请核实画面、型号和授权。可在分镜中查看来源。</small>
+    </details>
     <label>配乐<select name="audio">
       <option value="score">原创轻配乐 · Night Notes</option>
       <option value="keep">保留已有混音，不叠加配乐</option>
@@ -135,6 +159,21 @@ function autoForm(){
       <button class="primary" type="submit">开始制作</button></div>
     </form>`);
   const f=$('#autoForm'),controls=f.elements;
+  controls.mode.onchange=()=>{
+    const skip=controls.mode.value!=='polish';
+    $('#footagePanel').hidden=skip;
+    $$('#footagePanel input,#footagePanel select').forEach(x=>x.disabled=skip);
+  };
+  controls.cutaways.onchange=()=>{
+    const files=[...controls.cutaways.files];
+    if(files.length>32){controls.cutaways.value='';$('#cutawayList').replaceChildren();return toast('每次最多 32 个附加素材')}
+    const roles={auto:'按名称识别',product:'产品',part:'独立部件',operation:'操作录屏',event:'活动现场',design:'草图设计',brand:'品牌标志',camera:'拍摄'};
+    $('#cutawayList').innerHTML=files.map((file,i)=>`<div class="cutaway-row">
+      ${input('匹配词','tag'+i,file.name.replace(/\.[^.]+$/,''),'text','maxlength="140"')}
+      <label>用途<select name="role${i}">${Object.entries(roles).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label>
+      ${file.type.startsWith('video/')?input('入点（秒）','in'+i,'0','number','min="0" step="0.01"'):'<small>图片</small>'}
+      </div>`).join('');
+  };
   controls.audio.onchange=()=>{
     const use=controls.audio.value==='track';
     controls.music.closest('label').hidden=!use;
@@ -148,14 +187,22 @@ function autoForm(){
     button.disabled=true;
     run(async()=>{
       try{
-        const d=Object.fromEntries(new FormData(f)),uploads={};
+        const d=Object.fromEntries(new FormData(f)),uploads={},footage={};
+        const polish=d.mode==='polish';
+        if(polish&&d.remember&&!d.subject.trim())throw Error('保存到本机素材库前请填写主体或品牌');
         status.textContent='正在导入本期素材…';
         for(const k of ['voice','music','srt']){
           if(k==='music'&&d.audio!=='track')continue;
           if(d[k]?.size)uploads[k]=await upload(d[k]);
         }
-        status.textContent='正在分析语音、画面与节奏，请保持窗口打开…';
+        if(polish)for(const [i,file] of [...controls.cutaways.files].entries()){
+          const k='cutaway'+i;
+          uploads[k]=await upload(file);
+          footage[k]={label:d['tag'+i],role:d['role'+i],source:file.name,start:Math.round(Number(d['in'+i]||0)*60)};
+        }
+        status.textContent='正在听写、分镜和匹配素材，请保持窗口打开…';
         const data=await call('create',{autoCut:true,uploads,keepMix:d.audio==='keep',noMusic:d.audio==='none',
+          polish,footage,subject:d.subject||'',localLibrary:!!d.library,rememberFootage:!!d.remember,sourcePage:d.sourcePage?.trim()||'',
           name:d.name.trim()||d.voice.name.replace(/\.[^.]+$/,'')||'口播视频'});
         close();setProject(data,true);
         if(d.draft)return editor();
@@ -399,7 +446,7 @@ function deliveryLine(x){
 const flat=nodes=>nodes.flatMap(n=>[n,...flat(n.children||[])]);
 const current=()=>state.scenes.find(s=>s.startFrame<=frame&&s.endFrame>frame);
 const locked=id=>state.locks?.some(l=>(!l.sceneId||l.sceneId===current().sceneId)&&(!l.nodeId||l.nodeId===id));
-const nodeName=n=>({motion:'原版镜头',heading:'标题',subtitle:'字幕',record:'证据画面',presenter:'人物窗',lanes:'分流组',spine:'连接线',signal:'示意标记'}[n.nodeId]||n.text||n.nodeId);
+const nodeName=n=>({polish:'精修动效',motion:'原版镜头',heading:'标题',subtitle:'字幕',record:'证据画面',presenter:'人物窗',lanes:'分流组',spine:'连接线',signal:'示意标记'}[n.nodeId]||n.text||n.nodeId);
 const frozen=()=>rid!==project.info.headRevision;
 function editor(){
   if(!state)return home();
@@ -454,7 +501,7 @@ function leftView(s){
   if(view==='逐字稿')return line+`<div class="field"><small>原文保留，校对只修改字幕</small>
     ${field('字幕文字','text',all.find(n=>n.type==='subtitle-layer')?.text,'text','subtitle')}
     ${btn('cut','对比片头停顿','mini')} ${tag(state.repairMode==='basic'?'basic 已开启':'默认保留')}</div>`;
-  if(view==='分镜')return line+`<div class="field">
+  if(view==='分镜')return footageSummary(s)+line+`<div class="field">
     ${state.scenes.map(x=>`<label><input type="checkbox" name="scope" value="${h(x.sceneId)}" ${(project.grant.length?project.grant.includes(x.sceneId):x===s)?'checked':''}> 授权 ${h(x.sceneId)}</label>`).join('')}
     ${Object.keys(state.assets||{}).map(k=>`<label><input type="checkbox" name="allow" value="${h(k)}"> 允许素材 ${h(k)}</label>`).join('')}
     <div class="wrap">${btn('grant','授权选区','primary mini')}${btn('revoke','撤销授权','mini')}</div><code>${h(project.path)}</code>
@@ -550,6 +597,16 @@ async function edit(kind,d={}){
   close();setProject(out);problem=null;editor();toast('已保存 · '+rid);
 }
 
+function footageSummary(s){
+  const report=state.artDirection?.director?.polish;
+  if(!report)return '';
+  const used=report.selected.filter(m=>m.startFrame===s.startFrame);
+  return `<details open><summary>实景精修 · ${report.candidates} 项候选</summary>
+    ${used.map(m=>`<p>${h(m.label)} · 入点 ${fmt(m.sourceIn)}<br><small>${h(m.source)}</small></p>`).join('')}
+    ${report.needsReview?tag('公开页面素材请复核内容与授权','warn'):''}
+    ${report.issues.map(x=>`<p>${h(x.label)} ${h(x.issue)}</p>`).join('')}
+    <small>全部来源记录在工程 timeline/sources.json</small></details>`;
+}
 async function tasks(){
   if(!project){await home();toast('请先打开项目');return}
   shell('tasks',btn('nav','继续编辑','link','edit','edit')+btn('audit','检查快照')+btn('export','导出 MP4','primary','','down'));
@@ -558,6 +615,7 @@ async function tasks(){
   if(page!=='tasks'||target!==pid||base!==rid)return;
   jobs=queue;project.drafts=data.drafts;project.deliveries=data.deliveries;
   main.innerHTML=`<div class="between"><h1>任务与交付</h1>${btn('budget','预算设置')}</div>
+      ${state?.artDirection?.director?.polish?.needsReview?tag('使用了公开页面素材，发布前请核实画面和授权','warn'):''}
     <div class="pair section"><div><div id="jobs"></div></div><div id="reviews"></div></div>`;
   renderJobs();renderReview();
 }
@@ -616,6 +674,7 @@ async function handle(b){
   }
   if(a==='new')return createForm();
   if(a==='autoCut')return autoForm();
+  if(a==='polishShelf')return polishShelf(id);
   if(a==='legacy')return dialog('只读登记 1.0 工程',input('本机工程目录','legacy')+'<p>保留原目录与工程字节，继续使用 scripts/pipeline.py 打开。</p>'+btn('register','登记','primary mt'));
   if(a==='register'){await call('legacy',{path:get('legacy')});close();return home()}
   if(a==='open'||a==='history'){

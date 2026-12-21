@@ -179,6 +179,12 @@ def new_episode(p,options,uploads):
     review=review_sdr(path,frames)
     if review:
         source["reviewEvidence"]=review
+    # The desktop and CLI request the real-world pass by default. Preserve the
+    # historical contract for direct API clients that supply no editing mode.
+    polish=options.get("polish") is True
+    if polish:
+        from .polish import planner
+        shots,pool,proofs=planner.plan(p,options,uploads,transcript,shots,faces,layout,sw,sh)
     scenes,refs,events=[],[],[]
     insert=0
     for i,shot in enumerate(shots):
@@ -190,7 +196,9 @@ def new_episode(p,options,uploads):
                nodes=[],directionNote=shot["reason"])
         nodes=s["nodes"]
         y=h-(255 if h>w else 180)
-        if shot["kind"]=="presenter":
+        if shot["kind"]=="polish":
+            refs.append(planner.attach(p,shot,s,layout,proofs,events,i))
+        elif shot["kind"]=="presenter":
             host,y=presenter(w,h,sw,sh,faces,shot)
             nodes.append(dict(nodeId="matte",type="group",semanticRole="background-decor",x=0,y=0,width=w,height=h,fill="#111318"))
             nodes.append(host)
@@ -210,20 +218,29 @@ def new_episode(p,options,uploads):
                           soundId="soft-confirm-tick",gain=.32,generatorSeed=i,preserveTailAcrossCut=True))
         for j,c in enumerate(lines[shot["first"]:shot["last"]]):
             ident=f"subtitle-{j}" if j else "subtitle"
-            label=c["text"].rstrip("，。；,;") or c["text"]
+            label=c["text"] if polish else (c["text"].rstrip("，。；,;") or c["text"])
             width=round(.89*w)
             size=min(54 if h>w else 50,max(30,int(width/(len(label)+1))))
             nodes.append(dict(nodeId=ident,type="subtitle-layer",semanticRole="subtitle-safe-zone",text=label,
                          x=(w-width)//2,y=y,width=width,height=118,fontSize=size,fontWeight=700,
                          color="#FFFFFF",stroke="6px #101116",textAlign="center",
                          inFrame=c["startFrame"]-start,outFrame=c["endFrame"]-start))
+            if polish and shot["kind"] in ("presenter","polish"):
+                marker=planner.mark(nodes[-1],transcript,c)
+                if marker:
+                    nodes.insert(-1,marker)
             s["supportingRefs"][ident+".text"]=[owns[j]]
         scenes.append(s)
     assets=dict(voice=source)
+    if polish:
+        assets.update(pool.assets)
     music=bind_music(p,assets,options,uploads,frames)
     plan=dict(schema="aqin-autocut/1",fps=60,sourceSha256=source["sha256"],durationFrames=frames,
               layout=layout,shots=shots,faceDetection="YuNet 2 fps" if faces else "unavailable",
               audio="source mix" if options.get("keepMix") else music["mode"],review="pending")
+    if polish:
+        report=pool.report(shots)
+        plan["polish"]=dict(version=1,certified=sorted(proofs),**report)
     state=p._validate(dict(canvas=dict(width=w,height=h,layout=layout,fps=60,durationFrames=frames),
         scenes=scenes,assets=assets,editMap=Timeline.create(source,frames).data,contentEvidence=ev,locks=[],
         leadingSilenceFrames=0,designRefs=refs,artDirection=dict(director=plan,
@@ -233,6 +250,13 @@ def new_episode(p,options,uploads):
     for name,data in [("speech.json",transcript),("storyboard.json",plan),("faces.json",faces)]:
         write(p.path/"timeline"/name,canonical(data))
     write(p.path/"timeline"/"speech.srt",as_srt(lines).encode("utf8"))
+    if polish:
+        from .polish.footage import save_entry
+        write(p.path/"timeline"/"sources.json",canonical(report))
+        for local,row in pool.stored:
+            save_entry(pool.folder,local,row)
+        if hasattr(pool,"temp"):
+            pool.temp.cleanup()
     return state
 
 
@@ -243,6 +267,11 @@ def main(argv=None):
     parser.add_argument("--workspace",type=Path,required=True)
     parser.add_argument("--srt",type=Path)
     parser.add_argument("--draft-only",action="store_true")
+    parser.add_argument("--standard",action="store_true",help="使用精修接入前的选镜")
+    parser.add_argument("--cutaway",action="append",default=[],type=Path,help="本期图片或实拍，文件名用于匹配，可重复")
+    parser.add_argument("--subject",default="",help="本期品牌或主体，限定共享素材范围")
+    parser.add_argument("--source-page",help="从指定的公开 HTTPS 页面匹配本期素材")
+    parser.add_argument("--remember-footage",action="store_true",help="按主体保存本期上传素材以供以后匹配")
     mode=parser.add_mutually_exclusive_group()
     mode.add_argument("--music",type=Path)
     mode.add_argument("--keep-mix",action="store_true")
@@ -255,9 +284,13 @@ def main(argv=None):
     for key in ["music","srt"]:
         if value:=getattr(opts,key):
             uploads[key]=value.resolve(strict=True)
+    if len(opts.cutaway)>32 or (opts.standard and (opts.cutaway or opts.source_page or opts.remember_footage)):
+        parser.error("仅精修支持附加素材，每期最多 32 个")
+    uploads.update({f"cutaway{i}":path.resolve(strict=True) for i,path in enumerate(opts.cutaway)})
     p=ws.create(opts.name or opts.video.stem)
     print("PROJECT",p.path,flush=True)
-    state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music),uploads)
+    state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music,polish=not opts.standard,
+                             subject=opts.subject,sourcePage=opts.source_page,rememberFootage=opts.remember_footage),uploads)
     p.draft(state,base=None)
     p.accept()
     print("SHOTS",[s["kind"] for s in state["artDirection"]["director"]["shots"]],flush=True)

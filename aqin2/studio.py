@@ -223,6 +223,14 @@ def change(p,state,cmd,schemas,design=None):
             op=dict(op="set",sceneId=sid,nodeId=nid,prop=prop,value=value)
             result=apply_ops(p,state,dict(sceneIds=[sid],assetIds=list(state["assets"])),[sid],[op])
             state.update(result)
+            if nid=="polish" and prop=="props.beat":
+                current=scenes(state)[sid]
+                for anchor in current["anchors"]:
+                    if anchor["cueId"]=="polish-land":
+                        timeline=Timeline(state["editMap"])
+                        source=timeline.convert(current["startFrame"]+value,inverse=True)
+                        point=dict(cueId="polish-land",clock="narration-source",frame=source)
+                        anchor.update(timeline.locate(point))
     elif kind=="captionTiming":
         node=items[nid]
         require(node["type"]=="subtitle-layer","请选择字幕")
@@ -283,4 +291,20 @@ def change(p,state,cmd,schemas,design=None):
                         n["props"]["accent"]=primary
     else:
         raise ValueError("unknown edit")
+    if (kind=="captionTiming" or (kind=="set" and cmd.get("prop")=="text")) and nid:
+        current=scenes(state)[sid]
+        mark_id="mark-"+nid
+        actual=index(current)
+        if (actual.get(nid,{}).get("type")=="subtitle-layer" and
+                state.get("artDirection",{}).get("director",{}).get("polish") and
+                ("polish" in actual or "matte" in actual)):
+            from .polish.planner import mark
+            marker=mark(actual[nid])
+            layers=current["nodes"]
+            old=actual.get(mark_id)
+            if old:
+                check_transform(state,sid,mark_id,"captionTiming")
+                layers.remove(old)
+            if marker:
+                layers.insert(layers.index(actual[nid]),marker)
     validate_timing(state)

@@ -25,7 +25,7 @@ async function motion(q='',restore=false){
   }
   sheet?.pause?.();sheet=null;
   shelf.pending=null;
-  shell('motion',btn('uploadMotion','导入模板','','','upload')+btn('new','从空白创作','primary','','plus'));
+  shell('motion',btn('polishShelf','实景精修动效','','','motion')+btn('uploadMotion','导入模板','','','upload')+btn('new','从空白创作','primary','','plus'));
   main.className='motion-library';
   main.innerHTML=`<div class="shelf-head"><h1>Motion 工作室</h1>
     <div class="shelf-tools">
@@ -64,10 +64,17 @@ async function search(){
   $('#extraFilter').classList.toggle('filtered',!!(d.itemCount||d.durationFrames));
   releasePosters();
   block.innerHTML='<p class="mt">正在读取本地模板…</p>';
-  const pending=call('search',d);
+  const pending=Promise.all([call('search',d),d.intentQuery?call('polishCatalog'):null]);
   shelf.pending=pending;
-  const found=await pending;
+  const [found,polish]=await pending;
   if(!block.isConnected||shelf!==currentShelf||pending!==shelf.pending)return;
+  const q=d.intentQuery.toLowerCase().replace(/^#/,'');
+  shelf.effects=(polish?.units||[]).filter(u=>{
+    const [min,max]=u.cardinality.media;
+    return [u.unitId,u.title,u.intent,'实景精修'].some(v=>v.toLowerCase().includes(q))
+      &&(!d.durationFrames||d.durationFrames>=u.minFrames&&d.durationFrames<=u.maxFrames)
+      &&(!d.itemCount||d.itemCount>=min&&d.itemCount<=max&&!(u.unitId==='07-P:focus'&&d.itemCount===1));
+  });
   shelf.results=found;
   // An imported title can match the entire query while a built-in only matches a word.
   if(d.intentQuery){
@@ -86,7 +93,8 @@ function displayTemplates(){
   const imports=shelf.results.filter(x=>x.source==='import');
   rows=shelf.imports?imports:templates;
   const label=shelf.imports?'已导入':'模板风格';
-  block.innerHTML=`<div class="shelf-tabs">
+  const effects=(shelf.effects||[]);
+  block.innerHTML=(effects.length?btn('polishShelf','实景精修 · '+effects.length+' 组匹配动效','mini mt',effects.map(x=>x.unitId).join(','),'motion'):'')+`<div class="shelf-tabs">
     ${btn('shelfTab','模板风格',shelf.imports?'':'chosen','native')}
     ${imports.length?btn('shelfTab','已导入  '+imports.length,shelf.imports?'chosen':'','imports'):''}
     <span>${shelf.imports?imports.length+' 个导入结果':templates.length+' 套模板'}</span></div>
@@ -99,7 +107,7 @@ function displayTemplates(){
         <div class="template-meta"><b>${native?'#'+h(x.packageId):'已导入'}</b>
         ${native?(x.layouts.length===2?'横屏 · 竖屏':'原生竖屏'):h(x.mode==='ai-adapted'?'参考改编':'可预览')}
         ${icon('arrow')}</div></div></button>`;
-    }).join('')||'<p class="empty">没有匹配的模板，试试其他关键词或画幅。</p>'}</div>`;
+    }).join('')||(effects.length?'':'<p class="empty">没有匹配的模板，试试其他关键词或画幅。</p>')}</div>`;
   if(!shelf.imports)$$('#library .template').forEach((card,i)=>wirePoster(card,rows[i]));
 }
 function poster(t){

@@ -50,6 +50,13 @@ main{max-width:1540px;margin:auto;padding:32px 3.5% 56px}
 dialog{padding:26px;border:0;border-radius:18px;width:min(640px,94vw);max-height:90vh;box-shadow:0 24px 100px #0d241f40;color:inherit}
 dialog::backdrop{background:#0c1d1a70;backdrop-filter:blur(3px)}
 dialog .bar{margin-bottom:12px}dialog.wide{width:min(930px,94vw)}
+.polish-shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px;margin-top:16px}
+.polish-shelf article{display:flex;align-items:center;gap:12px;border-radius:12px;background:#f4f6f5;overflow:hidden;color:#182923}
+.polish-shelf article div{padding:8px 8px 8px 0}.polish-shelf p{font-size:13px;margin:8px 0}
+.polish-shelf img{display:block;width:86px;object-fit:cover;align-self:stretch}
+.cutaway-row{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,.66fr);align-items:center;gap:10px}
+#script details{overflow-wrap:anywhere}
+#autoForm [hidden]{display:none}
 #toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);max-width:85%;background:#142923;color:white;border-radius:12px;box-shadow:var(--shadow);padding:13px 22px;z-index:15;overflow-wrap:anywhere}
 #toast:empty{display:none}#busy{position:fixed;inset:0;background:#f2f7f426;cursor:wait;z-index:10;pointer-events:none}
 #busy div{height:3px;background:linear-gradient(90deg,transparent,#22765b,transparent);width:40%;animation:slide 1s infinite}
