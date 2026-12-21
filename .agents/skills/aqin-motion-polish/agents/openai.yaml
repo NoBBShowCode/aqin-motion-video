@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aqin 口播实景精修"
+  short_description: "把口播初剪升级为有真实素材、语义动效和精确声画配合的可编辑成片"
+  default_prompt: "用 $aqin-motion-polish 按上次实景精剪的方法精修这条口播，保留原版，交付可编辑工程和成片。"
