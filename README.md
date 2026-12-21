@@ -1,10 +1,31 @@
-# 阿杜的 AI 剪辑 Skill
+# aqin-motion-video · Aqin 2.0 桌面视频工作台
 
-> **全系列模板已升级为面向 AI 创作的 MotionGit `.motion` 开放格式。**
->
-> **[前往 MotionGit 下载最新模板 →](https://motiongit.com/@adunext)**
->
-> **下载后，直接把 `.motion` 文件发给 AI 助手，再提供你的口播、文案或素材，即可开始创作。**
+导入一条带人声的视频，Aqin 可以在本机转写台词、编排真人与动效镜头、生成字幕和混音，保存可编辑工程并导出 60 fps MP4。也可以先在 Motion 工作室选一段动画，再用自己的素材制作。
+
+[安装与使用](aqin2/README.md) · [内置模板目录](aqin2/motion-catalog.md) · [开发进度与验证记录](docs/roadmap.md) · [旧版 Skill](#继续使用旧版-skill)
+
+## 从一条口播开始
+
+1. 首次使用先按[环境准备](aqin2/README.md#环境准备)安装依赖。Windows 双击 [aqin2/start.cmd](aqin2/start.cmd)，macOS 或 Linux 在仓库根目录运行 `sh aqin2/start.sh`。当前桌面验收记录来自 Windows。
+2. 在项目中心选择 **口播自动成片**，导入视频。原片已有配乐时选择“保留已有混音，不叠加配乐”。有校正字幕时，展开“校正过的字幕与导出选项”导入 SRT。
+3. 点击 **开始制作**。默认创建工程并导出。想先校对时勾选“先生成工程，暂不导出”，在逐字稿中改字幕，在分镜和时间轴中核对镜头与台词，再点“导出 MP4”。
+
+默认工作区是用户主目录下的 `Aqin`。从项目中心重新打开工程，或到 `projects/<日期-项目名>/exports/` 查看各版成片。请连续看听最终文件，重点核对品牌、数字、否定表达、口型和配乐。
+
+## 内置模板与自动选镜
+
+| Motion 工作室 | 竖屏单元 | 横屏单元 | 适用内容 |
+| --- | ---: | ---: | --- |
+| [01-A 至 06-A](aqin2/motion-catalog.md) | 54 | 47 | 图文口播、纸面讲解、多屏展陈等，06-A 仅竖屏 |
+| [07-A 暗色立体品牌屋](aqin2/brandhouse/motion.md) | 10 | — | 两至四项结构总览、章节与完整解说 |
+| [07-B 商品与经营](aqin2/commerce/motion.md) | 11 | — | 商品标价、SKU、融资、毛利率、引语等 |
+| **合计** | **13 套，75 个单元** | **10 套，47 个单元** | 同一单元的横竖版分别计入对应画幅 |
+
+**自动成片**会根据台词和可用时长选用真人、数据或结论镜头，竖屏还可匹配 07-A 的总览与章节、07-B 的经营镜头。匹配不确定时保留原画面。想指定其他模板，可从 **Motion 工作室** 预览、改参数并选择“用本段创作”。内置模板可直接使用。
+
+## 外部模板与旧版资源
+
+以下保留原项目的 MotionGit 下载入口、示例和助手用法。外部 `.motion` 包的可用范围取决于包格式和授权。2.0 对受保护的 `personal-download-v1` 只核对摘要并登记公开信息，详见[导入说明](aqin2/README.md#motion-库与桥接)。
 
 <p align="center">
   <img src="assets/cover.jpg" alt="阿杜的 AI 剪辑 Skill · MotionGit .motion 动画模板" width="640">
@@ -22,7 +43,7 @@ MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。新版
 
 ## 模板库
 
-**6 类主要风格。** 以下保留本仓库的风格示例，每行最多展示 3 个预览。新版 `.motion` 的完整效果、样式分支与横竖屏下载，请前往 [MotionGit 模板主页](https://motiongit.com/@adunext)。
+下方展示原项目 01 至 06 的历史示例。2.0 工作室的实际画幅和数量见[内置模板与自动选镜](#内置模板与自动选镜)。
 
 ### 01 · 现代图文口播
 
@@ -103,7 +124,7 @@ MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。新版
 
 ### 06 · 活力色彩
 
-> **横屏 ✓ · 竖屏 ✓（MotionGit 新版）**
+> **本仓库 06-A 仅支持竖屏。** 外部版本按下载包说明使用。
 
 纸白、红、蓝与荧光黄绿，搭配大字冲击、回声标题、步骤归一和形状变化。适合观点表达、步骤讲解、要点总结与概念性成本说明。
 
@@ -133,7 +154,7 @@ MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。新版
 
 ## 开始创作
 
-### 推荐方式：下载 `.motion`，直接交给助手
+### 使用外部 `.motion` 模板与助手创作
 
 | 步骤 | 操作 |
 | --- | --- |
@@ -175,17 +196,19 @@ MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。新版
 
 ### 继续使用旧版 Skill
 
-已有旧工程或需要沿用仓库制作工具时，仍可 [下载旧版 Skill 3.14.2-rc.1](https://github.com/adunext/adu-motion-video/releases/download/v3.14.2-rc.1/adu-motion-video_3.14.2-rc.1.zip)，按[旧版创作引导](references/start-creating.md)安装和使用。新版 `.motion` 模板优先从 MotionGit 下载。
+使用本仓库时，按[创作引导](references/start-creating.md)加载 `aqin-motion-video`。如需原版，可[下载旧版 Skill 3.14.2-rc.1](https://github.com/adunext/adu-motion-video/releases/download/v3.14.2-rc.1/adu-motion-video_3.14.2-rc.1.zip)。新版 `.motion` 模板优先从 MotionGit 下载。
 
 ---
 
 ## 使用资料
 
+[2.0 使用说明](aqin2/README.md) · [当前进度与后续计划](docs/roadmap.md) · [产品设计提案](docs/aqin-2.0-product-architecture.md) · [技术设计规范](docs/aqin-2.0-technical-rfc.md)
+
 **新版 `.motion`**：[阿杜模板下载](https://motiongit.com/@adunext)　·　[MotionGit 使用指南](https://motiongit.com/use)　·　[开放格式规范](https://motiongit.com/spec)
 
 **旧版 Skill 与工程维护**：[模板目录](references/template-catalog.md)　·　[创作引导](references/start-creating.md)　·　[安装与制作工具](references/tooling.md)　·　[平台与字体兼容](references/compatibility.md)　·　[旧版发布记录](https://github.com/adunext/adu-motion-video/releases)
 
-阿杜实验室 · Adu-motion-video · [MIT License](LICENSE) · [第三方说明](THIRD_PARTY.md)
+aqin-motion-video · 原作者 阿杜实验室 · [MIT License](LICENSE) · [第三方说明](THIRD_PARTY.md)
 
 ### 全模板统一角标
 
