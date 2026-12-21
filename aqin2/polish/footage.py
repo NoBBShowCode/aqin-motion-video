@@ -162,6 +162,15 @@ class Pool:
             label=row["label"]
             group=row["role"]
             meanings={group} if group!="auto" else {k for k,r in TYPES.items() if r.search(label)}
+            visual=0
+            if getattr(self,"lens",None) and roles:
+                hit=self.lens.evidence(i,roles,duration)
+                if hit is False:
+                    continue
+                if hit and hit["role"] in roles and hit["similarity"]>=.212:
+                    visual=min(4.5,max(0,(hit["similarity"]-.19)*57))
+                    if not meanings and group=="auto":
+                        meanings.add(hit["role"])
             if roles and not meanings.intersection(roles):
                 continue
             exact=bool(term and normal(term) and normal(term) in normal(label))
@@ -171,7 +180,7 @@ class Pool:
             hits=[x for x in tags if x in text.casefold() and x!=row["subject"].casefold()]
             if not (exact or hits or roles):
                 continue
-            score=15*exact+sum(min(len(x),8) for x in hits)+bool(roles)*4
+            score=15*exact+sum(min(len(x),8) for x in hits)+bool(roles)*4+visual
             if row["origin"]=="upload":
                 score+=2
             score-=self.used.get(i,0)*5

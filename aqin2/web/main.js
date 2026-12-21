@@ -133,7 +133,11 @@ function autoForm(){
     <p>识别口播，按台词安排真人、实拍与动效。原声完整保留，生成可编辑工程和 MP4。</p>
     ${input('口播视频','voice','','file','required accept="video/*"')}
     <div class="pair">${input('项目名称','name','','text','placeholder="默认沿用视频名"')}
-      <label>剪辑方式<select name="mode"><option value="polish">实景精修 · 自动匹配</option><option value="standard">标准剪辑</option></select></label>
+      <label>剪辑方式<select name="mode"><option value="polish">实景精修 · 自动匹配</option><option value="cinema">导演精修 · 视觉选片与分镜</option><option value="standard">标准剪辑</option></select></label>
+    </div>
+    <div id="crewTarget" hidden>
+      ${input('七角色审片 · 规则分门槛','qualityTarget',85,'number','min="1" max="100" required disabled')}
+      <small>编导 → 导演 → 素材、设计、动效并行 → 剪辑 → 审片。未达标会保留工程，暂停导出。</small>
     </div>
     <details id="footagePanel"><summary>实拍素材与来源 · 可选</summary>
       <p>默认按台词匹配已保存的同主体素材。没有合适素材时用真人或图解，保留原声。</p>
@@ -160,7 +164,8 @@ function autoForm(){
     </form>`);
   const f=$('#autoForm'),controls=f.elements;
   controls.mode.onchange=()=>{
-    const skip=controls.mode.value!=='polish';
+    const skip=controls.mode.value==='standard';
+    controls.qualityTarget.disabled=$('#crewTarget').hidden=controls.mode.value!=='cinema';
     $('#footagePanel').hidden=skip;
     $$('#footagePanel input,#footagePanel select').forEach(x=>x.disabled=skip);
   };
@@ -188,7 +193,7 @@ function autoForm(){
     run(async()=>{
       try{
         const d=Object.fromEntries(new FormData(f)),uploads={},footage={};
-        const polish=d.mode==='polish';
+        const polish=d.mode!=='standard';
         if(polish&&d.remember&&!d.subject.trim())throw Error('保存到本机素材库前请填写主体或品牌');
         status.textContent='正在导入本期素材…';
         for(const k of ['voice','music','srt']){
@@ -202,9 +207,11 @@ function autoForm(){
         }
         status.textContent='正在听写、分镜和匹配素材，请保持窗口打开…';
         const data=await call('create',{autoCut:true,uploads,keepMix:d.audio==='keep',noMusic:d.audio==='none',
-          polish,footage,subject:d.subject||'',localLibrary:!!d.library,rememberFootage:!!d.remember,sourcePage:d.sourcePage?.trim()||'',
+          qualityTarget:Number(d.qualityTarget||85),
+          polish,cinema:d.mode==='cinema',footage,subject:d.subject||'',localLibrary:!!d.library,rememberFootage:!!d.remember,sourcePage:d.sourcePage?.trim()||'',
           name:d.name.trim()||d.voice.name.replace(/\.[^.]+$/,'')||'口播视频'});
         close();setProject(data,true);
+        if(data.crewStatus?.blocked){editor();return crewDialog()}
         if(d.draft)return editor();
         try{await api('export');await tasks();toast('工程已保存，正在检查和导出')}
         catch(e){editor();throw e}
@@ -451,7 +458,8 @@ const frozen=()=>rid!==project.info.headRevision;
 function editor(){
   if(!state)return home();
   shell('edit',btn('undo','撤销','mini','','back',frozen()||!project.info.undo?.length)+btn('redo','重做','mini','','next',frozen()||!project.info.redo?.length)+
-      btn('history','历史','mini',pid,'clock')+btn('audit','审片','mini')+btn('export','导出 MP4','primary','','down'));
+      btn('history','历史','mini',pid,'clock')+btn('audit','审片','mini')+crewButton()+
+      btn('export','导出 MP4','primary','','down',project.crewStatus?.blocked));
   main.innerHTML=`<div class="editor"><div class="panel" id="script"></div>
     <div class="stage"><div id="screen"><img alt="当前帧"></div></div><div class="panel" id="inspector"></div></div>
     <div id="timeline" class="panel timeline"></div>`;
@@ -597,11 +605,71 @@ async function edit(kind,d={}){
   close();setProject(out);problem=null;editor();toast('已保存 · '+rid);
 }
 
+const crewLabels={writer:'编导',director:'导演',footage:'素材师',design:'设计师',motion:'动效师',edit:'剪辑师',review:'审片师'};
+function crewButton(){
+  const status=project.crewStatus;
+  if(!status)return '';
+  const score=state.artDirection.director.crew.score;
+  return btn('crewPanel','七角色审片 · '+(status.stale?'待复审':score+' 分'+(status.blocked?' 待改':'')),'mini');
+}
+function crewDialog(){
+  const status=project.crewStatus,c=state.artDirection.director.crew;
+  const issues=status.stale?[]:c.issues;
+  const rows=issues.map(x=>`<div class="crew-issue">
+    ${btn('cinemaSeek',fmt(x.frame),'mini',x.frame)}
+    <div><b>${h(crewLabels[x.owner])} · ${h(x.reason)}</b><br><small>${h(x.action)}</small></div>
+    ${tag(x.blocking?'阻断':x.axis+' −'+x.cost,'warn')}</div>`).join('');
+  dialog('七角色审片 · '+rid,`
+    <div class="between"><h3>${status.stale?'待复审':c.score+' / 100 · '+(status.blocked?'待返工':'规则通过')}</h3>
+      <div>门槛 ${h(c.target)} 分　${btn('crewReview','定向修复并复审','primary','','',frozen())}</div></div>
+    <p>${h(status.reason||'可进入导出检查。请连续看听成片，复核审美、事实与授权。')}</p>
+    ${status.stale?'':`<div class="wrap">${Object.entries(c.axes).map(([axis,v])=>tag(axis+' '+v+'/20')).join('')}</div>
+    <p>共 ${h(c.rounds)} 轮检查 · 全部分镜规则检查，最多四镜初次抽帧，返工另行复查。分数仅反映已检查项目。</p>`}
+    ${rows}
+    <h3>分工与交付</h3>
+    <p>编导 → 导演 → 素材师、设计师、动效师并行 → 剪辑师 → 审片师</p>
+    <div class="wrap">${Object.entries(crewLabels).map(([key,name])=>btn('crewDoc',name,'mini',key)).join('')}</div>
+    <small>${status.stale?'下方记录来自上次审片。请先复审。': '选择角色查看交付记录，审片师记录包含逐轮对比。'}</small>
+    <pre id="crewDoc" hidden></pre>
+    <div class="between mt">${btn('cinemaBoard','查看分镜与抽帧','mini')}${btn('close','返回工程','mini')}</div>`,true);
+}
+async function cinemaBoard(){
+  const report=state.artDirection?.director?.polish?.cinema;
+  if(!report)return;
+  const cards=state.scenes.map((scene,i)=>{
+    const plan=report.cards?.[i]||{};
+    return `<article class="cinema-card">
+      <div class="between"><strong>${String(i+1).padStart(2,'0')} · ${h(plan.title||scene.directionNote||'口播')}</strong>
+        ${btn('cinemaSeek',fmt(scene.startFrame),'link mini',scene.startFrame)}</div>
+      <div class="cinema-still"><small>等待取帧</small></div>
+      <p>${h(scene.nodes.filter(n=>n.type==='subtitle-layer').map(n=>n.text).join(' ')||plan.line||'')}</p>
+      <small>${h(plan.entry||'切入')} → ${h(plan.exit||'切出')}</small><div class="cinema-note"></div>
+    </article>`;
+  });
+  const notes=[...(report.repairs||[]).map(x=>'已调整 · '+x.no+' '+x.issue),...(report.issues||[]).map(x=>'待看 · '+x.no+' '+x.issue)];
+  dialog('导演分镜与抽帧审片',`<p>${h(report.engine)}　·　检索 ${h(report.frames)} 帧　·　分离 ${h(report.layers)} 层</p>
+    <p>按当前版本逐镜取帧。点击时间回到时间线。抽帧提示供取景复核，导出时另做全片检查。</p>
+    ${notes.map(item=>tag(item,'warn')).join(' ')}
+    <div class="cinema-board">${cards.join('')}</div>`,true);
+  const elements=[...modal.querySelectorAll('.cinema-card')];
+  for(const [index,el] of elements.entries()){
+    if(!el.isConnected||!modal.open)return;
+    const target=el.querySelector('.cinema-still');
+    target.textContent='正在渲染…';
+    try{
+      const shot=await api('cinemaFrame',{index});
+      if(!el.isConnected)return;
+      const img=document.createElement('img');img.src='data:image/jpeg;base64,'+shot.image;img.alt='镜头 '+(index+1);
+      target.replaceChildren(img);
+      el.querySelector('.cinema-note').textContent=shot.issues.join(' · ')||'抽帧未见明显异常';
+    }catch(err){target.textContent='本镜头预览失败 · '+err.message}
+  }
+}
 function footageSummary(s){
   const report=state.artDirection?.director?.polish;
   if(!report)return '';
   const used=report.selected.filter(m=>m.startFrame===s.startFrame);
-  return `<details open><summary>实景精修 · ${report.candidates} 项候选</summary>
+  return (report.cinema?btn('cinemaBoard','导演分镜与抽帧审片','primary mini'):'')+`<details open><summary>实景精修 · ${report.candidates} 项候选</summary>
     ${used.map(m=>`<p>${h(m.label)} · 入点 ${fmt(m.sourceIn)}<br><small>${h(m.source)}</small></p>`).join('')}
     ${report.needsReview?tag('公开页面素材请复核内容与授权','warn'):''}
     ${report.issues.map(x=>`<p>${h(x.label)} ${h(x.issue)}</p>`).join('')}
@@ -609,7 +677,8 @@ function footageSummary(s){
 }
 async function tasks(){
   if(!project){await home();toast('请先打开项目');return}
-  shell('tasks',btn('nav','继续编辑','link','edit','edit')+btn('audit','检查快照')+btn('export','导出 MP4','primary','','down'));
+  shell('tasks',btn('nav','继续编辑','link','edit','edit')+btn('audit','检查快照')+crewButton()+
+    btn('export','导出 MP4','primary','','down',project.crewStatus?.blocked));
   const target=pid,base=rid;
   const [queue,data]=await Promise.all([api('jobs'),api('open')]);
   if(page!=='tasks'||target!==pid||base!==rid)return;
@@ -674,6 +743,18 @@ async function handle(b){
   }
   if(a==='new')return createForm();
   if(a==='autoCut')return autoForm();
+  if(a==='crewPanel'){if(!$('#screen'))editor();return crewDialog()}
+  if(a==='crewDoc'){
+    const pre=$('#crewDoc'),docs=await api('crewPack');
+    pre.textContent=crewLabels[id]+' · '+id+'.json\n'+JSON.stringify(docs[id],null,2);
+    pre.hidden=false;pre.scrollTop=0;return;
+  }
+  if(a==='crewReview'){
+    const result=await api('crewReview');
+    close();setProject(result);editor();return crewDialog();
+  }
+  if(a==='cinemaBoard')return cinemaBoard();
+  if(a==='cinemaSeek'){close();seek(Number(id));return}
   if(a==='polishShelf')return polishShelf(id);
   if(a==='legacy')return dialog('只读登记 1.0 工程',input('本机工程目录','legacy')+'<p>保留原目录与工程字节，继续使用 scripts/pipeline.py 打开。</p>'+btn('register','登记','primary mt'));
   if(a==='register'){await call('legacy',{path:get('legacy')});close();return home()}

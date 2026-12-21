@@ -192,6 +192,9 @@ class Desktop:
         if response["missing"]:
             return response
         state=p.snapshot(rid)
+        if "crew" in state.get("artDirection",{}).get("director",{}):
+            from .polish.quality import status as crew_status
+            response["crewStatus"]=crew_status(p,state)
         eng=Engine(p.path)
         scope=eng.scope()["sceneIds"] if eng.grantfile.exists() else []
         return dict(response,state=state,schemas=schemas(p,state),grant=scope,
@@ -262,7 +265,7 @@ class Desktop:
                         from .autocut import new_episode
                         extra=set(uploads)-{"voice","music","srt"}
                         require("voice" in uploads and (not extra or
-                                (d.get("polish") is True and len(extra)<=32 and
+                                ((d.get("polish") is True or d.get("cinema") is True) and len(extra)<=32 and
                                  all(re.fullmatch(r"cutaway[0-9]{1,2}",k) for k in extra))),"invalid-episode-input")
                         state=new_episode(p,d,uploads)
                     elif d.get("reuseMotion") is True:
@@ -311,6 +314,16 @@ class Desktop:
             fields=next(u["params"] for u in spec["units"] if u["id"]==unit["sceneId"])
             values=studio.index(scene)["motion"]["props"]
             return self.api("board",dict(selection=uid,layout=layout,params={f["key"]:values[f["key"]] for f in fields}))
+        if action=="crewReview":
+            from .polish.quality import rereview
+            rereview(p,rid)
+            return self.project(p)
+        if action=="crewPack":
+            from .polish.quality import load_pack
+            return load_pack(p,p.snapshot(rid))
+        if action=="cinemaFrame":
+            from .polish.screening import thumbnail
+            return thumbnail(p,p.snapshot(rid),d["index"])
         if action=="frame":
             state=p.snapshot(rid)
             with tempfile.TemporaryDirectory() as tmp:

@@ -44,3 +44,13 @@
 `--source-page` 接受一个公开 HTTPS 网址。可选 `--srt`、`--draft-only`、`--keep-mix` 等参数见 [Aqin 说明](../README.md)。底层调用 `new_episode` 需要显式传入 `polish=True`，原有调用默认保持兼容。
 
 开发验证可运行 `python -m unittest aqin2.tests.test_polish`。原生组件或引擎变化后，在开发环境运行 `python -m aqin2.polish.proof`，通过两套不同画幅、文案、时长和素材的逐帧回放与跳帧比对后更新验证记录和封面。L3 表示已通过这套组件测试。真实口播仍需按本期内容检查口型、素材、画面接缝和声音。
+
+## 导演精修 · 视觉选片与分镜
+
+在当前仓库的 Aqin 2.0 中选择该剪辑方式，或在原有自动成片命令追加 `--cinema --draft-only`。模型首次安装运行 `python -m aqin2.polish.setup_vision`，位置可用 AQIN_VISION_HOME 指定。安装会下载 CLIP、U²-NetP、分词器与 ONNX Runtime，本期图片和视频在本机推理。无模型时保留标签选片并记下提示。指定来源页时才从页面取候选，素材授权需单独核实。
+
+- 自动检索以同一主体为范围，结合台词、文件名和实拍画面。检查实际入点和整段长度，长视频必要时手动核对。没有合适素材时保留口播或已有组件。
+- 竖屏为扩展动效和静态产品分层提供独立渲染路径。每个工程固定自己的组件、素材和可调属性。横屏沿用已有场景，已认证的 07-P 证据范围不变。
+- 新建时按[七角色工作流](../../.agents/skills/aqin-motion-polish/references/crew.md)执行。素材、设计、动效并行完成后合成。编辑页的“七角色审片”可查看角色文件、分项分、问题镜头、返工建议与复审记录。初次试渲染最多四镜，返工另行抽帧。分镜页的“导演分镜与抽帧审片”可以逐镜查看实际画面。
+- 新建导演精修工程默认门槛 85 分，可在建片时指定 `--quality-target 90`。低于门槛、有阻断项或记录失效时保留工程并暂停正式导出。修改后可点“定向修复并复审”，或运行 `python -m aqin2.polish.quality "工程目录"`。通过后再从工作台导出。原有工程、标准剪辑和普通实景精修不启用此门槛。初版计划在 timeline/storyboard.json，各次审片在 timeline/crew 下。规则分不代表人工验收。
+- [完整流程与对照审片](../../.agents/skills/aqin-motion-polish/references/director.md) 给出了对照参考片的脚本和能力边界。机器预警需要复看，尤其是局部特写、停顿、同一素材跨镜和口型。

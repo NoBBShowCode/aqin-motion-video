@@ -89,6 +89,9 @@ def verify(root, video, state, audio):
 def submit_export(center, revision_id=None):
     project = center.project
     state = project.snapshot(revision_id)
+    if "crew" in state.get("artDirection",{}).get("director",{}):
+        from .polish.quality import assert_ready
+        assert_ready(project,state)
     rid = state["revisionId"]
     meta = dict(revisionId=rid, revisionSha256=sha(canonical(state)), frames=state["canvas"]["durationFrames"])
     if not state.get("audioPlan", {}).get("music"):
@@ -98,6 +101,8 @@ def submit_export(center, revision_id=None):
         current = project.snapshot(rid)
         if sha(canonical(current)) != meta["revisionSha256"]:
             raise ValueError("untrusted-external-mutation")
+        if "crew" in state.get("artDirection",{}).get("director",{}):
+            assert_ready(project,current)
         return current
 
     def folder(key):

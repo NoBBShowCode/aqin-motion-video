@@ -226,10 +226,10 @@ def change(p,state,cmd,schemas,design=None):
             if nid=="polish" and prop=="props.beat":
                 current=scenes(state)[sid]
                 for anchor in current["anchors"]:
-                    if anchor["cueId"]=="polish-land":
+                    if anchor["cueId"] in ("polish-land","dir-land"):
                         timeline=Timeline(state["editMap"])
                         source=timeline.convert(current["startFrame"]+value,inverse=True)
-                        point=dict(cueId="polish-land",clock="narration-source",frame=source)
+                        point=dict(cueId=anchor["cueId"],clock="narration-source",frame=source)
                         anchor.update(timeline.locate(point))
     elif kind=="captionTiming":
         node=items[nid]

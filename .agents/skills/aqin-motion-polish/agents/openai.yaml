@@ -1,4 +1,4 @@
 interface:
-  display_name: "Aqin 口播实景精修"
-  short_description: "把口播初剪升级为有真实素材、语义动效和精确声画配合的可编辑成片"
-  default_prompt: "用 $aqin-motion-polish 按上次实景精剪的方法精修这条口播，保留原版，交付可编辑工程和成片。"
+  display_name: "Aqin 口播导演精修"
+  short_description: "从视觉选片和分镜预览，到分层动效、审片返工与可编辑成片"
+  default_prompt: "用 $aqin-motion-polish 在 Aqin 2.0 精修这条口播。先看实际分镜，检查素材和动作，保留旧版，交付可编辑工程、成片与审片结果。"

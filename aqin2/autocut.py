@@ -175,16 +175,24 @@ def new_episode(p,options,uploads):
         text+=c["text"]
     ev=evidence.from_text(text,spans,source_kind=transcript["engine"])
     faces=face_samples(path,sw,sh)
-    shots=director.cut(lines,frames,layout,faces)
+    cinema=options.get("cinema") is True
+    if cinema:
+        from .polish import crew, quality
+        script=crew.script(transcript)
+        shots=crew.direct(script,frames,layout,faces)
+        target=quality.target(options.get("qualityTarget",85))
+    else:
+        shots=director.cut(lines,frames,layout,faces)
     review=review_sdr(path,frames)
     if review:
         source["reviewEvidence"]=review
     # The desktop and CLI request the real-world pass by default. Preserve the
     # historical contract for direct API clients that supply no editing mode.
-    polish=options.get("polish") is True
+    polish=options.get("polish") is True or cinema
     if polish:
         from .polish import planner
-        shots,pool,proofs=planner.plan(p,options,uploads,transcript,shots,faces,layout,sw,sh)
+        shots,pool,proofs=planner.plan(p,options,uploads,transcript,shots,faces,layout,sw,sh,
+                                      script=script if cinema else None)
     scenes,refs,events=[],[],[]
     insert=0
     for i,shot in enumerate(shots):
@@ -196,7 +204,10 @@ def new_episode(p,options,uploads):
                nodes=[],directionNote=shot["reason"])
         nodes=s["nodes"]
         y=h-(255 if h>w else 180)
-        if shot["kind"]=="polish":
+        if shot.get("camera"):
+            from .polish.direction import attach
+            attach(p,shot,s,events,i)
+        elif shot["kind"]=="polish":
             refs.append(planner.attach(p,shot,s,layout,proofs,events,i))
         elif shot["kind"]=="presenter":
             host,y=presenter(w,h,sw,sh,faces,shot)
@@ -221,6 +232,9 @@ def new_episode(p,options,uploads):
             label=c["text"] if polish else (c["text"].rstrip("，。；,;") or c["text"])
             width=round(.89*w)
             size=min(54 if h>w else 50,max(30,int(width/(len(label)+1))))
+            if cinema:
+                design=shot["captionDesign"][j]
+                width,size=design["width"],design["fontSize"]
             nodes.append(dict(nodeId=ident,type="subtitle-layer",semanticRole="subtitle-safe-zone",text=label,
                          x=(w-width)//2,y=y,width=width,height=118,fontSize=size,fontWeight=700,
                          color="#FFFFFF",stroke="6px #101116",textAlign="center",
@@ -240,13 +254,22 @@ def new_episode(p,options,uploads):
               audio="source mix" if options.get("keepMix") else music["mode"],review="pending")
     if polish:
         report=pool.report(shots)
-        plan["polish"]=dict(version=1,certified=sorted(proofs),**report)
+        if cinema:
+            report["cinema"]=pool.lens.report(shots)
+            plan["crew"]=dict(schema="aqin-crew/1",script=script,target=target)
+        plan["polish"]=dict(version=2 if cinema else 1,certified=sorted(proofs),**report)
     state=p._validate(dict(canvas=dict(width=w,height=h,layout=layout,fps=60,durationFrames=frames),
         scenes=scenes,assets=assets,editMap=Timeline.create(source,frames).data,contentEvidence=ev,locks=[],
         leadingSilenceFrames=0,designRefs=refs,artDirection=dict(director=plan,
         brandPalette=dict(primary="#ED1015"),fontPolicy=dict(mode="preferred",fallback="Noto Sans SC")),
         audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,musicVolume=.27,soundEvents=events)))
     validate_timing(state)
+    if cinema:
+        quality.run(p,state)
+        state=p._validate(state)
+        validate_timing(state)
+        plan=state["artDirection"]["director"]
+        report=plan["polish"]
     for name,data in [("speech.json",transcript),("storyboard.json",plan),("faces.json",faces)]:
         write(p.path/"timeline"/name,canonical(data))
     write(p.path/"timeline"/"speech.srt",as_srt(lines).encode("utf8"))
@@ -267,6 +290,8 @@ def main(argv=None):
     parser.add_argument("--workspace",type=Path,required=True)
     parser.add_argument("--srt",type=Path)
     parser.add_argument("--draft-only",action="store_true")
+    parser.add_argument("--cinema",action="store_true",help="导演精修：本机视觉检索、分层、动作编排与审片")
+    parser.add_argument("--quality-target", type=int, default=None, help="导演精修规则分门槛，1 到 100，默认 85")
     parser.add_argument("--standard",action="store_true",help="使用精修接入前的选镜")
     parser.add_argument("--cutaway",action="append",default=[],type=Path,help="本期图片或实拍，文件名用于匹配，可重复")
     parser.add_argument("--subject",default="",help="本期品牌或主体，限定共享素材范围")
@@ -277,6 +302,10 @@ def main(argv=None):
     mode.add_argument("--keep-mix",action="store_true")
     mode.add_argument("--no-music",action="store_true")
     opts=parser.parse_args(argv)
+    if opts.standard and opts.cinema:
+        parser.error("标准剪辑与导演精修不能同时启用")
+    if opts.quality_target is not None and (not opts.cinema or not 1<=opts.quality_target<=100):
+        parser.error("--quality-target 仅用于 --cinema，范围为 1 到 100")
     from .delivery import submit_export
     from .jobs import JobCenter
     ws=Workspace(opts.workspace.resolve())
@@ -289,10 +318,19 @@ def main(argv=None):
     uploads.update({f"cutaway{i}":path.resolve(strict=True) for i,path in enumerate(opts.cutaway)})
     p=ws.create(opts.name or opts.video.stem)
     print("PROJECT",p.path,flush=True)
-    state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music,polish=not opts.standard,
+    state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music,polish=not opts.standard,cinema=opts.cinema,
+                             qualityTarget=opts.quality_target or 85,
                              subject=opts.subject,sourcePage=opts.source_page,rememberFootage=opts.remember_footage),uploads)
     p.draft(state,base=None)
     p.accept()
+    if opts.cinema:
+        summary=state["artDirection"]["director"]["crew"]
+        print("CREW",summary["status"],summary["score"],"/",summary["target"],p.path/"timeline"/"crew"/summary["pack"])
+        if summary["status"]=="blocked" and not opts.draft_only:
+            from .polish.crew import ROLES
+            for issue in summary["issues"]:
+                print(issue["sceneId"],ROLES[issue["owner"]],issue["reason"],issue["action"])
+            parser.exit(2,"审片未通过，工程已保留。请在工作台修正后点击「定向修复并复审」。\n")
     print("SHOTS",[s["kind"] for s in state["artDirection"]["director"]["shots"]],flush=True)
     if not opts.draft_only:
         with JobCenter(p) as center:

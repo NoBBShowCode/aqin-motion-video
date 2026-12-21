@@ -1,5 +1,7 @@
 # Aqin 2.0 实作
 
+精修新口播先按 [导演精修与审片](director.md) 准备视觉模型并检查分镜。
+
 ## 准备本期工程
 
 先查实际安装和工作空间。此机常用仓库 D:/adu-motion-video，工作区在用户目录的 Aqin。核对仓库约定、Python、FFmpeg/ffprobe、Chrome、Node、空间、源片尺寸、帧率、声道和颜色。对新片另建项目，源片和历史工程保持可用。使用已存在的工作台工程时优先从源码和原始素材创建副本，复核项目标识与当前版本。不要直接覆盖项目快照。
@@ -10,7 +12,7 @@
 $skill = (Resolve-Path -LiteralPath '.agents/skills/aqin-motion-polish').Path
 $python = '.venv/Scripts/python.exe'
 $env:PYTHONPATH = "$pwd;$skill/scripts"
-& $python -m aqin2.autocut $inputVideo --workspace "$env:USERPROFILE/Aqin" --name $title --draft-only
+& $python -m aqin2.autocut $inputVideo --workspace "$env:USERPROFILE/Aqin" --name $title --cinema --draft-only
 ```
 
 已有完整工程时跳过自动初剪。首次离线模型缺失可查看 aqin2/setup_asr.py 与本机说明。可追加 --srt 已校正的源轴字幕，配乐参数按需选择 --music 文件、--keep-mix 或 --no-music。保留原混音时不要再加第二层配乐。检查自动初剪的 timeline/speech.json、storyboard.json、faces.json 与画面。自动初剪只提供起点。

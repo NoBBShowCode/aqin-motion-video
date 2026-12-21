@@ -169,11 +169,14 @@ def decide(shot, pool, transcript, faces, ratio, wide, previous, ready):
                 reason=UNITS[kind][0]+" · "+props["heading"])
 
 
-def plan(project,options,uploads,transcript,regions,faces,layout,sw,sh):
+def plan(project,options,uploads,transcript,regions,faces,layout,sw,sh,*,script=None):
     ready=certified()
     wide=layout=="landscape"
     lines=transcript["lines"]
     pool=Pool(project,options,uploads,"".join(x["text"] for x in lines))
+    if options.get("cinema") is True:
+        from .direction import Index
+        pool.lens=Index(pool)
     shots=[]
     ratio=(sw/sh)/(16/9 if wide else 9/16)
     for region in regions:
@@ -196,6 +199,9 @@ def plan(project,options,uploads,transcript,regions,faces,layout,sw,sh):
     for shot in shots:
         samples=[r for r in faces if shot["startFrame"]<=r["frame"]<shot["endFrame"]]
         shot.update(samples=len(samples),faces=sum(bool(r["box"]) for r in samples))
+    if hasattr(pool,"lens"):
+        from .crew import compose
+        compose(pool.lens,shots,layout,script if script is not None else lines)
     return shots,pool,ready
 
 
