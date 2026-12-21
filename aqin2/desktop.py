@@ -1,5 +1,6 @@
 """One loopback-only authenticated desktop session."""
 import argparse
+from base64 import b64encode
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import mimetypes
@@ -74,6 +75,8 @@ class Handler(BaseHTTPRequestHandler):
         if self.command=="GET":
             if url.path=="/":
                 html=(HERE/"web/index.html").read_text(encoding="utf-8")
+                icon=b64encode((HERE/"web/aqin.svg").read_bytes()).decode("ascii")
+                html=html.replace("__AQIN_ICON__","data:image/svg+xml;base64,"+icon)
                 for marker,ext in (("/*CSS*/","css"),("/*JS*/","js")):
                     parts=[(HERE/"web"/(name+"."+ext)).read_text(encoding="utf-8") for name in (("main","studio") if ext=="css" else ("studio","main"))]
                     html=html.replace(marker,"\n".join(parts))

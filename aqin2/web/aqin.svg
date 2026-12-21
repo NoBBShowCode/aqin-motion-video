@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+  <defs>
+    <linearGradient id="stage" x2=".55" y2="1">
+      <stop stop-color="#2b59b5"/>
+      <stop offset=".52" stop-color="#102865"/>
+      <stop offset="1" stop-color="#070f2a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".35" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".38"/>
+      <stop offset=".65" stop-color="#ffffff" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#b0eaff" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="loop" x1=".42" y1="0" x2=".59" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".31" stop-color="#c6faff"/>
+      <stop offset=".66" stop-color="#55e2ff"/>
+      <stop offset="1" stop-color="#2598ff"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="68" y1="62" x2="77" y2="55">
+      <stop stop-color="#071a54" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#133f94" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cut" x2=".35" y2="1">
+      <stop stop-color="#ffe592"/>
+      <stop offset=".46" stop-color="#ffad3d"/>
+      <stop offset="1" stop-color="#ff5528"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff6530" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#ff6530" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="url(#stage)"/>
+  <rect x=".5" y=".5" width="99" height="99" rx="22.5" fill="none" stroke="url(#rim)"/>
+  <ellipse cx="68" cy="77" rx="30" ry="22" fill="url(#glow)"/>
+  <path fill="url(#loop)" d="M30 24C35 12.5 46.7 9.5 57.5 16.7L79.25 31.2C91.75 39.55 91.75 54.45 79.25 62.8L72 67.6L62.4 55L69.6 50.2Q74.4 47 69.6 43.8L49.5 30.4Q45.5 27.7 43.5 32.35L31.5 60.35Q29 66 35.5 66H45Q46 66 46.8 67L57.5 80.8Q58.4 82 57 82H32C18 82 9.7 70.9 15.2 58.1Z"/>
+  <path fill="url(#fold)" d="M79.25 62.8L72 67.6L62.4 55L69.6 50.2Q72 48.6 72 47H88.625Q88.625 56.54 79.25 62.8Z"/>
+  <path fill="url(#cut)" d="M42 51H58.8Q60 51 60.8 52L83 80.7Q84 82 82.3 82H65.2Q64 82 63.2 81L41 52.3Q40 51 42 51Z"/>
+</svg>
