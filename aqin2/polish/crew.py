@@ -76,6 +76,23 @@ def _motion(shots, lines):
     return cuts
 
 
+def join_cut(prev, shot, proposed, assets=None):
+    """Reconcile a proposed wipe with the actual footage after the three workers join."""
+    left, right = prev.get("camera"), shot.get("camera")
+    # Slots still identify the originals even after a mask split. One video may have
+    # multiple cutaway IDs, one for each source IN. Compare content, not registry keys.
+    def sources(item):
+        return {(assets or {}).get(k,{}).get("sha256") or k for k,_ in item.get("slots",())}
+    shared = sources(prev) & sources(shot)
+    prev.pop("exitWipe",None)
+    shot.pop("enterWipe",None)
+    # A new mask would break the object match. Different renderers have incompatible wipe geometry.
+    if shared or {left, right} == {"order", "product"} or bool(left) != bool(right):
+        return
+    if proposed and min(s["endFrame"]-s["startFrame"] for s in (prev,shot)) >= 112:
+        prev["exitWipe"] = shot["enterWipe"] = True
+
+
 def compose(index, shots, layout, lines):
     """Barrier before editing. Failed tasks propagate instead of accepting partial boards."""
     with ThreadPoolExecutor(max_workers=3, thread_name_prefix="aqin-crew") as team:
@@ -92,8 +109,8 @@ def compose(index, shots, layout, lines):
         shot["captionDesign"] = sizes
         shot.pop("enterWipe", None)
         shot.pop("exitWipe", None)
-        if motion["wipe"]:
-            media[i-1]["exitWipe"] = shot["enterWipe"] = True
+        if i:
+            join_cut(media[i-1],shot,motion["wipe"],getattr(getattr(index,"pool",None),"assets",None))
         if shot.get("camera") and motion["beat"] is not None:
             if shot["params"]["beat"] != motion["beat"]:
                 index.repairs.append(dict(no=i+1,issue="为动作保留阅读时间",
@@ -146,6 +163,12 @@ def artifacts(state, report):
         docs["edit"]["scenes"].append(dict(sceneId=sid, start=sc["startFrame"], end=sc["endFrame"],
             subtitles=[dict(text=n["text"], start=sc["startFrame"]+n["inFrame"],
                             end=sc["startFrame"]+n["outFrame"]) for n in subs]))
+        if "motionReview" in report:
+            take = report["motionReview"]["shots"][i]
+            docs["director"][-1]["focus"] = take["focus"]
+            docs["design"][-1]["space"] = take["space"]
+            docs["motion"][-1].update(action=take["action"], beatFrame=take["beat"], controls=take["controls"])
+            docs["edit"]["scenes"][-1]["handoff"] = take["handoff"]
     return docs
 
 

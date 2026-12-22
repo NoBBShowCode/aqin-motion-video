@@ -4,6 +4,7 @@ from pathlib import Path
 import tempfile
 import cv2
 import numpy as np
+from . import motion
 
 
 def face_detector():
@@ -89,14 +90,75 @@ def thumbnail(project,state,index):
     return report
 
 
+class MotionScan:
+    """Scan every output frame. Review windows control playback only, never detection."""
+    def __init__(self, state):
+        self.report = motion.plan(state)
+        self.points = range(state["canvas"]["durationFrames"])
+        self.radius = round(.45*state["canvas"]["fps"])
+        self.last = self.prior = None
+        self.steps = {}
+        self.flags = []
+
+    def feed(self, f, image):
+        if f!=len(self.steps):
+            raise ValueError("动态复核缺帧或顺序错误")
+        h, w = image.shape[:2]
+        # Avoid the running signature and lower caption band. Never infer mass or depth from this crop.
+        crop = image[int(h*.11):int(h*.77),int(w*.04):int(w*.96)]
+        thumb = cv2.cvtColor(cv2.resize(crop,(96,96),interpolation=cv2.INTER_AREA),cv2.COLOR_BGR2GRAY)
+        delta = float(cv2.absdiff(self.last,thumb).mean()) if self.last is not None else 0.
+        self.steps[f] = round(delta,2)
+        if float((thumb<25).mean())>.985:
+            self.flags.append((f,"dark"))
+        elif float((thumb>238).mean())>.985:
+            self.flags.append((f,"light"))
+        if self.prior is not None and min(self.steps[f-1],delta)>20:
+            if cv2.absdiff(self.prior,thumb).mean()<min(8.,delta*.25):
+                self.flags.append((f-1,"pulse"))
+        self.prior,self.last = self.last,thumb
+
+    def finish(self):
+        if len(self.steps)!=len(self.points):
+            raise ValueError("动态复核缺帧")
+        notes = {"dark":"近全暗，核对遮罩或黑帧","light":"近全亮，核对闪白或过曝",
+                 "pulse":"单帧突变后恢复，逐帧核对闪帧和素材取帧"}
+        alerts = []
+        for f,code in sorted(self.flags,key=lambda row:(row[1],row[0])):
+            if alerts and alerts[-1]["code"]==code and alerts[-1]["end"]==f:
+                alerts[-1]["end"] += 1
+            else:
+                alerts.append(dict(code=code,start=f,end=f+1,note=notes[code]))
+        alerts.sort(key=lambda r:r["start"])
+        windows = self.report["windows"]
+        for alert in alerts:
+            f = alert["start"]
+            shot = next(s for s in self.report["shots"] if s["start"]<=f<s["end"])
+            if any(w["no"]==shot["no"] and w["start"]<=f<w["end"] for w in windows):
+                continue
+            windows.append(dict(no=shot["no"],sceneId=shot["sceneId"],kind="alert",frame=f,
+                                start=max(0,f-self.radius),end=min(len(self.points),alert["end"]+self.radius),
+                                owner="edit",check=alert["note"]))
+        windows.sort(key=lambda w:w["frame"])
+        for row in windows:
+            a,b = row["start"],row["end"]
+            peak = max(range(a+1,b),key=self.steps.get,default=None)
+            row.update(peakFrame=peak, peakChange=self.steps.get(peak),
+                       alerts=[i for i,x in enumerate(alerts) if x["start"]<b and x["end"]>a])
+        self.report.update(alerts=alerts, framesChecked=len(self.steps),
+                           note="逐帧检查中央区域的亮度和相邻帧变化，另列每个音效落点。提示需回看，变化峰值不计分。")
+        return self.report
+
+
 def review_video(state,path):
-    """Scan the entire movie at decode time. Detailed checks use two frames per scene."""
+    """Full decode and temporal scan, plus two detailed stills per shot."""
     detector=face_detector()
     total=state["canvas"]["durationFrames"]
     points=set()
     for sc in state["scenes"]:
         a,b=sc["startFrame"],sc["endFrame"]
         points.update([a+(b-a)//3,a+(b-a)*3//4])
+    scan=MotionScan(state)
     src=cv2.VideoCapture(str(path),cv2.CAP_FFMPEG,[cv2.CAP_PROP_N_THREADS,2])
     findings=[]
     still=[]
@@ -105,16 +167,18 @@ def review_video(state,path):
     try:
         if not src.isOpened() or abs(src.get(cv2.CAP_PROP_FPS)-state["canvas"]["fps"])>.001:
             raise ValueError("无法读取影片或帧率不符")
+        if (src.get(cv2.CAP_PROP_FRAME_WIDTH),src.get(cv2.CAP_PROP_FRAME_HEIGHT)) != (
+                state["canvas"]["width"],state["canvas"]["height"]):
+            raise ValueError("成片尺寸与工程不符")
         for f in range(total):
             if not src.grab():
                 raise ValueError("解码提前结束 "+str(f))
-            if f%10 and f not in points:
-                continue
             ok,image=src.retrieve()
             if not ok:
                 raise ValueError("画面解码失败 "+str(f))
             if f in points:
                 findings.append(inspect_at(state,f,image,detector))
+            scan.feed(f,image)
             if not f%10:
                 sample=cv2.resize(image,(48,64),interpolation=cv2.INTER_AREA)[5:52]
                 if previous is not None and cv2.absdiff(previous,sample).mean()<.42:
@@ -131,7 +195,8 @@ def review_video(state,path):
     finally:
         src.release()
     return dict(revision=state.get("revisionId"),frames=total,samples=findings,
-                lowMotion=still,issues=sum(len(s["issues"]) for s in findings),humanReview="pending")
+                lowMotion=still,issues=sum(len(s["issues"]) for s in findings),humanReview="pending",
+                motionReview=scan.finish())
 
 
 def reference_profile(path, *, limit=600):

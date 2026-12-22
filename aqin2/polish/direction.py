@@ -101,6 +101,8 @@ class Index:
             layers=self.split(timed[0][0],shot["startFrame"],i,single=kind=="order")
             if layers:
                 inputs=layers
+                # Restore the relative positions from the actual masks, not an arbitrary radial layout.
+                shot["registration"]=[r["box"] for r in self.layers[-len(layers):]]
         if kind=="host":
             inputs=[("voice",shot["startFrame"])]
         if kind=="path" and len(inputs)!=2:
@@ -109,6 +111,12 @@ class Index:
             kind="community"
         # Source labels are always backed by the retained words.
         props=dict(a=p["heading"],beat=p["beat"],accent="#ed263c",scrim=0)
+        if kind in ("order","product","proof","detail"):
+            props["travel"]=58 if kind in ("order","product") else 32
+        if kind=="order":
+            props["pressure"]=68
+        if kind=="product" and len(inputs)>1:
+            props["spread"]=66
         if p.get("after") and p["after"]!=props["a"]:
             props["b"]=p["after"]
         if kind in ("focus","path"):
@@ -135,19 +143,17 @@ class Index:
         shot.update(camera=kind,cameraInputs=inputs,directionProps=props)
 
     def direct(self,shots,layout):
+        from .crew import join_cut
         previous=None
         for i,s in enumerate(shots):
+            s.pop("enterWipe",None)
+            s.pop("exitWipe",None)
             if s.get("kind")!="polish":
                 previous=None
                 continue
             self.resolve(s,i,layout)
-            effect=s.get("camera",s["effect"])
             if previous:
-                prev=previous.get("camera",previous["effect"])
-                if min(s["endFrame"]-s["startFrame"],previous["endFrame"]-previous["startFrame"])>=112:
-                    if prev in ("clock","order","path","camera") and effect!=prev:
-                        previous["exitWipe"]=True
-                        s["enterWipe"]=True
+                join_cut(previous,s,previous.get("effect") in ("clock","receipt","path","camera"),self.pool.assets)
             previous=s
         # One bounded revision pass. A second pass only records unresolved problems.
         self.review(shots,True)
@@ -195,6 +201,8 @@ def attach(project,shot,scene,events,index):
               dict(type="media-frame",assetId=k,trimStartFrame=f,clock="asset-source") for k,f in inputs]
     cfg=dict(kind=kind,duration=shot["endFrame"]-shot["startFrame"],images=inputs,
              enter=shot.get("enterWipe",False),exit=shot.get("exitWipe",False))
+    if shot.get("registration"):
+        cfg["regions"]=shot["registration"]
     props=shot["directionProps"]
     if kind=="host":
         cfg["variant"]=3 if index%2 else 0

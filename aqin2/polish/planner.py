@@ -187,10 +187,9 @@ def plan(project,options,uploads,transcript,regions,faces,layout,sw,sh,*,script=
             prev=shots[-1] if shots else {}
             chosen=decide(shot,pool,transcript,faces,ratio,wide,prev.get("effect"),ready)
             if chosen:
-                if (prev.get("effect") in ("clock","receipt","path") and
-                        min(prev["endFrame"]-prev["startFrame"],shot["endFrame"]-shot["startFrame"])>=112):
-                    prev["exitWipe"]=True
-                    chosen["enterWipe"]=True
+                if prev.get("effect") in ("clock","receipt","path"):
+                    from .crew import join_cut
+                    join_cut(prev,chosen,True,pool.assets)
                 shots.append(chosen)
             elif shot["kind"]=="presenter" and prev.get("kind")=="presenter":
                 prev.update(last=shot["last"],endFrame=shot["endFrame"],text=prev["text"]+shot["text"])

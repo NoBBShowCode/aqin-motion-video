@@ -4,7 +4,8 @@ from ..storage import canonical,sha
 
 MODULE=Path(__file__).with_suffix(".mjs")
 NAMES={"k":"栏目","a":"主标题","b":"第二项","c":"强调语","accent":"强调色","blue":"辅助色",
-       "beat":"重音帧","zoom":"推进百分比","cx":"水平焦点","cy":"垂直焦点","scrim":"字幕底部加深百分比"}
+       "beat":"重音帧","zoom":"推进百分比","cx":"水平焦点","cy":"垂直焦点","scrim":"字幕底部加深百分比",
+       "travel":"分层运镜幅度（%）","pressure":"印章力度（%）","spread":"展开幅度（%）"}
 TITLES={"order":"订单与实物","host":"真人运镜","memory":"品牌胶片","case":"开箱","detail":"操作特写",
         "case2":"使用现场","privacy":"场景取景","focus":"双画面移焦","product":"分层拆件","clock":"时间刻度",
         "community":"社群聚合","path":"双台轨迹","album":"实景照片组","sketch":"设计图纸","camera":"相机取景","proof":"实物展陈"}
@@ -13,7 +14,8 @@ TITLES={"order":"订单与实物","host":"真人运镜","memory":"品牌胶片",
 def mount(project,cfg,props,bindings):
     fields={}
     duration=cfg["duration"]
-    limits={"beat":duration-1,"cx":100,"cy":100,"zoom":16,"scrim":75}
+    limits={"beat":duration-1,"cx":100,"cy":100,"zoom":16,"scrim":75,
+            "travel":100,"pressure":100,"spread":100}
     for name,value in props.items():
         f=dict(label=NAMES[name],default=value)
         if name in limits:
@@ -29,7 +31,7 @@ def mount(project,cfg,props,bindings):
         fields[name]=f
     if cfg["kind"] not in TITLES or not props.get("a"):
         raise ValueError("镜头类型或标题无效")
-    meta=dict(componentId="cinema-"+cfg["kind"],version="1",editablePropsSchema=fields)
+    meta=dict(componentId="cinema-"+cfg["kind"],version="3",editablePropsSchema=fields)
     body=b"export const meta="+canonical(meta)+b";\nconst cfg="+canonical(cfg)+b";\n"+MODULE.read_bytes()
     checksum=sha(body)
     path=project.path/"scenes"/(checksum+".mjs")

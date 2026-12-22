@@ -8,7 +8,7 @@ import re
 from ..coordination import transaction
 from ..storage import Timeline, canonical, sha
 from ..studio import validate_timing
-from . import crew, cinema, screening
+from . import crew, cinema, screening, motion
 
 AXES = ("叙事", "素材", "构图", "动作", "剪辑")
 MAX_RETRIES = 2
@@ -176,8 +176,17 @@ def run(project, state):
     cfg = crew.settings(state)
     film = plan["polish"]["cinema"]
     # Check every cut structurally, then render up to four high-risk scenes.
-    risks = sorted(range(len(state["scenes"])), key=lambda i: (
-        plan["shots"][i].get("camera") != "host", not plan["shots"][i].get("camera"), i))
+    def priority(i):
+        shot = plan["shots"][i]
+        camera = shot.get("camera")
+        return (0 if camera=="host" else 1 if camera in ("order","product") else
+                2 if camera else 3, i)
+    risks = sorted(range(len(state["scenes"])), key=priority)
+    # Reserve a preview for a physical action when four or more hosts would crowd it out.
+    action = next((i for i in risks if priority(i)[0]==1),None)
+    if action is not None and action not in risks[:4]:
+        risks.remove(action)
+        risks.insert(3,action)
     frames = {i:sample(project,state,i) for i in risks[:4]}
     checks = {i:dict(no=i+1, before=data) for i,data in frames.items()}
     result = inspect(state,frames)
@@ -232,7 +241,11 @@ def run(project, state):
                 issues=[dict(no=x["no"],issue=x["reason"]) for x in result["issues"]])
     if history[-1] != result:
         history.append(result)
-    report = dict(result, schema="aqin-review/1", fingerprint=fingerprint(state),
+    # Descriptive timing and review prompts are separate from the five technical scores.
+    watch = motion.plan(state)
+    for card, take in zip(film["cards"],watch["shots"],strict=True):
+        card["review"] = take
+    report = dict(result, schema="aqin-review/1", fingerprint=fingerprint(state), motionReview=watch,
                   rounds=history, attempts=attempts, samples=list(checks.values()))
     cfg.update(result, pack=crew.save_pack(project,state,report), rounds=len(history))
     return report

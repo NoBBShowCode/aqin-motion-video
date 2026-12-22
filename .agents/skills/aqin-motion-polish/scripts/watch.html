@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口播导演 · 动态复核</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px;max-width:1440px;background:#101214;color:#f6f3eb;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+header,nav,section{display:flex;flex-wrap:wrap;gap:9px;align-items:center}header{justify-content:space-between}
+h1{font-size:23px;margin:0}h2{font-size:18px;margin:12px 0 6px}b{color:#f6bb7c}small,figcaption{color:#b8c2ca;font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,360px);gap:24px;margin-top:22px}
+article{display:flex;gap:12px;align-items:start}figure{flex:1;margin:0;min-width:0}video{width:100%;max-height:70vh;background:#070808;border-radius:8px;display:block}
+figcaption{margin:0 0 6px}nav{margin-top:12px}button,select,textarea{font:inherit;background:#252a30;border:1px solid #40484e;color:inherit;padding:7px 11px;border-radius:7px}
+button,select{cursor:pointer}select,textarea{width:100%}button:hover,button:focus-visible,select:focus-visible{border-color:#f6bb7c}
+.primary{background:#f6bb7c;color:#171410;border-color:transparent;font-weight:600}p{margin:8px 0}
+aside{border-top:2px solid #f6bb7c;padding-top:14px}textarea{resize:vertical;margin-top:8px}label{display:block;margin-top:12px}
+#warnings{color:#ffd4a4}#warnings button{padding:2px 6px;margin-right:6px}#progress{font-variant-numeric:tabular-nums}
+@media(max-width:860px){main{grid-template-columns:1fr}body{padding:14px}video{max-height:53vh}}
+</style>
+<header><h1>导演动态复核</h1><section><small id="progress"></small><button id="save">导出审片记录</button></section></header>
+<main><div>
+<article><figure><figcaption><span id="sourceLabel">成片</span>　<span id="time"></span></figcaption><video id="film" controls playsinline preload="auto"></video></figure>
+<figure id="compare" hidden><figcaption>参考片　独立选段，默认静音</figcaption><video id="ref" controls playsinline muted preload="metadata"></video></figure></article>
+<nav><button class="primary" id="play">原速循环</button><button id="slow">半速循环</button><button id="stop">暂停</button>
+<button id="back">退一帧</button><button id="next">进一帧</button><button id="full">从头连看</button></nav>
+<small id="hint">先按原速确认视线和节奏，再慢放看接触、遮挡及切点。浏览器逐帧定位仅供参考。</small>
+</div><aside>
+<select id="list" aria-label="回看片段"></select>
+<nav><button id="prevShot">上一段</button><button id="nextShot">下一段</button><button id="alert">下一处提示</button></nav>
+<h2 id="title"></h2><small id="span"></small><div id="cue"></div><div id="warnings"></div>
+<p><b>动作　</b><span id="action"></span></p><p><b>空间　</b><span id="space"></span></p><p><b>衔接　</b><span id="bridge"></span></p>
+<small id="target"></small>
+<label>复核结论<select id="result"><option>待回看</option><option>保留</option><option>需返工</option><option>已复查</option></select></label>
+<label>观察与改法<textarea id="memo" rows="3" placeholder="写明帧号、问题、责任角色和改法，或保留的理由"></textarea></label>
+<small>手动填写后导出保存。记录仅对应当前文件，刷新页面将丢失未导出的内容。</small>
+</aside></main>
+<script type="application/json" id="data">/*REVIEW_DATA*/</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent);
+const {review,fps}=data, film=$('film'), list=$('list'), windows=review.windows;
+const labels={open:'开场',cut:'接镜',beat:'动作',view:'取景',cue:'动作落点',end:'片尾',alert:'异常帧'};
+if(data.files.plan){$('sourceLabel').textContent='原片 · 分镜预演';labels.cut='候选接镜'}
+const records=windows.map(w=>({sceneId:w.sceneId,frame:w.frame,targetFrame:w.frame,kind:w.kind,owner:w.owner,status:'待回看',note:''}));
+const seconds=f=>(f/fps).toFixed(2)+' 秒';
+const lastFrame=review.shots.at(-1).end-1;
+const currentFrame=()=>Math.min(lastFrame,Math.max(0,Math.floor(film.currentTime*fps+.0001)));
+let i=0, loop=false,follow=false;
+function pause(){loop=false;film.pause()}
+function seek(f){pause();film.currentTime=(Math.min(lastFrame,Math.max(0,f))+.1)/fps}
+function selectWindow(n){
+ i=(n+windows.length)%windows.length;list.selectedIndex=i;
+ const w=windows[i],take=review.shots[w.no-1];
+ $('title').textContent=take.focus;
+ $('span').textContent='第 '+w.start+'–'+(w.end-1)+' 帧 · 定位 '+seconds(w.frame);
+ const extra=[take.action,take.space,take.handoff.check].includes(w.check)?'':w.check;
+ $('cue').textContent=[extra,...(w.sounds||[]).map(e=>'音效 '+(e.soundId||e.eventId))].filter(Boolean).join('　');
+ $('action').textContent=take.action;$('space').textContent=take.space;$('bridge').textContent=take.handoff.check;
+ $('warnings').replaceChildren();
+ for(const k of w.alerts){
+   const a=review.alerts[k],b=document.createElement('button'),row=document.createElement('p');
+   b.textContent=a.start+'–'+(a.end-1)+' 帧';b.onclick=()=>locate(a.start);
+   row.append(b,a.note);$('warnings').append(row)
+ }
+ $('result').value=records[i].status;$('memo').value=records[i].note;refresh()
+}
+function show(n){follow=false;selectWindow(n);seek(windows[i].frame)}
+function locate(frame){follow=true;seek(frame);sync(frame)}
+function sync(f){
+ if(!follow)return;
+ // A cut's pre-roll can span two shots. Continuous playback owns the actual visible frame.
+ const shot=review.shots.find(s=>s.start<=f&&f<s.end);
+ if(!shot)return;
+ let nearest=-1,distance=Infinity;
+ windows.forEach((w,j)=>{
+   const delta=Math.abs(w.frame-f)+(f<w.start||f>=w.end?lastFrame+1:0);
+   if(w.no===shot.no&&delta<distance){nearest=j;distance=delta}
+ });
+ if(nearest>=0&&nearest!==i)selectWindow(nearest)
+}
+function refresh(){
+ const done=records.filter(r=>r.status!=='待回看'&&r.note.trim()).length;
+ $('progress').textContent=done+' / '+records.length+' 段有记录 · '+review.alerts.length+' 处提示'
+}
+function freeze(){
+ if(!film.paused)pause();
+ sync(currentFrame())
+}
+function edit(){
+ const r=records[i];
+ if(!r.note&&r.status==='待回看')r.frame=follow?currentFrame():r.targetFrame;
+ r.note=$('memo').value;r.status=$('result').value;refresh()
+}
+for(const input of [$('result'),$('memo')]){
+ input.onfocus=freeze;input.onpointerdown=freeze;
+}
+function play(speed,repeat=true){
+ pause();follow=!repeat;if(follow)sync(0);
+ film.currentTime=repeat?windows[i].start/fps:0;film.playbackRate=speed;loop=repeat;
+ film.play().catch(()=>{$('hint').textContent='播放未启动，请检查成片路径并点击播放器。'})
+}
+function tick(){
+ const f=currentFrame();sync(f);
+ $('time').textContent=seconds(f)+' · 第 '+f+' 帧';
+ const r=records[i],frame=follow&&!r.note&&r.status==='待回看'?f:r.frame;
+ $('target').textContent='记录位置　镜 '+windows[i].no+' · 第 '+frame+' 帧';
+ if(loop&&f>=windows[i].end&&!film.paused)film.currentTime=windows[i].start/fps;
+ requestAnimationFrame(tick)
+}
+film.onended=()=>{if(loop)play(film.playbackRate)};
+film.onplay=()=>{if(!loop)follow=true};
+film.onseeked=()=>{
+ const f=currentFrame(),w=windows[i];
+ if(!loop&&(f<w.start||f>=w.end))follow=true;
+ sync(f)
+};
+film.onerror=()=>{$('hint').textContent='无法读取本机视频，请使用原路径或重新生成回看页。'};
+film.src=data.video;
+if(data.reference){$('compare').hidden=false;$('ref').src=data.reference}
+windows.forEach(w=>list.add(new Option((w.alerts.length?'● ':'')+'镜 '+w.no+'　'+labels[w.kind]+'　'+seconds(w.frame)+(w.sounds?.length?' ♪':''))));
+list.onchange=()=>show(list.selectedIndex);$('prevShot').onclick=()=>show(i-1);$('nextShot').onclick=()=>show(i+1);
+$('alert').disabled=!review.alerts.length;
+$('alert').onclick=()=>{
+ const next=review.alerts.find(a=>a.start>currentFrame())||review.alerts[0];
+ if(next)locate(next.start)
+};
+$('play').onclick=()=>play(1);$('slow').onclick=()=>play(.5);$('stop').onclick=pause;$('full').onclick=()=>play(1,false);
+$('back').onclick=()=>seek(Math.floor(film.currentTime*fps)-1);$('next').onclick=()=>seek(Math.floor(film.currentTime*fps)+1);
+$('memo').oninput=edit;$('result').onchange=edit;
+$('save').onclick=()=>{
+ const payload={revision:data.revision,files:data.files,fps,records};
+ const link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
+ link.download='动态复核-'+data.files.video.slice(0,10)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),10000)
+};
+show(0);tick()
+</script>
+</html>

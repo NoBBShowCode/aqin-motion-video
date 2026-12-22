@@ -54,11 +54,12 @@ class MediaParser(HTMLParser):
 
 
 def match(story, library, entity):
-    if library["entity"] != entity:
+    if not entity.strip() or library["entity"] != entity or (story.get("subject") and story["subject"]!=entity):
         raise ValueError("素材主体不一致，请分品牌运行")
     rows = story.get("shots") or story.get("lines")
-    if not rows or story.get("fps", 60) != 60 or library.get("fps") != 60:
-        raise ValueError("需要 60fps 的 shots 或 lines，以及同一时钟的素材清单")
+    fps = story.get("fps", 60)
+    if not rows or type(fps) is not int or fps <= 0 or library.get("fps") != fps:
+        raise ValueError("分镜和素材清单需要相同的正整数 fps")
     clips = []
     ids = set()
     for c in library["clips"]:
@@ -93,7 +94,7 @@ def match(story, library, entity):
         ranked.sort(key=lambda v: (-v["score"], v["id"]))
         out.append(dict(index=ix, startFrame=s["startFrame"], endFrame=s["endFrame"],
                         text=s["text"], candidates=ranked[:4]))
-    return dict(entity=entity, fps=60, review="pending", shots=out)
+    return dict(entity=entity, fps=fps, review="pending", shots=out)
 
 
 def main():

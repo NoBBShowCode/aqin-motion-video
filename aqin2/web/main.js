@@ -696,7 +696,8 @@ function crewDialog(){
       <div>门槛 ${h(c.target)} 分　${btn('crewReview','定向修复并复审','primary','','',frozen())}</div></div>
     <p>${h(status.reason||'可进入导出检查。请连续看听成片，复核审美、事实与授权。')}</p>
     ${status.stale?'':`<div class="wrap">${Object.entries(c.axes).map(([axis,v])=>tag(axis+' '+v+'/20')).join('')}</div>
-    <p>共 ${h(c.rounds)} 轮检查 · 全部分镜规则检查，最多四镜初次抽帧，返工另行复查。分数仅反映已检查项目。</p>`}
+    <p>共 ${h(c.rounds)} 轮检查 · 全部分镜规则检查，最多四镜初次抽帧，返工另行复查。分数仅反映已检查项目。</p>
+    ${state.artDirection.director.polish?.cinema?.cards?.[0]?.review?'<p>动态审美单独复核。点开分镜查看动作、空间和接镜提示，在成片原速及半速检查。</p>':''}`}
     ${rows}
     <h3>分工与交付</h3>
     <p>编导 → 导演 → 素材师、设计师、动效师并行 → 剪辑师 → 审片师</p>
@@ -710,12 +711,19 @@ async function cinemaBoard(){
   if(!report)return;
   const cards=state.scenes.map((scene,i)=>{
     const plan=report.cards?.[i]||{};
+    const take=project.crewStatus?.stale?null:plan.review;
     return `<article class="cinema-card">
       <div class="between"><strong>${String(i+1).padStart(2,'0')} · ${h(plan.title||scene.directionNote||'口播')}</strong>
         ${btn('cinemaSeek',fmt(scene.startFrame),'link mini',scene.startFrame)}</div>
       <div class="cinema-still"><small>等待取帧</small></div>
       <p>${h(scene.nodes.filter(n=>n.type==='subtitle-layer').map(n=>n.text).join(' ')||plan.line||'')}</p>
       <small>${h(plan.entry||'切入')} → ${h(plan.exit||'切出')}</small><div class="cinema-note"></div>
+      ${take?`<details><summary>动态复核 · ${h(take.focus)}</summary>
+        <p>动作　${h(take.action)}</p><p>空间　${h(take.space)}</p>
+        <p>${i?'接镜':'开场'}　${h(take.handoff.check)}</p>
+        ${take.beat!=null?btn('cinemaSeek','定位动作 '+fmt(take.beat),'mini',take.beat):''}
+        ${i?btn('cinemaSeek','切点前','mini',Math.max(state.scenes[i-1].startFrame,scene.startFrame-14)):''}
+        </details>`:''}
     </article>`;
   });
   const notes=[...(report.repairs||[]).map(x=>'已调整 · '+x.no+' '+x.issue),...(report.issues||[]).map(x=>'待看 · '+x.no+' '+x.issue)];

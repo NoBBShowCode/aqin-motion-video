@@ -15,8 +15,8 @@ def mirror(dest):
                                     encoding="utf-8").split("\0")
     for record in filter(None, paths):
         info, name = record.split("\t", 1)
-        if name.startswith("aqin2/"):
-            continue
+        # The portable skill's explicit --repo check needs the tracked aqin2
+        # engine in this mirror. Discovery below stays scoped to tests/.
         source, target = ROOT / name, dest / name
         if not source.is_file():
             continue

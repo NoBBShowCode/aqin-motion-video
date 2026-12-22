@@ -3,6 +3,11 @@ import argparse
 import json
 import re
 from pathlib import Path
+import sys
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from director_core import pacing
 
 
 def read(file):
@@ -96,8 +101,15 @@ def check(d, srt=None, previous=None):
             alarms.append(e["eventId"]+" 需用引擎检查动作时钟")
         else:
             require(0 <= anchors[key] < cursor, "音效锚点越界")
+    pace = pacing(d["scenes"], sorted(subs), kept, d["canvas"]["fps"])
+    for item in pace["shortCaptions"]:
+        alarms.append(f'{item["frame"]/60:.2f}s {item["reason"]}，{item["frames"]} 帧「{item["line"]}」')
+    for item in pace["shortScenes"]:
+        alarms.append(item["scene"] + " 短镜头，确认信息是否读完")
+    for item in pace["denseRuns"]:
+        alarms.append("、".join(item["scenes"]) + " 连续三镜不足七秒，复核焦点与转折")
     result = dict(sourceSha256=identity, frames=cursor, scenes=len(d["scenes"]),
-                  subtitles=len(subs), events=len(events), review=alarms)
+                  subtitles=len(subs), events=len(events), review=alarms, pacing=pace)
     if previous:
         result["pairs"] = list(intersections(d, previous))
     return result
