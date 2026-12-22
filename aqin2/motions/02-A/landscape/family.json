@@ -1,0 +1,676 @@
+{
+  "art.js": "dafdc8541c1d3b2b930f07910abf79813dffbafd57c48e06f058110206af1f62",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "paper-balance@1.0.0",
+  "styleId": "02-A",
+  "theme.css": "0612ae445248d910b4786aed5c1c84952fda49daf257453afa1545b6f591880f",
+  "units": {
+    "apparent-tension-to-value": {
+      "bindings": {
+        "boundaries": {
+          "connection": "self-contained continuation; other connections unverified",
+          "entry": "retains source presenter return, question and balance entrance",
+          "exit": "includes all three recap confirmations, ball trail and release",
+          "openingPresenterDelaySeconds": 0.37
+        },
+        "cues": [
+          {
+            "at": 17.7,
+            "id": "value",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 20.6,
+            "id": "illustration",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 23.43,
+            "id": "steps",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "id": "apparent-tension-to-value",
+        "inputExample": {
+          "annotation": "接触 → 验证 → 打磨",
+          "context": "Q · 本期问题",
+          "illustration": "",
+          "opposition": {
+            "left": "分享",
+            "leftLead": "继续",
+            "right": "经营",
+            "rightLead": "同时",
+            "rightShort": "经营",
+            "subject": "项目"
+          },
+          "presenterLabel": "on air · 本期讲述者",
+          "stepSummary": "CONTACT · VALIDATE · REFINE",
+          "steps": [
+            {
+              "label": "接触"
+            },
+            {
+              "label": "验证"
+            },
+            {
+              "label": "打磨"
+            }
+          ],
+          "value": {
+            "heading": "VALUE",
+            "label": "真实需求",
+            "lead": "先看"
+          }
+        },
+        "limits": [
+          "Not for two unrelated subjects or a factual comparison with measured values.",
+          "The opening has a source-authored 0.37s presenter return, not a title-card opening.",
+          "The illustration is symbolic; real proof needs another evidence group.",
+          "The source 25.55s whoosh belongs to the next group and is excluded from this standalone group.",
+          "Source music track is private; a new full-length track or the declared synth alternative is required.",
+          "Output-clock captions remain visible beneath the recap; the original suppressed captions in dark chapters."
+        ],
+        "maxHoldFrames": 360,
+        "minFrames": 710,
+        "motionWindows": [
+          {
+            "end": 14.9,
+            "start": 13.73
+          },
+          {
+            "end": 17.6,
+            "start": 15.4
+          },
+          {
+            "end": 18.1,
+            "start": 17.7
+          },
+          {
+            "end": 20.1,
+            "start": 19.7
+          },
+          {
+            "end": 21.0,
+            "start": 20.6
+          },
+          {
+            "end": 22.0,
+            "start": 21.3
+          },
+          {
+            "end": 25.57,
+            "start": 23.43
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/paper-balance/extract.py",
+          "adapterSha256": "ef4790152b7e27d13e5184b0e88da85d5c99f5f6d5db8ef371387b55f12d49bd",
+          "ports": [
+            "Scene host and scoped layer IDs",
+            "presenter pixels and crop use output clock",
+            "generated sprite becomes required image input",
+            "source shake is zero throughout this protected interval"
+          ],
+          "ranges": [
+            {
+              "endCodepoint": 4672,
+              "id": "colors-and-easing",
+              "sha256": "e36740b2c15f48f3486f305ec9e7be2a010d91f9ba6b599180437ae25efad561",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                54,
+                60
+              ],
+              "startCodepoint": 3817
+            },
+            {
+              "endCodepoint": 5880,
+              "id": "source-transform-functions",
+              "sha256": "8704554eb350edee3238d4dd97ae1eedc820861d30eb06e326aadf339306f413",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                65,
+                67
+              ],
+              "startCodepoint": 5244
+            },
+            {
+              "endCodepoint": 7499,
+              "id": "annotation-functions",
+              "sha256": "c0a987c72a4e82a85c9e2f53c4ab263d722058b2e72a918625fd2a0427f6a1a4",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                69,
+                76
+              ],
+              "startCodepoint": 6189
+            },
+            {
+              "endCodepoint": 9250,
+              "id": "presenter-and-pose-keys",
+              "sha256": "dcd7074480c1c9cadc0020aec505b563e9d6b672409cf37e9b9057402876c85d",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                81,
+                89
+              ],
+              "startCodepoint": 7822
+            },
+            {
+              "endCodepoint": 10559,
+              "id": "presenter-draw",
+              "sha256": "d80fb4fd98f8f289ec50bce4399220ffdb2831235c90b5a5fa39b06339762833",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                90,
+                104
+              ],
+              "startCodepoint": 9640
+            },
+            {
+              "endCodepoint": 12451,
+              "id": "ball-and-trail",
+              "sha256": "0212b596b80ad879e9d1f0f580e4f40eb7a52c0f36a3f9585c7bee2c30d00ae4",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                105,
+                120
+              ],
+              "startCodepoint": 10625
+            },
+            {
+              "endCodepoint": 17329,
+              "id": "balance-value-and-recap-elements",
+              "sha256": "c3e9e6337431ff80f6c52807e6bed371db896a316f767effd01045c0b09c7a50",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                135,
+                145
+              ],
+              "startCodepoint": 14927
+            },
+            {
+              "endCodepoint": 35161,
+              "id": "balance-value-and-recap-motion",
+              "sha256": "5770ffe8317cb8c397e50ca98854249fa060f1863ed4afd844a8b1c918d41bea",
+              "sourceFile": "index.html",
+              "sourceLines": [
+                241,
+                250
+              ],
+              "startCodepoint": 34056
+            }
+          ],
+          "sourceEntrySha256": "4f14cbd5178d5a0f25cfed8afbc920711c68d9e56dadc3e3c67700c654df8062",
+          "sourceFile": "index.html"
+        },
+        "requiresFaceTracking": true,
+        "role": "表面矛盾 → 实际用途 → 可执行三步",
+        "slots": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4510,
+                "renderContext": "html",
+                "start": 4495
+              }
+            ],
+            "sourceText": "on air · 阿杜Next",
+            "type": "text"
+          },
+          {
+            "id": "context",
+            "inputPath": "context",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8737,
+                "renderContext": "html",
+                "start": 8729
+              }
+            ],
+            "sourceText": "Q · 很多人问",
+            "type": "text"
+          },
+          {
+            "id": "lead-0",
+            "inputPath": "opposition.leftLead",
+            "maxChars": 3,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8816,
+                "renderContext": "html",
+                "start": 8814
+              }
+            ],
+            "sourceText": "一边",
+            "type": "text"
+          },
+          {
+            "id": "lead-1",
+            "inputPath": "opposition.rightLead",
+            "maxChars": 3,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8864,
+                "renderContext": "html",
+                "start": 8862
+              }
+            ],
+            "sourceText": "一边",
+            "type": "text"
+          },
+          {
+            "id": "left",
+            "inputPath": "opposition.left",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8844,
+                "renderContext": "html",
+                "start": 8842
+              },
+              {
+                "end": 9624,
+                "renderContext": "html",
+                "start": 9622
+              }
+            ],
+            "sourceText": "吐槽",
+            "type": "text"
+          },
+          {
+            "id": "subject",
+            "inputPath": "opposition.subject",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8858,
+                "renderContext": "html",
+                "start": 8852
+              }
+            ],
+            "sourceText": "OpenAI",
+            "type": "text"
+          },
+          {
+            "id": "right",
+            "inputPath": "opposition.right",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8893,
+                "renderContext": "html",
+                "start": 8890
+              }
+            ],
+            "sourceText": "还在用",
+            "type": "text"
+          },
+          {
+            "id": "right-scale",
+            "inputPath": "opposition.rightShort",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 9868,
+                "renderContext": "html",
+                "start": 9866
+              }
+            ],
+            "sourceText": "在用",
+            "type": "text"
+          },
+          {
+            "id": "heading",
+            "inputPath": "value.heading",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10020,
+                "renderContext": "html",
+                "start": 10008
+              }
+            ],
+            "sourceText": "PRODUCTIVITY",
+            "type": "text"
+          },
+          {
+            "id": "lead",
+            "inputPath": "value.lead",
+            "maxChars": 3,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10082,
+                "renderContext": "html",
+                "start": 10080
+              }
+            ],
+            "sourceText": "它是",
+            "type": "text"
+          },
+          {
+            "id": "value",
+            "inputPath": "value.label",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10113,
+                "renderContext": "html",
+                "start": 10108
+              }
+            ],
+            "sourceText": "生产力工具",
+            "type": "text"
+          },
+          {
+            "id": "annotation",
+            "inputPath": "annotation",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10407,
+                "renderContext": "html",
+                "start": 10399
+              }
+            ],
+            "sourceText": "学它 → 复刻它",
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10627,
+                "renderContext": "html",
+                "start": 10625
+              }
+            ],
+            "sourceText": "用它",
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10633,
+                "renderContext": "html",
+                "start": 10631
+              }
+            ],
+            "sourceText": "学它",
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 10640,
+                "renderContext": "html",
+                "start": 10637
+              }
+            ],
+            "sourceText": "复刻它",
+            "type": "text"
+          },
+          {
+            "id": "step-summary",
+            "inputPath": "stepSummary",
+            "maxChars": 34,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 11184,
+                "renderContext": "html",
+                "start": 11161
+              }
+            ],
+            "sourceText": "USE · LEARN · REPLICATE",
+            "type": "text"
+          },
+          {
+            "id": "illustration",
+            "inputPath": "illustration",
+            "purpose": "transparent symbolic illustration supporting the same subject; not evidence",
+            "required": true,
+            "sourceAsset": "assets/mirror_cut.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 25.57,
+          "start": 13.73
+        },
+        "sourceBlockSha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+        "sourceCodeFile": "units/apparent-tension-to-value.js",
+        "sourceRevision": "279ffaa155c59ae35940c31fa09b9d85c960c2148a20368f146563fc70069d4b"
+      },
+      "code": "9a866922af00f53576327c89fa8247a1337bed7cace6c7eb138909ca3646e7d0",
+      "model": {
+        "end": 710,
+        "frameCount": 710,
+        "height": 1080,
+        "id": "apparent-tension-to-value",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "paper-balance",
+        "params": [
+          {
+            "inputPath": "context",
+            "key": "u1p2",
+            "label": "背景",
+            "maxLength": 18,
+            "slot": "context",
+            "type": "text",
+            "value": "Q · 本期问题"
+          },
+          {
+            "inputPath": "opposition.leftLead",
+            "key": "u1p3",
+            "label": "继续",
+            "maxLength": 3,
+            "slot": "lead-0",
+            "type": "text",
+            "value": "继续"
+          },
+          {
+            "inputPath": "opposition.rightLead",
+            "key": "u1p4",
+            "label": "同时",
+            "maxLength": 3,
+            "slot": "lead-1",
+            "type": "text",
+            "value": "同时"
+          },
+          {
+            "inputPath": "opposition.left",
+            "key": "u1p5",
+            "label": "分享",
+            "maxLength": 4,
+            "slot": "left",
+            "type": "text",
+            "value": "分享"
+          },
+          {
+            "inputPath": "opposition.subject",
+            "key": "u1p6",
+            "label": "项目",
+            "maxLength": 6,
+            "slot": "subject",
+            "type": "text",
+            "value": "项目"
+          },
+          {
+            "inputPath": "opposition.right",
+            "key": "u1p7",
+            "label": "经营",
+            "maxLength": 4,
+            "slot": "right",
+            "type": "text",
+            "value": "经营"
+          },
+          {
+            "inputPath": "opposition.rightShort",
+            "key": "u1p8",
+            "label": "经营",
+            "maxLength": 4,
+            "slot": "right-scale",
+            "type": "text",
+            "value": "经营"
+          },
+          {
+            "inputPath": "value.heading",
+            "key": "u1p9",
+            "label": "VALUE",
+            "maxLength": 12,
+            "slot": "heading",
+            "type": "text",
+            "value": "VALUE"
+          },
+          {
+            "inputPath": "value.lead",
+            "key": "u1p10",
+            "label": "先看",
+            "maxLength": 3,
+            "slot": "lead",
+            "type": "text",
+            "value": "先看"
+          },
+          {
+            "inputPath": "value.label",
+            "key": "u1p11",
+            "label": "真实需求",
+            "maxLength": 8,
+            "slot": "value",
+            "type": "text",
+            "value": "真实需求"
+          },
+          {
+            "inputPath": "annotation",
+            "key": "u1p12",
+            "label": "接触 → 验证 → 打磨",
+            "maxLength": 12,
+            "slot": "annotation",
+            "type": "text",
+            "value": "接触 → 验证 → 打磨"
+          },
+          {
+            "inputPath": "steps.0.label",
+            "key": "u1p13",
+            "label": "接触",
+            "maxLength": 4,
+            "slot": "step-0",
+            "type": "text",
+            "value": "接触"
+          },
+          {
+            "inputPath": "steps.1.label",
+            "key": "u1p14",
+            "label": "验证",
+            "maxLength": 4,
+            "slot": "step-1",
+            "type": "text",
+            "value": "验证"
+          },
+          {
+            "inputPath": "steps.2.label",
+            "key": "u1p15",
+            "label": "打磨",
+            "maxLength": 4,
+            "slot": "step-2",
+            "type": "text",
+            "value": "打磨"
+          },
+          {
+            "inputPath": "stepSummary",
+            "key": "u1p16",
+            "label": "CONTACT · VALID",
+            "maxLength": 34,
+            "slot": "step-summary",
+            "type": "text",
+            "value": "CONTACT · VALIDATE · REFINE"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#159C84"
+          }
+        ],
+        "source": {
+          "end": 25.57,
+          "start": 13.73
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    }
+  },
+  "version": "1.0.0"
+}

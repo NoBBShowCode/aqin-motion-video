@@ -2,16 +2,16 @@
 M1.2,aqin2/audio.py,14,旧 Python 导入,"ROOT, audiolib, digest, mix_recipe, music_policy",直接调用混音模块，移除旧命令行子进程,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.2,aqin2/audio.py,174,目录、脚本或资源,"result=subprocess.run([str(python),""-X"",""utf8"",str(ROOT/""scripts/pipeline.py""),""mix"",str(directory),""1""],",直接调用混音模块，移除旧命令行子进程,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/autocut.py,14,旧 Python 导入,"evidence, color_management, music_policy",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
-M2.1,aqin2/bridge.py,6,旧 Python 导入,"ROOT, adaptation, auto_templates, frame_of, pack_layout",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/bridge.py,87,桥接或只读登记,"self.path = library.root / ""builtin-1.0-bridge""",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/bridge.py,93,目录、脚本或资源,"catalog = read(self.root / ""references/template-catalog.json"")",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/bridge.py,112,目录、脚本或资源,"stable = self.root / ""packs"" / family / ""1.0.0"" / ""manifest.json""",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/bridge.py,115,目录、脚本或资源,"profile = adaptation.load_profile(old, self.root / ""adaptation-profiles"")",原生组件、检索、样式板与设计包导入导出,待排查,
+M2.1,aqin2/bridge.py,6,旧 Python 导入,"ROOT, adaptation, auto_templates, frame_of, pack_layout",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/bridge.py,87,桥接或只读登记,"self.path = library.root / ""builtin-1.0-bridge""",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/bridge.py,93,目录、脚本或资源,"catalog = read(self.root / ""references/template-catalog.json"")",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/bridge.py,112,目录、脚本或资源,"stable = self.root / ""packs"" / family / ""1.0.0"" / ""manifest.json""",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/bridge.py,115,目录、脚本或资源,"profile = adaptation.load_profile(old, self.root / ""adaptation-profiles"")",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.3,aqin2/delivery.py,13,旧 Python 导入,"color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
-M2.1,aqin2/designs.py,6,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/designs.py,8,旧 Python 导入,ROOT,原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/gallery.py,70,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/host.py,13,桥接或只读登记,from .bridge import Bridge,转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
+M2.1,aqin2/designs.py,6,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/designs.py,8,旧 Python 导入,ROOT,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/gallery.py,70,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/host.py,13,桥接或只读登记,from .bridge import Bridge,转换完成后移除旧入口，保留原生项目中心和设计库,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.1,aqin2/host.py,20,旧 Python 导入,digest,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M4.2,aqin2/host.py,272,桥接或只读登记,"return self.ws.register_legacy(d[""path""])",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
 M1.3,aqin2/incremental.py,5,旧 Python 导入,"ROOT, color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
@@ -36,17 +36,17 @@ M1.3,aqin2/live.py,252,目录、脚本或资源,"source=""""""import {createSign
 M1.1,aqin2/media.py,7,旧 Python 导入,"color_management, digest",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/media.py,152,旧 Python 导入,ROOT,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/packages.py,15,旧 Python 导入,"ROOT, digest",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
-M2.1,aqin2/performance.py,6,旧 Python 导入,"ROOT, adaptation, bind_authored_block, scene_parts",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/performance.py,134,目录、脚本或资源,"public=ROOT/""examples""",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/performance.py,200,目录、脚本或资源,"""/*CLOCK*/"":(ROOT/""scripts/macro_runtime.js"").read_text(encoding=""utf-8""),",原生组件、检索、样式板与设计包导入导出,待排查,
+M2.1,aqin2/performance.py,6,旧 Python 导入,"ROOT, adaptation, bind_authored_block, scene_parts",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/performance.py,134,目录、脚本或资源,"public=ROOT/""examples""",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/performance.py,200,目录、脚本或资源,"""/*CLOCK*/"":(ROOT/""scripts/macro_runtime.js"").read_text(encoding=""utf-8""),",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.3,aqin2/playback.py,6,旧 Python 导入,"digest, export_project",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/polish/footage.py,137,旧 Python 导入,digest,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/precision.py,17,旧 Python 导入,color_management,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
-M2.1,aqin2/reuse.py,10,旧 Python 导入,evidence,原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/search.py,4,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/specimen.py,11,桥接或只读登记,"from .bridge import Bridge, frozen",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/specimen.py,12,旧 Python 导入,"ROOT, auto_templates",原生组件、检索、样式板与设计包导入导出,待排查,
-M2.1,aqin2/specimen.py,291,目录、脚本或资源,"inputs=[Path(__file__), BOARD.parent/""performance.py"", ROOT/""scripts/macro_runtime.js"",",原生组件、检索、样式板与设计包导入导出,待排查,
+M2.1,aqin2/reuse.py,10,旧 Python 导入,evidence,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/search.py,4,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/specimen.py,11,桥接或只读登记,"from .bridge import Bridge, frozen",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/specimen.py,12,旧 Python 导入,"ROOT, auto_templates",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
+M2.1,aqin2/specimen.py,291,目录、脚本或资源,"inputs=[Path(__file__), BOARD.parent/""performance.py"", ROOT/""scripts/macro_runtime.js"",",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.1,aqin2/storage.py,14,旧 Python 导入,"digest, evidence, narration",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M4.2,aqin2/storage.py,151,桥接或只读登记,"def register_legacy(self, path):",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
 M4.2,aqin2/storage.py,160,目录、脚本或资源,"name=path.name, openWith=""scripts/pipeline.py"")",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,

@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {audit,launch,sandbox} from '../audit.mjs';
 
 const workspace=process.argv[2]||path.join(os.homedir(),'Aqin');
-const root=path.resolve(workspace,'library/motions/builtin-1.0-bridge/boards');
+const root=path.resolve(workspace,'library/motions/aqin-motions-2/boards');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const links=[...html.matchAll(/href="([0-9]{2}-[A-Z]\/(?:portrait|landscape)\/[a-f0-9]{16}\/series)\/preview\.html"/g)];
 assert.equal(links.length,21);

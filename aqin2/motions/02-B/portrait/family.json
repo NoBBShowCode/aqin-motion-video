@@ -1,0 +1,1325 @@
+{
+  "art.js": "2df613d92e87198232ca3a8f9d0c60c3f3eb86fbb6bef77b174fa74f92253f08",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "portrait",
+  "layout.js": "97bc1d68ecb1295df5236974fcdef1db6491ce466cf1f5f756db279b19f0a7d7",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "paper-ball-performance@1.1.1-candidate",
+  "styleId": "02-B",
+  "theme.css": "97f071763dd5b2c34e6f957ebaeba0dc12e586ac2fe8c0c085bfa6764df4ca7e",
+  "units": {
+    "calendar-to-delivery": {
+      "bindings": {
+        "boundaries": {
+          "connection": "standalone source groups; new cross-group connection requires review",
+          "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+          "exit": "includes complete ball/particle/ink release within reviewed source range"
+        },
+        "cues": [
+          {
+            "at": 118.85,
+            "id": "capabilities",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 122.35,
+            "id": "unbox",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 124.82,
+            "id": "deliveries",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "id": "calendar-to-delivery",
+        "inputExample": {
+          "calendar": {
+            "heading": "RUN",
+            "label": "制作计划",
+            "note": "七步推进 →",
+            "unit": "STEP "
+          },
+          "capabilities": [
+            "编排",
+            "人物",
+            "节奏",
+            "声音",
+            "核验",
+            "导出"
+          ],
+          "chapters": {
+            "delivery": "03 — 本期交付示意",
+            "plan": "02 — 七步制作计划"
+          },
+          "conclusion": "一起交付",
+          "deliverables": [
+            "源码",
+            "配方",
+            "成片"
+          ],
+          "presenterLabel": "on air · 本期讲述者",
+          "stack": {
+            "disclosure": "卡片数量与编号为示意",
+            "firstIndex": 1,
+            "heading": "按批次持续交付",
+            "prefix": "NO "
+          },
+          "timeframe": "从试片 · 走向持续制作",
+          "topic": {
+            "label": "动效制作",
+            "lead": "MP"
+          }
+        },
+        "limits": [
+          "macOS 1920x1080/60; source camera pose may continue from its preceding chapter at entry",
+          "Source narration/media and original music are not bundled",
+          "Seven calendar pages and ten illustrative delivery cards are fixed choreography, not factual quantities"
+        ],
+        "maxHoldFrames": 180,
+        "minFrames": 676,
+        "motionWindows": [
+          {
+            "end": 118.45,
+            "start": 115.83333333333333
+          },
+          {
+            "end": 121.2,
+            "start": 118.6
+          },
+          {
+            "end": 126.6,
+            "start": 121.9
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/paper-ball/extract.py",
+          "adapterSha256": "30233bf27c69c3b397c9d62d69e63b0c22e790d76dcb8ad87cdf31ad05774717",
+          "boundaryCarry": "reviewed-empty",
+          "originalElementIdSeed": 281,
+          "ports": [
+            "scoped host and nodes",
+            "presenter/captions/timecode use output clock",
+            "source image requests join the host imgWait queue",
+            "source SFX forwarded to macro timeline",
+            "kinetic phrase underline follows replacement glyph count",
+            "escape visible kinetic glyphs without changing motion"
+          ],
+          "sourceFiles": {
+            "index.html": "5782e0ba5628abf393703a1ff90be75ae93d29cfdb1b12e4f921e67443a3b4fa",
+            "lib.js": "2f2012656793c7ae4e3710ddec2f9cfc52101603723f08703fe003ccb7c2f6f9",
+            "main.js": "36f79194c1f202a204c0229b92a14eb3ce6472662991cdb74bbddb580f6cf09e",
+            "scenes.js": "43d2ad3f706c5f867f9930be25386d946d160ce4fe6311e4219d582695064772"
+          },
+          "statements": [
+            {
+              "end": 124.77,
+              "endCodepoint": 69892,
+              "index": 30,
+              "label": "// 19 — 这几天全盘托出",
+              "mode": "P",
+              "sha256": "e60f7b988d35ba741f9517a8160e6354e47fe91835ac90541230f9496c319213",
+              "sourceLines": [
+                683,
+                712
+              ],
+              "start": 115.83,
+              "startCodepoint": 64970
+            },
+            {
+              "end": 127.1,
+              "endCodepoint": 71537,
+              "index": 31,
+              "label": "// 20 — 更新会比较多",
+              "mode": "P",
+              "sha256": "ea8e60ef39661abb94dbb2aa62db8325dc0438fb25856878ab4366ef474848a1",
+              "sourceLines": [
+                717,
+                727
+              ],
+              "start": 124.77,
+              "startCodepoint": 70086
+            }
+          ]
+        },
+        "requiresFaceTracking": true,
+        "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+        "slots": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 672,
+                "renderContext": "html",
+                "start": 657
+              }
+            ],
+            "sourceText": "on air · 阿杜Next",
+            "type": "text"
+          },
+          {
+            "id": "chapter-plan",
+            "inputPath": "chapters.plan",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22787,
+                "renderContext": "text",
+                "start": 22772
+              }
+            ],
+            "sourceText": "// 19 — 这几天全盘托出",
+            "type": "text"
+          },
+          {
+            "id": "chapter-delivery",
+            "inputPath": "chapters.delivery",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 27708,
+                "renderContext": "text",
+                "start": 27694
+              }
+            ],
+            "sourceText": "// 20 — 更新会比较多",
+            "type": "text"
+          },
+          {
+            "id": "calendar-month",
+            "inputPath": "calendar.heading",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23019,
+                "renderContext": "html",
+                "start": 23016
+              }
+            ],
+            "sourceText": "OCT",
+            "type": "text"
+          },
+          {
+            "id": "calendar-label",
+            "inputPath": "calendar.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23070,
+                "renderContext": "html",
+                "start": 23066
+              }
+            ],
+            "sourceText": "国庆假期",
+            "type": "text"
+          },
+          {
+            "id": "calendar-unit",
+            "inputPath": "calendar.unit",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23440,
+                "renderContext": "html",
+                "start": 23436
+              }
+            ],
+            "sourceText": "DAY ",
+            "type": "text"
+          },
+          {
+            "id": "calendar-note",
+            "inputPath": "calendar.note",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23518,
+                "renderContext": "html",
+                "start": 23513
+              }
+            ],
+            "sourceText": "这几天 →",
+            "type": "text"
+          },
+          {
+            "id": "timeframe",
+            "inputPath": "timeframe",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23656,
+                "renderContext": "html",
+                "start": 23637
+              }
+            ],
+            "sourceText": "最近一两年 · 2025 → 2026",
+            "type": "text"
+          },
+          {
+            "id": "topic-left",
+            "inputPath": "topic.lead",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23709,
+                "renderContext": "text",
+                "start": 23707
+              }
+            ],
+            "sourceText": "AI",
+            "type": "text"
+          },
+          {
+            "id": "topic-right",
+            "inputPath": "topic.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23746,
+                "renderContext": "text",
+                "start": 23742
+              }
+            ],
+            "sourceText": "内容制作",
+            "type": "text"
+          },
+          {
+            "id": "capability-0",
+            "inputPath": "capabilities.0",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23795,
+                "renderContext": "html",
+                "start": 23791
+              }
+            ],
+            "sourceText": "口播剪辑",
+            "type": "text"
+          },
+          {
+            "id": "capability-1",
+            "inputPath": "capabilities.1",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23801,
+                "renderContext": "html",
+                "start": 23799
+              }
+            ],
+            "sourceText": "动效",
+            "type": "text"
+          },
+          {
+            "id": "capability-2",
+            "inputPath": "capabilities.2",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23807,
+                "renderContext": "html",
+                "start": 23805
+              }
+            ],
+            "sourceText": "字幕",
+            "type": "text"
+          },
+          {
+            "id": "capability-3",
+            "inputPath": "capabilities.3",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23815,
+                "renderContext": "html",
+                "start": 23811
+              }
+            ],
+            "sourceText": "配乐音效",
+            "type": "text"
+          },
+          {
+            "id": "capability-4",
+            "inputPath": "capabilities.4",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23822,
+                "renderContext": "html",
+                "start": 23819
+              }
+            ],
+            "sourceText": "工作流",
+            "type": "text"
+          },
+          {
+            "id": "capability-5",
+            "inputPath": "capabilities.5",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23831,
+                "renderContext": "html",
+                "start": 23826
+              }
+            ],
+            "sourceText": "Skill",
+            "type": "text"
+          },
+          {
+            "id": "deliverable-0",
+            "inputPath": "deliverables.0",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 24751,
+                "renderContext": "html",
+                "start": 24749
+              }
+            ],
+            "sourceText": "经验",
+            "type": "text"
+          },
+          {
+            "id": "deliverable-1",
+            "inputPath": "deliverables.1",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 24781,
+                "renderContext": "html",
+                "start": 24779
+              }
+            ],
+            "sourceText": "观点",
+            "type": "text"
+          },
+          {
+            "id": "deliverable-2",
+            "inputPath": "deliverables.2",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 24810,
+                "renderContext": "html",
+                "start": 24808
+              }
+            ],
+            "sourceText": "干货",
+            "type": "text"
+          },
+          {
+            "id": "unbox-conclusion",
+            "inputPath": "conclusion",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 25311,
+                "renderContext": "text",
+                "start": 25307
+              }
+            ],
+            "sourceText": "全盘托出",
+            "type": "text"
+          },
+          {
+            "id": "stack-heading",
+            "inputPath": "stack.heading",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 28528,
+                "renderContext": "html",
+                "start": 28521
+              }
+            ],
+            "sourceText": "更新会比较多！",
+            "type": "text"
+          },
+          {
+            "id": "stack-disclosure",
+            "inputPath": "stack.disclosure",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 28632,
+                "renderContext": "html",
+                "start": 28627
+              }
+            ],
+            "sourceText": "集数为示意",
+            "type": "text"
+          },
+          {
+            "id": "stack-prefix",
+            "inputPath": "stack.prefix",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 28208,
+                "renderContext": "html",
+                "start": 28205
+              }
+            ],
+            "sourceText": "EP ",
+            "type": "text"
+          },
+          {
+            "id": "first-index",
+            "inputPath": "stack.firstIndex",
+            "max": 90,
+            "min": 1,
+            "required": true,
+            "sourceCode": "11 + i",
+            "type": "number",
+            "valueTemplate": "{value} + i"
+          }
+        ],
+        "source": {
+          "end": 127.1,
+          "start": 115.83333333333333
+        },
+        "sourceBlockSha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+        "sourceCodeFile": "units/calendar-to-delivery.js",
+        "sourceRevision": "1d9087a4b3eb01c18a2e7960dfa2a2eaaa047257e03d5aebb6ca882fd063f753"
+      },
+      "code": "5ead699d0996ff3b9613833772976e1c012b019d3e15774db021c2741041a36d",
+      "model": {
+        "end": 973,
+        "frameCount": 676,
+        "height": 1920,
+        "id": "calendar-to-delivery",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "paper-ball-performance",
+        "params": [
+          {
+            "inputPath": "chapters.plan",
+            "key": "u2p2",
+            "label": "02 — 七步制作计划",
+            "maxLength": 28,
+            "slot": "chapter-plan",
+            "type": "text",
+            "value": "02 — 七步制作计划"
+          },
+          {
+            "inputPath": "chapters.delivery",
+            "key": "u2p3",
+            "label": "03 — 本期交付示意",
+            "maxLength": 28,
+            "slot": "chapter-delivery",
+            "type": "text",
+            "value": "03 — 本期交付示意"
+          },
+          {
+            "inputPath": "calendar.heading",
+            "key": "u2p4",
+            "label": "RUN",
+            "maxLength": 3,
+            "slot": "calendar-month",
+            "type": "text",
+            "value": "RUN"
+          },
+          {
+            "inputPath": "calendar.label",
+            "key": "u2p5",
+            "label": "制作计划",
+            "maxLength": 4,
+            "slot": "calendar-label",
+            "type": "text",
+            "value": "制作计划"
+          },
+          {
+            "inputPath": "calendar.unit",
+            "key": "u2p6",
+            "label": "STEP",
+            "maxLength": 8,
+            "slot": "calendar-unit",
+            "type": "text",
+            "value": "STEP"
+          },
+          {
+            "inputPath": "calendar.note",
+            "key": "u2p7",
+            "label": "七步推进 →",
+            "maxLength": 10,
+            "slot": "calendar-note",
+            "type": "text",
+            "value": "七步推进 →"
+          },
+          {
+            "inputPath": "timeframe",
+            "key": "u2p8",
+            "label": "从试片 · 走向持续制作",
+            "maxLength": 28,
+            "slot": "timeframe",
+            "type": "text",
+            "value": "从试片 · 走向持续制作"
+          },
+          {
+            "inputPath": "topic.lead",
+            "key": "u2p9",
+            "label": "MP",
+            "maxLength": 2,
+            "slot": "topic-left",
+            "type": "text",
+            "value": "MP"
+          },
+          {
+            "inputPath": "topic.label",
+            "key": "u2p10",
+            "label": "动效制作",
+            "maxLength": 4,
+            "slot": "topic-right",
+            "type": "text",
+            "value": "动效制作"
+          },
+          {
+            "inputPath": "capabilities.0",
+            "key": "u2p11",
+            "label": "编排",
+            "maxLength": 5,
+            "slot": "capability-0",
+            "type": "text",
+            "value": "编排"
+          },
+          {
+            "inputPath": "capabilities.1",
+            "key": "u2p12",
+            "label": "人物",
+            "maxLength": 5,
+            "slot": "capability-1",
+            "type": "text",
+            "value": "人物"
+          },
+          {
+            "inputPath": "capabilities.2",
+            "key": "u2p13",
+            "label": "节奏",
+            "maxLength": 5,
+            "slot": "capability-2",
+            "type": "text",
+            "value": "节奏"
+          },
+          {
+            "inputPath": "capabilities.3",
+            "key": "u2p14",
+            "label": "声音",
+            "maxLength": 5,
+            "slot": "capability-3",
+            "type": "text",
+            "value": "声音"
+          },
+          {
+            "inputPath": "capabilities.4",
+            "key": "u2p15",
+            "label": "核验",
+            "maxLength": 5,
+            "slot": "capability-4",
+            "type": "text",
+            "value": "核验"
+          },
+          {
+            "inputPath": "capabilities.5",
+            "key": "u2p16",
+            "label": "导出",
+            "maxLength": 5,
+            "slot": "capability-5",
+            "type": "text",
+            "value": "导出"
+          },
+          {
+            "inputPath": "deliverables.0",
+            "key": "u2p17",
+            "label": "源码",
+            "maxLength": 2,
+            "slot": "deliverable-0",
+            "type": "text",
+            "value": "源码"
+          },
+          {
+            "inputPath": "deliverables.1",
+            "key": "u2p18",
+            "label": "配方",
+            "maxLength": 2,
+            "slot": "deliverable-1",
+            "type": "text",
+            "value": "配方"
+          },
+          {
+            "inputPath": "deliverables.2",
+            "key": "u2p19",
+            "label": "成片",
+            "maxLength": 2,
+            "slot": "deliverable-2",
+            "type": "text",
+            "value": "成片"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u2p20",
+            "label": "结论",
+            "maxLength": 4,
+            "slot": "unbox-conclusion",
+            "type": "text",
+            "value": "一起交付"
+          },
+          {
+            "inputPath": "stack.heading",
+            "key": "u2p21",
+            "label": "按批次持续交付",
+            "maxLength": 9,
+            "slot": "stack-heading",
+            "type": "text",
+            "value": "按批次持续交付"
+          },
+          {
+            "inputPath": "stack.disclosure",
+            "key": "u2p22",
+            "label": "卡片数量与编号为示意",
+            "maxLength": 16,
+            "slot": "stack-disclosure",
+            "type": "text",
+            "value": "卡片数量与编号为示意"
+          },
+          {
+            "inputPath": "stack.prefix",
+            "key": "u2p23",
+            "label": "NO",
+            "maxLength": 5,
+            "slot": "stack-prefix",
+            "type": "text",
+            "value": "NO"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#1C9A82"
+          }
+        ],
+        "source": {
+          "end": 127.1,
+          "start": 115.83333333333333
+        },
+        "start": 297,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 1
+    },
+    "cards-to-network": {
+      "bindings": {
+        "boundaries": {
+          "connection": "standalone source groups; new cross-group connection requires review",
+          "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+          "exit": "includes complete ball/particle/ink release within reviewed source range"
+        },
+        "cues": [
+          {
+            "at": 42.6,
+            "id": "network",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 43.45,
+            "id": "conclusion",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "id": "cards-to-network",
+        "inputExample": {
+          "cards": [
+            {
+              "icon": "RAW",
+              "label": "原始记录"
+            },
+            {
+              "icon": "VID",
+              "label": "成片画面"
+            },
+            {
+              "icon": "JS",
+              "label": "镜头代码"
+            },
+            {
+              "icon": "TXT",
+              "label": "对白字幕"
+            },
+            {
+              "icon": "SFX",
+              "label": "动作音效"
+            },
+            {
+              "icon": "MAP",
+              "label": "时序配方"
+            }
+          ],
+          "chapter": "01 — 从素材到方法",
+          "conclusion": "把素材变方法",
+          "inputLabel": "六类输入 →",
+          "outputLabel": "→ 完整编舞",
+          "presenterLabel": "on air · 本期讲述者"
+        },
+        "limits": [
+          "macOS 1920x1080/60; six cards and eleven network nodes are fixed symbolic choreography",
+          "Conclusion allows at most six glyphs; shorter underline tracks the complete replacement phrase"
+        ],
+        "maxHoldFrames": 180,
+        "minFrames": 297,
+        "motionWindows": [
+          {
+            "end": 44.9,
+            "start": 40.483333333333334
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/paper-ball/extract.py",
+          "adapterSha256": "30233bf27c69c3b397c9d62d69e63b0c22e790d76dcb8ad87cdf31ad05774717",
+          "boundaryCarry": "reviewed-empty",
+          "originalElementIdSeed": 116,
+          "ports": [
+            "scoped host and nodes",
+            "presenter/captions/timecode use output clock",
+            "source image requests join the host imgWait queue",
+            "source SFX forwarded to macro timeline",
+            "kinetic phrase underline follows replacement glyph count",
+            "escape visible kinetic glyphs without changing motion"
+          ],
+          "sourceFiles": {
+            "index.html": "5782e0ba5628abf393703a1ff90be75ae93d29cfdb1b12e4f921e67443a3b4fa",
+            "lib.js": "2f2012656793c7ae4e3710ddec2f9cfc52101603723f08703fe003ccb7c2f6f9",
+            "main.js": "36f79194c1f202a204c0229b92a14eb3ce6472662991cdb74bbddb580f6cf09e",
+            "scenes.js": "43d2ad3f706c5f867f9930be25386d946d160ce4fe6311e4219d582695064772"
+          },
+          "statements": [
+            {
+              "end": 45.43,
+              "endCodepoint": 33140,
+              "index": 13,
+              "label": "// 05 — 你的数据去哪了",
+              "mode": "D",
+              "sha256": "4174d9e57840b5a9d9a93a88b73dde00f22e8ee9d49392874d3da01ae06a66b2",
+              "sourceLines": [
+                327,
+                358
+              ],
+              "start": 40.47,
+              "startCodepoint": 29942
+            }
+          ]
+        },
+        "requiresFaceTracking": true,
+        "role": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+        "slots": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 684,
+                "renderContext": "html",
+                "start": 669
+              }
+            ],
+            "sourceText": "on air · 阿杜Next",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22797,
+                "renderContext": "text",
+                "start": 22782
+              }
+            ],
+            "sourceText": "// 05 — 你的数据去哪了",
+            "type": "text"
+          },
+          {
+            "id": "card-0",
+            "inputPath": "cards.0.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22852,
+                "renderContext": "html",
+                "start": 22848
+              }
+            ],
+            "sourceText": "聊天记录",
+            "type": "text"
+          },
+          {
+            "id": "icon-0",
+            "inputPath": "cards.0.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22857,
+                "renderContext": "html",
+                "start": 22856
+              }
+            ],
+            "sourceText": "💬",
+            "type": "text"
+          },
+          {
+            "id": "card-1",
+            "inputPath": "cards.1.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22868,
+                "renderContext": "html",
+                "start": 22863
+              }
+            ],
+            "sourceText": "上传的文件",
+            "type": "text"
+          },
+          {
+            "id": "icon-1",
+            "inputPath": "cards.1.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22875,
+                "renderContext": "html",
+                "start": 22872
+              }
+            ],
+            "sourceText": "PDF",
+            "type": "text"
+          },
+          {
+            "id": "card-2",
+            "inputPath": "cards.2.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22885,
+                "renderContext": "html",
+                "start": 22881
+              }
+            ],
+            "sourceText": "代码仓库",
+            "type": "text"
+          },
+          {
+            "id": "icon-2",
+            "inputPath": "cards.2.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22892,
+                "renderContext": "html",
+                "start": 22889
+              }
+            ],
+            "sourceText": "</>",
+            "type": "text"
+          },
+          {
+            "id": "card-3",
+            "inputPath": "cards.3.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22900,
+                "renderContext": "html",
+                "start": 22898
+              }
+            ],
+            "sourceText": "照片",
+            "type": "text"
+          },
+          {
+            "id": "icon-3",
+            "inputPath": "cards.3.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22907,
+                "renderContext": "html",
+                "start": 22904
+              }
+            ],
+            "sourceText": "IMG",
+            "type": "text"
+          },
+          {
+            "id": "card-4",
+            "inputPath": "cards.4.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22915,
+                "renderContext": "html",
+                "start": 22913
+              }
+            ],
+            "sourceText": "语音",
+            "type": "text"
+          },
+          {
+            "id": "icon-4",
+            "inputPath": "cards.4.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22924,
+                "renderContext": "html",
+                "start": 22919
+              }
+            ],
+            "sourceText": "•ılı•",
+            "type": "text"
+          },
+          {
+            "id": "card-5",
+            "inputPath": "cards.5.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22934,
+                "renderContext": "html",
+                "start": 22930
+              }
+            ],
+            "sourceText": "工作文档",
+            "type": "text"
+          },
+          {
+            "id": "icon-5",
+            "inputPath": "cards.5.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 22941,
+                "renderContext": "html",
+                "start": 22938
+              }
+            ],
+            "sourceText": "DOC",
+            "type": "text"
+          },
+          {
+            "id": "input-label",
+            "inputPath": "inputLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23470,
+                "renderContext": "html",
+                "start": 23464
+              }
+            ],
+            "sourceText": "你的数据 →",
+            "type": "text"
+          },
+          {
+            "id": "output-label",
+            "inputPath": "outputLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 23525,
+                "renderContext": "html",
+                "start": 23519
+              }
+            ],
+            "sourceText": "→ 训练模型",
+            "type": "text"
+          },
+          {
+            "id": "conclusion",
+            "inputPath": "conclusion",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 24053,
+                "renderContext": "text",
+                "start": 24047
+              }
+            ],
+            "sourceText": "根本不用怀疑",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 45.43333333333333,
+          "start": 40.483333333333334
+        },
+        "sourceBlockSha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+        "sourceCodeFile": "units/cards-to-network.js",
+        "sourceRevision": "1d9087a4b3eb01c18a2e7960dfa2a2eaaa047257e03d5aebb6ca882fd063f753"
+      },
+      "code": "ff983d4a492634c21250655398ac18d4e1ce21b8dd5ebec55108a5a812341581",
+      "model": {
+        "end": 297,
+        "frameCount": 297,
+        "height": 1920,
+        "id": "cards-to-network",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "paper-ball-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u1p2",
+            "label": "章节",
+            "maxLength": 28,
+            "slot": "chapter",
+            "type": "text",
+            "value": "01 — 从素材到方法"
+          },
+          {
+            "inputPath": "cards.0.label",
+            "key": "u1p3",
+            "label": "原始记录",
+            "maxLength": 5,
+            "slot": "card-0",
+            "type": "text",
+            "value": "原始记录"
+          },
+          {
+            "inputPath": "cards.0.icon",
+            "key": "u1p4",
+            "label": "RAW",
+            "maxLength": 5,
+            "slot": "icon-0",
+            "type": "text",
+            "value": "RAW"
+          },
+          {
+            "inputPath": "cards.1.label",
+            "key": "u1p5",
+            "label": "成片画面",
+            "maxLength": 5,
+            "slot": "card-1",
+            "type": "text",
+            "value": "成片画面"
+          },
+          {
+            "inputPath": "cards.1.icon",
+            "key": "u1p6",
+            "label": "VID",
+            "maxLength": 5,
+            "slot": "icon-1",
+            "type": "text",
+            "value": "VID"
+          },
+          {
+            "inputPath": "cards.2.label",
+            "key": "u1p7",
+            "label": "镜头代码",
+            "maxLength": 5,
+            "slot": "card-2",
+            "type": "text",
+            "value": "镜头代码"
+          },
+          {
+            "inputPath": "cards.2.icon",
+            "key": "u1p8",
+            "label": "JS",
+            "maxLength": 5,
+            "slot": "icon-2",
+            "type": "text",
+            "value": "JS"
+          },
+          {
+            "inputPath": "cards.3.label",
+            "key": "u1p9",
+            "label": "对白字幕",
+            "maxLength": 5,
+            "slot": "card-3",
+            "type": "text",
+            "value": "对白字幕"
+          },
+          {
+            "inputPath": "cards.3.icon",
+            "key": "u1p10",
+            "label": "TXT",
+            "maxLength": 5,
+            "slot": "icon-3",
+            "type": "text",
+            "value": "TXT"
+          },
+          {
+            "inputPath": "cards.4.label",
+            "key": "u1p11",
+            "label": "动作音效",
+            "maxLength": 5,
+            "slot": "card-4",
+            "type": "text",
+            "value": "动作音效"
+          },
+          {
+            "inputPath": "cards.4.icon",
+            "key": "u1p12",
+            "label": "SFX",
+            "maxLength": 5,
+            "slot": "icon-4",
+            "type": "text",
+            "value": "SFX"
+          },
+          {
+            "inputPath": "cards.5.label",
+            "key": "u1p13",
+            "label": "时序配方",
+            "maxLength": 5,
+            "slot": "card-5",
+            "type": "text",
+            "value": "时序配方"
+          },
+          {
+            "inputPath": "cards.5.icon",
+            "key": "u1p14",
+            "label": "MAP",
+            "maxLength": 5,
+            "slot": "icon-5",
+            "type": "text",
+            "value": "MAP"
+          },
+          {
+            "inputPath": "inputLabel",
+            "key": "u1p15",
+            "label": "六类输入 →",
+            "maxLength": 12,
+            "slot": "input-label",
+            "type": "text",
+            "value": "六类输入 →"
+          },
+          {
+            "inputPath": "outputLabel",
+            "key": "u1p16",
+            "label": "→ 完整编舞",
+            "maxLength": 12,
+            "slot": "output-label",
+            "type": "text",
+            "value": "→ 完整编舞"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u1p17",
+            "label": "结论",
+            "maxLength": 6,
+            "slot": "conclusion",
+            "type": "text",
+            "value": "把素材变方法"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#1C9A82"
+          }
+        ],
+        "source": {
+          "end": 45.43333333333333,
+          "start": 40.483333333333334
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 0
+    }
+  },
+  "version": "1.1.1-candidate"
+}

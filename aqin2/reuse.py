@@ -166,9 +166,13 @@ def new_motion(p, data, uploads, design):
              supportingRefs={n["nodeId"]+".text":refs for n in items[1:]},
              productionMode="direct-reuse",designRefs=[ref],anchors=[dict(cueId="speech",clock="narration-source",frame=0)],
              protectedMotionWindows=scene["protectedMotionWindows"],elasticHoldWindows=scene["elasticHoldWindows"])
+    events = []
+    if not (sample or graphics or commercial):
+        from .performance import sound_events
+        events = sound_events(design["ref"]["packageId"], first["layout"], scene["units"], "s1")
     state=p._validate(dict(runtimeCompat=2,canvas=dict(fps=60,durationFrames=frames,width=width,height=height,layout=first["layout"]),
         assets=assets,contentEvidence=ev,scenes=[s],editMap=Timeline.create(source,frames).data,
         leadingSilenceFrames=0,locks=[],artDirection=direction,designRefs=[ref],
-        audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,soundEvents=[],silentSample=sample)))
+        audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,soundEvents=events,silentSample=sample)))
     validate_timing(state)
     return state

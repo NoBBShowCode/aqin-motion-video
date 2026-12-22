@@ -8,7 +8,7 @@ import re
 import subprocess
 import tempfile
 
-from .bridge import Bridge, frozen
+from .catalog import Catalog, family
 from .core import ROOT
 from .packages import MotionLibrary, clean, public_package, valid_path
 from .performance import SERIES, factory
@@ -63,7 +63,6 @@ def seconds(frame):
 
 
 def source_for(bridge, selection, layout):
-    from .legacy import auto_templates
     key, _, sid = selection.removeprefix("#").partition(":")
     if key not in SERIES or layout not in ("portrait","landscape"):
         raise ValueError("unsupported-board")
@@ -72,11 +71,9 @@ def source_for(bridge, selection, layout):
     if not units or layout not in styles or any(layout not in u["variants"] for u in units):
         raise ValueError("unsupported-board-layout")
     variants = [u["variants"][layout] for u in units]
-    entry, = auto_templates.library(bridge.root, layout, {key: variants[0]["selection"]})
-    proof = frozen(entry)
-    if any(v["selection"] != entry["selection"] or v["manifestDigest"] != proof["manifestDigest"]
-           or v["profileDigest"] != proof["profileDigest"] for v in variants):
-        raise ValueError("stale specimen source")
+    entry = family(key, variants[0]["selection"])
+    if entry["model"]["layout"] != layout or any(v["selection"] != entry["selection"] for v in variants):
+        raise ValueError("layout or version mismatch")
     return entry, manifest, units, variants, styles[layout]
 
 
@@ -106,10 +103,7 @@ def describe(key, variant, unit):
 
 
 def compile_demo(entry, variants, layout):
-    key=entry["styleId"]
-    overrides={sid:{field:(prop,label,limit) for prop,(field,label,limit) in spec["slots"].items()}
-               for sid,spec in GUIDES.items()} if key=="01-B" else {}
-    return factory(entry,layout,variants,overrides)
+    return factory(entry,layout,variants)
 
 
 def set_values(units, edits):
@@ -270,7 +264,7 @@ def build_guide(source, layout, edits=None):
     # Preserve other reviewed layouts under variants for cross-layout discovery.
     contracts = [dict(u, **v) for u,v in zip(units,variants)]
     meta = dict(manifest, title=title, units=contracts, sourcePackage=sha(canonical(manifest)),
-                source="aqin-1.0", version=entry["manifest"]["version"], purpose="style-guidance",
+                source="aqin-components/2", version=entry["manifest"]["version"], purpose="style-guidance",
                 canvas=canvas, fps=60, durationSeconds=board["duration"], timebase="seconds",
                 coordinates="Absolute canvas pixels, top-left origin", assets=assets,
                 sources=[dict(id="demo", type="authored", selection=entry["selection"],
@@ -289,10 +283,8 @@ def build_guide(source, layout, edits=None):
 
 def guide_path(bridge, source, layout):
     entry, manifest, units, _, _=source
-    inputs=[Path(__file__), BOARD.parent/"performance.py", ROOT/"scripts/macro_runtime.js",
-            *sorted(f for f in BOARD.iterdir() if f.is_file()),
-            *sorted((ROOT/"examples/portrait-catalog").glob("*.svg")),
-            *sorted((ROOT/"examples/vivid-sticker-preview").glob("*.svg"))]
+    inputs=[Path(__file__), BOARD.parent/"performance.py", entry["path"]/"family.json",
+            *sorted(f for f in BOARD.iterdir() if f.is_file())]
     version=sha(canonical([sha(f.read_bytes()) for f in inputs]+[sha(canonical(manifest))]))[:16]
     folder=bridge.path/"boards"/entry["styleId"]/layout/version
     return folder/("series" if len(units)==len(manifest["units"]) else units[0]["sceneId"])
@@ -353,7 +345,7 @@ def main():
     args=parser.parse_args()
     if args.output and (args.all or args.output.exists() or args.output.suffix.lower() not in (".motion",".zip")):
         parser.error("Choose a new .motion or .zip file for one selection")
-    bridge=Bridge(MotionLibrary(Workspace(args.workspace)))
+    bridge=Catalog(MotionLibrary(Workspace(args.workspace)))
     if not bridge.index.exists():
         bridge.scan()
     if args.output:

@@ -1,7 +1,7 @@
 from copy import deepcopy
 from pathlib import Path
 import unittest
-from aqin2.bridge import Bridge
+from aqin2.catalog import Catalog
 from aqin2.audio import wav
 from aqin2.composition import borrow_action
 from aqin2.gateway import grant
@@ -13,7 +13,7 @@ from aqin2.tests.fixture import build
 class Composition(unittest.TestCase):
     def test_five_second_action_cross_style_and_both_seams(self):
         p,e=build(self)
-        bridge=Bridge(e.library)
+        bridge=Catalog(e.library)
         bridge.scan()
         style=bridge.art_direction("#02-B","portrait")
         state=p.snapshot()

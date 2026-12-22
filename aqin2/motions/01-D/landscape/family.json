@@ -1,0 +1,6123 @@
+{
+  "art.js": "00301e6eb259eefe7d880dc015220139aad6e81b377375b86f5167b389f2635c",
+  "assets": {
+    "wall": {
+      "layout": "4x4 sheets; keep unique work metadata",
+      "minimumUniqueWorks": 27,
+      "originalItems": 389,
+      "originalSprites": 389
+    }
+  },
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "editorial-performance@1.2.0-candidate",
+  "styleId": "01-D",
+  "theme.css": "4629100ae3d2a23a97ba78619026c1ab55475ed8e48cf674b8aae9927604cd13",
+  "units": {
+    "animated-contents": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 143.25,
+            "id": "tiles",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 143.45,
+            "id": "keyword",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 144,
+            "id": "camera",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 144.05,
+            "id": "evidence",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 144.9,
+            "id": "transition",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 145.5,
+            "id": "signature",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "animated-contents",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review.",
+          "Bar/wave motion is illustrative geometry, not measured statistics."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 24,
+        "minFrames": 420,
+        "motionWindows": [
+          {
+            "end": 149.4,
+            "id": "complete-causal-performance",
+            "start": 142.4
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "六类目录与内嵌关键词/人物/证据/转场/波形/署名",
+        "slots": [
+          {
+            "id": "text-heading",
+            "inputPath": "heading",
+            "label": "标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2106,
+                "start": 2098
+              }
+            ],
+            "sourceText": "把好方法，留下来",
+            "type": "text"
+          },
+          {
+            "id": "text-disclaimer",
+            "inputPath": "disclaimer",
+            "label": "性质说明",
+            "maxChars": 38,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2156,
+                "start": 2137
+              }
+            ],
+            "sourceText": "模板分类示意 · 每一格都可以继续扩写",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-0",
+            "inputPath": "categories.0",
+            "label": "分类 · 1",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2189,
+                "start": 2185
+              }
+            ],
+            "sourceText": "开场标题",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-1",
+            "inputPath": "categories.1",
+            "label": "分类 · 2",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2196,
+                "start": 2192
+              }
+            ],
+            "sourceText": "人物构图",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-2",
+            "inputPath": "categories.2",
+            "label": "分类 · 3",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2203,
+                "start": 2199
+              }
+            ],
+            "sourceText": "软件演示",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-3",
+            "inputPath": "categories.3",
+            "label": "分类 · 4",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2210,
+                "start": 2206
+              }
+            ],
+            "sourceText": "镜头转场",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-4",
+            "inputPath": "categories.4",
+            "label": "分类 · 5",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2217,
+                "start": 2213
+              }
+            ],
+            "sourceText": "配乐音效",
+            "type": "text"
+          },
+          {
+            "id": "text-categories-5",
+            "inputPath": "categories.5",
+            "label": "分类 · 6",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2224,
+                "start": 2220
+              }
+            ],
+            "sourceText": "收尾署名",
+            "type": "text"
+          },
+          {
+            "id": "text-keyword",
+            "inputPath": "keyword",
+            "label": "关键词",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2488,
+                "start": 2486
+              }
+            ],
+            "sourceText": "大字",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-title",
+            "inputPath": "evidence.title",
+            "label": "证据 · 标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2598,
+                "start": 2596
+              }
+            ],
+            "sourceText": "回顾",
+            "type": "text"
+          },
+          {
+            "id": "text-brandSample",
+            "inputPath": "brandSample",
+            "label": "品牌样例",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2939,
+                "start": 2937
+              }
+            ],
+            "sourceText": "品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2048,
+                "start": 2044
+              }
+            ],
+            "sourceText": "模板目录",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2041,
+                "start": 2039
+              }
+            ],
+            "sourceText": "09",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-example",
+            "inputPath": "evidence.media",
+            "label": "证据 · 媒体素材",
+            "playback": {
+              "end": 149.4,
+              "fps": 30,
+              "rate": 1,
+              "start": 144.05
+            },
+            "required": true,
+            "role": "evidence.media",
+            "sourceAsset": "prev",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 149.4,
+          "start": 142.4
+        },
+        "sourceBlockSha256": "7b2559429cc2dcb7fb96ad46f5edc1b2bc0883a605a0d2c144cd5988024d1f1f",
+        "sourceCodeFile": "units/animated-contents.js",
+        "sourceOriginalBlockSha256": "69555090ce90f6a80aee4acc0b1fa47563f8df01200564a4be0577bcf15db708",
+        "source_scene_index": 8,
+        "title": "六类目录与内嵌关键词/人物/证据/转场/波形/署名"
+      },
+      "code": "83b14713fff5289cfcb0915a651168f42294c48c4450c2956fdacd34c8c0f26f",
+      "model": {
+        "end": 8964,
+        "frameCount": 420,
+        "height": 1080,
+        "id": "animated-contents",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "heading",
+            "key": "u9p1",
+            "label": "标题",
+            "maxLength": 18,
+            "slot": "text-heading",
+            "type": "text",
+            "value": "一本书的六种读法"
+          },
+          {
+            "inputPath": "disclaimer",
+            "key": "u9p2",
+            "label": "性质说明",
+            "maxLength": 38,
+            "slot": "text-disclaimer",
+            "type": "text",
+            "value": "阅读索引 · 示意"
+          },
+          {
+            "inputPath": "categories.0",
+            "key": "u9p3",
+            "label": "分类 · 1",
+            "maxLength": 7,
+            "slot": "text-categories-0",
+            "type": "text",
+            "value": "精读"
+          },
+          {
+            "inputPath": "categories.1",
+            "key": "u9p4",
+            "label": "分类 · 2",
+            "maxLength": 7,
+            "slot": "text-categories-1",
+            "type": "text",
+            "value": "快读"
+          },
+          {
+            "inputPath": "categories.2",
+            "key": "u9p5",
+            "label": "分类 · 3",
+            "maxLength": 7,
+            "slot": "text-categories-2",
+            "type": "text",
+            "value": "听读"
+          },
+          {
+            "inputPath": "categories.3",
+            "key": "u9p6",
+            "label": "分类 · 4",
+            "maxLength": 7,
+            "slot": "text-categories-3",
+            "type": "text",
+            "value": "对读"
+          },
+          {
+            "inputPath": "categories.4",
+            "key": "u9p7",
+            "label": "分类 · 5",
+            "maxLength": 7,
+            "slot": "text-categories-4",
+            "type": "text",
+            "value": "复读"
+          },
+          {
+            "inputPath": "categories.5",
+            "key": "u9p8",
+            "label": "分类 · 6",
+            "maxLength": 7,
+            "slot": "text-categories-5",
+            "type": "text",
+            "value": "分享"
+          },
+          {
+            "inputPath": "keyword",
+            "key": "u9p9",
+            "label": "关键词",
+            "maxLength": 4,
+            "slot": "text-keyword",
+            "type": "text",
+            "value": "阅读"
+          },
+          {
+            "inputPath": "evidence.title",
+            "key": "u9p10",
+            "label": "证据 · 标题",
+            "maxLength": 14,
+            "slot": "text-evidence-title",
+            "type": "text",
+            "value": "示意页面"
+          },
+          {
+            "inputPath": "brandSample",
+            "key": "u9p11",
+            "label": "品牌样例",
+            "maxLength": 6,
+            "slot": "text-brandSample",
+            "type": "text",
+            "value": "手记"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u9p13",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u9p15",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "09"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 149.4,
+          "start": 142.4
+        },
+        "start": 8544,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 8
+    },
+    "basic-keyword": {
+      "bindings": {
+        "authorship": "newly-authored-style-extension",
+        "boundaries": {
+          "entry": "independent editorial composition",
+          "exit": "independent result; presenter advances"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "id": "entry",
+            "required": true
+          },
+          {
+            "at": 1.4,
+            "id": "reading",
+            "required": true
+          }
+        ],
+        "id": "basic-keyword",
+        "maxHoldFrames": 1200,
+        "minFollowingFrames": 0,
+        "minFrames": 360,
+        "motionWindows": [
+          {
+            "end": 1.4,
+            "id": "entry",
+            "start": 0
+          },
+          {
+            "end": 6,
+            "id": "exit",
+            "start": 5.5
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "标题建立 → 逐项阅读 → 原版式退出",
+        "slots": [
+          {
+            "id": "heading",
+            "inputPath": "heading",
+            "label": "标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 209,
+                "start": 206
+              }
+            ],
+            "sourceText": "关键词",
+            "type": "text"
+          },
+          {
+            "id": "body-0",
+            "inputPath": "items.0",
+            "label": "条目 · 1",
+            "maxChars": 72,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 344,
+                "start": 340
+              }
+            ],
+            "sourceText": "解释正文",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "sourceBlockSha256": "bb8253647e177ac989added476f705976152d19838b6560a0cc4a86270a9072c",
+        "sourceCodeFile": "units/basic-keyword.js",
+        "title": "杂志基础：basic-keyword"
+      },
+      "code": "090aa9b1ba5643ea2091f5f470689fea557c751b3e727f4ee665667972a69ef4",
+      "model": {
+        "end": 10154,
+        "frameCount": 360,
+        "height": 1080,
+        "id": "basic-keyword",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "heading",
+            "key": "u11p1",
+            "label": "标题",
+            "maxLength": 12,
+            "slot": "heading",
+            "type": "text",
+            "value": "共读"
+          },
+          {
+            "inputPath": "items.0",
+            "key": "u11p2",
+            "label": "条目 · 1",
+            "maxLength": 72,
+            "slot": "body-0",
+            "type": "text",
+            "value": "同一本书，可以有不同的答案。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "start": 9794,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 10
+    },
+    "basic-points": {
+      "bindings": {
+        "authorship": "newly-authored-style-extension",
+        "boundaries": {
+          "entry": "independent editorial composition",
+          "exit": "independent result; presenter advances"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "id": "entry",
+            "required": true
+          },
+          {
+            "at": 1.4,
+            "id": "reading",
+            "required": true
+          }
+        ],
+        "id": "basic-points",
+        "maxHoldFrames": 1200,
+        "minFollowingFrames": 0,
+        "minFrames": 360,
+        "motionWindows": [
+          {
+            "end": 1.4,
+            "id": "entry",
+            "start": 0
+          },
+          {
+            "end": 6,
+            "id": "exit",
+            "start": 5.5
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "标题建立 → 逐项阅读 → 原版式退出",
+        "slots": [
+          {
+            "id": "heading",
+            "inputPath": "heading",
+            "label": "标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 210,
+                "start": 206
+              }
+            ],
+            "sourceText": "三项要点",
+            "type": "text"
+          },
+          {
+            "id": "body-0",
+            "inputPath": "items.0",
+            "label": "条目 · 1",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 344,
+                "start": 341
+              }
+            ],
+            "sourceText": "第一项",
+            "type": "text"
+          },
+          {
+            "id": "body-1",
+            "inputPath": "items.1",
+            "label": "条目 · 2",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 350,
+                "start": 347
+              }
+            ],
+            "sourceText": "第二项",
+            "type": "text"
+          },
+          {
+            "id": "body-2",
+            "inputPath": "items.2",
+            "label": "条目 · 3",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 356,
+                "start": 353
+              }
+            ],
+            "sourceText": "第三项",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "sourceBlockSha256": "a64403f6facaa0103a15ea48054ed3f85c9cb1ae04da1c845628163709057f79",
+        "sourceCodeFile": "units/basic-points.js",
+        "title": "杂志基础：basic-points"
+      },
+      "code": "0c9b6ca3f9bb4b5a2684548468910cd6e6e3d4ce4d0110e80fef9c5a8914ca27",
+      "model": {
+        "end": 10514,
+        "frameCount": 360,
+        "height": 1080,
+        "id": "basic-points",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "heading",
+            "key": "u12p1",
+            "label": "标题",
+            "maxLength": 12,
+            "slot": "heading",
+            "type": "text",
+            "value": "三种读法"
+          },
+          {
+            "inputPath": "items.0",
+            "key": "u12p2",
+            "label": "条目 · 1",
+            "maxLength": 36,
+            "slot": "body-0",
+            "type": "text",
+            "value": "先浏览目录"
+          },
+          {
+            "inputPath": "items.1",
+            "key": "u12p3",
+            "label": "条目 · 2",
+            "maxLength": 36,
+            "slot": "body-1",
+            "type": "text",
+            "value": "再圈出原句"
+          },
+          {
+            "inputPath": "items.2",
+            "key": "u12p4",
+            "label": "条目 · 3",
+            "maxLength": 36,
+            "slot": "body-2",
+            "type": "text",
+            "value": "最后写下感想"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "start": 10154,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 11
+    },
+    "basic-summary": {
+      "bindings": {
+        "authorship": "newly-authored-style-extension",
+        "boundaries": {
+          "entry": "independent editorial composition",
+          "exit": "independent result; presenter advances"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "id": "entry",
+            "required": true
+          },
+          {
+            "at": 1.4,
+            "id": "reading",
+            "required": true
+          }
+        ],
+        "id": "basic-summary",
+        "maxHoldFrames": 1200,
+        "minFollowingFrames": 0,
+        "minFrames": 360,
+        "motionWindows": [
+          {
+            "end": 1.4,
+            "id": "entry",
+            "start": 0
+          },
+          {
+            "end": 6,
+            "id": "exit",
+            "start": 5.5
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "标题建立 → 逐项阅读 → 原版式退出",
+        "slots": [
+          {
+            "id": "heading",
+            "inputPath": "heading",
+            "label": "标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 210,
+                "start": 206
+              }
+            ],
+            "sourceText": "本期结论",
+            "type": "text"
+          },
+          {
+            "id": "body-0",
+            "inputPath": "items.0",
+            "label": "条目 · 1",
+            "maxChars": 84,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 345,
+                "start": 341
+              }
+            ],
+            "sourceText": "结论说明",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "sourceBlockSha256": "71b56f99993535ac0185b34ba451f303f11ddb6790992fe9a5fe00741eeee161",
+        "sourceCodeFile": "units/basic-summary.js",
+        "title": "杂志基础：basic-summary"
+      },
+      "code": "3c7d7e18eb98f4c6e1b4ea563a00f473b581ef028b1b0892e5490a0f3394549a",
+      "model": {
+        "end": 10874,
+        "frameCount": 360,
+        "height": 1080,
+        "id": "basic-summary",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "heading",
+            "key": "u13p1",
+            "label": "标题",
+            "maxLength": 12,
+            "slot": "heading",
+            "type": "text",
+            "value": "留下线索"
+          },
+          {
+            "inputPath": "items.0",
+            "key": "u13p2",
+            "label": "条目 · 1",
+            "maxLength": 84,
+            "slot": "body-0",
+            "type": "text",
+            "value": "为下一次翻开这本书，留一个问题。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 6,
+          "start": 0
+        },
+        "start": 10514,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 12
+    },
+    "claim-and-response": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent source initial state, output-clock presenter, original layer relationships",
+          "exit": "Original response/read/fold retained; next scene establishes its own state",
+          "mode": "complete-original-scene",
+          "review": "Source closure retained; continuous source/new AV still requires owner review"
+        },
+        "cues": [
+          {
+            "at": 3.5,
+            "id": "method",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 4.95,
+            "id": "distribution",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 8.55,
+            "id": "proof",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 11.13,
+            "id": "response",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "claim-and-response",
+        "inputExample": {
+          "audience": "新手　／　同行　／　创作者",
+          "brand": "本期实践",
+          "chapter": "01",
+          "chapterCount": "03",
+          "claim": {
+            "context": "从一次尝试，整理出自己的步骤",
+            "line1": "把观察",
+            "line2": "变成方法"
+          },
+          "label": "从尝试到方法",
+          "method": {
+            "heading": "实践索引",
+            "name": "我的练习手册"
+          },
+          "presenterLabel": "// on air · 主讲人",
+          "proof": {
+            "line1": "这次实践",
+            "line2": "就在验证",
+            "note": "从自己的步骤里，检验方法"
+          },
+          "response": {
+            "conclusion": "让方法逐渐完善。",
+            "context": "个人体验 · 过程示意",
+            "line1": "继续",
+            "line2": "实践"
+          },
+          "steps": [
+            "01　观察具体过程",
+            "02　尝试可行步骤",
+            "03　回顾与再使用"
+          ]
+        },
+        "limits": [
+          "Different new narration and final encoded AV required before promotion",
+          "Candidate text capacities are conservative director bounds, not proof that every maximum fits",
+          "Original source transitions retained; new neighboring scenes still need continuous review"
+        ],
+        "maxHoldFrames": 360,
+        "minFollowingFrames": 39,
+        "minFrames": 794,
+        "motionWindows": [
+          {
+            "end": 2.85,
+            "id": "action-01",
+            "start": 0
+          },
+          {
+            "end": 7.2,
+            "id": "action-02",
+            "start": 3.1
+          },
+          {
+            "end": 10.98,
+            "id": "action-03",
+            "start": 8.45
+          },
+          {
+            "end": 14.65,
+            "id": "action-04",
+            "start": 11.1
+          }
+        ],
+        "provenance": {
+          "helperSha256": "65deef4c915c2399eb70d16a69df5002301d53fbd9f50b638d04ff10cbf9d5c7",
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 38,
+            "start": 19
+          },
+          "sourceStatementSha256": "89367ea36a9a0adeef83ec45b620274347356f2740afa06c2930e054dd97da35"
+        },
+        "requiresFaceTracking": true,
+        "role": "主张 → 方法与对象 → 本期实践 → 回应",
+        "slots": [
+          {
+            "id": "text-claim-line1",
+            "inputPath": "claim.line1",
+            "label": "主张 · 第一行",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2156,
+                "renderContext": "html",
+                "start": 2152
+              }
+            ],
+            "sourceText": "公开蒸馏",
+            "type": "text"
+          },
+          {
+            "id": "text-claim-line2",
+            "inputPath": "claim.line2",
+            "label": "主张 · 第二行",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2192,
+                "renderContext": "html",
+                "start": 2188
+              }
+            ],
+            "sourceText": "剪辑能力",
+            "type": "text"
+          },
+          {
+            "id": "text-claim-context",
+            "inputPath": "claim.context",
+            "label": "主张 · 背景说明",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2260,
+                "renderContext": "html",
+                "start": 2247
+              }
+            ],
+            "sourceText": "从一支成片，到一套制作方法",
+            "type": "text"
+          },
+          {
+            "id": "text-method-heading",
+            "inputPath": "method.heading",
+            "label": "方法 · 标题",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2336,
+                "renderContext": "html",
+                "start": 2332
+              }
+            ],
+            "sourceText": "方法索引",
+            "type": "text"
+          },
+          {
+            "id": "text-method-name",
+            "inputPath": "method.name",
+            "label": "方法 · 名称",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2383,
+                "renderContext": "html",
+                "start": 2367
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "text-steps-0",
+            "inputPath": "steps.0",
+            "label": "步骤 · 1",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2427,
+                "renderContext": "html",
+                "start": 2419
+              }
+            ],
+            "sourceText": "01　场景与动画",
+            "type": "text"
+          },
+          {
+            "id": "text-steps-1",
+            "inputPath": "steps.1",
+            "label": "步骤 · 2",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2438,
+                "renderContext": "html",
+                "start": 2430
+              }
+            ],
+            "sourceText": "02　声音与节奏",
+            "type": "text"
+          },
+          {
+            "id": "text-steps-2",
+            "inputPath": "steps.2",
+            "label": "步骤 · 3",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2449,
+                "renderContext": "html",
+                "start": 2441
+              }
+            ],
+            "sourceText": "03　导出与复用",
+            "type": "text"
+          },
+          {
+            "id": "text-audience",
+            "inputPath": "audience",
+            "label": "受众",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2609,
+                "renderContext": "html",
+                "start": 2592
+              }
+            ],
+            "sourceText": "Codex　／　豆包　／　更多助手",
+            "type": "text"
+          },
+          {
+            "id": "text-proof-line1",
+            "inputPath": "proof.line1",
+            "label": "证据 · 第一行",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2691,
+                "renderContext": "html",
+                "start": 2687
+              }
+            ],
+            "sourceText": "这条视频",
+            "type": "text"
+          },
+          {
+            "id": "text-proof-line2",
+            "inputPath": "proof.line2",
+            "label": "证据 · 第二行",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2698,
+                "renderContext": "html",
+                "start": 2693
+              }
+            ],
+            "sourceText": "就在使用它",
+            "type": "text"
+          },
+          {
+            "id": "text-proof-note",
+            "inputPath": "proof.note",
+            "label": "证据 · 说明",
+            "maxChars": 22,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2782,
+                "renderContext": "html",
+                "start": 2771
+              }
+            ],
+            "sourceText": "把方法，落实到这支成片",
+            "type": "text"
+          },
+          {
+            "id": "text-response-context",
+            "inputPath": "response.context",
+            "label": "回应 · 背景说明",
+            "maxChars": 22,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2870,
+                "renderContext": "html",
+                "start": 2857
+              }
+            ],
+            "sourceText": "个人吐槽 · 不是平台通知",
+            "type": "text"
+          },
+          {
+            "id": "text-response-line1",
+            "inputPath": "response.line1",
+            "label": "回应 · 第一行",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2909,
+                "renderContext": "html",
+                "start": 2907
+              }
+            ],
+            "sourceText": "永久",
+            "type": "text"
+          },
+          {
+            "id": "text-response-line2",
+            "inputPath": "response.line2",
+            "label": "回应 · 第二行",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2917,
+                "renderContext": "html",
+                "start": 2913
+              }
+            ],
+            "sourceText": "黑名单？",
+            "type": "text"
+          },
+          {
+            "id": "text-response-conclusion",
+            "inputPath": "response.conclusion",
+            "label": "回应 · 结论",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2970,
+                "renderContext": "html",
+                "start": 2962
+              }
+            ],
+            "sourceText": "方法，照样公开。",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "renderContext": "html",
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "renderContext": "html",
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "renderContext": "html",
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "text-label",
+            "inputPath": "label",
+            "label": "名称",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2019,
+                "renderContext": "html",
+                "start": 2015
+              }
+            ],
+            "sourceText": "公开方法",
+            "type": "text"
+          },
+          {
+            "id": "text-chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2012,
+                "start": 2010
+              }
+            ],
+            "sourceText": "01",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 15.466,
+          "start": 0
+        },
+        "sourceBlockSha256": "8dc7ae6048aba879a1bf78f18fb0953c280ceb7a9b61b50815401aee89697fd0",
+        "sourceCodeFile": "units/claim-and-response.js",
+        "sourceRevision": "3893b09d772f05d555c417c1a1d2d88727c0fca49326a790cad9ff4f75232830",
+        "title": "主张 → 方法与对象 → 本期实践 → 回应"
+      },
+      "code": "2f324aef84414fd3ad2a2730b06f54ab879f8b22099a9d53ce323cd04e5e210c",
+      "model": {
+        "end": 928,
+        "frameCount": 928,
+        "height": 1080,
+        "id": "claim-and-response",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "claim.line1",
+            "key": "u1p1",
+            "label": "主张 · 第一行",
+            "maxLength": 6,
+            "slot": "text-claim-line1",
+            "type": "text",
+            "value": "把观察"
+          },
+          {
+            "inputPath": "claim.line2",
+            "key": "u1p2",
+            "label": "主张 · 第二行",
+            "maxLength": 6,
+            "slot": "text-claim-line2",
+            "type": "text",
+            "value": "变成方法"
+          },
+          {
+            "inputPath": "claim.context",
+            "key": "u1p3",
+            "label": "主张 · 背景说明",
+            "maxLength": 24,
+            "slot": "text-claim-context",
+            "type": "text",
+            "value": "从一次尝试，整理出自己的步骤"
+          },
+          {
+            "inputPath": "method.heading",
+            "key": "u1p4",
+            "label": "方法 · 标题",
+            "maxLength": 7,
+            "slot": "text-method-heading",
+            "type": "text",
+            "value": "实践索引"
+          },
+          {
+            "inputPath": "method.name",
+            "key": "u1p5",
+            "label": "方法 · 名称",
+            "maxLength": 24,
+            "slot": "text-method-name",
+            "type": "text",
+            "value": "我的练习手册"
+          },
+          {
+            "inputPath": "steps.0",
+            "key": "u1p6",
+            "label": "步骤 · 1",
+            "maxLength": 16,
+            "slot": "text-steps-0",
+            "type": "text",
+            "value": "01　观察具体过程"
+          },
+          {
+            "inputPath": "steps.1",
+            "key": "u1p7",
+            "label": "步骤 · 2",
+            "maxLength": 16,
+            "slot": "text-steps-1",
+            "type": "text",
+            "value": "02　尝试可行步骤"
+          },
+          {
+            "inputPath": "steps.2",
+            "key": "u1p8",
+            "label": "步骤 · 3",
+            "maxLength": 16,
+            "slot": "text-steps-2",
+            "type": "text",
+            "value": "03　回顾与再使用"
+          },
+          {
+            "inputPath": "proof.line1",
+            "key": "u1p10",
+            "label": "证据 · 第一行",
+            "maxLength": 6,
+            "slot": "text-proof-line1",
+            "type": "text",
+            "value": "这次实践"
+          },
+          {
+            "inputPath": "proof.line2",
+            "key": "u1p11",
+            "label": "证据 · 第二行",
+            "maxLength": 6,
+            "slot": "text-proof-line2",
+            "type": "text",
+            "value": "就在验证"
+          },
+          {
+            "inputPath": "proof.note",
+            "key": "u1p12",
+            "label": "证据 · 说明",
+            "maxLength": 22,
+            "slot": "text-proof-note",
+            "type": "text",
+            "value": "从自己的步骤里，检验方法"
+          },
+          {
+            "inputPath": "response.context",
+            "key": "u1p13",
+            "label": "回应 · 背景说明",
+            "maxLength": 22,
+            "slot": "text-response-context",
+            "type": "text",
+            "value": "个人体验 · 过程示意"
+          },
+          {
+            "inputPath": "response.line1",
+            "key": "u1p14",
+            "label": "回应 · 第一行",
+            "maxLength": 4,
+            "slot": "text-response-line1",
+            "type": "text",
+            "value": "继续"
+          },
+          {
+            "inputPath": "response.line2",
+            "key": "u1p15",
+            "label": "回应 · 第二行",
+            "maxLength": 6,
+            "slot": "text-response-line2",
+            "type": "text",
+            "value": "实践"
+          },
+          {
+            "inputPath": "response.conclusion",
+            "key": "u1p16",
+            "label": "回应 · 结论",
+            "maxLength": 14,
+            "slot": "text-response-conclusion",
+            "type": "text",
+            "value": "让方法逐渐完善。"
+          },
+          {
+            "inputPath": "label",
+            "key": "u1p20",
+            "label": "名称",
+            "maxLength": 18,
+            "slot": "text-label",
+            "type": "text",
+            "value": "从尝试到方法"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u1p21",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "text-chapter",
+            "type": "text",
+            "value": "01"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 15.466,
+          "start": 0
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    },
+    "claim-to-evolving-timeline": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 48.33,
+            "id": "claim",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 51.7,
+            "id": "permanence",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 53,
+            "id": "cross",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 54.5,
+            "id": "timeline",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 58.03,
+            "id": "growth",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 61.566,
+            "id": "ceiling",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 65.54,
+            "id": "continue",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "claim-to-evolving-timeline",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review.",
+          "Bar/wave motion is illustrative geometry, not measured statistics."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 1222,
+        "motionWindows": [
+          {
+            "end": 68.6,
+            "id": "complete-causal-performance",
+            "start": 48.233
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "观点 → 划除永久性 → 三阶段推进 → 上限 → 延续",
+        "slots": [
+          {
+            "id": "text-claim",
+            "inputPath": "claim",
+            "label": "主张",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2081,
+                "start": 2077
+              }
+            ],
+            "sourceText": "技术领先",
+            "type": "text"
+          },
+          {
+            "id": "text-permanence",
+            "inputPath": "permanence",
+            "label": "持续性",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2121,
+                "start": 2116
+              }
+            ],
+            "sourceText": "永久胜利？",
+            "type": "text"
+          },
+          {
+            "id": "text-disclaimer",
+            "inputPath": "disclaimer",
+            "label": "性质说明",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2197,
+                "start": 2180
+              }
+            ],
+            "sourceText": "观点示意 · 非模型排名或性能实测",
+            "type": "text"
+          },
+          {
+            "id": "text-progression-heading",
+            "inputPath": "progression.heading",
+            "label": "进展 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2238,
+                "start": 2231
+              }
+            ],
+            "sourceText": "竞争，按天推进",
+            "type": "text"
+          },
+          {
+            "id": "text-change-heading",
+            "inputPath": "change.heading",
+            "label": "变化 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2273,
+                "start": 2266
+              }
+            ],
+            "sourceText": "差距，也会变化",
+            "type": "text"
+          },
+          {
+            "id": "text-conclusion",
+            "inputPath": "conclusion",
+            "label": "结论",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2307,
+                "start": 2301
+              }
+            ],
+            "sourceText": "竞争还在继续",
+            "type": "text"
+          },
+          {
+            "id": "text-stages-0",
+            "inputPath": "stages.0",
+            "label": "阶段 · 1",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2344,
+                "start": 2341
+              }
+            ],
+            "sourceText": "阶段一",
+            "type": "text"
+          },
+          {
+            "id": "text-stages-1",
+            "inputPath": "stages.1",
+            "label": "阶段 · 2",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2350,
+                "start": 2347
+              }
+            ],
+            "sourceText": "阶段二",
+            "type": "text"
+          },
+          {
+            "id": "text-stages-2",
+            "inputPath": "stages.2",
+            "label": "阶段 · 3",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2356,
+                "start": 2353
+              }
+            ],
+            "sourceText": "阶段三",
+            "type": "text"
+          },
+          {
+            "id": "text-ceiling",
+            "inputPath": "ceiling",
+            "label": "上界说明",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2705,
+                "start": 2700
+              }
+            ],
+            "sourceText": "阶段性上限",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2023,
+                "start": 2018
+              }
+            ],
+            "sourceText": "优势会变化",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2015,
+                "start": 2013
+              }
+            ],
+            "sourceText": "04",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 68.6,
+          "start": 48.233
+        },
+        "sourceBlockSha256": "17731232e9d6e6f55f594b3b2c290d7b8ebc88181050efc56b3079cbd123ca7e",
+        "sourceCodeFile": "units/claim-to-evolving-timeline.js",
+        "sourceOriginalBlockSha256": "10df0161d6288474fd804d2e8de8e6a59856d18a55f8078e9bccdc21e4271eee",
+        "source_scene_index": 3,
+        "title": "观点 → 划除永久性 → 三阶段推进 → 上限 → 延续"
+      },
+      "code": "c56b0d4423c63201f70cb7aa96291c81ed862ec4600d82b5e38dd89a4df07c70",
+      "model": {
+        "end": 6100,
+        "frameCount": 1222,
+        "height": 1080,
+        "id": "claim-to-evolving-timeline",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "claim",
+            "key": "u6p1",
+            "label": "主张",
+            "maxLength": 7,
+            "slot": "text-claim",
+            "type": "text",
+            "value": "读得快"
+          },
+          {
+            "inputPath": "permanence",
+            "key": "u6p2",
+            "label": "持续性",
+            "maxLength": 7,
+            "slot": "text-permanence",
+            "type": "text",
+            "value": "就记得牢？"
+          },
+          {
+            "inputPath": "disclaimer",
+            "key": "u6p3",
+            "label": "性质说明",
+            "maxLength": 32,
+            "slot": "text-disclaimer",
+            "type": "text",
+            "value": "读书进度 · 示意"
+          },
+          {
+            "inputPath": "progression.heading",
+            "key": "u6p4",
+            "label": "进展 · 标题",
+            "maxLength": 10,
+            "slot": "text-progression-heading",
+            "type": "text",
+            "value": "每天留一点记录"
+          },
+          {
+            "inputPath": "change.heading",
+            "key": "u6p5",
+            "label": "变化 · 标题",
+            "maxLength": 10,
+            "slot": "text-change-heading",
+            "type": "text",
+            "value": "想法在增长"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u6p6",
+            "label": "结论",
+            "maxLength": 10,
+            "slot": "text-conclusion",
+            "type": "text",
+            "value": "试着再次打开"
+          },
+          {
+            "inputPath": "stages.0",
+            "key": "u6p7",
+            "label": "阶段 · 1",
+            "maxLength": 5,
+            "slot": "text-stages-0",
+            "type": "text",
+            "value": "阅读"
+          },
+          {
+            "inputPath": "stages.1",
+            "key": "u6p8",
+            "label": "阶段 · 2",
+            "maxLength": 5,
+            "slot": "text-stages-1",
+            "type": "text",
+            "value": "摘录"
+          },
+          {
+            "inputPath": "stages.2",
+            "key": "u6p9",
+            "label": "阶段 · 3",
+            "maxLength": 5,
+            "slot": "text-stages-2",
+            "type": "text",
+            "value": "回顾"
+          },
+          {
+            "inputPath": "ceiling",
+            "key": "u6p10",
+            "label": "上界说明",
+            "maxLength": 10,
+            "slot": "text-ceiling",
+            "type": "text",
+            "value": "本周目标"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u6p12",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u6p14",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "04"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 68.6,
+          "start": 48.233
+        },
+        "start": 4878,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 5
+    },
+    "closing-with-invitation": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 150.5,
+            "id": "project",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 152.933,
+            "id": "invitation",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 153.2,
+            "id": "first",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 154.5,
+            "id": "second",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 155.8,
+            "id": "third",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 160.2,
+            "id": "withdraw",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 160.65,
+            "id": "signoff",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 161.8,
+            "id": "bye",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "closing-with-invitation",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 28,
+        "minFrames": 830,
+        "motionWindows": [
+          {
+            "end": 163.23333333333332,
+            "id": "complete-causal-performance",
+            "start": 149.4
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "项目说明 → 三步邀请 → 纸页退出 → 人物扩大与署名",
+        "slots": [
+          {
+            "id": "text-project-heading",
+            "inputPath": "project.heading",
+            "label": "项目 · 标题",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2159,
+                "start": 2149
+              }
+            ],
+            "sourceText": "Skill 与模板库",
+            "type": "text"
+          },
+          {
+            "id": "text-project-label",
+            "inputPath": "project.label",
+            "label": "项目 · 名称",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2209,
+                "start": 2205
+              }
+            ],
+            "sourceText": "项目主页",
+            "type": "text"
+          },
+          {
+            "id": "text-project-url",
+            "inputPath": "project.url",
+            "label": "项目 · 链接",
+            "maxChars": 60,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2270,
+                "start": 2264
+              }
+            ],
+            "sourceText": "本期项目链接",
+            "type": "text"
+          },
+          {
+            "id": "text-invitation-steps-0",
+            "inputPath": "invitation.steps.0",
+            "label": "邀请 · 步骤 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2417,
+                "start": 2413
+              }
+            ],
+            "sourceText": "上传模板",
+            "type": "text"
+          },
+          {
+            "id": "text-invitation-steps-1",
+            "inputPath": "invitation.steps.1",
+            "label": "邀请 · 步骤 · 2",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2424,
+                "start": 2420
+              }
+            ],
+            "sourceText": "整理说明",
+            "type": "text"
+          },
+          {
+            "id": "text-invitation-steps-2",
+            "inputPath": "invitation.steps.2",
+            "label": "邀请 · 步骤 · 3",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2431,
+                "start": 2427
+              }
+            ],
+            "sourceText": "共享方法",
+            "type": "text"
+          },
+          {
+            "id": "text-invitation-heading",
+            "inputPath": "invitation.heading",
+            "label": "邀请 · 标题",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2659,
+                "start": 2647
+              }
+            ],
+            "sourceText": "欢迎把你生成的模板留下来",
+            "type": "text"
+          },
+          {
+            "id": "text-signoff-identity",
+            "inputPath": "signoff.identity",
+            "label": "结束语 · 身份",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2691,
+                "start": 2688
+              }
+            ],
+            "sourceText": "创作者",
+            "type": "text"
+          },
+          {
+            "id": "text-signoff-brand",
+            "inputPath": "signoff.brand",
+            "label": "结束语 · 本期品牌",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2736,
+                "start": 2732
+              }
+            ],
+            "sourceText": "本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-signoff-message",
+            "inputPath": "signoff.message",
+            "label": "结束语 · 消息",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2784,
+                "start": 2777
+              }
+            ],
+            "sourceText": "谢谢观看，拜拜",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2050,
+                "start": 2046
+              }
+            ],
+            "sourceText": "一起建设",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2043,
+                "start": 2041
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 163.23333333333332,
+          "start": 149.4
+        },
+        "sourceBlockSha256": "cda8bf6fea94fb1ce301622b46a70e18348ca4478cb3bff2e0063eed5eb548e2",
+        "sourceCodeFile": "units/closing-with-invitation.js",
+        "sourceOriginalBlockSha256": "7485947d8a378c452fce4c7d027b21eaadd37f2a2a9a09baa13e648b323a99e8",
+        "source_scene_index": 9,
+        "title": "项目说明 → 三步邀请 → 纸页退出 → 人物扩大与署名"
+      },
+      "code": "9965e5a7589e823d9c202563da7f467bcfaf60f4e1218141770a275d1f43984a",
+      "model": {
+        "end": 9794,
+        "frameCount": 830,
+        "height": 1080,
+        "id": "closing-with-invitation",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "project.heading",
+            "key": "u10p1",
+            "label": "项目 · 标题",
+            "maxLength": 20,
+            "slot": "text-project-heading",
+            "type": "text",
+            "value": "一起读一本书"
+          },
+          {
+            "inputPath": "project.label",
+            "key": "u10p2",
+            "label": "项目 · 名称",
+            "maxLength": 14,
+            "slot": "text-project-label",
+            "type": "text",
+            "value": "共读手记"
+          },
+          {
+            "inputPath": "project.url",
+            "key": "u10p3",
+            "label": "项目 · 链接",
+            "maxLength": 60,
+            "slot": "text-project-url",
+            "type": "text",
+            "value": "阅读小组"
+          },
+          {
+            "inputPath": "invitation.steps.0",
+            "key": "u10p4",
+            "label": "邀请 · 步骤 · 1",
+            "maxLength": 10,
+            "slot": "text-invitation-steps-0",
+            "type": "text",
+            "value": "选一本书"
+          },
+          {
+            "inputPath": "invitation.steps.1",
+            "key": "u10p5",
+            "label": "邀请 · 步骤 · 2",
+            "maxLength": 10,
+            "slot": "text-invitation-steps-1",
+            "type": "text",
+            "value": "记下想法"
+          },
+          {
+            "inputPath": "invitation.steps.2",
+            "key": "u10p6",
+            "label": "邀请 · 步骤 · 3",
+            "maxLength": 10,
+            "slot": "text-invitation-steps-2",
+            "type": "text",
+            "value": "交换笔记"
+          },
+          {
+            "inputPath": "invitation.heading",
+            "key": "u10p7",
+            "label": "邀请 · 标题",
+            "maxLength": 30,
+            "slot": "text-invitation-heading",
+            "type": "text",
+            "value": "欢迎加入共读"
+          },
+          {
+            "inputPath": "signoff.identity",
+            "key": "u10p8",
+            "label": "结束语 · 身份",
+            "maxLength": 18,
+            "slot": "text-signoff-identity",
+            "type": "text",
+            "value": "阅读分享"
+          },
+          {
+            "inputPath": "signoff.brand",
+            "key": "u10p9",
+            "label": "结束语 · 本期品牌",
+            "maxLength": 6,
+            "slot": "text-signoff-brand",
+            "type": "text",
+            "value": "手记"
+          },
+          {
+            "inputPath": "signoff.message",
+            "key": "u10p10",
+            "label": "结束语 · 消息",
+            "maxLength": 16,
+            "slot": "text-signoff-message",
+            "type": "text",
+            "value": "下次再见"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u10p12",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u10p14",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "10"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 163.23333333333332,
+          "start": 149.4
+        },
+        "start": 8964,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 9
+    },
+    "decompose-and-consolidate": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent source initial state, output-clock presenter, original layer relationships",
+          "exit": "Original response/read/fold retained; next scene establishes its own state",
+          "mode": "complete-original-scene",
+          "review": "Source closure retained; continuous source/new AV still requires owner review"
+        },
+        "cues": [
+          {
+            "at": 86.533,
+            "id": "concept",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 90.15,
+            "id": "decompose",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 97.25,
+            "id": "consolidate",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "decompose-and-consolidate",
+        "inputExample": {
+          "brand": "本期实践",
+          "chapter": "01",
+          "chapterCount": "03",
+          "concept": "练习",
+          "consolidateHeading": "整理成页，留给下次",
+          "context": "个人方法 · 实践示意",
+          "decomposeHeading": "拆成步骤，再来一次",
+          "entry": "拆开过程",
+          "label": "从尝试到方法",
+          "parts": [
+            {
+              "label": "观察",
+              "sample": "过程"
+            },
+            {
+              "label": "尝试"
+            },
+            {
+              "label": "回顾"
+            }
+          ],
+          "presenterLabel": "// on air · 主讲人",
+          "result": {
+            "conclusion": "把一次实践，留成可执行步骤",
+            "contents": "观察 · 尝试 · 回顾",
+            "file": "我的练习.md"
+          }
+        },
+        "limits": [
+          "Different new narration and final encoded AV required before promotion",
+          "Candidate text capacities are conservative director bounds, not proof that every maximum fits",
+          "Original source transitions retained; new neighboring scenes still need continuous review"
+        ],
+        "maxHoldFrames": 360,
+        "minFollowingFrames": 0,
+        "minFrames": 604,
+        "motionWindows": [
+          {
+            "end": 84.95,
+            "id": "action-01",
+            "start": 84.3
+          },
+          {
+            "end": 87.2,
+            "id": "action-02",
+            "start": 86.5
+          },
+          {
+            "end": 93.2,
+            "id": "action-03",
+            "start": 89.8
+          },
+          {
+            "end": 99.9,
+            "id": "action-04",
+            "start": 94.8
+          }
+        ],
+        "provenance": {
+          "helperSha256": "65deef4c915c2399eb70d16a69df5002301d53fbd9f50b638d04ff10cbf9d5c7",
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 122,
+            "start": 107
+          },
+          "sourceStatementSha256": "afc5bb42b3963431e7c2d1a7b37380ea3c5c5b97cf350e2d4232e058526a7aad"
+        },
+        "requiresFaceTracking": true,
+        "role": "概念 → 分解为步骤 → 收拢 → 本期方法",
+        "slots": [
+          {
+            "id": "text-entry",
+            "inputPath": "entry",
+            "label": "开场",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2186,
+                "renderContext": "html",
+                "start": 2182
+              }
+            ],
+            "sourceText": "实现逻辑",
+            "type": "text"
+          },
+          {
+            "id": "text-concept",
+            "inputPath": "concept",
+            "label": "概念",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2218,
+                "renderContext": "html",
+                "start": 2216
+              }
+            ],
+            "sourceText": "蒸馏",
+            "type": "text"
+          },
+          {
+            "id": "text-context",
+            "inputPath": "context",
+            "label": "背景说明",
+            "maxChars": 22,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2267,
+                "renderContext": "html",
+                "start": 2256
+              }
+            ],
+            "sourceText": "个人观察 · 方法类比",
+            "type": "text"
+          },
+          {
+            "id": "text-decomposeHeading",
+            "inputPath": "decomposeHeading",
+            "label": "拆解标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2299,
+                "renderContext": "html",
+                "start": 2291
+              }
+            ],
+            "sourceText": "拆开看，留下方法",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-0-label",
+            "inputPath": "parts.0.label",
+            "label": "拆解项 · 1 · 名称",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2333,
+                "renderContext": "html",
+                "start": 2331
+              }
+            ],
+            "sourceText": "排版",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-1-label",
+            "inputPath": "parts.1.label",
+            "label": "拆解项 · 2 · 名称",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2338,
+                "renderContext": "html",
+                "start": 2336
+              }
+            ],
+            "sourceText": "动作",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-2-label",
+            "inputPath": "parts.2.label",
+            "label": "拆解项 · 3 · 名称",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2343,
+                "renderContext": "html",
+                "start": 2341
+              }
+            ],
+            "sourceText": "声音",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-0-sample",
+            "inputPath": "parts.0.sample",
+            "label": "拆解项 · 1 · 示例",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2561,
+                "renderContext": "html",
+                "start": 2559
+              }
+            ],
+            "sourceText": "标题",
+            "type": "text"
+          },
+          {
+            "id": "text-consolidateHeading",
+            "inputPath": "consolidateHeading",
+            "label": "聚合标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3037,
+                "renderContext": "html",
+                "start": 3028
+              }
+            ],
+            "sourceText": "编成一页，反复使用",
+            "type": "text"
+          },
+          {
+            "id": "text-result-file",
+            "inputPath": "result.file",
+            "label": "结果 · 文件",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3121,
+                "renderContext": "html",
+                "start": 3113
+              }
+            ],
+            "sourceText": "SKILL.md",
+            "type": "text"
+          },
+          {
+            "id": "text-result-contents",
+            "inputPath": "result.contents",
+            "label": "结果 · 目录内容",
+            "maxChars": 22,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3183,
+                "renderContext": "html",
+                "start": 3171
+              }
+            ],
+            "sourceText": "规则 · 配方 · 工具",
+            "type": "text"
+          },
+          {
+            "id": "text-result-conclusion",
+            "inputPath": "result.conclusion",
+            "label": "结果 · 结论",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3248,
+                "renderContext": "html",
+                "start": 3235
+              }
+            ],
+            "sourceText": "从观察，到可复用的制作步骤",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "renderContext": "html",
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "renderContext": "html",
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "renderContext": "html",
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "text-label",
+            "inputPath": "label",
+            "label": "名称",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2050,
+                "renderContext": "html",
+                "start": 2045
+              }
+            ],
+            "sourceText": "观察与类比",
+            "type": "text"
+          },
+          {
+            "id": "text-chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2042,
+                "start": 2040
+              }
+            ],
+            "sourceText": "06",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 101.666,
+          "start": 84.3
+        },
+        "sourceBlockSha256": "2417287b26a7ef86713d520539c0f2a6f0a71108bc79082b7d72f410df2e9890",
+        "sourceCodeFile": "units/decompose-and-consolidate.js",
+        "sourceRevision": "3893b09d772f05d555c417c1a1d2d88727c0fca49326a790cad9ff4f75232830",
+        "title": "概念 → 分解为步骤 → 收拢 → 本期方法"
+      },
+      "code": "2d50558c29f9d10b90844bb7142f5278b5bcf33e44bb56e785400ddcbe5052be",
+      "model": {
+        "end": 2912,
+        "frameCount": 1042,
+        "height": 1080,
+        "id": "decompose-and-consolidate",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "entry",
+            "key": "u3p1",
+            "label": "开场",
+            "maxLength": 7,
+            "slot": "text-entry",
+            "type": "text",
+            "value": "拆开过程"
+          },
+          {
+            "inputPath": "concept",
+            "key": "u3p2",
+            "label": "概念",
+            "maxLength": 4,
+            "slot": "text-concept",
+            "type": "text",
+            "value": "练习"
+          },
+          {
+            "inputPath": "context",
+            "key": "u3p3",
+            "label": "背景说明",
+            "maxLength": 22,
+            "slot": "text-context",
+            "type": "text",
+            "value": "个人方法 · 实践示意"
+          },
+          {
+            "inputPath": "decomposeHeading",
+            "key": "u3p4",
+            "label": "拆解标题",
+            "maxLength": 14,
+            "slot": "text-decomposeHeading",
+            "type": "text",
+            "value": "拆成步骤，再来一次"
+          },
+          {
+            "inputPath": "parts.0.label",
+            "key": "u3p5",
+            "label": "拆解项 · 1 · 名称",
+            "maxLength": 4,
+            "slot": "text-parts-0-label",
+            "type": "text",
+            "value": "观察"
+          },
+          {
+            "inputPath": "parts.1.label",
+            "key": "u3p6",
+            "label": "拆解项 · 2 · 名称",
+            "maxLength": 4,
+            "slot": "text-parts-1-label",
+            "type": "text",
+            "value": "尝试"
+          },
+          {
+            "inputPath": "parts.2.label",
+            "key": "u3p7",
+            "label": "拆解项 · 3 · 名称",
+            "maxLength": 4,
+            "slot": "text-parts-2-label",
+            "type": "text",
+            "value": "回顾"
+          },
+          {
+            "inputPath": "parts.0.sample",
+            "key": "u3p8",
+            "label": "拆解项 · 1 · 示例",
+            "maxLength": 4,
+            "slot": "text-parts-0-sample",
+            "type": "text",
+            "value": "过程"
+          },
+          {
+            "inputPath": "consolidateHeading",
+            "key": "u3p9",
+            "label": "聚合标题",
+            "maxLength": 14,
+            "slot": "text-consolidateHeading",
+            "type": "text",
+            "value": "整理成页，留给下次"
+          },
+          {
+            "inputPath": "result.file",
+            "key": "u3p10",
+            "label": "结果 · 文件",
+            "maxLength": 16,
+            "slot": "text-result-file",
+            "type": "text",
+            "value": "我的练习.md"
+          },
+          {
+            "inputPath": "result.contents",
+            "key": "u3p11",
+            "label": "结果 · 目录内容",
+            "maxLength": 22,
+            "slot": "text-result-contents",
+            "type": "text",
+            "value": "观察 · 尝试 · 回顾"
+          },
+          {
+            "inputPath": "result.conclusion",
+            "key": "u3p12",
+            "label": "结果 · 结论",
+            "maxLength": 24,
+            "slot": "text-result-conclusion",
+            "type": "text",
+            "value": "把一次实践，留成可执行步骤"
+          },
+          {
+            "inputPath": "label",
+            "key": "u3p16",
+            "label": "名称",
+            "maxLength": 18,
+            "slot": "text-label",
+            "type": "text",
+            "value": "从尝试到方法"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u3p17",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "text-chapter",
+            "type": "text",
+            "value": "01"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 101.666,
+          "start": 84.3
+        },
+        "start": 1870,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 2
+    },
+    "evidence-and-focus": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent source initial state, output-clock presenter, original layer relationships",
+          "exit": "Original response/read/fold retained; next scene establishes its own state",
+          "mode": "complete-original-scene",
+          "review": "Source closure retained; continuous source/new AV still requires owner review"
+        },
+        "cues": [
+          {
+            "at": 69.2,
+            "id": "overview",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 72.2,
+            "id": "detail",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 74.966,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 78.42,
+            "id": "focus",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "evidence-and-focus",
+        "inputExample": {
+          "brand": "本期实践",
+          "chapter": "01",
+          "chapterCount": "03",
+          "claim": "看看这次实际过程",
+          "conclusion": "留下过程，再谈方法",
+          "evidence": {
+            "detail": null,
+            "detailNote": "本人素材 · ▶▶ 2.4×",
+            "detailTitle": "本期尝试 · 真实记录",
+            "overview": null,
+            "overviewNote": "本人素材 · 原速",
+            "overviewTitle": "本期准备 · 真实记录",
+            "result": null,
+            "resultNote": "本期结果记录 · 非独立实验",
+            "resultTitle": "本期结果 · 真实记录",
+            "title": "本期实践 · 实际记录"
+          },
+          "label": "从尝试到方法",
+          "observations": [
+            "准备",
+            "尝试",
+            "回顾"
+          ],
+          "presenterLabel": "// on air · 主讲人",
+          "result": "准备　／　尝试　／　回顾"
+        },
+        "limits": [
+          "Different new narration and final encoded AV required before promotion",
+          "Candidate text capacities are conservative director bounds, not proof that every maximum fits",
+          "Original source transitions retained; new neighboring scenes still need continuous review"
+        ],
+        "maxHoldFrames": 360,
+        "minFollowingFrames": 39,
+        "minFrames": 595,
+        "motionWindows": [
+          {
+            "end": 70.0,
+            "id": "action-01",
+            "start": 68.6
+          },
+          {
+            "end": 75.6,
+            "id": "action-02",
+            "start": 72.2
+          },
+          {
+            "end": 81.4,
+            "id": "action-03",
+            "start": 77.84
+          },
+          {
+            "end": 84.0,
+            "id": "action-04",
+            "start": 82.65
+          }
+        ],
+        "provenance": {
+          "helperSha256": "65deef4c915c2399eb70d16a69df5002301d53fbd9f50b638d04ff10cbf9d5c7",
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 104,
+            "start": 93
+          },
+          "sourceStatementSha256": "1a4705d0c9dffafbf26b86b457390e9d3e2dd9bfaf70213a3048e59ccd9a6a55"
+        },
+        "requiresFaceTracking": true,
+        "role": "实际材料 → 本期结果 → 三处观察 → 归纳",
+        "slots": [
+          {
+            "id": "text-claim",
+            "inputPath": "claim",
+            "label": "主张",
+            "maxChars": 15,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2115,
+                "renderContext": "html",
+                "start": 2106
+              }
+            ],
+            "sourceText": "创作能力，毋庸置疑",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-title",
+            "inputPath": "evidence.title",
+            "label": "证据 · 标题",
+            "maxChars": 25,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2171,
+                "renderContext": "html",
+                "start": 2156
+              }
+            ],
+            "sourceText": "真实素材 · 本期工具软件演示",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-overviewNote",
+            "inputPath": "evidence.overviewNote",
+            "label": "证据 · 概览说明",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2201,
+                "renderContext": "html",
+                "start": 2190
+              },
+              {
+                "end": 2950,
+                "renderContext": "text",
+                "start": 2939
+              }
+            ],
+            "sourceText": "真实软件录屏 · 原速",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-0",
+            "inputPath": "observations.0",
+            "label": "观察项 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2243,
+                "renderContext": "html",
+                "start": 2239
+              }
+            ],
+            "sourceText": "画面排版",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-1",
+            "inputPath": "observations.1",
+            "label": "观察项 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2250,
+                "renderContext": "html",
+                "start": 2246
+              }
+            ],
+            "sourceText": "动效路径",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-2",
+            "inputPath": "observations.2",
+            "label": "观察项 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2257,
+                "renderContext": "html",
+                "start": 2253
+              }
+            ],
+            "sourceText": "声音节拍",
+            "type": "text"
+          },
+          {
+            "id": "text-conclusion",
+            "inputPath": "conclusion",
+            "label": "结论",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2406,
+                "renderContext": "html",
+                "start": 2398
+              }
+            ],
+            "sourceText": "细节，会改变观感",
+            "type": "text"
+          },
+          {
+            "id": "text-result",
+            "inputPath": "result",
+            "label": "结果",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2463,
+                "renderContext": "html",
+                "start": 2446
+              }
+            ],
+            "sourceText": "排版　／　动效　／　动画　／　音效",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-overviewTitle",
+            "inputPath": "evidence.overviewTitle",
+            "label": "证据 · 概览标题",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2908,
+                "renderContext": "text",
+                "start": 2895
+              }
+            ],
+            "sourceText": "真实软件录屏 · 本期软件",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-detailTitle",
+            "inputPath": "evidence.detailTitle",
+            "label": "证据 · 细节标题",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3057,
+                "renderContext": "text",
+                "start": 3044
+              }
+            ],
+            "sourceText": "真实软件录屏 · 模板选择",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-detailNote",
+            "inputPath": "evidence.detailNote",
+            "label": "证据 · 细节说明",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3104,
+                "renderContext": "text",
+                "start": 3088
+              }
+            ],
+            "sourceText": "真实软件录屏 · ▶▶ 2.4×",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-resultTitle",
+            "inputPath": "evidence.resultTitle",
+            "label": "证据 · 结果标题",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3194,
+                "renderContext": "text",
+                "start": 3183
+              }
+            ],
+            "sourceText": "上期成片 · 细节观察",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-resultNote",
+            "inputPath": "evidence.resultNote",
+            "label": "证据 · 结果说明",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3240,
+                "renderContext": "text",
+                "start": 3225
+              }
+            ],
+            "sourceText": "原成片回顾 · 非本次软件操作",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "renderContext": "html",
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "renderContext": "html",
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "renderContext": "html",
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "text-label",
+            "inputPath": "label",
+            "label": "名称",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2049,
+                "renderContext": "html",
+                "start": 2043
+              }
+            ],
+            "sourceText": "从开发者视角",
+            "type": "text"
+          },
+          {
+            "id": "text-chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2040,
+                "start": 2038
+              }
+            ],
+            "sourceText": "05",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-overview",
+            "inputPath": "evidence.overview",
+            "label": "证据 · 概览",
+            "playback": {
+              "end": 72.2,
+              "fps": 30,
+              "rate": 1,
+              "start": 69.2,
+              "terminalHoldSeconds": 0
+            },
+            "sourceAsset": "soft_match",
+            "type": "video"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-detail",
+            "inputPath": "evidence.detail",
+            "label": "证据 · 细节",
+            "playback": {
+              "end": 74.966,
+              "fps": 30,
+              "rate": 2.4,
+              "start": 72.2,
+              "terminalHoldSeconds": 0
+            },
+            "sourceAsset": "soft_tpl",
+            "type": "video"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-result",
+            "inputPath": "evidence.result",
+            "label": "证据 · 结果",
+            "playback": {
+              "end": 84.3,
+              "fps": 30,
+              "rate": 1,
+              "start": 74.966,
+              "terminalHoldSeconds": 1.34
+            },
+            "sourceAsset": "prev",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 84.3,
+          "start": 68.6
+        },
+        "sourceBlockSha256": "b2613f2f343cedefd53cb947b85ef5029a7c2050dccc9034c57cc7edf91b1e56",
+        "sourceCodeFile": "units/evidence-and-focus.js",
+        "sourceRevision": "3893b09d772f05d555c417c1a1d2d88727c0fca49326a790cad9ff4f75232830",
+        "title": "实际材料 → 本期结果 → 三处观察 → 归纳"
+      },
+      "code": "80e266e8d45629ce964edaa5d9ee7d0d40240d3d9c5c64d0e1e0558bbf488eac",
+      "model": {
+        "end": 1870,
+        "frameCount": 942,
+        "height": 1080,
+        "id": "evidence-and-focus",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "claim",
+            "key": "u2p1",
+            "label": "主张",
+            "maxLength": 15,
+            "slot": "text-claim",
+            "type": "text",
+            "value": "看看这次实际过程"
+          },
+          {
+            "inputPath": "evidence.title",
+            "key": "u2p2",
+            "label": "证据 · 标题",
+            "maxLength": 25,
+            "slot": "text-evidence-title",
+            "type": "text",
+            "value": "本期实践 · 实际记录"
+          },
+          {
+            "inputPath": "evidence.overviewNote",
+            "key": "u2p3",
+            "label": "证据 · 概览说明",
+            "maxLength": 24,
+            "slot": "text-evidence-overviewNote",
+            "type": "text",
+            "value": "本人素材 · 原速"
+          },
+          {
+            "inputPath": "observations.0",
+            "key": "u2p4",
+            "label": "观察项 · 1",
+            "maxLength": 6,
+            "slot": "text-observations-0",
+            "type": "text",
+            "value": "准备"
+          },
+          {
+            "inputPath": "observations.1",
+            "key": "u2p5",
+            "label": "观察项 · 2",
+            "maxLength": 6,
+            "slot": "text-observations-1",
+            "type": "text",
+            "value": "尝试"
+          },
+          {
+            "inputPath": "observations.2",
+            "key": "u2p6",
+            "label": "观察项 · 3",
+            "maxLength": 6,
+            "slot": "text-observations-2",
+            "type": "text",
+            "value": "回顾"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u2p7",
+            "label": "结论",
+            "maxLength": 14,
+            "slot": "text-conclusion",
+            "type": "text",
+            "value": "留下过程，再谈方法"
+          },
+          {
+            "inputPath": "evidence.overviewTitle",
+            "key": "u2p9",
+            "label": "证据 · 概览标题",
+            "maxLength": 24,
+            "slot": "text-evidence-overviewTitle",
+            "type": "text",
+            "value": "本期准备 · 真实记录"
+          },
+          {
+            "inputPath": "evidence.detailTitle",
+            "key": "u2p10",
+            "label": "证据 · 细节标题",
+            "maxLength": 24,
+            "slot": "text-evidence-detailTitle",
+            "type": "text",
+            "value": "本期尝试 · 真实记录"
+          },
+          {
+            "inputPath": "evidence.detailNote",
+            "key": "u2p11",
+            "label": "证据 · 细节说明",
+            "maxLength": 24,
+            "slot": "text-evidence-detailNote",
+            "type": "text",
+            "value": "本人素材 · ▶▶ 2.4×"
+          },
+          {
+            "inputPath": "evidence.resultTitle",
+            "key": "u2p12",
+            "label": "证据 · 结果标题",
+            "maxLength": 24,
+            "slot": "text-evidence-resultTitle",
+            "type": "text",
+            "value": "本期结果 · 真实记录"
+          },
+          {
+            "inputPath": "evidence.resultNote",
+            "key": "u2p13",
+            "label": "证据 · 结果说明",
+            "maxLength": 28,
+            "slot": "text-evidence-resultNote",
+            "type": "text",
+            "value": "本期结果记录 · 非独立实验"
+          },
+          {
+            "inputPath": "label",
+            "key": "u2p17",
+            "label": "名称",
+            "maxLength": 18,
+            "slot": "text-label",
+            "type": "text",
+            "value": "从尝试到方法"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u2p18",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "text-chapter",
+            "type": "text",
+            "value": "01"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 84.3,
+          "start": 68.6
+        },
+        "start": 928,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 1
+    },
+    "evidence-to-handbook": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 120.08,
+            "id": "folder",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 121.15,
+            "id": "shrink",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 122,
+            "id": "evidence",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 126.7,
+            "id": "code",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 129.05,
+            "id": "observe",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 134.4,
+            "id": "collect",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 136.2,
+            "id": "handbook",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 140.43,
+            "id": "reuse",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "evidence-to-handbook",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 1452,
+        "motionWindows": [
+          {
+            "end": 142.4,
+            "id": "complete-causal-performance",
+            "start": 118.2
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "真实工程与人物缩窗 → 两份录屏 → 三份材料归入同手册 → 复用",
+        "slots": [
+          {
+            "id": "text-entry-heading",
+            "inputPath": "entry.heading",
+            "label": "开场 · 标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2119,
+                "start": 2106
+              }
+            ],
+            "sourceText": "从成片，<br>读懂方法。",
+            "type": "text"
+          },
+          {
+            "id": "text-entry-note",
+            "inputPath": "entry.note",
+            "label": "开场 · 说明",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2167,
+                "start": 2155
+              }
+            ],
+            "sourceText": "从可以查看的本地工程开始",
+            "type": "text"
+          },
+          {
+            "id": "text-folder-label",
+            "inputPath": "folder.label",
+            "label": "工程文件夹 · 名称",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2270,
+                "start": 2253
+              }
+            ],
+            "sourceText": "Animation　／　工程文件夹",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-heading",
+            "inputPath": "evidence.heading",
+            "label": "证据 · 标题",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2321,
+                "start": 2311
+              }
+            ],
+            "sourceText": "真实工程，就是说明书",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-title",
+            "inputPath": "evidence.title",
+            "label": "证据 · 标题",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2382,
+                "start": 2362
+              }
+            ],
+            "sourceText": "原项目录屏 · Animation 工程",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-attribution",
+            "inputPath": "evidence.attribution",
+            "label": "证据 · 来源说明",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2413,
+                "start": 2400
+              }
+            ],
+            "sourceText": "真实工程录屏 · 编辑放大",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-0",
+            "inputPath": "observations.0",
+            "label": "观察项 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2458,
+                "start": 2454
+              }
+            ],
+            "sourceText": "制作过程",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-1",
+            "inputPath": "observations.1",
+            "label": "观察项 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2498,
+                "start": 2494
+              }
+            ],
+            "sourceText": "可见结果",
+            "type": "text"
+          },
+          {
+            "id": "text-handbook-heading",
+            "inputPath": "handbook.heading",
+            "label": "手册 · 标题",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2614,
+                "start": 2606
+              }
+            ],
+            "sourceText": "把方法，编成手册",
+            "type": "text"
+          },
+          {
+            "id": "text-handbook-file",
+            "inputPath": "handbook.file",
+            "label": "手册 · 文件",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2710,
+                "start": 2702
+              }
+            ],
+            "sourceText": "SKILL.md",
+            "type": "text"
+          },
+          {
+            "id": "text-handbook-contents",
+            "inputPath": "handbook.contents",
+            "label": "手册 · 目录内容",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2767,
+                "start": 2755
+              }
+            ],
+            "sourceText": "规则　／　配方　／　工具",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-0",
+            "inputPath": "parts.0",
+            "label": "拆解项 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2807,
+                "start": 2803
+              }
+            ],
+            "sourceText": "场景代码",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-1",
+            "inputPath": "parts.1",
+            "label": "拆解项 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2814,
+                "start": 2810
+              }
+            ],
+            "sourceText": "声音方法",
+            "type": "text"
+          },
+          {
+            "id": "text-parts-2",
+            "inputPath": "parts.2",
+            "label": "拆解项 · 3",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2821,
+                "start": 2817
+              }
+            ],
+            "sourceText": "媒体规则",
+            "type": "text"
+          },
+          {
+            "id": "text-handbook-audience",
+            "inputPath": "handbook.audience",
+            "label": "手册 · 受众",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2993,
+                "start": 2976
+              }
+            ],
+            "sourceText": "Codex　／　豆包　／　其它助手",
+            "type": "text"
+          },
+          {
+            "id": "text-conclusion",
+            "inputPath": "conclusion",
+            "label": "结论",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3033,
+                "start": 3023
+              }
+            ],
+            "sourceText": "少重复描述，多复用。",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2050,
+                "start": 2044
+              }
+            ],
+            "sourceText": "打开制作过程",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2041,
+                "start": 2039
+              }
+            ],
+            "sourceText": "08",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-intro",
+            "inputPath": "evidence.intro",
+            "label": "证据 · 介绍",
+            "playback": {
+              "end": 126.7,
+              "fps": 30,
+              "rate": 1,
+              "start": 122
+            },
+            "required": true,
+            "role": "evidence.intro",
+            "sourceAsset": "folder_intro",
+            "type": "video"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-code",
+            "inputPath": "evidence.code",
+            "label": "证据 · 代码内容",
+            "playback": {
+              "end": 136.1,
+              "fps": 30,
+              "rate": 1,
+              "start": 126.7
+            },
+            "required": true,
+            "role": "evidence.code",
+            "sourceAsset": "folder_code",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 142.4,
+          "start": 118.2
+        },
+        "sourceBlockSha256": "340a8662a5031cf77b2baea34498e5fc53a5c3a51030a3c344ee5e4eaf160fc7",
+        "sourceCodeFile": "units/evidence-to-handbook.js",
+        "sourceOriginalBlockSha256": "8bfd848d06d248790631113860f6852b7060d786b11e1630edc1f14a48040068",
+        "source_scene_index": 7,
+        "title": "真实工程与人物缩窗 → 两份录屏 → 三份材料归入同手册 → 复用"
+      },
+      "code": "87df733a6b3d311f930564a0d3ccc56280dc7d5e0e4cc33160e7ef6bcb3de689",
+      "model": {
+        "end": 8544,
+        "frameCount": 1452,
+        "height": 1080,
+        "id": "evidence-to-handbook",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "entry.note",
+            "key": "u8p2",
+            "label": "开场 · 说明",
+            "maxLength": 28,
+            "slot": "text-entry-note",
+            "type": "text",
+            "value": "从一页笔记开始"
+          },
+          {
+            "inputPath": "folder.label",
+            "key": "u8p3",
+            "label": "工程文件夹 · 名称",
+            "maxLength": 32,
+            "slot": "text-folder-label",
+            "type": "text",
+            "value": "Notes"
+          },
+          {
+            "inputPath": "evidence.heading",
+            "key": "u8p4",
+            "label": "证据 · 标题",
+            "maxLength": 24,
+            "slot": "text-evidence-heading",
+            "type": "text",
+            "value": "记下阅读过程"
+          },
+          {
+            "inputPath": "evidence.title",
+            "key": "u8p5",
+            "label": "证据 · 标题",
+            "maxLength": 32,
+            "slot": "text-evidence-title",
+            "type": "text",
+            "value": "阅读记录"
+          },
+          {
+            "inputPath": "evidence.attribution",
+            "key": "u8p6",
+            "label": "证据 · 来源说明",
+            "maxLength": 28,
+            "slot": "text-evidence-attribution",
+            "type": "text",
+            "value": "界面示意"
+          },
+          {
+            "inputPath": "observations.0",
+            "key": "u8p7",
+            "label": "观察项 · 1",
+            "maxLength": 8,
+            "slot": "text-observations-0",
+            "type": "text",
+            "value": "记下原句"
+          },
+          {
+            "inputPath": "observations.1",
+            "key": "u8p8",
+            "label": "观察项 · 2",
+            "maxLength": 8,
+            "slot": "text-observations-1",
+            "type": "text",
+            "value": "标注出处"
+          },
+          {
+            "inputPath": "handbook.heading",
+            "key": "u8p9",
+            "label": "手册 · 标题",
+            "maxLength": 20,
+            "slot": "text-handbook-heading",
+            "type": "text",
+            "value": "做成索引"
+          },
+          {
+            "inputPath": "handbook.file",
+            "key": "u8p10",
+            "label": "手册 · 文件",
+            "maxLength": 24,
+            "slot": "text-handbook-file",
+            "type": "text",
+            "value": "NOTES"
+          },
+          {
+            "inputPath": "handbook.contents",
+            "key": "u8p11",
+            "label": "手册 · 目录内容",
+            "maxLength": 28,
+            "slot": "text-handbook-contents",
+            "type": "text",
+            "value": "原句 · 来源 · 想法"
+          },
+          {
+            "inputPath": "parts.0",
+            "key": "u8p12",
+            "label": "拆解项 · 1",
+            "maxLength": 8,
+            "slot": "text-parts-0",
+            "type": "text",
+            "value": "原句"
+          },
+          {
+            "inputPath": "parts.1",
+            "key": "u8p13",
+            "label": "拆解项 · 2",
+            "maxLength": 8,
+            "slot": "text-parts-1",
+            "type": "text",
+            "value": "出处"
+          },
+          {
+            "inputPath": "parts.2",
+            "key": "u8p14",
+            "label": "拆解项 · 3",
+            "maxLength": 8,
+            "slot": "text-parts-2",
+            "type": "text",
+            "value": "感想"
+          },
+          {
+            "inputPath": "handbook.audience",
+            "key": "u8p15",
+            "label": "手册 · 受众",
+            "maxLength": 32,
+            "slot": "text-handbook-audience",
+            "type": "text",
+            "value": "下次阅读"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u8p16",
+            "label": "结论",
+            "maxLength": 24,
+            "slot": "text-conclusion",
+            "type": "text",
+            "value": "留给未来的自己"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u8p18",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u8p20",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "08"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 142.4,
+          "start": 118.2
+        },
+        "start": 7092,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 7
+    },
+    "recap-to-evidence-to-incident": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 17.83,
+            "id": "recap",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 19.866,
+            "id": "wall",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 25.65,
+            "id": "incident",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 26.933,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 28.5,
+            "id": "cost",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 30.733,
+            "id": "response",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "recap-to-evidence-to-incident",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 1056,
+        "motionWindows": [
+          {
+            "end": 33.066,
+            "id": "complete-causal-performance",
+            "start": 15.466
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "回顾 → 真实作品墙 → 事件 → 费用 → 回应",
+        "slots": [
+          {
+            "id": "text-recap-heading",
+            "inputPath": "recap.heading",
+            "label": "前情 · 标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2121,
+                "start": 2109
+              }
+            ],
+            "sourceText": "上一条，<br>夸上天。",
+            "type": "text"
+          },
+          {
+            "id": "text-recap-tool",
+            "inputPath": "recap.tool",
+            "label": "前情 · 工具",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2167,
+                "start": 2163
+              }
+            ],
+            "sourceText": "本期工具",
+            "type": "text"
+          },
+          {
+            "id": "text-recap-mediaTitle",
+            "inputPath": "recap.mediaTitle",
+            "label": "前情 · 视频标题",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2229,
+                "start": 2220
+              }
+            ],
+            "sourceText": "上期成片 · 回顾",
+            "type": "text"
+          },
+          {
+            "id": "text-recap-observation",
+            "inputPath": "recap.observation",
+            "label": "前情 · 观察",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2260,
+                "start": 2249
+              }
+            ],
+            "sourceText": "创作能力，值得认真研究",
+            "type": "text"
+          },
+          {
+            "id": "text-wall-heading",
+            "inputPath": "wall.heading",
+            "label": "作品墙 · 标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2438,
+                "start": 2433
+              }
+            ],
+            "sourceText": "全新的阶段",
+            "type": "text"
+          },
+          {
+            "id": "text-wall-attribution",
+            "inputPath": "wall.attribution",
+            "label": "作品墙 · 来源说明",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2504,
+                "start": 2488
+              }
+            ],
+            "sourceText": "网络优秀作品收集 · 非个人原创",
+            "type": "text"
+          },
+          {
+            "id": "text-incident-context",
+            "inputPath": "incident.context",
+            "label": "事件 · 背景说明",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2593,
+                "start": 2582
+              }
+            ],
+            "sourceText": "个人叙述 · 图形演绎",
+            "type": "text"
+          },
+          {
+            "id": "text-incident-before",
+            "inputPath": "incident.before",
+            "label": "事件 · 变化前",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2625,
+                "start": 2620
+              }
+            ],
+            "sourceText": "刚剪完视频",
+            "type": "text"
+          },
+          {
+            "id": "text-incident-result",
+            "inputPath": "incident.result",
+            "label": "事件 · 结果",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2659,
+                "start": 2655
+              }
+            ],
+            "sourceText": "账号被封",
+            "type": "text"
+          },
+          {
+            "id": "text-incident-cost",
+            "inputPath": "incident.cost",
+            "label": "事件 · 代价",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2701,
+                "start": 2697
+              }
+            ],
+            "sourceText": "本期费用",
+            "type": "text"
+          },
+          {
+            "id": "text-response",
+            "inputPath": "response",
+            "label": "回应",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2748,
+                "start": 2739
+              }
+            ],
+            "sourceText": "而且，不是第一次。",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2051,
+                "start": 2047
+              }
+            ],
+            "sourceText": "个人经历",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2044,
+                "start": 2042
+              }
+            ],
+            "sourceText": "02",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-previous-work",
+            "inputPath": "recap.media",
+            "label": "前情 · 媒体素材",
+            "playback": {
+              "end": 19.72,
+              "fps": 30,
+              "rate": 1,
+              "start": 17.83
+            },
+            "required": true,
+            "role": "recap.media",
+            "sourceAsset": "prev",
+            "type": "video"
+          },
+          {
+            "id": "wall",
+            "inputPath": "wall.media",
+            "label": "作品墙 · 媒体素材",
+            "minFiles": 389,
+            "minUniqueWorks": 27,
+            "required": true,
+            "role": "real attributed works; sprite sheets not unique works",
+            "sourceAsset": "wall",
+            "type": "wall-sprites"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 33.066,
+          "start": 15.466
+        },
+        "sourceBlockSha256": "b5bafe4391255497f1c90f709ceb86446610ff1f0a5c09fa9c42615772e3a781",
+        "sourceCodeFile": "units/recap-to-evidence-to-incident.js",
+        "sourceOriginalBlockSha256": "fdbf77108a9ce5d866008182d6ab55fac83781a49a1fd245bd1ced981ac703c3",
+        "source_scene_index": 1,
+        "title": "回顾 → 真实作品墙 → 事件 → 费用 → 回应"
+      },
+      "code": "945ee4314665f62f8b0edbd4892a1d408ebb6ade94f552af199376531d64830f",
+      "model": {
+        "end": 3968,
+        "frameCount": 1056,
+        "height": 1080,
+        "id": "recap-to-evidence-to-incident",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "recap.tool",
+            "key": "u4p2",
+            "label": "前情 · 工具",
+            "maxLength": 20,
+            "slot": "text-recap-tool",
+            "type": "text",
+            "value": "笔记本"
+          },
+          {
+            "inputPath": "recap.mediaTitle",
+            "key": "u4p3",
+            "label": "前情 · 视频标题",
+            "maxLength": 24,
+            "slot": "text-recap-mediaTitle",
+            "type": "text",
+            "value": "阅读手记 · 示意"
+          },
+          {
+            "inputPath": "recap.observation",
+            "key": "u4p4",
+            "label": "前情 · 观察",
+            "maxLength": 26,
+            "slot": "text-recap-observation",
+            "type": "text",
+            "value": "试着留下一条线索"
+          },
+          {
+            "inputPath": "wall.heading",
+            "key": "u4p5",
+            "label": "作品墙 · 标题",
+            "maxLength": 12,
+            "slot": "text-wall-heading",
+            "type": "text",
+            "value": "更多发现"
+          },
+          {
+            "inputPath": "wall.attribution",
+            "key": "u4p6",
+            "label": "作品墙 · 来源说明",
+            "maxLength": 32,
+            "slot": "text-wall-attribution",
+            "type": "text",
+            "value": "读书记录 · 示意"
+          },
+          {
+            "inputPath": "incident.context",
+            "key": "u4p7",
+            "label": "事件 · 背景说明",
+            "maxLength": 26,
+            "slot": "text-incident-context",
+            "type": "text",
+            "value": "整理练习 · 示意"
+          },
+          {
+            "inputPath": "incident.before",
+            "key": "u4p8",
+            "label": "事件 · 变化前",
+            "maxLength": 10,
+            "slot": "text-incident-before",
+            "type": "text",
+            "value": "翻开旧笔记"
+          },
+          {
+            "inputPath": "incident.result",
+            "key": "u4p9",
+            "label": "事件 · 结果",
+            "maxLength": 8,
+            "slot": "text-incident-result",
+            "type": "text",
+            "value": "忘了出处"
+          },
+          {
+            "inputPath": "incident.cost",
+            "key": "u4p10",
+            "label": "事件 · 代价",
+            "maxLength": 12,
+            "slot": "text-incident-cost",
+            "type": "text",
+            "value": "重读一遍"
+          },
+          {
+            "inputPath": "response",
+            "key": "u4p11",
+            "label": "回应",
+            "maxLength": 18,
+            "slot": "text-response",
+            "type": "text",
+            "value": "这次记上页码。"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u4p13",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u4p15",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "02"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 33.066,
+          "start": 15.466
+        },
+        "start": 2912,
+        "wall": true,
+        "width": 1920
+      },
+      "order": 3
+    },
+    "simplify-and-interrupt": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 102.35,
+            "id": "draft",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 104.14,
+            "id": "strike",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 106.22,
+            "id": "goal",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 108.72,
+            "id": "plan",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 112.566,
+            "id": "interrupt",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 116.55,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "simplify-and-interrupt",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 15,
+        "minFrames": 992,
+        "motionWindows": [
+          {
+            "end": 118.2,
+            "id": "complete-causal-performance",
+            "start": 101.666
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "四项繁复要求 → 清楚目标 → 四步计划 → 三次插入 → 被打断",
+        "slots": [
+          {
+            "id": "text-simplify-heading",
+            "inputPath": "simplify.heading",
+            "label": "精简 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2114,
+                "start": 2107
+              }
+            ],
+            "sourceText": "删繁，留下目标",
+            "type": "text"
+          },
+          {
+            "id": "text-disclaimer",
+            "inputPath": "disclaimer",
+            "label": "性质说明",
+            "maxChars": 34,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2205,
+                "start": 2188
+              }
+            ],
+            "sourceText": "个人体验示意 · 不是通用效果保证",
+            "type": "text"
+          },
+          {
+            "id": "text-draft-0",
+            "inputPath": "draft.0",
+            "label": "草案 · 1",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2259,
+                "start": 2247
+              }
+            ],
+            "sourceText": "画面这样排，镜头那样切。",
+            "type": "text"
+          },
+          {
+            "id": "text-draft-1",
+            "inputPath": "draft.1",
+            "label": "草案 · 2",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2273,
+                "start": 2262
+              }
+            ],
+            "sourceText": "这里突出，那里也突出。",
+            "type": "text"
+          },
+          {
+            "id": "text-draft-2",
+            "inputPath": "draft.2",
+            "label": "草案 · 3",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2288,
+                "start": 2276
+              }
+            ],
+            "sourceText": "再加动效，再换一种节奏。",
+            "type": "text"
+          },
+          {
+            "id": "text-draft-3",
+            "inputPath": "draft.3",
+            "label": "草案 · 4",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2303,
+                "start": 2291
+              }
+            ],
+            "sourceText": "再叠一些指令和更多要求。",
+            "type": "text"
+          },
+          {
+            "id": "text-goal",
+            "inputPath": "goal",
+            "label": "目标",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2493,
+                "start": 2473
+              }
+            ],
+            "sourceText": "根据这段口播，<br>制作配套动画视频。",
+            "type": "text"
+          },
+          {
+            "id": "text-goalLabel",
+            "inputPath": "goalLabel",
+            "label": "目标说明",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2548,
+                "start": 2541
+              }
+            ],
+            "sourceText": "一句清楚的目标",
+            "type": "text"
+          },
+          {
+            "id": "text-plan-heading",
+            "inputPath": "plan.heading",
+            "label": "计划 · 标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2595,
+                "start": 2587
+              }
+            ],
+            "sourceText": "把表达，排成计划",
+            "type": "text"
+          },
+          {
+            "id": "text-plan-steps-0",
+            "inputPath": "plan.steps.0",
+            "label": "计划 · 步骤 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2627,
+                "start": 2625
+              }
+            ],
+            "sourceText": "开场",
+            "type": "text"
+          },
+          {
+            "id": "text-plan-steps-1",
+            "inputPath": "plan.steps.1",
+            "label": "计划 · 步骤 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2632,
+                "start": 2630
+              }
+            ],
+            "sourceText": "说明",
+            "type": "text"
+          },
+          {
+            "id": "text-plan-steps-2",
+            "inputPath": "plan.steps.2",
+            "label": "计划 · 步骤 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2637,
+                "start": 2635
+              }
+            ],
+            "sourceText": "演示",
+            "type": "text"
+          },
+          {
+            "id": "text-plan-steps-3",
+            "inputPath": "plan.steps.3",
+            "label": "计划 · 步骤 · 4",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2642,
+                "start": 2640
+              }
+            ],
+            "sourceText": "收尾",
+            "type": "text"
+          },
+          {
+            "id": "text-interruptions-0",
+            "inputPath": "interruptions.0",
+            "label": "干扰项 · 1",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2921,
+                "start": 2913
+              }
+            ],
+            "sourceText": "再叠 Skill",
+            "type": "text"
+          },
+          {
+            "id": "text-interruptions-1",
+            "inputPath": "interruptions.1",
+            "label": "干扰项 · 2",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2928,
+                "start": 2924
+              }
+            ],
+            "sourceText": "再加指令",
+            "type": "text"
+          },
+          {
+            "id": "text-interruptions-2",
+            "inputPath": "interruptions.2",
+            "label": "干扰项 · 3",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2935,
+                "start": 2931
+              }
+            ],
+            "sourceText": "再换节奏",
+            "type": "text"
+          },
+          {
+            "id": "text-result",
+            "inputPath": "result",
+            "label": "结果",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3089,
+                "start": 3080
+              }
+            ],
+            "sourceText": "原来的编排，被打断",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2051,
+                "start": 2046
+              }
+            ],
+            "sourceText": "提示词体验",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2043,
+                "start": 2041
+              }
+            ],
+            "sourceText": "07",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 118.2,
+          "start": 101.666
+        },
+        "sourceBlockSha256": "329ca10c67d80c39789eecfc80c0ab1098a7700209b202e98dd65fe1c63e441f",
+        "sourceCodeFile": "units/simplify-and-interrupt.js",
+        "sourceOriginalBlockSha256": "b954bda6c5a4bb45d586040a65f4816b28eea2bd7abbd0d4437fe2d41becb7ac",
+        "source_scene_index": 6,
+        "title": "四项繁复要求 → 清楚目标 → 四步计划 → 三次插入 → 被打断"
+      },
+      "code": "1a720270db2df5aa3387234feb2b08e95387a99ba127749cc20fd518e0d0e47c",
+      "model": {
+        "end": 7092,
+        "frameCount": 992,
+        "height": 1080,
+        "id": "simplify-and-interrupt",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "simplify.heading",
+            "key": "u7p1",
+            "label": "精简 · 标题",
+            "maxLength": 10,
+            "slot": "text-simplify-heading",
+            "type": "text",
+            "value": "先定阅读目标"
+          },
+          {
+            "inputPath": "disclaimer",
+            "key": "u7p2",
+            "label": "性质说明",
+            "maxLength": 34,
+            "slot": "text-disclaimer",
+            "type": "text",
+            "value": "阅读计划 · 示意"
+          },
+          {
+            "inputPath": "draft.0",
+            "key": "u7p3",
+            "label": "草案 · 1",
+            "maxLength": 24,
+            "slot": "text-draft-0",
+            "type": "text",
+            "value": "每天读十页"
+          },
+          {
+            "inputPath": "draft.1",
+            "key": "u7p4",
+            "label": "草案 · 2",
+            "maxLength": 24,
+            "slot": "text-draft-1",
+            "type": "text",
+            "value": "每段写一条笔记"
+          },
+          {
+            "inputPath": "draft.2",
+            "key": "u7p5",
+            "label": "草案 · 3",
+            "maxLength": 24,
+            "slot": "text-draft-2",
+            "type": "text",
+            "value": "给每章画思维导图"
+          },
+          {
+            "inputPath": "draft.3",
+            "key": "u7p6",
+            "label": "草案 · 4",
+            "maxLength": 24,
+            "slot": "text-draft-3",
+            "type": "text",
+            "value": "找更多延伸阅读"
+          },
+          {
+            "inputPath": "goalLabel",
+            "key": "u7p8",
+            "label": "目标说明",
+            "maxLength": 16,
+            "slot": "text-goalLabel",
+            "type": "text",
+            "value": "一个小目标"
+          },
+          {
+            "inputPath": "plan.heading",
+            "key": "u7p9",
+            "label": "计划 · 标题",
+            "maxLength": 12,
+            "slot": "text-plan-heading",
+            "type": "text",
+            "value": "分成四步"
+          },
+          {
+            "inputPath": "plan.steps.0",
+            "key": "u7p10",
+            "label": "计划 · 步骤 · 1",
+            "maxLength": 6,
+            "slot": "text-plan-steps-0",
+            "type": "text",
+            "value": "翻阅"
+          },
+          {
+            "inputPath": "plan.steps.1",
+            "key": "u7p11",
+            "label": "计划 · 步骤 · 2",
+            "maxLength": 6,
+            "slot": "text-plan-steps-1",
+            "type": "text",
+            "value": "圈画"
+          },
+          {
+            "inputPath": "plan.steps.2",
+            "key": "u7p12",
+            "label": "计划 · 步骤 · 3",
+            "maxLength": 6,
+            "slot": "text-plan-steps-2",
+            "type": "text",
+            "value": "整理"
+          },
+          {
+            "inputPath": "plan.steps.3",
+            "key": "u7p13",
+            "label": "计划 · 步骤 · 4",
+            "maxLength": 6,
+            "slot": "text-plan-steps-3",
+            "type": "text",
+            "value": "复述"
+          },
+          {
+            "inputPath": "interruptions.0",
+            "key": "u7p14",
+            "label": "干扰项 · 1",
+            "maxLength": 12,
+            "slot": "text-interruptions-0",
+            "type": "text",
+            "value": "查资料"
+          },
+          {
+            "inputPath": "interruptions.1",
+            "key": "u7p15",
+            "label": "干扰项 · 2",
+            "maxLength": 12,
+            "slot": "text-interruptions-1",
+            "type": "text",
+            "value": "看消息"
+          },
+          {
+            "inputPath": "interruptions.2",
+            "key": "u7p16",
+            "label": "干扰项 · 3",
+            "maxLength": 12,
+            "slot": "text-interruptions-2",
+            "type": "text",
+            "value": "换书单"
+          },
+          {
+            "inputPath": "result",
+            "key": "u7p17",
+            "label": "结果",
+            "maxLength": 20,
+            "slot": "text-result",
+            "type": "text",
+            "value": "阅读的节奏断了"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u7p19",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u7p21",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "07"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 118.2,
+          "start": 101.666
+        },
+        "start": 6100,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 6
+    },
+    "transfer-and-consequence": {
+      "bindings": {
+        "authorship": "complete-original-scene; personal placeholders neutralized",
+        "boundaries": {
+          "entry": "independent initialized closure; output-clock presenter/evidence",
+          "exit": "original end composition; declared following sound support required",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 35.2,
+            "id": "transfer",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 36.4,
+            "id": "receive",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 38.48,
+            "id": "consequence",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 39.8,
+            "id": "impact",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 41.2,
+            "id": "positive",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 44.97,
+            "id": "negative",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "transfer-and-consequence",
+        "limits": [
+          "This causal group cannot be lengthened by looping. Use reviewed basic reading groups for extra narration.",
+          "Actual typography/font/media and full output require episode review."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 910,
+        "motionWindows": [
+          {
+            "end": 48.233,
+            "id": "complete-causal-performance",
+            "start": 33.066
+          }
+        ],
+        "requiresFaceTracking": true,
+        "role": "物件交接 → 第二物件交接 → 影响 → 对照",
+        "slots": [
+          {
+            "id": "text-transfer-heading",
+            "inputPath": "transfer.heading",
+            "label": "交接 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2191,
+                "start": 2184
+              }
+            ],
+            "sourceText": "帮甲方，打广告",
+            "type": "text"
+          },
+          {
+            "id": "text-consequence-heading",
+            "inputPath": "consequence.heading",
+            "label": "后果 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2226,
+                "start": 2219
+              }
+            ],
+            "sourceText": "钱包，也被拿走",
+            "type": "text"
+          },
+          {
+            "id": "text-contrast-heading",
+            "inputPath": "contrast.heading",
+            "label": "对照 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2259,
+                "start": 2254
+              }
+            ],
+            "sourceText": "技术与体验",
+            "type": "text"
+          },
+          {
+            "id": "text-transfer-objectLabel",
+            "inputPath": "transfer.objectLabel",
+            "label": "交接 · 物件名称",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2343,
+                "start": 2341
+              }
+            ],
+            "sourceText": "广告",
+            "type": "text"
+          },
+          {
+            "id": "text-transfer-receiver",
+            "inputPath": "transfer.receiver",
+            "label": "交接 · 接收方",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2518,
+                "start": 2516
+              }
+            ],
+            "sourceText": "甲方",
+            "type": "text"
+          },
+          {
+            "id": "text-consequence-objectLabel",
+            "inputPath": "consequence.objectLabel",
+            "label": "后果 · 物件名称",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3099,
+                "start": 3095
+              }
+            ],
+            "sourceText": "我的钱包",
+            "type": "text"
+          },
+          {
+            "id": "text-consequence-impactLabel",
+            "inputPath": "consequence.impactLabel",
+            "label": "后果 · 冲击说明",
+            "maxChars": 2,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3158,
+                "start": 3157
+              }
+            ],
+            "sourceText": "啪",
+            "type": "text"
+          },
+          {
+            "id": "text-contrast-positive",
+            "inputPath": "contrast.positive",
+            "label": "对照 · 积极感受",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3200,
+                "start": 3196
+              }
+            ],
+            "sourceText": "技术很强",
+            "type": "text"
+          },
+          {
+            "id": "text-contrast-negative",
+            "inputPath": "contrast.negative",
+            "label": "对照 · 消极感受",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3235,
+                "start": 3231
+              }
+            ],
+            "sourceText": "体验很痛",
+            "type": "text"
+          },
+          {
+            "id": "text-disclaimer",
+            "inputPath": "disclaimer",
+            "label": "性质说明",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3309,
+                "start": 3296
+              }
+            ],
+            "sourceText": "比喻示意 · 个人使用感受",
+            "type": "text"
+          },
+          {
+            "id": "text-presenterLabel",
+            "inputPath": "presenterLabel",
+            "label": "主讲人标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 875,
+                "start": 859
+              }
+            ],
+            "sourceText": "// on air · 本期品牌",
+            "type": "text"
+          },
+          {
+            "id": "text-brandLabel",
+            "inputTemplate": "{brand}　／　",
+            "label": "文字 · 品牌标签",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1277
+              }
+            ],
+            "sourceText": "本期品牌　／　",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterTitle",
+            "inputPath": "chapterTitle",
+            "label": "章节标题",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2050,
+                "start": 2046
+              }
+            ],
+            "sourceText": "一个比方",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2043,
+                "start": 2041
+              }
+            ],
+            "sourceText": "03",
+            "type": "text"
+          },
+          {
+            "id": "chapterCount",
+            "inputPath": "chapterCount",
+            "label": "章节总数",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1343,
+                "start": 1341
+              }
+            ],
+            "sourceText": "10",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 48.233,
+          "start": 33.066
+        },
+        "sourceBlockSha256": "d619406c28d6b24aae6e3b3c117f017c5975b4d13444f8df98acaf43f46359b9",
+        "sourceCodeFile": "units/transfer-and-consequence.js",
+        "sourceOriginalBlockSha256": "884b8b63c6fdc08619bf57ace1d9dd41210027ab2d00fd86eb5f0c779d7142a6",
+        "source_scene_index": 2,
+        "title": "物件交接 → 第二物件交接 → 影响 → 对照"
+      },
+      "code": "7d7d9f7c5faaab93d920dea11a673f9963c8582d10c36aa32f742e5ceefe4800",
+      "model": {
+        "end": 4878,
+        "frameCount": 910,
+        "height": 1080,
+        "id": "transfer-and-consequence",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "editorial-performance",
+        "params": [
+          {
+            "inputPath": "transfer.heading",
+            "key": "u5p1",
+            "label": "交接 · 标题",
+            "maxLength": 10,
+            "slot": "text-transfer-heading",
+            "type": "text",
+            "value": "把书借给朋友"
+          },
+          {
+            "inputPath": "consequence.heading",
+            "key": "u5p2",
+            "label": "后果 · 标题",
+            "maxLength": 10,
+            "slot": "text-consequence-heading",
+            "type": "text",
+            "value": "收获一份书单"
+          },
+          {
+            "inputPath": "contrast.heading",
+            "key": "u5p3",
+            "label": "对照 · 标题",
+            "maxLength": 10,
+            "slot": "text-contrast-heading",
+            "type": "text",
+            "value": "阅读的回响"
+          },
+          {
+            "inputPath": "transfer.objectLabel",
+            "key": "u5p4",
+            "label": "交接 · 物件名称",
+            "maxLength": 4,
+            "slot": "text-transfer-objectLabel",
+            "type": "text",
+            "value": "图书"
+          },
+          {
+            "inputPath": "transfer.receiver",
+            "key": "u5p5",
+            "label": "交接 · 接收方",
+            "maxLength": 4,
+            "slot": "text-transfer-receiver",
+            "type": "text",
+            "value": "朋友"
+          },
+          {
+            "inputPath": "consequence.objectLabel",
+            "key": "u5p6",
+            "label": "后果 · 物件名称",
+            "maxLength": 6,
+            "slot": "text-consequence-objectLabel",
+            "type": "text",
+            "value": "新书单"
+          },
+          {
+            "inputPath": "consequence.impactLabel",
+            "key": "u5p7",
+            "label": "后果 · 冲击说明",
+            "maxLength": 2,
+            "slot": "text-consequence-impactLabel",
+            "type": "text",
+            "value": "叮"
+          },
+          {
+            "inputPath": "contrast.positive",
+            "key": "u5p8",
+            "label": "对照 · 积极感受",
+            "maxLength": 6,
+            "slot": "text-contrast-positive",
+            "type": "text",
+            "value": "一起读"
+          },
+          {
+            "inputPath": "contrast.negative",
+            "key": "u5p9",
+            "label": "对照 · 消极感受",
+            "maxLength": 6,
+            "slot": "text-contrast-negative",
+            "type": "text",
+            "value": "一起想"
+          },
+          {
+            "inputPath": "disclaimer",
+            "key": "u5p10",
+            "label": "性质说明",
+            "maxLength": 30,
+            "slot": "text-disclaimer",
+            "type": "text",
+            "value": "阅读交换 · 示意"
+          },
+          {
+            "inputPath": "text-brandLabel",
+            "key": "u5p12",
+            "label": "文字 · 品牌标签",
+            "maxLength": 32,
+            "slot": "text-brandLabel",
+            "type": "text",
+            "value": "Aqin"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u5p14",
+            "label": "章节",
+            "maxLength": 3,
+            "slot": "chapter",
+            "type": "text",
+            "value": "03"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 48.233,
+          "start": 33.066
+        },
+        "start": 3968,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 4
+    }
+  },
+  "version": "1.2.0-candidate"
+}

@@ -7,7 +7,7 @@ from io import BytesIO
 from PIL import Image
 from aqin2 import commerce, director
 from aqin2.autocut import as_srt,new_episode
-from aqin2.bridge import Bridge
+from aqin2.catalog import Catalog
 from aqin2.commerce.match import identify
 from aqin2.commerce.proof import certified,recheck
 from aqin2.designs import lookup
@@ -56,7 +56,7 @@ class Commerce(unittest.TestCase):
 
     def test_series_roundtrip_and_mutation(self):
         guide=self.root/"commercial.zip"
-        Bridge(self.app.library).export_board("07-B",guide,layout="portrait",params={"byUnit":{
+        Catalog(self.app.library).export_board("07-B",guide,layout="portrait",params={"byUnit":{
             "offer":{"heading":"午餐菜单","items":"米饭|3元"},"steps":{"items":"选料、拼装"}}})
         manifest,files,_=unpack(guide)
         card=self.app.library.ingest(guide)["card"]

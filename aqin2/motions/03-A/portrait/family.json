@@ -1,0 +1,5626 @@
+{
+  "art.js": "a3ccdee768d0fd8362fe67f8972ea904cb86226f7d9aca21b3708dc2f6721b40",
+  "assets": {
+    "app_logo": {
+      "aspect": "1:1",
+      "required": true,
+      "sourceAsset": "assets/app-logo.png",
+      "type": "image"
+    },
+    "cat_explain": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 360,
+      "referenceSize": [
+        800,
+        450
+      ],
+      "required": true,
+      "sourceAsset": "sc/cat_explain/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "cat_fun": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 360,
+      "referenceSize": [
+        800,
+        450
+      ],
+      "required": true,
+      "sourceAsset": "sc/cat_fun/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "cat_mv": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 360,
+      "referenceSize": [
+        800,
+        450
+      ],
+      "required": true,
+      "sourceAsset": "sc/cat_mv/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "cat_story": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 360,
+      "referenceSize": [
+        800,
+        450
+      ],
+      "required": true,
+      "sourceAsset": "sc/cat_story/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "coding": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 59,
+      "referenceSize": [
+        1280,
+        720
+      ],
+      "required": true,
+      "sourceAsset": "sc/coding/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_claude50": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_claude50/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_gpt56": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_gpt56/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_gpt56sol": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_gpt56sol/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_gpt6astra": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_gpt6astra/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_gpt6pro": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_gpt6pro/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_gpt6sol": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_gpt6sol/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_grok47": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_grok47/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_opus55": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_opus55/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "grid_opus55p": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 780,
+      "referenceSize": [
+        480,
+        270
+      ],
+      "required": true,
+      "sourceAsset": "sc/g_opus55p/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "mv_lens": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 345,
+      "referenceSize": [
+        960,
+        540
+      ],
+      "required": true,
+      "sourceAsset": "sc/mv_lens/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "opus_hero": {
+      "aspect": "16:9",
+      "originalFps": 60,
+      "originalFrames": 960,
+      "referenceSize": [
+        1600,
+        900
+      ],
+      "required": true,
+      "sourceAsset": "sc/opus_hero/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "presenter": {
+      "aspect": "1:1",
+      "required": true,
+      "sourceAsset": "assets/presenter.png",
+      "type": "image"
+    },
+    "prev": {
+      "aspect": "16:9",
+      "originalFps": 30,
+      "originalFrames": 210,
+      "referenceSize": [
+        800,
+        450
+      ],
+      "required": true,
+      "sourceAsset": "sc/prev/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "soft_match": {
+      "aspect": "preserve",
+      "originalFps": 30,
+      "originalFrames": 90,
+      "referenceSize": [
+        1600,
+        1028
+      ],
+      "required": true,
+      "sourceAsset": "sc/soft_match/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "soft_tpl": {
+      "aspect": "preserve",
+      "originalFps": 30,
+      "originalFrames": 360,
+      "referenceSize": [
+        1600,
+        1028
+      ],
+      "required": true,
+      "sourceAsset": "sc/soft_tpl/f_%04d.jpg",
+      "type": "sequence"
+    },
+    "wall": {
+      "originalItems": 389,
+      "required": true,
+      "sourceAsset": "sc/wall/{000..388}.jpg",
+      "spriteGrid": [
+        4,
+        4
+      ],
+      "tileSize": [
+        128,
+        72
+      ],
+      "type": "wall-sprites"
+    },
+    "wall_badge_icon": {
+      "aspect": "1:1",
+      "note": "Supply a rights-cleared source/logo icon for the works wall; do not imply GitHub origin unless true.",
+      "required": true,
+      "sourceAsset": "assets/wall-badge.png",
+      "type": "image"
+    },
+    "work": {
+      "aspect": "9:16",
+      "originalFps": 60,
+      "originalFrames": 122,
+      "referenceSize": [
+        608,
+        1080
+      ],
+      "required": true,
+      "sourceAsset": "sc/work/f_%04d.jpg",
+      "type": "sequence"
+    }
+  },
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "portrait",
+  "layout.js": "088bf3c42fe70a3f18db6d7bbe879b0adf0a9457e36fc6843f9abed07aa97342",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "anim4-showcase-macro@1.3.2-candidate",
+  "styleId": "03-A",
+  "theme.css": "4df31c3feadf408374bdf653c7129eaacde5d00e705fd0b3ffa09c02a11b46f0",
+  "units": {
+    "independent-artifact-review": {
+      "bindings": {
+        "authorship": "newly-authored-style-extension; no original-grid inheritance",
+        "boundaries": {
+          "entry": "independent full artifact and depth focus",
+          "exit": "same actual artifact and review retained; independent terminal"
+        },
+        "cues": [
+          {
+            "at": 110,
+            "id": "entry",
+            "required": true
+          },
+          {
+            "at": 114,
+            "id": "review",
+            "required": true
+          },
+          {
+            "at": 118.6,
+            "id": "conclusion",
+            "required": true
+          }
+        ],
+        "id": "independent-artifact-review",
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 840,
+        "motionWindows": [
+          {
+            "end": 111.2,
+            "id": "establish",
+            "start": 110
+          },
+          {
+            "end": 113.4,
+            "id": "review-layout",
+            "start": 112.6
+          },
+          {
+            "end": 117.1,
+            "id": "checks",
+            "start": 114
+          },
+          {
+            "end": 119.2,
+            "id": "conclusion",
+            "start": 118.6
+          }
+        ],
+        "role": "单项实际成果独立建立 → 三项真实审阅 → 有依据的结论",
+        "slots": [
+          {
+            "id": "named-0",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 113,
+                "start": 104
+              }
+            ],
+            "sourceText": "// 本期成果审阅",
+            "type": "text"
+          },
+          {
+            "id": "named-1",
+            "inputPath": "artifact.title",
+            "label": "成果 · 标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 492,
+                "start": 486
+              }
+            ],
+            "sourceText": "本期实际成果",
+            "type": "text"
+          },
+          {
+            "id": "named-2",
+            "inputPath": "review.heading",
+            "label": "审阅 · 标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 594,
+                "start": 590
+              }
+            ],
+            "sourceText": "审阅依据",
+            "type": "text"
+          },
+          {
+            "id": "named-3",
+            "inputPath": "review.checks.0",
+            "label": "审阅 · 检查项 · 1",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 632,
+                "start": 629
+              }
+            ],
+            "sourceText": "观察一",
+            "type": "text"
+          },
+          {
+            "id": "named-4",
+            "inputPath": "review.checks.1",
+            "label": "审阅 · 检查项 · 2",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 644,
+                "start": 641
+              }
+            ],
+            "sourceText": "观察二",
+            "type": "text"
+          },
+          {
+            "id": "named-5",
+            "inputPath": "review.checks.2",
+            "label": "审阅 · 检查项 · 3",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 658,
+                "start": 655
+              }
+            ],
+            "sourceText": "观察三",
+            "type": "text"
+          },
+          {
+            "id": "named-6",
+            "inputPath": "conclusion",
+            "label": "结论",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1011,
+                "start": 1003
+              }
+            ],
+            "sourceText": "依据本次实际检查",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "artifact",
+            "inputPath": "artifact.media",
+            "label": "成果 · 媒体素材",
+            "playback": {
+              "end": 124,
+              "fps": 30,
+              "rate": 1,
+              "start": 110
+            },
+            "required": true,
+            "role": "one actual reviewed artifact",
+            "sourceAsset": "single_artifact",
+            "type": "video"
+          }
+        ],
+        "source": {
+          "end": 124,
+          "start": 110
+        },
+        "sourceBlockSha256": "63ff7949d5afa42cfd9aa06e6ec6ffff7149d767e6bfa544e45feaa8a5c11a88",
+        "source_scene_index": 9
+      },
+      "code": "35315790b83ceff2e5e9d0626b66d58daa4b69463bcc88ec306fb7c140751108",
+      "model": {
+        "end": 7344,
+        "frameCount": 840,
+        "height": 1920,
+        "id": "independent-artifact-review",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u10p1",
+            "label": "章节",
+            "maxLength": 28,
+            "slot": "named-0",
+            "type": "text",
+            "value": "作品回看"
+          },
+          {
+            "inputPath": "artifact.title",
+            "key": "u10p2",
+            "label": "成果 · 标题",
+            "maxLength": 14,
+            "slot": "named-1",
+            "type": "text",
+            "value": "作品示意"
+          },
+          {
+            "inputPath": "review.heading",
+            "key": "u10p3",
+            "label": "审阅 · 标题",
+            "maxLength": 14,
+            "slot": "named-2",
+            "type": "text",
+            "value": "检查清单"
+          },
+          {
+            "inputPath": "review.checks.0",
+            "key": "u10p4",
+            "label": "审阅 · 检查项 · 1",
+            "maxLength": 24,
+            "slot": "named-3",
+            "type": "text",
+            "value": "画面是否清楚"
+          },
+          {
+            "inputPath": "review.checks.1",
+            "key": "u10p5",
+            "label": "审阅 · 检查项 · 2",
+            "maxLength": 24,
+            "slot": "named-4",
+            "type": "text",
+            "value": "标题是否可读"
+          },
+          {
+            "inputPath": "review.checks.2",
+            "key": "u10p6",
+            "label": "审阅 · 检查项 · 3",
+            "maxLength": 24,
+            "slot": "named-5",
+            "type": "text",
+            "value": "动作是否连贯"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u10p7",
+            "label": "结论",
+            "maxLength": 18,
+            "slot": "named-6",
+            "type": "text",
+            "value": "记录本次观察"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 124,
+          "start": 110
+        },
+        "start": 6504,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 9
+    },
+    "s01": {
+      "bindings": {
+        "assets": [
+          "wall"
+        ],
+        "cues": [
+          {
+            "at": 0,
+            "id": "opening",
+            "kind": "第一帧出现人物与标题",
+            "required": false
+          },
+          {
+            "at": 1.3,
+            "id": "title_slam",
+            "kind": "关键词标题砸入",
+            "required": true
+          },
+          {
+            "at": 2.5,
+            "id": "timeline",
+            "kind": "手动工作时间线",
+            "required": false
+          },
+          {
+            "at": 3.28,
+            "id": "strike",
+            "kind": "划掉与红色章",
+            "required": false
+          },
+          {
+            "at": 3.9,
+            "id": "wall_handoff",
+            "kind": "人物缩窗且作品墙入场",
+            "required": true
+          },
+          {
+            "at": 5.45,
+            "id": "statement_1",
+            "kind": "第一句逐字",
+            "required": false
+          },
+          {
+            "at": 6.1,
+            "id": "statement_2",
+            "kind": "第二句逐字",
+            "required": false
+          },
+          {
+            "at": 7.75,
+            "id": "payoff",
+            "kind": "结论砸字",
+            "required": true
+          }
+        ],
+        "id": "s01",
+        "maxHoldFrames": 180,
+        "minFrames": 327,
+        "motionWindows": [
+          {
+            "anchorCue": "title_slam",
+            "end": 2.4,
+            "id": "opening_titles",
+            "start": 0
+          },
+          {
+            "anchorCue": "timeline",
+            "end": 3.72,
+            "id": "timeline_strike",
+            "start": 2.5
+          },
+          {
+            "anchorCue": "wall_handoff",
+            "end": 4.8,
+            "id": "portrait_wall_handoff",
+            "start": 3.7
+          },
+          {
+            "anchorCue": "payoff",
+            "end": 8.25,
+            "id": "payoff_impact",
+            "start": 7.7
+          }
+        ],
+        "role": "开场钩子→剪辑负担→作品墙与人像缩窗",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 111,
+                "start": 98
+              }
+            ],
+            "sourceText": "// 01 — 下一个阶段",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "claim.subject",
+            "label": "主张 · 主题",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 376,
+                "start": 370
+              }
+            ],
+            "sourceText": "视频内容创作",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "claim.connector",
+            "label": "主张 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 576,
+                "start": 574
+              }
+            ],
+            "sourceText": "进入",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "claim.destination",
+            "label": "主张 · 目标",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 612,
+                "start": 608
+              }
+            ],
+            "sourceText": "下一阶段",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "context",
+            "label": "背景说明",
+            "maxChars": 25,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 775,
+                "start": 758
+              }
+            ],
+            "sourceText": "AI · VIDEO · 2026",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "burden.heading",
+            "label": "负担 · 标题",
+            "maxChars": 27,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1992,
+                "start": 1974
+              }
+            ],
+            "sourceText": "// 手动剪辑 · timeline",
+            "type": "text"
+          },
+          {
+            "id": "text_14",
+            "inputPath": "burden.claim",
+            "label": "负担 · 主张",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3172,
+                "start": 3168
+              }
+            ],
+            "sourceText": "别再死磕",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "burden.recordingLabel",
+            "label": "负担 · 录屏说明",
+            "maxChars": 13,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4098,
+                "start": 4090
+              }
+            ],
+            "sourceText": "REC · 示意",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "response.invitation",
+            "label": "回应 · 邀请",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4202,
+                "start": 4196
+              }
+            ],
+            "sourceText": "看完你就知道",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "response.subject",
+            "label": "回应 · 主题",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4301,
+                "start": 4292
+              }
+            ],
+            "sourceText": "现在的 AI 剪辑",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "response.connector",
+            "label": "回应 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4392,
+                "start": 4390
+              }
+            ],
+            "sourceText": "有多",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "response.conclusion",
+            "label": "回应 · 结论",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4414,
+                "start": 4411
+              }
+            ],
+            "sourceText": "离谱。",
+            "type": "text"
+          },
+          {
+            "id": "wall",
+            "inputPath": "evidence.wall",
+            "label": "证据 · 作品墙",
+            "required": true,
+            "role": "evidence.wall",
+            "sourceAsset": "sc/wall/{000..388}.jpg",
+            "type": "wall-sprites"
+          }
+        ],
+        "source": {
+          "end": 8.8,
+          "start": 0
+        },
+        "sourceBlockSha256": "1142e829a0e5d5e9b83571b4097f55426ae47982b3786a70f461039c034a019c",
+        "source_scene_index": 0
+      },
+      "code": "046f354b06ebde8923f4429ae33540ac679d2d71e5436ebfe345e09c2a556d57",
+      "model": {
+        "end": 528,
+        "frameCount": 528,
+        "height": 1920,
+        "id": "s01",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "claim.subject",
+            "key": "u1p2",
+            "label": "主张 · 主题",
+            "maxLength": 10,
+            "slot": "text_05",
+            "type": "text",
+            "value": "视频内容创作"
+          },
+          {
+            "inputPath": "claim.destination",
+            "key": "u1p4",
+            "label": "主张 · 目标",
+            "maxLength": 8,
+            "slot": "text_07",
+            "type": "text",
+            "value": "下一阶段"
+          },
+          {
+            "inputPath": "context",
+            "key": "u1p5",
+            "label": "背景说明",
+            "maxLength": 25,
+            "slot": "text_08",
+            "type": "text",
+            "value": "创作练习"
+          },
+          {
+            "inputPath": "burden.recordingLabel",
+            "key": "u1p8",
+            "label": "负担 · 录屏说明",
+            "maxLength": 13,
+            "slot": "text_15",
+            "type": "text",
+            "value": "记录中"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 8.8,
+          "start": 0
+        },
+        "start": 0,
+        "wall": true,
+        "width": 1080
+      },
+      "order": 0
+    },
+    "s02": {
+      "bindings": {
+        "assets": [
+          "grid_opus55p",
+          "grid_gpt6pro",
+          "grid_gpt6astra",
+          "grid_grok47",
+          "grid_opus55",
+          "grid_gpt6sol",
+          "grid_gpt56sol",
+          "grid_gpt56",
+          "grid_claude50"
+        ],
+        "cues": [
+          {
+            "at": 8.8,
+            "id": "grid",
+            "kind": "九格依次弹入",
+            "required": false
+          },
+          {
+            "at": 12.13,
+            "id": "group_b",
+            "kind": "第一组高亮",
+            "required": false
+          },
+          {
+            "at": 13.37,
+            "id": "group_a",
+            "kind": "第二组高亮",
+            "required": true
+          },
+          {
+            "at": 15.2,
+            "id": "version_chips",
+            "kind": "版本标签依次出现",
+            "required": false
+          },
+          {
+            "at": 19.35,
+            "id": "all_checked",
+            "kind": "九格逐个打钩",
+            "required": true
+          },
+          {
+            "at": 20.25,
+            "id": "quality",
+            "kind": "评价字卡",
+            "required": false
+          },
+          {
+            "at": 22,
+            "id": "reasoning",
+            "kind": "指标卡入场",
+            "required": false
+          },
+          {
+            "at": 23.8,
+            "id": "cost",
+            "kind": "计数与成本滚动",
+            "required": true
+          }
+        ],
+        "id": "s02",
+        "maxHoldFrames": 180,
+        "minFrames": 636,
+        "motionWindows": [
+          {
+            "end": 25.9,
+            "id": "continuous_media_full_scene",
+            "note": "Nine live sequence tiles / enlarged hero video use source-time playback and must remain at 1x.",
+            "start": 8.8
+          },
+          {
+            "anchorCue": "grid",
+            "end": 10.1,
+            "id": "grid_cascade",
+            "start": 8.8
+          },
+          {
+            "anchorCue": "group_a",
+            "end": 15.0,
+            "id": "group_highlight",
+            "start": 12.13
+          },
+          {
+            "anchorCue": "version_chips",
+            "end": 19.3,
+            "id": "model_chips",
+            "start": 15.2
+          },
+          {
+            "anchorCue": "all_checked",
+            "end": 20.25,
+            "id": "all_checked",
+            "start": 19.35
+          },
+          {
+            "anchorCue": "reasoning",
+            "end": 23.6,
+            "id": "reasoning_slider",
+            "start": 22.0
+          },
+          {
+            "anchorCue": "cost",
+            "end": 25.5,
+            "id": "cost_counter",
+            "start": 23.75
+          }
+        ],
+        "role": "九宫格对比→分组高亮→全选→指标滚动",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 41,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 158,
+                "start": 130
+              }
+            ],
+            "sourceText": "// 02 — 示意 · 同一段口播 · 9 个展示卡片",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "comparison.items.0.label",
+            "label": "对比 · 条目 · 1 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 204,
+                "start": 198
+              }
+            ],
+            "sourceText": "示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "comparison.items.0.note",
+            "label": "对比 · 条目 · 1 · 说明",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 213,
+                "start": 208
+              }
+            ],
+            "sourceText": "详细提示词",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "comparison.items.1.label",
+            "label": "对比 · 条目 · 2 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 241,
+                "start": 235
+              }
+            ],
+            "sourceText": "示例方案 B",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "comparison.items.2.label",
+            "label": "对比 · 条目 · 3 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 275,
+                "start": 269
+              }
+            ],
+            "sourceText": "示例方案 C",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "comparison.items.3.label",
+            "label": "对比 · 条目 · 4 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 319,
+                "start": 313
+              }
+            ],
+            "sourceText": "示例方案 D",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "comparison.items.4.note",
+            "label": "对比 · 条目 · 5 · 说明",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 360,
+                "start": 354
+              }
+            ],
+            "sourceText": "一句话提示词",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "comparison.items.5.label",
+            "label": "对比 · 条目 · 6 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 391,
+                "start": 385
+              }
+            ],
+            "sourceText": "示例方案 E",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "comparison.items.6.label",
+            "label": "对比 · 条目 · 7 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 437,
+                "start": 431
+              }
+            ],
+            "sourceText": "示例方案 F",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "comparison.items.7.label",
+            "label": "对比 · 条目 · 8 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 467,
+                "start": 461
+              }
+            ],
+            "sourceText": "示例方案 G",
+            "type": "text"
+          },
+          {
+            "id": "text_21",
+            "inputPath": "comparison.items.8.label",
+            "label": "对比 · 条目 · 9 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 500,
+                "start": 494
+              }
+            ],
+            "sourceText": "示例方案 H",
+            "type": "text"
+          },
+          {
+            "id": "text_22",
+            "inputPath": "comparison.context",
+            "label": "对比 · 背景说明",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2136,
+                "start": 2120
+              }
+            ],
+            "sourceText": "// 同一段口播 · 9 个模型",
+            "type": "text"
+          },
+          {
+            "id": "text_23",
+            "inputPath": "comparison.groups.1",
+            "label": "对比 · 组别 · 2",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2310,
+                "start": 2305
+              }
+            ],
+            "sourceText": "对比组 B",
+            "type": "text"
+          },
+          {
+            "id": "text_24",
+            "inputPath": "comparison.groups.0",
+            "label": "对比 · 组别 · 1",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2404,
+                "start": 2399
+              }
+            ],
+            "sourceText": "对比组 A",
+            "type": "text"
+          },
+          {
+            "id": "text_25",
+            "inputPath": "comparison.versions.0",
+            "label": "对比 · 版本 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2527,
+                "start": 2524
+              }
+            ],
+            "sourceText": "5.6",
+            "type": "text"
+          },
+          {
+            "id": "text_26",
+            "inputPath": "comparison.versions.1",
+            "label": "对比 · 版本 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2540,
+                "start": 2539
+              }
+            ],
+            "sourceText": "6",
+            "type": "text"
+          },
+          {
+            "id": "text_27",
+            "inputPath": "comparison.versions.2",
+            "label": "对比 · 版本 · 3",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2555,
+                "start": 2552
+              }
+            ],
+            "sourceText": "Pro",
+            "type": "text"
+          },
+          {
+            "id": "text_28",
+            "inputPath": "comparison.versions.3",
+            "label": "对比 · 版本 · 4",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2573,
+                "start": 2568
+              }
+            ],
+            "sourceText": "Ultra",
+            "type": "text"
+          },
+          {
+            "id": "text_30",
+            "inputPath": "coverage.claim",
+            "label": "覆盖范围 · 主张",
+            "maxChars": 13,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2958,
+                "start": 2950
+              }
+            ],
+            "sourceText": "所有的，全部试了",
+            "type": "text"
+          },
+          {
+            "id": "text_31",
+            "inputPath": "quality.context",
+            "label": "质量 · 背景说明",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3088,
+                "start": 3082
+              }
+            ],
+            "sourceText": "总的来说 ·",
+            "type": "text"
+          },
+          {
+            "id": "text_32",
+            "inputPath": "quality.conclusion",
+            "label": "质量 · 结论",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3117,
+                "start": 3114
+              }
+            ],
+            "sourceText": "还可以",
+            "type": "text"
+          },
+          {
+            "id": "text_33",
+            "inputPath": "metrics.reasoningLabel",
+            "label": "指标 · 推理说明",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3270,
+                "start": 3263
+              }
+            ],
+            "sourceText": "// 推理程度",
+            "type": "text"
+          },
+          {
+            "id": "text_35",
+            "inputPath": "metrics.lowLabel",
+            "label": "指标 · 下界名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3916,
+                "start": 3913
+              }
+            ],
+            "sourceText": "low",
+            "type": "text"
+          },
+          {
+            "id": "text_36",
+            "inputPath": "metrics.tokenLabel",
+            "label": "指标 · 词元说明",
+            "maxChars": 17,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4149,
+                "start": 4138
+              }
+            ],
+            "sourceText": "// token 消耗",
+            "type": "text"
+          },
+          {
+            "id": "text_38",
+            "inputPath": "metrics.costLabel",
+            "label": "指标 · 代价说明",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4374,
+                "start": 4372
+              }
+            ],
+            "sourceText": "成本",
+            "type": "text"
+          },
+          {
+            "id": "reasoning_level",
+            "inputPath": "metrics.reasoning",
+            "label": "指标 · 推理",
+            "maxChars": 12,
+            "note": "Also replace high/Ultra in state ladder with chosen labels or keep generic level UI",
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3811,
+                "start": 3805
+              },
+              {
+                "end": 7014,
+                "start": 7008
+              }
+            ],
+            "sourceText": "medium",
+            "type": "dynamicText"
+          },
+          {
+            "id": "token_ceiling",
+            "inputPath": "metrics.tokens",
+            "label": "指标 · 词元数量",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "Math.pow(pr(t, 23.8, 25.5), 1.6) * 4.8e6",
+            "sourceSpans": [
+              {
+                "end": 7200,
+                "start": 7160
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "Math.pow(pr(t, 23.8, 25.5), 1.6) * {value}"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_opus55p",
+            "inputPath": "comparison.items.0.media",
+            "label": "对比 · 条目 · 1 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.0.media",
+            "sourceAsset": "sc/g_opus55p/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_gpt6pro",
+            "inputPath": "comparison.items.1.media",
+            "label": "对比 · 条目 · 2 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.1.media",
+            "sourceAsset": "sc/g_gpt6pro/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_gpt6astra",
+            "inputPath": "comparison.items.2.media",
+            "label": "对比 · 条目 · 3 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.2.media",
+            "sourceAsset": "sc/g_gpt6astra/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_grok47",
+            "inputPath": "comparison.items.3.media",
+            "label": "对比 · 条目 · 4 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.3.media",
+            "sourceAsset": "sc/g_grok47/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_opus55",
+            "inputPath": "comparison.items.4.media",
+            "label": "对比 · 条目 · 5 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.4.media",
+            "sourceAsset": "sc/g_opus55/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_gpt6sol",
+            "inputPath": "comparison.items.5.media",
+            "label": "对比 · 条目 · 6 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.5.media",
+            "sourceAsset": "sc/g_gpt6sol/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_gpt56sol",
+            "inputPath": "comparison.items.6.media",
+            "label": "对比 · 条目 · 7 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.6.media",
+            "sourceAsset": "sc/g_gpt56sol/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_gpt56",
+            "inputPath": "comparison.items.7.media",
+            "label": "对比 · 条目 · 8 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.7.media",
+            "sourceAsset": "sc/g_gpt56/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "grid_claude50",
+            "inputPath": "comparison.items.8.media",
+            "label": "对比 · 条目 · 9 · 媒体素材",
+            "required": true,
+            "role": "comparison.items.8.media",
+            "sourceAsset": "sc/g_claude50/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "id": "unit_cost_rate",
+            "inputPath": "metrics.unitCost",
+            "label": "指标 · 单位成本",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "tk * 1.5e-5",
+            "sourceSpans": [
+              {
+                "end": 7311,
+                "start": 7300
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "tk * {value}"
+          },
+          {
+            "id": "counter_alert_threshold",
+            "inputPath": "metrics.alertThreshold",
+            "label": "指标 · 提示阈值",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "tk > 3e6",
+            "sourceSpans": [
+              {
+                "end": 7253,
+                "start": 7245
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "tk > {value}"
+          },
+          {
+            "id": "grid_05_name",
+            "inputPath": "comparison.items.4.label",
+            "label": "对比 · 条目 · 5 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 350,
+                "start": 344
+              }
+            ],
+            "sourceText": "示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "reasoning_high",
+            "inputPath": "metrics.highLabel",
+            "label": "指标 · 上界名称",
+            "maxChars": 8,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 7034,
+                "start": 7030
+              }
+            ],
+            "sourceText": "high",
+            "type": "dynamicText"
+          },
+          {
+            "id": "reasoning_ultra",
+            "inputPath": "metrics.ultraLabel",
+            "label": "指标 · 范围强调",
+            "maxChars": 9,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 7044,
+                "start": 7039
+              }
+            ],
+            "sourceText": "Ultra",
+            "type": "dynamicText"
+          }
+        ],
+        "source": {
+          "end": 25.9,
+          "start": 8.8
+        },
+        "sourceBlockSha256": "ede8ed118d0a3d5af212ae73f3331a4d1d411d0a1d8a493cc09fd427ad3ccaa5",
+        "source_scene_index": 1
+      },
+      "code": "3504559fe04addc1ef533b3b7c5c81bd317515360d09d976789d6d7098308083",
+      "model": {
+        "end": 1554,
+        "frameCount": 1026,
+        "height": 1920,
+        "id": "s02",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u2p1",
+            "label": "章节",
+            "maxLength": 41,
+            "slot": "text_00",
+            "type": "text",
+            "value": "02 · 多屏对照示意"
+          },
+          {
+            "inputPath": "comparison.items.0.label",
+            "key": "u2p2",
+            "label": "对比 · 条目 · 1 · 名称",
+            "maxLength": 10,
+            "slot": "text_03",
+            "type": "text",
+            "value": "组合 A"
+          },
+          {
+            "inputPath": "comparison.items.1.label",
+            "key": "u2p4",
+            "label": "对比 · 条目 · 2 · 名称",
+            "maxLength": 10,
+            "slot": "text_06",
+            "type": "text",
+            "value": "组合 B"
+          },
+          {
+            "inputPath": "comparison.items.2.label",
+            "key": "u2p5",
+            "label": "对比 · 条目 · 3 · 名称",
+            "maxLength": 10,
+            "slot": "text_08",
+            "type": "text",
+            "value": "组合 C"
+          },
+          {
+            "inputPath": "comparison.items.3.label",
+            "key": "u2p6",
+            "label": "对比 · 条目 · 4 · 名称",
+            "maxLength": 10,
+            "slot": "text_10",
+            "type": "text",
+            "value": "组合 D"
+          },
+          {
+            "inputPath": "comparison.items.5.label",
+            "key": "u2p8",
+            "label": "对比 · 条目 · 6 · 名称",
+            "maxLength": 10,
+            "slot": "text_15",
+            "type": "text",
+            "value": "组合 E"
+          },
+          {
+            "inputPath": "comparison.items.6.label",
+            "key": "u2p9",
+            "label": "对比 · 条目 · 7 · 名称",
+            "maxLength": 10,
+            "slot": "text_17",
+            "type": "text",
+            "value": "组合 F"
+          },
+          {
+            "inputPath": "comparison.items.7.label",
+            "key": "u2p10",
+            "label": "对比 · 条目 · 8 · 名称",
+            "maxLength": 10,
+            "slot": "text_19",
+            "type": "text",
+            "value": "组合 G"
+          },
+          {
+            "inputPath": "comparison.items.8.label",
+            "key": "u2p11",
+            "label": "对比 · 条目 · 9 · 名称",
+            "maxLength": 10,
+            "slot": "text_21",
+            "type": "text",
+            "value": "组合 H"
+          },
+          {
+            "inputPath": "comparison.versions.0",
+            "key": "u2p15",
+            "label": "对比 · 版本 · 1",
+            "maxLength": 8,
+            "slot": "text_25",
+            "type": "text",
+            "value": "入门"
+          },
+          {
+            "inputPath": "comparison.versions.1",
+            "key": "u2p16",
+            "label": "对比 · 版本 · 2",
+            "maxLength": 8,
+            "slot": "text_26",
+            "type": "text",
+            "value": "进阶"
+          },
+          {
+            "inputPath": "comparison.versions.2",
+            "key": "u2p17",
+            "label": "对比 · 版本 · 3",
+            "maxLength": 8,
+            "slot": "text_27",
+            "type": "text",
+            "value": "基础"
+          },
+          {
+            "inputPath": "comparison.versions.3",
+            "key": "u2p18",
+            "label": "对比 · 版本 · 4",
+            "maxLength": 9,
+            "slot": "text_28",
+            "type": "text",
+            "value": "扩展"
+          },
+          {
+            "inputPath": "comparison.items.4.label",
+            "key": "u2p39",
+            "label": "对比 · 条目 · 5 · 名称",
+            "maxLength": 10,
+            "slot": "grid_05_name",
+            "type": "text",
+            "value": "组合 I"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 25.9,
+          "start": 8.8
+        },
+        "start": 528,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 1
+    },
+    "s03": {
+      "bindings": {
+        "assets": [
+          "opus_hero",
+          "prev"
+        ],
+        "cues": [
+          {
+            "at": 25.9,
+            "id": "hero_from_grid",
+            "kind": "中间格放大接上场",
+            "required": false
+          },
+          {
+            "at": 29,
+            "id": "slam_word_a",
+            "kind": "结论第一词",
+            "required": true
+          },
+          {
+            "at": 30.3,
+            "id": "slam_word_b",
+            "kind": "结论第二词",
+            "required": false
+          },
+          {
+            "at": 31.4,
+            "id": "comparison_board",
+            "kind": "比较卡",
+            "required": false
+          },
+          {
+            "at": 33.15,
+            "id": "review_start",
+            "kind": "计时圈与报告",
+            "required": true
+          },
+          {
+            "at": 33.9,
+            "id": "review_note_1",
+            "kind": "审片细节一",
+            "required": false
+          },
+          {
+            "at": 34.6,
+            "id": "review_note_2",
+            "kind": "审片细节二",
+            "required": false
+          },
+          {
+            "at": 35.7,
+            "id": "review_note_3",
+            "kind": "审片细节三",
+            "required": false
+          },
+          {
+            "at": 37.7,
+            "id": "precision",
+            "kind": "评价砸字",
+            "required": true
+          },
+          {
+            "at": 38.5,
+            "id": "previous_work",
+            "kind": "作品卡入场",
+            "required": false
+          }
+        ],
+        "id": "s03",
+        "maxHoldFrames": 180,
+        "minFrames": 539,
+        "motionWindows": [
+          {
+            "end": 40.4,
+            "id": "continuous_media_full_scene",
+            "note": "Nine live sequence tiles / enlarged hero video use source-time playback and must remain at 1x.",
+            "start": 25.9
+          },
+          {
+            "anchorCue": "hero_from_grid",
+            "end": 27.0,
+            "id": "grid_to_hero",
+            "start": 25.9
+          },
+          {
+            "anchorCue": "slam_word_a",
+            "end": 30.8,
+            "id": "conclusion_slam",
+            "start": 28.8
+          },
+          {
+            "anchorCue": "comparison_board",
+            "end": 31.9,
+            "id": "compare_layout",
+            "start": 31.0
+          },
+          {
+            "anchorCue": "review_start",
+            "end": 36.3,
+            "id": "review_scan",
+            "start": 33.1
+          },
+          {
+            "anchorCue": "precision",
+            "end": 38.15,
+            "id": "precision_slam",
+            "start": 37.1
+          },
+          {
+            "anchorCue": "previous_work",
+            "end": 40.35,
+            "id": "previous_work_card",
+            "start": 38.5
+          }
+        ],
+        "role": "重点成果由九宫格放大→结论砸字→审片报告",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 21,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 113,
+                "start": 99
+              }
+            ],
+            "sourceText": "// 03 — 示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_02",
+            "inputPath": "artifact.label",
+            "label": "成果 · 名称",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 639,
+                "start": 619
+              }
+            ],
+            "sourceText": "示例方案 A · 一句话提示词 · 成片",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "conclusion.line1",
+            "label": "结论 · 第一行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 729,
+                "start": 727
+              }
+            ],
+            "sourceText": "终结",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "conclusion.line2",
+            "label": "结论 · 第二行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 771,
+                "start": 768
+              }
+            ],
+            "sourceText": "比赛。",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "comparison.groupLabel",
+            "label": "对比 · 组别名称",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1292,
+                "start": 1287
+              }
+            ],
+            "sourceText": "对比组 A",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "artifact.name",
+            "label": "成果 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1325,
+                "start": 1321
+              },
+              {
+                "end": 2145,
+                "start": 2141
+              }
+            ],
+            "sourceText": "方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "comparison.referenceContext",
+            "label": "对比 · 参考背景",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1697,
+                "start": 1687
+              }
+            ],
+            "sourceText": "// 多年专业剪辑师",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "comparison.referenceLabel",
+            "label": "对比 · 参考名称",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1813,
+                "start": 1806
+              }
+            ],
+            "sourceText": "人类 · 专业",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "comparison.direction",
+            "label": "对比 · 比较方向",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1904,
+                "start": 1900
+              }
+            ],
+            "sourceText": "完全不输",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "comparison.artifactContext",
+            "label": "对比 · 成果背景",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2032,
+                "start": 2027
+              }
+            ],
+            "sourceText": "// AI",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "metrics.minutesLabel",
+            "label": "指标 · 分钟说明",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2946,
+                "start": 2939
+              }
+            ],
+            "sourceText": "分钟 · 出片",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "review.heading",
+            "label": "审阅 · 标题",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3149,
+                "start": 3142
+              }
+            ],
+            "sourceText": "// 审片报告",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "review.checks.0.label",
+            "label": "审阅 · 检查项 · 1 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3192,
+                "start": 3188
+              }
+            ],
+            "sourceText": "转场细节",
+            "type": "text"
+          },
+          {
+            "id": "text_21",
+            "inputPath": "review.checks.1.label",
+            "label": "审阅 · 检查项 · 2 · 名称",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3209,
+                "start": 3204
+              }
+            ],
+            "sourceText": "画面流畅度",
+            "type": "text"
+          },
+          {
+            "id": "text_24",
+            "inputPath": "review.checks.2.label",
+            "label": "审阅 · 检查项 · 3 · 名称",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3230,
+                "start": 3221
+              }
+            ],
+            "sourceText": "文案 · 情绪逻辑",
+            "type": "text"
+          },
+          {
+            "id": "text_26",
+            "inputPath": "evaluation.line1",
+            "label": "评价 · 第一行",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3743,
+                "start": 3740
+              }
+            ],
+            "sourceText": "精准得",
+            "type": "text"
+          },
+          {
+            "id": "text_27",
+            "inputPath": "evaluation.line2",
+            "label": "评价 · 第二行",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3766,
+                "start": 3763
+              }
+            ],
+            "sourceText": "离谱。",
+            "type": "text"
+          },
+          {
+            "id": "text_28",
+            "inputPath": "previousWork.label",
+            "label": "上期作品 · 名称",
+            "maxChars": 25,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4031,
+                "start": 4014
+              }
+            ],
+            "sourceText": "// 上一条作品 · 感兴趣可以翻",
+            "type": "text"
+          },
+          {
+            "id": "review_minutes",
+            "inputPath": "metrics.minutes",
+            "label": "指标 · 分钟数",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "Math.round(rp * 30)",
+            "sourceSpans": [
+              {
+                "end": 5632,
+                "start": 5613
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "Math.round(rp * {value})"
+          },
+          {
+            "aspect": "16:9",
+            "id": "opus_hero",
+            "inputPath": "artifact.media",
+            "label": "成果 · 媒体素材",
+            "required": true,
+            "role": "artifact.media",
+            "sourceAsset": "sc/opus_hero/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "prev",
+            "inputPath": "previousWork.media",
+            "label": "上期作品 · 媒体素材",
+            "required": true,
+            "role": "previousWork.media",
+            "sourceAsset": "sc/prev/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "id": "demo_disclaimer",
+            "inputPath": "comparison.disclaimer",
+            "label": "对比 · 性质说明",
+            "maxChars": 15,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1200,
+                "start": 1189
+              }
+            ],
+            "sourceText": "DEMO · 示意比较",
+            "type": "text"
+          },
+          {
+            "id": "rank_label",
+            "inputPath": "comparison.resultLabel",
+            "label": "对比 · 结果名称",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1489,
+                "start": 1485
+              }
+            ],
+            "sourceText": "No.1",
+            "type": "text"
+          },
+          {
+            "id": "review_status",
+            "inputPath": "review.statusLabel",
+            "label": "审阅 · 状态说明",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3669,
+                "start": 3665
+              }
+            ],
+            "sourceText": "PASS",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 40.4,
+          "start": 25.9
+        },
+        "sourceBlockSha256": "8878f3de6e3fc995ca0a88eaaf89a6ea51a63e7ba863bd56a252951e76aa26fb",
+        "source_scene_index": 2
+      },
+      "code": "90874259aa9358f6c6bf98471759b63d9baccdcb4d4cd422fa95fd51fbeb06cb",
+      "model": {
+        "end": 2424,
+        "frameCount": 870,
+        "height": 1920,
+        "id": "s03",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u3p1",
+            "label": "章节",
+            "maxLength": 21,
+            "slot": "text_00",
+            "type": "text",
+            "value": "03 · 审阅示意"
+          },
+          {
+            "inputPath": "artifact.label",
+            "key": "u3p2",
+            "label": "成果 · 名称",
+            "maxLength": 30,
+            "slot": "text_02",
+            "type": "text",
+            "value": "入选样本"
+          },
+          {
+            "inputPath": "conclusion.line1",
+            "key": "u3p3",
+            "label": "结论 · 第一行",
+            "maxLength": 8,
+            "slot": "text_03",
+            "type": "text",
+            "value": "看见"
+          },
+          {
+            "inputPath": "conclusion.line2",
+            "key": "u3p4",
+            "label": "结论 · 第二行",
+            "maxLength": 8,
+            "slot": "text_04",
+            "type": "text",
+            "value": "差异"
+          },
+          {
+            "inputPath": "comparison.disclaimer",
+            "key": "u3p22",
+            "label": "对比 · 性质说明",
+            "maxLength": 15,
+            "slot": "demo_disclaimer",
+            "type": "text",
+            "value": "画面示意"
+          },
+          {
+            "inputPath": "comparison.resultLabel",
+            "key": "u3p23",
+            "label": "对比 · 结果名称",
+            "maxLength": 8,
+            "slot": "rank_label",
+            "type": "text",
+            "value": "首选"
+          },
+          {
+            "inputPath": "review.statusLabel",
+            "key": "u3p24",
+            "label": "审阅 · 状态说明",
+            "maxLength": 8,
+            "slot": "review_status",
+            "type": "text",
+            "value": "完成"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 40.4,
+          "start": 25.9
+        },
+        "start": 1554,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 2
+    },
+    "s04": {
+      "bindings": {
+        "assets": [
+          "cat_explain",
+          "cat_fun",
+          "cat_story",
+          "cat_mv",
+          "wall",
+          "mv_lens",
+          "wall_badge_icon"
+        ],
+        "cues": [
+          {
+            "at": 40.4,
+            "id": "category_title",
+            "kind": "跨品类标题",
+            "required": true
+          },
+          {
+            "at": 43.17,
+            "id": "category_1",
+            "kind": "第一张作品卡",
+            "required": false
+          },
+          {
+            "at": 43.75,
+            "id": "category_2",
+            "kind": "第二张作品卡",
+            "required": false
+          },
+          {
+            "at": 44.33,
+            "id": "category_3",
+            "kind": "第三张作品卡",
+            "required": false
+          },
+          {
+            "at": 45.1,
+            "id": "category_4",
+            "kind": "第四张作品卡",
+            "required": false
+          },
+          {
+            "at": 45.55,
+            "id": "wall_expand",
+            "kind": "满屏作品墙",
+            "required": true
+          },
+          {
+            "at": 47.3,
+            "id": "quality",
+            "kind": "质量结论",
+            "required": false
+          },
+          {
+            "at": 49,
+            "id": "cross_out",
+            "kind": "划掉流水线",
+            "required": false
+          },
+          {
+            "at": 49.75,
+            "id": "camera_demo",
+            "kind": "镜头语言演示",
+            "required": true
+          },
+          {
+            "at": 51.05,
+            "id": "narrative_arc",
+            "kind": "起承转合弧线",
+            "required": false
+          }
+        ],
+        "id": "s04",
+        "maxHoldFrames": 180,
+        "minFrames": 458,
+        "motionWindows": [
+          {
+            "anchorCue": "category_title",
+            "end": 42.7,
+            "id": "category_head",
+            "start": 40.4
+          },
+          {
+            "anchorCue": "category_1",
+            "end": 45.55,
+            "id": "four_category_tiles",
+            "start": 43.17
+          },
+          {
+            "anchorCue": "wall_expand",
+            "end": 48.3,
+            "id": "wall_and_quality",
+            "start": 45.55
+          },
+          {
+            "anchorCue": "cross_out",
+            "end": 49.2,
+            "id": "crossout",
+            "start": 48.3
+          },
+          {
+            "anchorCue": "camera_demo",
+            "end": 52.6,
+            "id": "camera_and_arc",
+            "start": 49.75
+          }
+        ],
+        "role": "跨品类四卡→大作品墙→反模板→镜头语言",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 17,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 174,
+                "start": 163
+              }
+            ],
+            "sourceText": "// 04 — 全品类",
+            "type": "text"
+          },
+          {
+            "id": "text_02",
+            "inputPath": "scope.connector",
+            "label": "范围 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 262,
+                "start": 260
+              }
+            ],
+            "sourceText": "不止",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "scope.initial",
+            "label": "范围 · 起始项",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 285,
+                "start": 282
+              }
+            ],
+            "sourceText": "口播。",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "scope.heading",
+            "label": "范围 · 标题",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 308,
+                "start": 305
+              }
+            ],
+            "sourceText": "全品类",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "scope.conclusion",
+            "label": "范围 · 结论",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 359,
+                "start": 354
+              }
+            ],
+            "sourceText": "测了个遍。",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "categories.0.label",
+            "label": "分类 · 1 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 412,
+                "start": 408
+              }
+            ],
+            "sourceText": "知识讲解",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "categories.0.note",
+            "label": "分类 · 1 · 说明",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 450,
+                "start": 438
+              }
+            ],
+            "sourceText": "// explainer",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "categories.1.label",
+            "label": "分类 · 2 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 460,
+                "start": 456
+              }
+            ],
+            "sourceText": "趣味解说",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "categories.1.note",
+            "label": "分类 · 2 · 说明",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 495,
+                "start": 482
+              }
+            ],
+            "sourceText": "// commentary",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "categories.2.label",
+            "label": "分类 · 3 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 505,
+                "start": 501
+              }
+            ],
+            "sourceText": "剧情短片",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "categories.2.note",
+            "label": "分类 · 3 · 说明",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 542,
+                "start": 529
+              }
+            ],
+            "sourceText": "// short film",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "categories.3.label",
+            "label": "分类 · 4 · 名称",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 553,
+                "start": 548
+              }
+            ],
+            "sourceText": "音乐 MV",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "categories.3.note",
+            "label": "分类 · 4 · 说明",
+            "maxChars": 21,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 587,
+                "start": 573
+              }
+            ],
+            "sourceText": "// music video",
+            "type": "text"
+          },
+          {
+            "id": "text_14",
+            "inputPath": "wall.attribution",
+            "label": "作品墙 · 来源说明",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2355,
+                "start": 2336
+              }
+            ],
+            "sourceText": "// 网络优秀作品收集 · 非个人原创",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "wall.countLabel",
+            "label": "作品墙 · 数量说明",
+            "maxChars": 27,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2503,
+                "start": 2485
+              }
+            ],
+            "sourceText": "条 · 示例素材 · 请填写实际来源",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "claim.line1",
+            "label": "主张 · 第一行",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2632,
+                "start": 2626
+              }
+            ],
+            "sourceText": "全能靠 AI",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "claim.line2",
+            "label": "主张 · 第二行",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2655,
+                "start": 2652
+              }
+            ],
+            "sourceText": "共创出",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "claim.line3",
+            "label": "主张 · 第三行",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2681,
+                "start": 2675
+              }
+            ],
+            "sourceText": "高质量成片。",
+            "type": "text"
+          },
+          {
+            "id": "text_20",
+            "inputPath": "template.label",
+            "label": "模板 · 名称",
+            "maxChars": 17,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3315,
+                "start": 3304
+              }
+            ],
+            "sourceText": "template_01",
+            "type": "text"
+          },
+          {
+            "id": "text_38",
+            "inputPath": "contrast.line1",
+            "label": "对照 · 第一行",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3819,
+                "start": 3813
+              }
+            ],
+            "sourceText": "不是套模板的",
+            "type": "text"
+          },
+          {
+            "id": "text_39",
+            "inputPath": "contrast.line2",
+            "label": "对照 · 第二行",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3850,
+                "start": 3847
+              }
+            ],
+            "sourceText": "流水线",
+            "type": "text"
+          },
+          {
+            "id": "text_40",
+            "inputPath": "lens.wideLabel",
+            "label": "镜头 · 范围名称",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4890,
+                "start": 4883
+              }
+            ],
+            "sourceText": "远景 · WS",
+            "type": "text"
+          },
+          {
+            "id": "text_41",
+            "inputPath": "lens.connector",
+            "label": "镜头 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5106,
+                "start": 5105
+              },
+              {
+                "end": 5348,
+                "start": 5347
+              }
+            ],
+            "sourceText": "有",
+            "type": "text"
+          },
+          {
+            "id": "text_42",
+            "inputPath": "lens.heading",
+            "label": "镜头 · 标题",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5142,
+                "start": 5138
+              }
+            ],
+            "sourceText": "镜头语言",
+            "type": "text"
+          },
+          {
+            "id": "text_44",
+            "inputPath": "rhythm.heading",
+            "label": "节奏 · 标题",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5384,
+                "start": 5380
+              }
+            ],
+            "sourceText": "叙事节奏",
+            "type": "text"
+          },
+          {
+            "id": "text_45",
+            "inputPath": "rhythm.parts.0",
+            "label": "节奏 · 拆解项 · 1",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5885,
+                "start": 5884
+              }
+            ],
+            "sourceText": "起",
+            "type": "text"
+          },
+          {
+            "id": "text_46",
+            "inputPath": "rhythm.parts.1",
+            "label": "节奏 · 拆解项 · 2",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5901,
+                "start": 5900
+              }
+            ],
+            "sourceText": "承",
+            "type": "text"
+          },
+          {
+            "id": "text_47",
+            "inputPath": "rhythm.parts.2",
+            "label": "节奏 · 拆解项 · 3",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5918,
+                "start": 5917
+              }
+            ],
+            "sourceText": "转",
+            "type": "text"
+          },
+          {
+            "id": "text_48",
+            "inputPath": "rhythm.parts.3",
+            "label": "节奏 · 拆解项 · 4",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5934,
+                "start": 5933
+              }
+            ],
+            "sourceText": "合",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "cat_explain",
+            "inputPath": "categories.0.media",
+            "label": "分类 · 1 · 媒体素材",
+            "required": true,
+            "role": "categories.0.media",
+            "sourceAsset": "sc/cat_explain/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "cat_fun",
+            "inputPath": "categories.1.media",
+            "label": "分类 · 2 · 媒体素材",
+            "required": true,
+            "role": "categories.1.media",
+            "sourceAsset": "sc/cat_fun/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "cat_story",
+            "inputPath": "categories.2.media",
+            "label": "分类 · 3 · 媒体素材",
+            "required": true,
+            "role": "categories.2.media",
+            "sourceAsset": "sc/cat_story/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "cat_mv",
+            "inputPath": "categories.3.media",
+            "label": "分类 · 4 · 媒体素材",
+            "required": true,
+            "role": "categories.3.media",
+            "sourceAsset": "sc/cat_mv/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "id": "wall",
+            "inputPath": "wall.media",
+            "label": "作品墙 · 媒体素材",
+            "required": true,
+            "role": "wall.media",
+            "sourceAsset": "sc/wall/{000..388}.jpg",
+            "type": "wall-sprites"
+          },
+          {
+            "aspect": "16:9",
+            "id": "mv_lens",
+            "inputPath": "lens.media",
+            "label": "镜头 · 媒体素材",
+            "required": true,
+            "role": "lens.media",
+            "sourceAsset": "sc/mv_lens/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "id": "lens_push",
+            "inputPath": "lens.pushLabel",
+            "label": "镜头 · 推进说明",
+            "maxChars": 14,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8481,
+                "start": 8471
+              }
+            ],
+            "sourceText": "推镜 · Dolly",
+            "type": "dynamicText"
+          },
+          {
+            "id": "lens_track",
+            "inputPath": "lens.trackLabel",
+            "label": "镜头 · 路线标签",
+            "maxChars": 17,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8498,
+                "start": 8485
+              }
+            ],
+            "sourceText": "跟拍 · Tracking",
+            "type": "dynamicText"
+          },
+          {
+            "id": "lens_close",
+            "inputPath": "lens.closeLabel",
+            "label": "镜头 · 收束说明",
+            "maxChars": 11,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 8509,
+                "start": 8502
+              }
+            ],
+            "sourceText": "特写 · CU",
+            "type": "dynamicText"
+          },
+          {
+            "aspect": "1:1",
+            "id": "wall_badge_icon",
+            "inputPath": "wall.icon",
+            "label": "作品墙 · 图标",
+            "required": true,
+            "role": "wall.icon",
+            "sourceAsset": "assets/wall-badge.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 52.7,
+          "start": 40.4
+        },
+        "sourceBlockSha256": "bec628dc5e899c2b01ab4775ab131218b4526de2ac23079d7b90514116842760",
+        "source_scene_index": 3
+      },
+      "code": "1148a8b6bb24db30db0ed9420d2b6a6f3b990883fdf377e13126def7f218212d",
+      "model": {
+        "end": 3162,
+        "frameCount": 738,
+        "height": 1920,
+        "id": "s04",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "wall.attribution",
+            "key": "u4p14",
+            "label": "作品墙 · 来源说明",
+            "maxLength": 28,
+            "slot": "text_14",
+            "type": "text",
+            "value": "作品陈列 · 示意"
+          },
+          {
+            "inputPath": "wall.countLabel",
+            "key": "u4p15",
+            "label": "作品墙 · 数量说明",
+            "maxLength": 27,
+            "slot": "text_16",
+            "type": "text",
+            "value": "项 · 画面示意"
+          },
+          {
+            "inputPath": "template.label",
+            "key": "u4p19",
+            "label": "模板 · 名称",
+            "maxLength": 17,
+            "slot": "text_20",
+            "type": "text",
+            "value": "场景练习"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 52.7,
+          "start": 40.4
+        },
+        "start": 2424,
+        "wall": true,
+        "width": 1080
+      },
+      "order": 3
+    },
+    "s05": {
+      "bindings": {
+        "assets": [
+          "app_logo",
+          "soft_match",
+          "soft_tpl",
+          "opus_hero"
+        ],
+        "cues": [
+          {
+            "at": 52.7,
+            "id": "shock",
+            "kind": "震惊画面",
+            "required": false
+          },
+          {
+            "at": 54.87,
+            "id": "crack",
+            "kind": "红色裂纹与打击",
+            "required": true
+          },
+          {
+            "at": 55.4,
+            "id": "identity",
+            "kind": "人物身份卡",
+            "required": false
+          },
+          {
+            "at": 57.9,
+            "id": "software_window",
+            "kind": "软件录屏窗口",
+            "required": true
+          },
+          {
+            "at": 61.3,
+            "id": "software_detail",
+            "kind": "切换录屏功能与加速",
+            "required": false
+          },
+          {
+            "at": 66.37,
+            "id": "competition",
+            "kind": "竞争对象入场",
+            "required": true
+          },
+          {
+            "at": 68.3,
+            "id": "lane_result",
+            "kind": "赛道结果砸字",
+            "required": false
+          }
+        ],
+        "id": "s05",
+        "maxHoldFrames": 180,
+        "minFrames": 621,
+        "motionWindows": [
+          {
+            "anchorCue": "crack",
+            "end": 55.3,
+            "id": "shock_crack",
+            "start": 54.1
+          },
+          {
+            "anchorCue": "identity",
+            "end": 56.1,
+            "id": "identity_card",
+            "start": 55.4
+          },
+          {
+            "anchorCue": "software_window",
+            "end": 66.3,
+            "id": "portrait_software_video",
+            "start": 57.4
+          },
+          {
+            "anchorCue": "competition",
+            "end": 69.4,
+            "id": "competition_takeover",
+            "start": 66.3
+          }
+        ],
+        "role": "情绪反转→身份卡→软件录屏→竞赛道",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 23,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 137,
+                "start": 122
+              }
+            ],
+            "sourceText": "// 05 — 震撼，也是打击",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "reaction.connector",
+            "label": "感受 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 278,
+                "start": 275
+              }
+            ],
+            "sourceText": "不仅是",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "reaction.positive",
+            "label": "感受 · 积极感受",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 301,
+                "start": 298
+              }
+            ],
+            "sourceText": "震撼，",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "reaction.negative",
+            "label": "感受 · 消极感受",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 494,
+                "start": 489
+              }
+            ],
+            "sourceText": "也是打击。",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "identity.context",
+            "label": "身份 · 背景说明",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1219,
+                "start": 1210
+              }
+            ],
+            "sourceText": "// 示例身份标签",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "identity.name",
+            "label": "身份 · 名称",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1316,
+                "start": 1311
+              }
+            ],
+            "sourceText": "示例创作者",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "software.name",
+            "label": "软件 · 名称",
+            "maxChars": 27,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1507,
+                "start": 1489
+              }
+            ],
+            "sourceText": "示例软件 · Example App",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "software.features.0.label",
+            "label": "软件 · 功能 · 1 · 名称",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1534,
+                "start": 1529
+              }
+            ],
+            "sourceText": "AI 匹配",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "software.features.0.description",
+            "label": "软件 · 功能 · 1 · 说明",
+            "maxChars": 38,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1564,
+                "start": 1538
+              }
+            ],
+            "sourceText": "镜头 · 动画 · 音效 · 素材 · 一键自动匹配",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "software.features.1.label",
+            "label": "软件 · 功能 · 2 · 名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1579,
+                "start": 1576
+              }
+            ],
+            "sourceText": "模板库",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "software.features.1.description",
+            "label": "软件 · 功能 · 2 · 说明",
+            "maxChars": 41,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1611,
+                "start": 1583
+              }
+            ],
+            "sourceText": "预设 / 素材模板 / Lottie 动效 / 定制动画",
+            "type": "text"
+          },
+          {
+            "id": "text_14",
+            "inputPath": "software.playbackLabel",
+            "label": "软件 · 播放说明",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2142,
+                "start": 2135
+              }
+            ],
+            "sourceText": "▶▶ 2.4×",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "work.context",
+            "label": "作品 · 背景说明",
+            "maxChars": 23,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2254,
+                "start": 2239
+              }
+            ],
+            "sourceText": "// 今年年初 · 一直在死磕",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "work.title",
+            "label": "作品 · 标题",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2374,
+                "start": 2365
+              }
+            ],
+            "sourceText": "AI 自动剪辑工具",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "pain.context",
+            "label": "困难 · 背景说明",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2523,
+                "start": 2514
+              }
+            ],
+            "sourceText": "示例痛点 · 制作",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "pain.claim",
+            "label": "困难 · 主张",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2555,
+                "start": 2551
+              }
+            ],
+            "sourceText": "太费时间",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "competition.context",
+            "label": "比较 · 背景说明",
+            "maxChars": 21,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2838,
+                "start": 2824
+              }
+            ],
+            "sourceText": "对比组 A · 这波版本更新",
+            "type": "text"
+          },
+          {
+            "id": "text_20",
+            "inputPath": "competition.participants.0",
+            "label": "比较 · 参与者 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2972,
+                "start": 2966
+              }
+            ],
+            "sourceText": "示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_22",
+            "inputPath": "competition.participants.1",
+            "label": "比较 · 参与者 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2980,
+                "start": 2976
+              }
+            ],
+            "sourceText": "示例软件",
+            "type": "text"
+          },
+          {
+            "id": "text_24",
+            "inputPath": "competition.participants.2",
+            "label": "比较 · 参与者 · 3",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2988,
+                "start": 2984
+              }
+            ],
+            "sourceText": "传统剪辑",
+            "type": "text"
+          },
+          {
+            "id": "text_26",
+            "inputPath": "conclusion.line1",
+            "label": "结论 · 第一行",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3717,
+                "start": 3712
+              }
+            ],
+            "sourceText": "赛道格局，",
+            "type": "text"
+          },
+          {
+            "id": "text_27",
+            "inputPath": "conclusion.line2",
+            "label": "结论 · 第二行",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3740,
+                "start": 3737
+              }
+            ],
+            "sourceText": "改写。",
+            "type": "text"
+          },
+          {
+            "aspect": "1:1",
+            "id": "app_logo",
+            "inputPath": "software.logo",
+            "label": "软件 · 标识",
+            "required": true,
+            "role": "software.logo",
+            "sourceAsset": "assets/app-logo.png",
+            "type": "image"
+          },
+          {
+            "aspect": "preserve",
+            "id": "soft_match",
+            "inputPath": "software.features.0.media",
+            "label": "软件 · 功能 · 1 · 媒体素材",
+            "required": true,
+            "role": "software.features.0.media",
+            "sourceAsset": "sc/soft_match/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "preserve",
+            "id": "soft_tpl",
+            "inputPath": "software.features.1.media",
+            "label": "软件 · 功能 · 2 · 媒体素材",
+            "required": true,
+            "role": "software.features.1.media",
+            "sourceAsset": "sc/soft_tpl/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "opus_hero",
+            "inputPath": "competition.artifact",
+            "label": "比较 · 成果",
+            "required": true,
+            "role": "competition.artifact",
+            "sourceAsset": "sc/opus_hero/f_%04d.jpg",
+            "type": "sequence"
+          }
+        ],
+        "source": {
+          "end": 69.4,
+          "start": 52.7
+        },
+        "sourceBlockSha256": "a2837ae80687ba1d27ef4961bedfbc6039d7e373ea67c11524ee1c50872f6fe7",
+        "source_scene_index": 4
+      },
+      "code": "5104afef1d69a80fe1ca575e43d5258de86a2e2861e59a96ca0e3e5ad8195a3e",
+      "model": {
+        "end": 4164,
+        "frameCount": 1002,
+        "height": 1920,
+        "id": "s05",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "identity.context",
+            "key": "u5p5",
+            "label": "身份 · 背景说明",
+            "maxLength": 14,
+            "slot": "text_07",
+            "type": "text",
+            "value": "体验分享"
+          },
+          {
+            "inputPath": "identity.name",
+            "key": "u5p6",
+            "label": "身份 · 名称",
+            "maxLength": 9,
+            "slot": "text_08",
+            "type": "text",
+            "value": "讲述者"
+          },
+          {
+            "inputPath": "software.name",
+            "key": "u5p7",
+            "label": "软件 · 名称",
+            "maxLength": 27,
+            "slot": "text_09",
+            "type": "text",
+            "value": "画面编辑器"
+          },
+          {
+            "inputPath": "software.playbackLabel",
+            "key": "u5p12",
+            "label": "软件 · 播放说明",
+            "maxLength": 11,
+            "slot": "text_14",
+            "type": "text",
+            "value": "回放"
+          },
+          {
+            "inputPath": "pain.context",
+            "key": "u5p15",
+            "label": "困难 · 背景说明",
+            "maxLength": 14,
+            "slot": "text_17",
+            "type": "text",
+            "value": "工作观察"
+          },
+          {
+            "inputPath": "competition.participants.0",
+            "key": "u5p18",
+            "label": "比较 · 参与者 · 1",
+            "maxLength": 10,
+            "slot": "text_20",
+            "type": "text",
+            "value": "画面方案"
+          },
+          {
+            "inputPath": "competition.participants.1",
+            "key": "u5p19",
+            "label": "比较 · 参与者 · 2",
+            "maxLength": 8,
+            "slot": "text_22",
+            "type": "text",
+            "value": "编辑器"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 69.4,
+          "start": 52.7
+        },
+        "start": 3162,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 4
+    },
+    "s06": {
+      "bindings": {
+        "assets": [
+          "presenter"
+        ],
+        "cues": [
+          {
+            "at": 69.4,
+            "id": "iteration",
+            "kind": "迭代速度",
+            "required": true
+          },
+          {
+            "at": 70.2,
+            "id": "timeline",
+            "kind": "时间轴变化",
+            "required": false
+          },
+          {
+            "at": 71,
+            "id": "competitors",
+            "kind": "竞品进入",
+            "required": false
+          },
+          {
+            "at": 73.4,
+            "id": "fast_lane",
+            "kind": "快车道",
+            "required": true
+          },
+          {
+            "at": 75.85,
+            "id": "account",
+            "kind": "账号卡",
+            "required": true
+          },
+          {
+            "at": 77.05,
+            "id": "account_commit",
+            "kind": "账号动作确认",
+            "required": false
+          }
+        ],
+        "id": "s06",
+        "maxHoldFrames": 180,
+        "minFrames": 324,
+        "motionWindows": [
+          {
+            "anchorCue": "iteration",
+            "end": 70.7,
+            "id": "iteration_ticks",
+            "start": 69.4
+          },
+          {
+            "anchorCue": "fast_lane",
+            "end": 75.7,
+            "id": "highway",
+            "start": 70.95
+          },
+          {
+            "anchorCue": "account",
+            "end": 78.05,
+            "id": "account_card",
+            "start": 75.85
+          }
+        ],
+        "role": "时间轴迭代→竞争者进场→账号卡",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 17,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 144,
+                "start": 133
+              }
+            ],
+            "sourceText": "// 06 — 快车道",
+            "type": "text"
+          },
+          {
+            "id": "text_02",
+            "inputPath": "timeline.subject",
+            "label": "时间轴 · 主题",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 234,
+                "start": 230
+              }
+            ],
+            "sourceText": "大模型的",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "timeline.heading",
+            "label": "时间轴 · 标题",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 259,
+                "start": 255
+              }
+            ],
+            "sourceText": "迭代速度",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "timeline.startLabel",
+            "label": "时间轴 · 起始标签",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 923,
+                "start": 919
+              }
+            ],
+            "sourceText": "2023",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "timeline.endLabel",
+            "label": "时间轴 · 末端标签",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1019,
+                "start": 1016
+              }
+            ],
+            "sourceText": "NOW",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "competitors.0",
+            "label": "比较对象 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1134,
+                "start": 1128
+              }
+            ],
+            "sourceText": "示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "competitors.1",
+            "label": "比较对象 · 2",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1169,
+                "start": 1164
+              }
+            ],
+            "sourceText": "对比组 B",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "competitors.2",
+            "label": "比较对象 · 3",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1217,
+                "start": 1212
+              }
+            ],
+            "sourceText": "对比组 C",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "conclusion.line1",
+            "label": "结论 · 第一行",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2476,
+                "start": 2466
+              }
+            ],
+            "sourceText": "AI + 内容创作，",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "conclusion.line2",
+            "label": "结论 · 第二行",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2503,
+                "start": 2497
+              }
+            ],
+            "sourceText": "驶入快车道。",
+            "type": "text"
+          },
+          {
+            "id": "text_14",
+            "inputPath": "account.context",
+            "label": "账号 · 背景说明",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3049,
+                "start": 3037
+              }
+            ],
+            "sourceText": "// 第一时间 · 启动",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "brand.line1",
+            "label": "本期品牌 · 第一行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3160,
+                "start": 3158
+              }
+            ],
+            "sourceText": "示例",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "brand.line2",
+            "label": "本期品牌 · 第二行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3194,
+                "start": 3192
+              }
+            ],
+            "sourceText": "品牌",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "account.description",
+            "label": "账号 · 说明",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3317,
+                "start": 3301
+              }
+            ],
+            "sourceText": "创作者简介 · 请按本期内容填写",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "account.startLabel",
+            "label": "账号 · 起始标签",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3733,
+                "start": 3729
+              }
+            ],
+            "sourceText": "开始时间",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "account.dayPrefix",
+            "label": "账号 · 天数前缀",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3738,
+                "start": 3737
+              }
+            ],
+            "sourceText": "第",
+            "type": "text"
+          },
+          {
+            "id": "text_21",
+            "inputPath": "account.dayUnit",
+            "label": "账号 · 天数单位",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3761,
+                "start": 3760
+              }
+            ],
+            "sourceText": "天",
+            "type": "text"
+          },
+          {
+            "id": "text_22",
+            "inputPath": "account.hoursLabel",
+            "label": "账号 · 小时说明",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3771,
+                "start": 3767
+              }
+            ],
+            "sourceText": "消耗时间",
+            "type": "text"
+          },
+          {
+            "id": "text_24",
+            "inputPath": "account.hoursUnit",
+            "label": "账号 · 小时单位",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3798,
+                "start": 3796
+              }
+            ],
+            "sourceText": "小时",
+            "type": "text"
+          },
+          {
+            "id": "text_25",
+            "inputPath": "account.followersLabel",
+            "label": "账号 · 关注数说明",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3807,
+                "start": 3804
+              }
+            ],
+            "sourceText": "粉丝数",
+            "type": "text"
+          },
+          {
+            "id": "text_27",
+            "inputPath": "account.incomeLabel",
+            "label": "账号 · 收入说明",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3839,
+                "start": 3837
+              }
+            ],
+            "sourceText": "收入",
+            "type": "text"
+          },
+          {
+            "id": "text_28",
+            "inputPath": "account.currency",
+            "label": "账号 · 金额单位",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3844,
+                "start": 3843
+              }
+            ],
+            "sourceText": "¥",
+            "type": "text"
+          },
+          {
+            "id": "account_days",
+            "inputPath": "account.days",
+            "label": "账号 · 天数",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "counter(t, 76.4, 77.0, 0, 3)",
+            "sourceSpans": [
+              {
+                "end": 5776,
+                "start": 5748
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "counter(t, 76.4, 77.0, 0, {value})"
+          },
+          {
+            "id": "account_hours",
+            "inputPath": "account.hours",
+            "label": "账号 · 小时数",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "counter(t, 76.6, 77.2, 0, 5)",
+            "sourceSpans": [
+              {
+                "end": 5838,
+                "start": 5810
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "counter(t, 76.6, 77.2, 0, {value})"
+          },
+          {
+            "id": "account_followers",
+            "inputPath": "account.followers",
+            "label": "账号 · 关注数",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "counter(t, 76.8, 77.7, 0, 5822)",
+            "sourceSpans": [
+              {
+                "end": 5903,
+                "start": 5872
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "counter(t, 76.8, 77.7, 0, {value})"
+          },
+          {
+            "aspect": "1:1",
+            "id": "presenter",
+            "inputPath": "account.avatar",
+            "label": "账号 · 头像",
+            "required": true,
+            "role": "account.avatar",
+            "sourceAsset": "assets/presenter.png",
+            "type": "image"
+          },
+          {
+            "id": "account_income",
+            "inputPath": "account.income",
+            "label": "账号 · 收入数值",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "sv[3].textContent = '0'",
+            "sourceSpans": [
+              {
+                "end": 5929,
+                "start": 5906
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "sv[3].textContent = String({value})"
+          }
+        ],
+        "source": {
+          "end": 78.1,
+          "start": 69.4
+        },
+        "sourceBlockSha256": "7b3edf2c4ea16c375c905bb912d1043c220a5c1fb1f91bcd7784d4056d7c0672",
+        "source_scene_index": 5
+      },
+      "code": "d0de31b5dfdd12147fe4724ea712c26719118cf10a06ab2a0d280e91d2a8c875",
+      "model": {
+        "end": 4686,
+        "frameCount": 522,
+        "height": 1920,
+        "id": "s06",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "timeline.subject",
+            "key": "u6p2",
+            "label": "时间轴 · 主题",
+            "maxLength": 8,
+            "slot": "text_02",
+            "type": "text",
+            "value": "大模型的"
+          },
+          {
+            "inputPath": "timeline.startLabel",
+            "key": "u6p4",
+            "label": "时间轴 · 起始标签",
+            "maxLength": 8,
+            "slot": "text_04",
+            "type": "text",
+            "value": "起点"
+          },
+          {
+            "inputPath": "competitors.0",
+            "key": "u6p6",
+            "label": "比较对象 · 1",
+            "maxLength": 10,
+            "slot": "text_07",
+            "type": "text",
+            "value": "工作台"
+          },
+          {
+            "inputPath": "brand.line1",
+            "key": "u6p12",
+            "label": "本期品牌 · 第一行",
+            "maxLength": 8,
+            "slot": "text_15",
+            "type": "text",
+            "value": "设计"
+          },
+          {
+            "inputPath": "brand.line2",
+            "key": "u6p13",
+            "label": "本期品牌 · 第二行",
+            "maxLength": 8,
+            "slot": "text_16",
+            "type": "text",
+            "value": "手记"
+          },
+          {
+            "inputPath": "account.description",
+            "key": "u6p14",
+            "label": "账号 · 说明",
+            "maxLength": 24,
+            "slot": "text_17",
+            "type": "text",
+            "value": "作者资料 · 示意"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 78.1,
+          "start": 69.4
+        },
+        "start": 4164,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 5
+    },
+    "s07": {
+      "bindings": {
+        "assets": [
+          "work",
+          "coding"
+        ],
+        "cues": [
+          {
+            "at": 78.1,
+            "id": "before",
+            "kind": "过去流程",
+            "required": true
+          },
+          {
+            "at": 80.3,
+            "id": "process",
+            "kind": "写稿拍摄剪辑",
+            "required": false
+          },
+          {
+            "at": 82.15,
+            "id": "time_shift",
+            "kind": "一小时目标",
+            "required": true
+          },
+          {
+            "at": 83.3,
+            "id": "work_video",
+            "kind": "工作录屏",
+            "required": false
+          },
+          {
+            "at": 85.1,
+            "id": "output",
+            "kind": "每天产出",
+            "required": true
+          },
+          {
+            "at": 87.4,
+            "id": "code_video",
+            "kind": "代码录屏",
+            "required": false
+          }
+        ],
+        "id": "s07",
+        "maxHoldFrames": 180,
+        "minFrames": 432,
+        "motionWindows": [
+          {
+            "anchorCue": "before",
+            "end": 82.1,
+            "id": "old_workflow",
+            "start": 78.1
+          },
+          {
+            "anchorCue": "time_shift",
+            "end": 83.15,
+            "id": "time_compression",
+            "start": 82.15
+          },
+          {
+            "anchorCue": "work_video",
+            "end": 87.5,
+            "id": "work_and_output",
+            "start": 83.3
+          },
+          {
+            "anchorCue": "code_video",
+            "end": 89.7,
+            "id": "coding_clip",
+            "start": 87.4
+          }
+        ],
+        "role": "旧工作流→时间压缩→工作/代码录屏",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 17,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 207,
+                "start": 196
+              }
+            ],
+            "sourceText": "// 07 — 一小时",
+            "type": "text"
+          },
+          {
+            "id": "text_02",
+            "inputPath": "before.context",
+            "label": "变化前 · 背景说明",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 298,
+                "start": 293
+              }
+            ],
+            "sourceText": "放在以前，",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "before.subject",
+            "label": "变化前 · 主题",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 323,
+                "start": 318
+              }
+            ],
+            "sourceText": "做一条视频",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "comparison.durationUnit",
+            "label": "对比 · 时间单位",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 827,
+                "start": 825
+              }
+            ],
+            "sourceText": "1h",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "workflow.steps.0",
+            "label": "工作流 · 步骤 · 1",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 376,
+                "start": 374
+              }
+            ],
+            "sourceText": "写稿",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "workflow.steps.1",
+            "label": "工作流 · 步骤 · 2",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 390,
+                "start": 388
+              }
+            ],
+            "sourceText": "拍摄",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "workflow.steps.2",
+            "label": "工作流 · 步骤 · 3",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 405,
+                "start": 403
+              }
+            ],
+            "sourceText": "剪辑",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "before.durationLabel",
+            "label": "变化前 · 时间说明",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1232,
+                "start": 1225
+              }
+            ],
+            "sourceText": "≈ 1–2 天",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "after.context",
+            "label": "变化后 · 背景说明",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1541,
+                "start": 1537
+              }
+            ],
+            "sourceText": "现在 →",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "after.durationLabel",
+            "label": "变化后 · 时间说明",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1645,
+                "start": 1641
+              }
+            ],
+            "sourceText": "1 小时",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "schedule.context",
+            "label": "日程 · 背景说明",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2449,
+                "start": 2440
+              }
+            ],
+            "sourceText": "// 每天 24h",
+            "type": "text"
+          },
+          {
+            "id": "text_12",
+            "inputPath": "schedule.workLabel",
+            "label": "日程 · 作品名称",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2517,
+                "start": 2510
+              }
+            ],
+            "sourceText": "AI 开发工作",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "schedule.creationLabel",
+            "label": "日程 · 创作说明",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2606,
+                "start": 2596
+              }
+            ],
+            "sourceText": "+ 1h 示例创作者",
+            "type": "text"
+          },
+          {
+            "id": "text_14",
+            "inputPath": "outputs.0.context",
+            "label": "输出 · 1 · 背景说明",
+            "maxChars": 23,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3129,
+                "start": 3114
+              }
+            ],
+            "sourceText": "// 日常 · AI 开发工作",
+            "type": "text"
+          },
+          {
+            "id": "text_15",
+            "inputPath": "outputs.1.context",
+            "label": "输出 · 2 · 背景说明",
+            "maxChars": 13,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3691,
+                "start": 3683
+              }
+            ],
+            "sourceText": "// 工作的日常",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "outputs.heading",
+            "label": "输出 · 标题",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3871,
+                "start": 3862
+              }
+            ],
+            "sourceText": "每天一小时，输出：",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "outputs.0.label",
+            "label": "输出 · 1 · 名称",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3917,
+                "start": 3907
+              }
+            ],
+            "sourceText": "前沿 AI 技术分享",
+            "type": "text"
+          },
+          {
+            "id": "text_20",
+            "inputPath": "outputs.1.label",
+            "label": "输出 · 2 · 名称",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3935,
+                "start": 3930
+              }
+            ],
+            "sourceText": "工作的日常",
+            "type": "text"
+          },
+          {
+            "aspect": "9:16",
+            "id": "work",
+            "inputPath": "outputs.0.media",
+            "label": "输出 · 1 · 媒体素材",
+            "required": true,
+            "role": "outputs.0.media",
+            "sourceAsset": "sc/work/f_%04d.jpg",
+            "type": "sequence"
+          },
+          {
+            "aspect": "16:9",
+            "id": "coding",
+            "inputPath": "outputs.1.media",
+            "label": "输出 · 2 · 媒体素材",
+            "required": true,
+            "role": "outputs.1.media",
+            "sourceAsset": "sc/coding/f_%04d.jpg",
+            "type": "sequence"
+          }
+        ],
+        "source": {
+          "end": 89.7,
+          "start": 78.1
+        },
+        "sourceBlockSha256": "c21c9829b13257fa40305a4fcbd7b48c54d490208498abed098077ab49e2f942",
+        "source_scene_index": 6
+      },
+      "code": "d1333b813119df136ed60c72013214dd4ace4c5d14961d9812307ba23c7f070b",
+      "model": {
+        "end": 5382,
+        "frameCount": 696,
+        "height": 1920,
+        "id": "s07",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "before.subject",
+            "key": "u7p3",
+            "label": "变化前 · 主题",
+            "maxLength": 9,
+            "slot": "text_03",
+            "type": "text",
+            "value": "做一条视频"
+          },
+          {
+            "inputPath": "comparison.durationUnit",
+            "key": "u7p4",
+            "label": "对比 · 时间单位",
+            "maxLength": 8,
+            "slot": "text_04",
+            "type": "text",
+            "value": "半天"
+          },
+          {
+            "inputPath": "before.durationLabel",
+            "key": "u7p8",
+            "label": "变化前 · 时间说明",
+            "maxLength": 11,
+            "slot": "text_08",
+            "type": "text",
+            "value": "两天"
+          },
+          {
+            "inputPath": "after.durationLabel",
+            "key": "u7p10",
+            "label": "变化后 · 时间说明",
+            "maxLength": 8,
+            "slot": "text_10",
+            "type": "text",
+            "value": "一小时"
+          },
+          {
+            "inputPath": "schedule.creationLabel",
+            "key": "u7p13",
+            "label": "日程 · 创作说明",
+            "maxLength": 16,
+            "slot": "text_13",
+            "type": "text",
+            "value": "留出阅读时间"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 89.7,
+          "start": 78.1
+        },
+        "start": 4686,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 6
+    },
+    "s08": {
+      "bindings": {
+        "assets": [
+          "presenter"
+        ],
+        "cues": [
+          {
+            "at": 89.7,
+            "id": "closing",
+            "kind": "人物大卡回归",
+            "required": false
+          },
+          {
+            "at": 91.85,
+            "id": "era",
+            "kind": "新时代逐词入场",
+            "required": true
+          },
+          {
+            "at": 93.6,
+            "id": "warning",
+            "kind": "竞争警告",
+            "required": false
+          },
+          {
+            "at": 95.4,
+            "id": "growth",
+            "kind": "产能对比增长",
+            "required": true
+          },
+          {
+            "at": 96.5,
+            "id": "frame_work",
+            "kind": "逐帧烦恼",
+            "required": false
+          },
+          {
+            "at": 98.6,
+            "id": "call_to_action",
+            "kind": "行动按钮",
+            "required": true
+          },
+          {
+            "at": 100.1,
+            "id": "comments",
+            "kind": "评论提示",
+            "required": false
+          }
+        ],
+        "id": "s08",
+        "maxHoldFrames": 180,
+        "minFrames": 492,
+        "motionWindows": [
+          {
+            "anchorCue": "era",
+            "end": 93.5,
+            "id": "era_head",
+            "start": 91.85
+          },
+          {
+            "anchorCue": "warning",
+            "end": 96.5,
+            "id": "warning_growth",
+            "start": 93.6
+          },
+          {
+            "anchorCue": "frame_work",
+            "end": 98.5,
+            "id": "frame_by_frame",
+            "start": 96.5
+          },
+          {
+            "anchorCue": "call_to_action",
+            "end": 100.0,
+            "id": "call_to_action",
+            "start": 98.6
+          },
+          {
+            "anchorCue": "comments",
+            "end": 102.9,
+            "id": "comment_close",
+            "start": 100.1
+          }
+        ],
+        "role": "情绪收束→产能对比→逐帧焦虑→行动号召",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 142,
+                "start": 132
+              }
+            ],
+            "sourceText": "// 08 — 行动",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "reflection.context",
+            "label": "回顾 · 背景说明",
+            "maxChars": 17,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 283,
+                "start": 272
+              }
+            ],
+            "sourceText": "// 最后，掏句心窝子",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "reflection.subject",
+            "label": "回顾 · 主题",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 341,
+                "start": 336
+              }
+            ],
+            "sourceText": "内容创作的",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "reflection.era",
+            "label": "回顾 · 时期",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 366,
+                "start": 362
+              }
+            ],
+            "sourceText": "新时代，",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "reflection.connector",
+            "label": "回顾 · 连接句",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 458,
+                "start": 456
+              }
+            ],
+            "sourceText": "真的",
+            "type": "text"
+          },
+          {
+            "id": "text_08",
+            "inputPath": "reflection.conclusion",
+            "label": "回顾 · 结论",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 482,
+                "start": 479
+              }
+            ],
+            "sourceText": "来了。",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "capacity.heading",
+            "label": "产能 · 标题",
+            "maxChars": 11,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 799,
+                "start": 792
+              }
+            ],
+            "sourceText": "// 产能对比",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "capacity.opponentLabel",
+            "label": "产能 · 对照方名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 927,
+                "start": 923
+              }
+            ],
+            "sourceText": "你的对手",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "capacity.augmentationLabel",
+            "label": "产能 · 辅助说明",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 988,
+                "start": 984
+              }
+            ],
+            "sourceText": "+ AI",
+            "type": "text"
+          },
+          {
+            "id": "text_13",
+            "inputPath": "capacity.selfLabel",
+            "label": "产能 · 本方名称",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1380,
+                "start": 1379
+              }
+            ],
+            "sourceText": "你",
+            "type": "text"
+          },
+          {
+            "id": "text_16",
+            "inputPath": "action.heading",
+            "label": "动作 · 标题",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2401,
+                "start": 2389
+              }
+            ],
+            "sourceText": "和 AI 一起，行动起来",
+            "type": "text"
+          },
+          {
+            "id": "text_17",
+            "inputPath": "brand.line1",
+            "label": "本期品牌 · 第一行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2982,
+                "start": 2980
+              }
+            ],
+            "sourceText": "示例",
+            "type": "text"
+          },
+          {
+            "id": "text_18",
+            "inputPath": "brand.line2",
+            "label": "本期品牌 · 第二行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3016,
+                "start": 3014
+              }
+            ],
+            "sourceText": "品牌",
+            "type": "text"
+          },
+          {
+            "id": "text_19",
+            "inputPath": "brand.description",
+            "label": "本期品牌 · 说明",
+            "maxChars": 21,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3134,
+                "start": 3120
+              }
+            ],
+            "sourceText": "创作与技术 · 示例品牌说明",
+            "type": "text"
+          },
+          {
+            "id": "text_21",
+            "inputPath": "invitation.heading",
+            "label": "邀请 · 标题",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3618,
+                "start": 3609
+              }
+            ],
+            "sourceText": "有问题，评论区留言",
+            "type": "text"
+          },
+          {
+            "id": "text_22",
+            "inputPath": "invitation.note",
+            "label": "邀请 · 说明",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3688,
+                "start": 3679
+              }
+            ],
+            "sourceText": "// 我会尽量解答",
+            "type": "text"
+          },
+          {
+            "id": "text_23",
+            "inputPath": "signoff",
+            "label": "结束语",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3802,
+                "start": 3800
+              }
+            ],
+            "sourceText": "拜拜",
+            "type": "text"
+          },
+          {
+            "id": "growth_factor",
+            "inputPath": "capacity.factor",
+            "label": "产能 · 倍数",
+            "note": "Only use a verified number for this episode; if illustrative, label the scene 示意.",
+            "required": true,
+            "sourceCode": "Math.round(1 + 9 * g)",
+            "sourceSpans": [
+              {
+                "end": 4540,
+                "start": 4519
+              }
+            ],
+            "type": "number",
+            "valueTemplate": "Math.round(1 + ({value} - 1) * g)"
+          },
+          {
+            "id": "frame_label",
+            "inputPath": "reaction.label",
+            "label": "感受 · 名称",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1926,
+                "start": 1918
+              },
+              {
+                "end": 4759,
+                "start": 4751
+              }
+            ],
+            "sourceText": "还在一帧一帧地磕",
+            "type": "dynamicText"
+          },
+          {
+            "aspect": "1:1",
+            "id": "presenter",
+            "inputPath": "brand.avatar",
+            "label": "本期品牌 · 头像",
+            "required": true,
+            "role": "brand.avatar",
+            "sourceAsset": "assets/presenter.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 102.92,
+          "start": 89.7
+        },
+        "sourceBlockSha256": "f21b24c36dfabef5ce509cc9f8f91c7a127bab61070e34e6b7b37715bc3c8276",
+        "source_scene_index": 7
+      },
+      "code": "c4a1ee72a826da64206e28a09f7fe9032707fc8b3c2b15207706402d1dad9044",
+      "model": {
+        "end": 6175,
+        "frameCount": 793,
+        "height": 1920,
+        "id": "s08",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "brand.line1",
+            "key": "u8p12",
+            "label": "本期品牌 · 第一行",
+            "maxLength": 8,
+            "slot": "text_17",
+            "type": "text",
+            "value": "设计"
+          },
+          {
+            "inputPath": "brand.line2",
+            "key": "u8p13",
+            "label": "本期品牌 · 第二行",
+            "maxLength": 8,
+            "slot": "text_18",
+            "type": "text",
+            "value": "手记"
+          },
+          {
+            "inputPath": "brand.description",
+            "key": "u8p14",
+            "label": "本期品牌 · 说明",
+            "maxLength": 21,
+            "slot": "text_19",
+            "type": "text",
+            "value": "内容创作 · 示意"
+          },
+          {
+            "inputPath": "reaction.label",
+            "key": "u8p19",
+            "label": "感受 · 名称",
+            "maxLength": 16,
+            "slot": "frame_label",
+            "type": "text",
+            "value": "还在手动整理吗"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 102.92,
+          "start": 89.7
+        },
+        "start": 5382,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 7
+    },
+    "s09": {
+      "bindings": {
+        "assets": [
+          "presenter"
+        ],
+        "cues": [
+          {
+            "at": 102.92,
+            "id": "production",
+            "kind": "制作信息",
+            "required": true
+          },
+          {
+            "at": 103.45,
+            "id": "tool",
+            "kind": "工具名称",
+            "required": false
+          },
+          {
+            "at": 104.35,
+            "id": "prompt",
+            "kind": "打字机提示词",
+            "required": true
+          },
+          {
+            "at": 107,
+            "id": "signature",
+            "kind": "片尾签名",
+            "required": false
+          }
+        ],
+        "id": "s09",
+        "maxHoldFrames": 180,
+        "minFrames": 204,
+        "motionWindows": [
+          {
+            "anchorCue": "production",
+            "end": 104.1,
+            "id": "production_head",
+            "start": 102.92
+          },
+          {
+            "anchorCue": "prompt",
+            "end": 106.8,
+            "id": "prompt_typing",
+            "start": 104.35
+          },
+          {
+            "anchorCue": "signature",
+            "end": 108.35,
+            "id": "signature",
+            "start": 107
+          }
+        ],
+        "role": "制作说明→逐字提示词→签名",
+        "semanticInputVersion": "named-source-span/1",
+        "slots": [
+          {
+            "id": "text_00",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 145,
+                "start": 133
+              }
+            ],
+            "sourceText": "// 09 — 制作说明",
+            "type": "text"
+          },
+          {
+            "id": "text_02",
+            "inputPath": "production.toolLabel",
+            "label": "制作说明 · 工具标签",
+            "maxChars": 9,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 199,
+                "start": 194
+              }
+            ],
+            "sourceText": "制作工具：",
+            "type": "text"
+          },
+          {
+            "id": "text_03",
+            "inputPath": "production.toolName",
+            "label": "制作说明 · 工具名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 233,
+                "start": 227
+              }
+            ],
+            "sourceText": "示例方案 A",
+            "type": "text"
+          },
+          {
+            "id": "text_04",
+            "inputPath": "production.action",
+            "label": "制作说明 · 动作",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 284,
+                "start": 282
+              }
+            ],
+            "sourceText": "制作",
+            "type": "text"
+          },
+          {
+            "id": "text_05",
+            "inputPath": "production.methodName",
+            "label": "制作说明 · 方法名称",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 502,
+                "start": 486
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "text_06",
+            "inputPath": "production.description",
+            "label": "制作说明 · 说明",
+            "maxChars": 30,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 629,
+                "start": 609
+              }
+            ],
+            "sourceText": "动画 · 配乐 · 音效 全部由代码生成",
+            "type": "text"
+          },
+          {
+            "id": "text_07",
+            "inputPath": "prompt.heading",
+            "label": "提示词 · 标题",
+            "maxChars": 25,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1284,
+                "start": 1267
+              }
+            ],
+            "sourceText": "// 核心提示词 · prompt",
+            "type": "text"
+          },
+          {
+            "id": "text_09",
+            "inputPath": "brand.line1",
+            "label": "本期品牌 · 第一行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1958,
+                "start": 1956
+              }
+            ],
+            "sourceText": "示例",
+            "type": "text"
+          },
+          {
+            "id": "text_10",
+            "inputPath": "brand.line2",
+            "label": "本期品牌 · 第二行",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1988,
+                "start": 1986
+              }
+            ],
+            "sourceText": "品牌",
+            "type": "text"
+          },
+          {
+            "id": "text_11",
+            "inputPath": "prompt.note",
+            "label": "提示词 · 说明",
+            "maxChars": 21,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2079,
+                "start": 2065
+              }
+            ],
+            "sourceText": "// 提示词可以直接复制去试",
+            "type": "text"
+          },
+          {
+            "id": "typed_prompt",
+            "inputPath": "prompt.text",
+            "label": "提示词 · 文字",
+            "maxChars": 150,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 751,
+                "start": 673
+              }
+            ],
+            "sourceText": "使用 adu-motion-video，根据提供的文案、口播与素材制作横屏视频。选择现代图文动效，按语义编排动作，保留清楚的中英字幕，先检查短片再导出成片。",
+            "type": "dynamicText"
+          },
+          {
+            "aspect": "1:1",
+            "id": "presenter",
+            "inputPath": "brand.avatar",
+            "label": "本期品牌 · 头像",
+            "required": true,
+            "role": "brand.avatar",
+            "sourceAsset": "assets/presenter.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 108.4,
+          "start": 102.92
+        },
+        "sourceBlockSha256": "b8f81294b875c5b7bc5d5fe8fdf6a3526de28dff85722d880c26debfdd9c8371",
+        "source_scene_index": 8
+      },
+      "code": "42b7223a3e0c504f07f196a4ddccf30a68828652cd038afbd4b8bed3dfc6aea3",
+      "model": {
+        "end": 6504,
+        "frameCount": 329,
+        "height": 1920,
+        "id": "s09",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "anim4-showcase-macro",
+        "params": [
+          {
+            "inputPath": "production.toolName",
+            "key": "u9p3",
+            "label": "制作说明 · 工具名称",
+            "maxLength": 10,
+            "slot": "text_03",
+            "type": "text",
+            "value": "画面工具"
+          },
+          {
+            "inputPath": "brand.line1",
+            "key": "u9p8",
+            "label": "本期品牌 · 第一行",
+            "maxLength": 8,
+            "slot": "text_09",
+            "type": "text",
+            "value": "设计"
+          },
+          {
+            "inputPath": "brand.line2",
+            "key": "u9p9",
+            "label": "本期品牌 · 第二行",
+            "maxLength": 8,
+            "slot": "text_10",
+            "type": "text",
+            "value": "手记"
+          },
+          {
+            "inputPath": "prompt.text",
+            "key": "u9p11",
+            "label": "提示词 · 文字",
+            "maxLength": 150,
+            "slot": "typed_prompt",
+            "type": "text",
+            "value": "先展示问题，再把观察到的细节并排放在一起。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#6D9BFF"
+          }
+        ],
+        "source": {
+          "end": 108.4,
+          "start": 102.92
+        },
+        "start": 6175,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 8
+    }
+  },
+  "version": "1.3.2-candidate"
+}

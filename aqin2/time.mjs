@@ -50,6 +50,14 @@ export function eventsAt(project) {
     const s=project.scenes.find(x=>x.sceneId===e.boundSceneId);
     if(!s)throw Error('unknown sound scene');
     const knots=timeMap(s);
+    if(e.boundTrackAnchor==='motion.frame'){
+      const frame=e.motionFrame;
+      if(!Number.isInteger(frame)||frame<0||frame>=knots.at(-1).sourceFrame)throw Error('invalid-motion-frame');
+      const outputFrame=outputAt(knots,frame);
+      if(outputFrame>=s.endFrame)throw Error('invalid-sound-anchor');
+      result.push({...e,outputFrame});
+      continue;
+    }
     const cue=s.anchors?.find(a=>(a.cueId??a.id)===e.boundTrackAnchor);
     let outputFrame=cue?.frame;
     if(outputFrame==null){

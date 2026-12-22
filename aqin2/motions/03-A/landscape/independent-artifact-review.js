@@ -1,0 +1,24 @@
+(() => {
+  const sc=new Scene(110,124,'#0A0A0A',{grid:'gridD',trans:'blur',td:.35});
+  const T=tags(sc,aText("u10p1"),'',true);
+  const hero=vtile(sc.el,1240,698,20,'box-shadow:0 40px 100px rgba(36,98,234,.32),0 0 0 2px #334e80');
+  hero.firstChild.insertAdjacentHTML('beforeend','<div class="scan" style="position:absolute;top:0;bottom:0;left:0;width:3px;background:var(--accent);opacity:0"></div>');
+  const title=mk(sc.el,'<div style="font:700 86px/1.15 -apple-system,PingFang SC;color:#fff">AQINFIELDu10p2END</div>',72,150);
+  const heading=mk(sc.el,'<div class="mono" style="font-size:24px;color:#8ca4c7">AQINFIELDu10p3END</div>',1380,385);
+  const NOTE=[[aText("u10p4"),114],[aText("u10p5"),115.2],[aText("u10p6"),116.4]];
+  const notes=NOTE.map((n,i)=>mk(sc.el,`<div style="width:440px;padding:18px 20px;border:1px solid #334054;border-radius:16px;background:#141b25;font:600 32px/1.3 -apple-system,PingFang SC;color:#fff">${n[0]}</div>`,1380,445+i*105));
+  const conclusion=mk(sc.el,'<div style="font:700 78px/1.2 -apple-system,PingFang SC;color:var(--accent)">AQINFIELDu10p7END</div>',72,150);
+  const cam=camCard(sc.el,270,270,'',true);const R=race(sc.el);
+  sc.update=t=>{T(t);setFrame(hero._img,seqAt('single_artifact',420,30,t,110,false));
+    const enter=EZ.inout(pr(t,110,111.2)),review=EZ.inout(pr(t,112.6,113.4));
+    place(hero,{x:lerp(820,700,review),y:600+40*(1-enter),s:lerp(.94,1,enter),o:1});
+    hero.style.filter=`blur(${(7*(1-enter)).toFixed(2)}px)`;
+    show(title,t,110.2,{k:'up',out:118.3});show(heading,t,113.3,{k:'up'});
+    let scan=-1;NOTE.forEach(([_,at])=>{const x=pr(t,at,at+.65);if(x>0&&x<1)scan=x;});
+    hero.querySelector('.scan').style.cssText=`position:absolute;top:0;bottom:0;width:3px;left:${Math.max(0,scan)*100}%;background:var(--accent);opacity:${scan<0?0:Math.sin(Math.PI*scan)}`;
+    notes.forEach((e,i)=>show(e,t,NOTE[i][1],{k:'right',dist:40}));show(conclusion,t,118.6,{k:'up'});
+    camAt(cam,t,{x:1720,y:220,o:1});raceAt(R,t);
+  };
+  sc.cam=t=>({z:1+.012*Math.sin(pr(t,110,111.2)*Math.PI)});
+  S(110,'whoosh',.32);S(110.4,'card',.26);S(114,'check',.2);S(115.2,'check',.2);S(116.4,'check',.2);S(118.6,'ding',.22);
+})();

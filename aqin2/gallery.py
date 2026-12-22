@@ -67,13 +67,13 @@ def _cover(path,mtime_ns,size):
 
 def add_covers(lib,rows):
     """Only return a small, freshly encoded image. Never serve library scripts to the host."""
-    from .bridge import Bridge
-    from .specimen import guide_path
+    from .catalog import Catalog
+    from .specimen import guide_path, source_for
     try:
         from PIL import Image
     except ImportError:
         return
-    bridge=Bridge(lib)
+    bridge=Catalog(lib)
     groups={}
     for r in rows:
         if r["source"]!="builtin":
@@ -86,9 +86,9 @@ def add_covers(lib,rows):
                 r["covers"]=images
             continue
         if (key,layout) not in groups:
-            manifest,_=bridge.package(key)
-            units=manifest["units"]
-            path=guide_path(bridge,({"styleId":key},manifest,units,None,None),layout)
+            source=source_for(bridge,key,layout)
+            units=source[2]
+            path=guide_path(bridge,source,layout)
             groups[key,layout]=(path,{u["unitId"]:i for i,u in enumerate(units)})
         path,indices=groups[key,layout]
         images=[]

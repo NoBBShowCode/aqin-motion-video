@@ -4,7 +4,7 @@ import tempfile
 import unittest
 import zipfile
 
-from aqin2.bridge import Bridge
+from aqin2.catalog import Catalog
 from aqin2.packages import MotionLibrary, bundle, export_motion, parse, run_audit, unpack
 from aqin2.storage import Workspace, canonical, sha
 
@@ -124,7 +124,7 @@ class Packages(unittest.TestCase):
         self.assertEqual(self.lib.ingest(out)["status"], "imported")
 
     def test_portrait_board_with_changed_copy(self):
-        bridge = Bridge(self.lib)
+        bridge = Catalog(self.lib)
         bridge.scan()
         path = self.root / "01-B.motion.md.zip"
         bridge.export_board("01-B", path, layout="portrait")
@@ -148,7 +148,7 @@ class Packages(unittest.TestCase):
             self.assertTrue(all(not row["changedPixels"] for row in report["comparisons"]))
 
     def test_three_levels_and_standalone_export(self):
-        b = Bridge(self.lib)
+        b = Catalog(self.lib)
         index = b.scan()
         self.assertEqual(len(index), 11)
         self.assertEqual(b.scan(), index)

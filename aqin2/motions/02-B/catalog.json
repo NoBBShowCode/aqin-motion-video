@@ -1,0 +1,2535 @@
+{
+  "manifest": {
+    "collections": [
+      "纸面透视讲解"
+    ],
+    "legacyAliases": [
+      "#02",
+      "#02-B",
+      "#纸面透视",
+      "#纸面透视讲解"
+    ],
+    "packageId": "02-B",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "纸面透视",
+      "纸面聚合"
+    ],
+    "title": "纸面聚合",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "standalone source groups; new cross-group connection requires review",
+          "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+          "exit": "includes complete ball/particle/ink release within reviewed source range"
+        },
+        "cardinality": {
+          "cards": {
+            "max": 6,
+            "min": 6
+          }
+        },
+        "cueRoles": {
+          "conclusion": "conclusion",
+          "network": "network"
+        },
+        "cues": [
+          {
+            "at": 42.6,
+            "id": "network",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 43.45,
+            "id": "conclusion",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "paper-card-absorption",
+          "network-reveal",
+          "kinetic-paper-type",
+          "ball-release"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-0",
+            "inputPath": "cards.0.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-0",
+            "inputPath": "cards.0.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-1",
+            "inputPath": "cards.1.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-1",
+            "inputPath": "cards.1.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-2",
+            "inputPath": "cards.2.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-2",
+            "inputPath": "cards.2.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-3",
+            "inputPath": "cards.3.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-3",
+            "inputPath": "cards.3.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-4",
+            "inputPath": "cards.4.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-4",
+            "inputPath": "cards.4.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "card-5",
+            "inputPath": "cards.5.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "icon-5",
+            "inputPath": "cards.5.icon",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "input-label",
+            "inputPath": "inputLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "output-label",
+            "inputPath": "outputLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "conclusion",
+            "inputPath": "conclusion",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          }
+        ],
+        "intents": [
+          "aggregation"
+        ],
+        "level": "L2",
+        "manifestDigest": "f2295a8b2eac483773d9eb495c958a8c726156fd31cd5e0c0210a3ad5f5e4a95",
+        "maturity": "candidate",
+        "maxFrames": 477,
+        "minFollowingFrames": 0,
+        "minFrames": 297,
+        "motionWindows": [
+          {
+            "end": 44.9,
+            "start": 40.483333333333334
+          }
+        ],
+        "profileDigest": "882e1734fda7ebf140c865744f773a740e76979cfa9b8de7b708fd2ea329be3f",
+        "requiredPhases": [
+          "inputs",
+          "aggregation",
+          "network",
+          "conclusion"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+        "sceneId": "cards-to-network",
+        "selection": "paper-ball-performance@1.1.1-candidate",
+        "source": {
+          "end": 45.43333333333333,
+          "start": 40.483333333333334
+        },
+        "sourceBlockSha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "connection": "standalone source groups; new cross-group connection requires review",
+            "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+            "exit": "includes complete ball/particle/ink release within reviewed source range"
+          },
+          "code": "units/cards-to-network.js",
+          "role": "六类资料 → 吸入聚合 → 网络 → 一句结论"
+        },
+        "sourceFrames": 297,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "六张资料卡吸入同一中心再释放成网络和结论；运动窗口间隙不是拆分边界，吸附与网络不能脱离前因。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "connection": "standalone source groups; new cross-group connection requires review",
+            "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+            "exit": "includes complete ball/particle/ink release within reviewed source range"
+          },
+          "cardinality": {
+            "cards": {
+              "max": 6,
+              "min": 6
+            }
+          },
+          "cueRoles": {
+            "conclusion": "conclusion",
+            "network": "network"
+          },
+          "cues": [
+            {
+              "at": 42.6,
+              "id": "network",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 43.45,
+              "id": "conclusion",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "paper-card-absorption",
+            "network-reveal",
+            "kinetic-paper-type",
+            "ball-release"
+          ],
+          "energy": 2,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "presenter",
+              "inputPath": "presenterLabel",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "chapter",
+              "inputPath": "chapter",
+              "maxChars": 28,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-0",
+              "inputPath": "cards.0.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-0",
+              "inputPath": "cards.0.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-1",
+              "inputPath": "cards.1.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-1",
+              "inputPath": "cards.1.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-2",
+              "inputPath": "cards.2.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-2",
+              "inputPath": "cards.2.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-3",
+              "inputPath": "cards.3.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-3",
+              "inputPath": "cards.3.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-4",
+              "inputPath": "cards.4.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-4",
+              "inputPath": "cards.4.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "card-5",
+              "inputPath": "cards.5.label",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "icon-5",
+              "inputPath": "cards.5.icon",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "input-label",
+              "inputPath": "inputLabel",
+              "maxChars": 12,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "output-label",
+              "inputPath": "outputLabel",
+              "maxChars": 12,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "conclusion",
+              "inputPath": "conclusion",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            }
+          ],
+          "intents": [
+            "aggregation"
+          ],
+          "level": "L2",
+          "manifestDigest": "cc4f87b5a2976ad0f685dad3f38e86b3f3d1d9db8bda1c74ef386d8fad42f328",
+          "maturity": "stable",
+          "maxFrames": 477,
+          "minFollowingFrames": 0,
+          "minFrames": 297,
+          "motionWindows": [
+            {
+              "end": 44.9,
+              "start": 40.483333333333334
+            }
+          ],
+          "profileDigest": "332d5b1ff4680a558d7c2e87d19cc77e23c51512060dc89735fb03359ed96d4d",
+          "requiredPhases": [
+            "inputs",
+            "aggregation",
+            "network",
+            "conclusion"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+          "sceneId": "cards-to-network",
+          "selection": "paper-ball-performance@1.0.0",
+          "source": {
+            "end": 45.43333333333333,
+            "start": 40.483333333333334
+          },
+          "sourceBlockSha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "code": "units/cards-to-network.js",
+            "role": "六类资料 → 吸入聚合 → 网络 → 一句结论"
+          },
+          "sourceFrames": 297,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "六张资料卡吸入同一中心再释放成网络和结论；运动窗口间隙不是拆分边界，吸附与网络不能脱离前因。"
+          },
+          "title": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+          "validation": {
+            "independentUse": "not required for this group-level increment; no full-route claim",
+            "limits": [
+              "Two complete groups only; source callbacks 13 and 30/31. The other 32 source scenes and the complete 35-scene source retain their prior state.",
+              "Owner accepted the two source/replay pairs and the 18.2667 second new sample with feedback 正确; this is group-level acceptance, not a full new route or an independent-author film.",
+              "Verified macOS, 1920x1080 at 60fps, existing Chrome/FFmpeg, installed PingFang SC/Hannotate SC, and explicit source-hash YouSheBiaoTiHei font input. No Windows/Linux/vertical or alternate-font acceptance.",
+              "973 forward frame states and 20 reverse seeks match; source raster sample differences remain recorded (maximum 23). No pixel-perfect claim.",
+              "New-content strict audit remains FAILED with 1 issue and 2 warnings; bounded probe DOM states match while browser raster/seek output varies. Human audiovisual acceptance does not override the audit.",
+              "Candidate archive cold install rebuilt both groups with fresh Python/npm; 16 runtime/data/font files and 4 WAV files matched. Existing OS tools and supplied owner inputs remain required; no blank-OS or independent-author claim.",
+              "Six input cards, eleven network nodes, seven calendar pages and ten delivery cards are fixed symbolic choreography; new labels do not prove actual counts or outcomes.",
+              "Required YSBT font binary and owner media/music are not publicly bundled; preserve explicit user input and licensing boundaries. Default new synth score does not reproduce the source song."
+            ],
+            "review": "review.json",
+            "scope": "group",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+        "unitId": "02-B:cards-to-network",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "cardinality": {
+              "cards": {
+                "max": 6,
+                "min": 6
+              }
+            },
+            "cueRoles": {
+              "conclusion": "conclusion",
+              "network": "network"
+            },
+            "cues": [
+              {
+                "at": 42.6,
+                "id": "network",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 43.45,
+                "id": "conclusion",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "paper-card-absorption",
+              "network-reveal",
+              "kinetic-paper-type",
+              "ball-release"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-0",
+                "inputPath": "cards.0.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-0",
+                "inputPath": "cards.0.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-1",
+                "inputPath": "cards.1.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-1",
+                "inputPath": "cards.1.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-2",
+                "inputPath": "cards.2.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-2",
+                "inputPath": "cards.2.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-3",
+                "inputPath": "cards.3.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-3",
+                "inputPath": "cards.3.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-4",
+                "inputPath": "cards.4.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-4",
+                "inputPath": "cards.4.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-5",
+                "inputPath": "cards.5.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-5",
+                "inputPath": "cards.5.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "input-label",
+                "inputPath": "inputLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-label",
+                "inputPath": "outputLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "conclusion",
+                "inputPath": "conclusion",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              }
+            ],
+            "intents": [
+              "aggregation"
+            ],
+            "level": "L2",
+            "manifestDigest": "cc4f87b5a2976ad0f685dad3f38e86b3f3d1d9db8bda1c74ef386d8fad42f328",
+            "maturity": "stable",
+            "maxFrames": 477,
+            "minFollowingFrames": 0,
+            "minFrames": 297,
+            "motionWindows": [
+              {
+                "end": 44.9,
+                "start": 40.483333333333334
+              }
+            ],
+            "profileDigest": "332d5b1ff4680a558d7c2e87d19cc77e23c51512060dc89735fb03359ed96d4d",
+            "requiredPhases": [
+              "inputs",
+              "aggregation",
+              "network",
+              "conclusion"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+            "sceneId": "cards-to-network",
+            "selection": "paper-ball-performance@1.0.0",
+            "source": {
+              "end": 45.43333333333333,
+              "start": 40.483333333333334
+            },
+            "sourceBlockSha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "standalone source groups; new cross-group connection requires review",
+                "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+                "exit": "includes complete ball/particle/ink release within reviewed source range"
+              },
+              "code": "units/cards-to-network.js",
+              "role": "六类资料 → 吸入聚合 → 网络 → 一句结论"
+            },
+            "sourceFrames": 297,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "六张资料卡吸入同一中心再释放成网络和结论；运动窗口间隙不是拆分边界，吸附与网络不能脱离前因。"
+            },
+            "title": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+            "validation": {
+              "independentUse": "not required for this group-level increment; no full-route claim",
+              "limits": [
+                "Two complete groups only; source callbacks 13 and 30/31. The other 32 source scenes and the complete 35-scene source retain their prior state.",
+                "Owner accepted the two source/replay pairs and the 18.2667 second new sample with feedback 正确; this is group-level acceptance, not a full new route or an independent-author film.",
+                "Verified macOS, 1920x1080 at 60fps, existing Chrome/FFmpeg, installed PingFang SC/Hannotate SC, and explicit source-hash YouSheBiaoTiHei font input. No Windows/Linux/vertical or alternate-font acceptance.",
+                "973 forward frame states and 20 reverse seeks match; source raster sample differences remain recorded (maximum 23). No pixel-perfect claim.",
+                "New-content strict audit remains FAILED with 1 issue and 2 warnings; bounded probe DOM states match while browser raster/seek output varies. Human audiovisual acceptance does not override the audit.",
+                "Candidate archive cold install rebuilt both groups with fresh Python/npm; 16 runtime/data/font files and 4 WAV files matched. Existing OS tools and supplied owner inputs remain required; no blank-OS or independent-author claim.",
+                "Six input cards, eleven network nodes, seven calendar pages and ten delivery cards are fixed symbolic choreography; new labels do not prove actual counts or outcomes.",
+                "Required YSBT font binary and owner media/music are not publicly bundled; preserve explicit user input and licensing boundaries. Default new synth score does not reproduce the source song."
+              ],
+              "review": "review.json",
+              "scope": "group",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "cardinality": {
+              "cards": {
+                "max": 6,
+                "min": 6
+              }
+            },
+            "cueRoles": {
+              "conclusion": "conclusion",
+              "network": "network"
+            },
+            "cues": [
+              {
+                "at": 42.6,
+                "id": "network",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 43.45,
+                "id": "conclusion",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "paper-card-absorption",
+              "network-reveal",
+              "kinetic-paper-type",
+              "ball-release"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-0",
+                "inputPath": "cards.0.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-0",
+                "inputPath": "cards.0.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-1",
+                "inputPath": "cards.1.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-1",
+                "inputPath": "cards.1.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-2",
+                "inputPath": "cards.2.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-2",
+                "inputPath": "cards.2.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-3",
+                "inputPath": "cards.3.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-3",
+                "inputPath": "cards.3.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-4",
+                "inputPath": "cards.4.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-4",
+                "inputPath": "cards.4.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "card-5",
+                "inputPath": "cards.5.label",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "icon-5",
+                "inputPath": "cards.5.icon",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "input-label",
+                "inputPath": "inputLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-label",
+                "inputPath": "outputLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "conclusion",
+                "inputPath": "conclusion",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              }
+            ],
+            "intents": [
+              "aggregation"
+            ],
+            "level": "L2",
+            "manifestDigest": "f2295a8b2eac483773d9eb495c958a8c726156fd31cd5e0c0210a3ad5f5e4a95",
+            "maturity": "candidate",
+            "maxFrames": 477,
+            "minFollowingFrames": 0,
+            "minFrames": 297,
+            "motionWindows": [
+              {
+                "end": 44.9,
+                "start": 40.483333333333334
+              }
+            ],
+            "profileDigest": "882e1734fda7ebf140c865744f773a740e76979cfa9b8de7b708fd2ea329be3f",
+            "requiredPhases": [
+              "inputs",
+              "aggregation",
+              "network",
+              "conclusion"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+            "sceneId": "cards-to-network",
+            "selection": "paper-ball-performance@1.1.1-candidate",
+            "source": {
+              "end": 45.43333333333333,
+              "start": 40.483333333333334
+            },
+            "sourceBlockSha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "standalone source groups; new cross-group connection requires review",
+                "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+                "exit": "includes complete ball/particle/ink release within reviewed source range"
+              },
+              "code": "units/cards-to-network.js",
+              "role": "六类资料 → 吸入聚合 → 网络 → 一句结论"
+            },
+            "sourceFrames": 297,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "六张资料卡吸入同一中心再释放成网络和结论；运动窗口间隙不是拆分边界，吸附与网络不能脱离前因。"
+            },
+            "title": "六类资料 → 吸入聚合 → 网络 → 一句结论",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "standalone source groups; new cross-group connection requires review",
+          "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+          "exit": "includes complete ball/particle/ink release within reviewed source range"
+        },
+        "cardinality": {
+          "calendar": {
+            "max": 7,
+            "min": 7
+          },
+          "capabilities": {
+            "max": 6,
+            "min": 6
+          },
+          "deliverables": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "capabilities": "capabilities",
+          "deliveries": "deliveries",
+          "unbox": "unbox"
+        },
+        "cues": [
+          {
+            "at": 118.85,
+            "id": "capabilities",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 122.35,
+            "id": "unbox",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 124.82,
+            "id": "deliveries",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "calendar-flip",
+          "capability-pop",
+          "box-unboxing",
+          "delivery-stack"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chapter-plan",
+            "inputPath": "chapters.plan",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chapter-delivery",
+            "inputPath": "chapters.delivery",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "calendar-month",
+            "inputPath": "calendar.heading",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "calendar-label",
+            "inputPath": "calendar.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "calendar-unit",
+            "inputPath": "calendar.unit",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "calendar-note",
+            "inputPath": "calendar.note",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "timeframe",
+            "inputPath": "timeframe",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "topic-left",
+            "inputPath": "topic.lead",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "topic-right",
+            "inputPath": "topic.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-0",
+            "inputPath": "capabilities.0",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-1",
+            "inputPath": "capabilities.1",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-2",
+            "inputPath": "capabilities.2",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-3",
+            "inputPath": "capabilities.3",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-4",
+            "inputPath": "capabilities.4",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "capability-5",
+            "inputPath": "capabilities.5",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "deliverable-0",
+            "inputPath": "deliverables.0",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "deliverable-1",
+            "inputPath": "deliverables.1",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "deliverable-2",
+            "inputPath": "deliverables.2",
+            "maxChars": 2,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "unbox-conclusion",
+            "inputPath": "conclusion",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "stack-heading",
+            "inputPath": "stack.heading",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "stack-disclosure",
+            "inputPath": "stack.disclosure",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "stack-prefix",
+            "inputPath": "stack.prefix",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "first-index",
+            "inputPath": "stack.firstIndex",
+            "max": 90,
+            "min": 1,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "intents": [
+          "plan-to-delivery"
+        ],
+        "level": "L2",
+        "manifestDigest": "f2295a8b2eac483773d9eb495c958a8c726156fd31cd5e0c0210a3ad5f5e4a95",
+        "maturity": "candidate",
+        "maxFrames": 856,
+        "minFollowingFrames": 0,
+        "minFrames": 676,
+        "motionWindows": [
+          {
+            "end": 118.45,
+            "start": 115.83333333333333
+          },
+          {
+            "end": 121.2,
+            "start": 118.6
+          },
+          {
+            "end": 126.6,
+            "start": 121.9
+          }
+        ],
+        "profileDigest": "882e1734fda7ebf140c865744f773a740e76979cfa9b8de7b708fd2ea329be3f",
+        "requiredPhases": [
+          "calendar",
+          "capabilities",
+          "unbox",
+          "deliveries"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+        "sceneId": "calendar-to-delivery",
+        "selection": "paper-ball-performance@1.1.1-candidate",
+        "source": {
+          "end": 127.1,
+          "start": 115.83333333333333
+        },
+        "sourceBlockSha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "connection": "standalone source groups; new cross-group connection requires review",
+            "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+            "exit": "includes complete ball/particle/ink release within reviewed source range"
+          },
+          "code": "units/calendar-to-delivery.js",
+          "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠"
+        },
+        "sourceFrames": 676,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "七页日历、六类能力、三项开箱与交付堆叠共享小球、粒子和纸面轨迹；内部场景切换不等于独立可调用片段。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "connection": "standalone source groups; new cross-group connection requires review",
+            "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+            "exit": "includes complete ball/particle/ink release within reviewed source range"
+          },
+          "cardinality": {
+            "calendar": {
+              "max": 7,
+              "min": 7
+            },
+            "capabilities": {
+              "max": 6,
+              "min": 6
+            },
+            "deliverables": {
+              "max": 3,
+              "min": 3
+            }
+          },
+          "cueRoles": {
+            "capabilities": "capabilities",
+            "deliveries": "deliveries",
+            "unbox": "unbox"
+          },
+          "cues": [
+            {
+              "at": 118.85,
+              "id": "capabilities",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 122.35,
+              "id": "unbox",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 124.82,
+              "id": "deliveries",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "calendar-flip",
+            "capability-pop",
+            "box-unboxing",
+            "delivery-stack"
+          ],
+          "energy": 2,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "presenter",
+              "inputPath": "presenterLabel",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "chapter-plan",
+              "inputPath": "chapters.plan",
+              "maxChars": 28,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "chapter-delivery",
+              "inputPath": "chapters.delivery",
+              "maxChars": 28,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "calendar-month",
+              "inputPath": "calendar.heading",
+              "maxChars": 3,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "calendar-label",
+              "inputPath": "calendar.label",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "calendar-unit",
+              "inputPath": "calendar.unit",
+              "maxChars": 8,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "calendar-note",
+              "inputPath": "calendar.note",
+              "maxChars": 10,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "timeframe",
+              "inputPath": "timeframe",
+              "maxChars": 28,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "topic-left",
+              "inputPath": "topic.lead",
+              "maxChars": 2,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "topic-right",
+              "inputPath": "topic.label",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-0",
+              "inputPath": "capabilities.0",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-1",
+              "inputPath": "capabilities.1",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-2",
+              "inputPath": "capabilities.2",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-3",
+              "inputPath": "capabilities.3",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-4",
+              "inputPath": "capabilities.4",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "capability-5",
+              "inputPath": "capabilities.5",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "deliverable-0",
+              "inputPath": "deliverables.0",
+              "maxChars": 2,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "deliverable-1",
+              "inputPath": "deliverables.1",
+              "maxChars": 2,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "deliverable-2",
+              "inputPath": "deliverables.2",
+              "maxChars": 2,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "unbox-conclusion",
+              "inputPath": "conclusion",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "stack-heading",
+              "inputPath": "stack.heading",
+              "maxChars": 9,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "stack-disclosure",
+              "inputPath": "stack.disclosure",
+              "maxChars": 16,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "stack-prefix",
+              "inputPath": "stack.prefix",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "first-index",
+              "inputPath": "stack.firstIndex",
+              "max": 90,
+              "min": 1,
+              "required": true,
+              "type": "number"
+            }
+          ],
+          "intents": [
+            "plan-to-delivery"
+          ],
+          "level": "L2",
+          "manifestDigest": "cc4f87b5a2976ad0f685dad3f38e86b3f3d1d9db8bda1c74ef386d8fad42f328",
+          "maturity": "stable",
+          "maxFrames": 856,
+          "minFollowingFrames": 0,
+          "minFrames": 676,
+          "motionWindows": [
+            {
+              "end": 118.45,
+              "start": 115.83333333333333
+            },
+            {
+              "end": 121.2,
+              "start": 118.6
+            },
+            {
+              "end": 126.6,
+              "start": 121.9
+            }
+          ],
+          "profileDigest": "332d5b1ff4680a558d7c2e87d19cc77e23c51512060dc89735fb03359ed96d4d",
+          "requiredPhases": [
+            "calendar",
+            "capabilities",
+            "unbox",
+            "deliveries"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+          "sceneId": "calendar-to-delivery",
+          "selection": "paper-ball-performance@1.0.0",
+          "source": {
+            "end": 127.1,
+            "start": 115.83333333333333
+          },
+          "sourceBlockSha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "code": "units/calendar-to-delivery.js",
+            "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠"
+          },
+          "sourceFrames": 676,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "七页日历、六类能力、三项开箱与交付堆叠共享小球、粒子和纸面轨迹；内部场景切换不等于独立可调用片段。"
+          },
+          "title": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+          "validation": {
+            "independentUse": "not required for this group-level increment; no full-route claim",
+            "limits": [
+              "Two complete groups only; source callbacks 13 and 30/31. The other 32 source scenes and the complete 35-scene source retain their prior state.",
+              "Owner accepted the two source/replay pairs and the 18.2667 second new sample with feedback 正确; this is group-level acceptance, not a full new route or an independent-author film.",
+              "Verified macOS, 1920x1080 at 60fps, existing Chrome/FFmpeg, installed PingFang SC/Hannotate SC, and explicit source-hash YouSheBiaoTiHei font input. No Windows/Linux/vertical or alternate-font acceptance.",
+              "973 forward frame states and 20 reverse seeks match; source raster sample differences remain recorded (maximum 23). No pixel-perfect claim.",
+              "New-content strict audit remains FAILED with 1 issue and 2 warnings; bounded probe DOM states match while browser raster/seek output varies. Human audiovisual acceptance does not override the audit.",
+              "Candidate archive cold install rebuilt both groups with fresh Python/npm; 16 runtime/data/font files and 4 WAV files matched. Existing OS tools and supplied owner inputs remain required; no blank-OS or independent-author claim.",
+              "Six input cards, eleven network nodes, seven calendar pages and ten delivery cards are fixed symbolic choreography; new labels do not prove actual counts or outcomes.",
+              "Required YSBT font binary and owner media/music are not publicly bundled; preserve explicit user input and licensing boundaries. Default new synth score does not reproduce the source song."
+            ],
+            "review": "review.json",
+            "scope": "group",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+        "unitId": "02-B:calendar-to-delivery",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "cardinality": {
+              "calendar": {
+                "max": 7,
+                "min": 7
+              },
+              "capabilities": {
+                "max": 6,
+                "min": 6
+              },
+              "deliverables": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "capabilities": "capabilities",
+              "deliveries": "deliveries",
+              "unbox": "unbox"
+            },
+            "cues": [
+              {
+                "at": 118.85,
+                "id": "capabilities",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 122.35,
+                "id": "unbox",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 124.82,
+                "id": "deliveries",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "calendar-flip",
+              "capability-pop",
+              "box-unboxing",
+              "delivery-stack"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter-plan",
+                "inputPath": "chapters.plan",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter-delivery",
+                "inputPath": "chapters.delivery",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-month",
+                "inputPath": "calendar.heading",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-label",
+                "inputPath": "calendar.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-unit",
+                "inputPath": "calendar.unit",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-note",
+                "inputPath": "calendar.note",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "timeframe",
+                "inputPath": "timeframe",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "topic-left",
+                "inputPath": "topic.lead",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "topic-right",
+                "inputPath": "topic.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-0",
+                "inputPath": "capabilities.0",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-1",
+                "inputPath": "capabilities.1",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-2",
+                "inputPath": "capabilities.2",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-3",
+                "inputPath": "capabilities.3",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-4",
+                "inputPath": "capabilities.4",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-5",
+                "inputPath": "capabilities.5",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-0",
+                "inputPath": "deliverables.0",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-1",
+                "inputPath": "deliverables.1",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-2",
+                "inputPath": "deliverables.2",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "unbox-conclusion",
+                "inputPath": "conclusion",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-heading",
+                "inputPath": "stack.heading",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-disclosure",
+                "inputPath": "stack.disclosure",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-prefix",
+                "inputPath": "stack.prefix",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "first-index",
+                "inputPath": "stack.firstIndex",
+                "max": 90,
+                "min": 1,
+                "required": true,
+                "type": "number"
+              }
+            ],
+            "intents": [
+              "plan-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "cc4f87b5a2976ad0f685dad3f38e86b3f3d1d9db8bda1c74ef386d8fad42f328",
+            "maturity": "stable",
+            "maxFrames": 856,
+            "minFollowingFrames": 0,
+            "minFrames": 676,
+            "motionWindows": [
+              {
+                "end": 118.45,
+                "start": 115.83333333333333
+              },
+              {
+                "end": 121.2,
+                "start": 118.6
+              },
+              {
+                "end": 126.6,
+                "start": 121.9
+              }
+            ],
+            "profileDigest": "332d5b1ff4680a558d7c2e87d19cc77e23c51512060dc89735fb03359ed96d4d",
+            "requiredPhases": [
+              "calendar",
+              "capabilities",
+              "unbox",
+              "deliveries"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+            "sceneId": "calendar-to-delivery",
+            "selection": "paper-ball-performance@1.0.0",
+            "source": {
+              "end": 127.1,
+              "start": 115.83333333333333
+            },
+            "sourceBlockSha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "standalone source groups; new cross-group connection requires review",
+                "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+                "exit": "includes complete ball/particle/ink release within reviewed source range"
+              },
+              "code": "units/calendar-to-delivery.js",
+              "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠"
+            },
+            "sourceFrames": 676,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "七页日历、六类能力、三项开箱与交付堆叠共享小球、粒子和纸面轨迹；内部场景切换不等于独立可调用片段。"
+            },
+            "title": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+            "validation": {
+              "independentUse": "not required for this group-level increment; no full-route claim",
+              "limits": [
+                "Two complete groups only; source callbacks 13 and 30/31. The other 32 source scenes and the complete 35-scene source retain their prior state.",
+                "Owner accepted the two source/replay pairs and the 18.2667 second new sample with feedback 正确; this is group-level acceptance, not a full new route or an independent-author film.",
+                "Verified macOS, 1920x1080 at 60fps, existing Chrome/FFmpeg, installed PingFang SC/Hannotate SC, and explicit source-hash YouSheBiaoTiHei font input. No Windows/Linux/vertical or alternate-font acceptance.",
+                "973 forward frame states and 20 reverse seeks match; source raster sample differences remain recorded (maximum 23). No pixel-perfect claim.",
+                "New-content strict audit remains FAILED with 1 issue and 2 warnings; bounded probe DOM states match while browser raster/seek output varies. Human audiovisual acceptance does not override the audit.",
+                "Candidate archive cold install rebuilt both groups with fresh Python/npm; 16 runtime/data/font files and 4 WAV files matched. Existing OS tools and supplied owner inputs remain required; no blank-OS or independent-author claim.",
+                "Six input cards, eleven network nodes, seven calendar pages and ten delivery cards are fixed symbolic choreography; new labels do not prove actual counts or outcomes.",
+                "Required YSBT font binary and owner media/music are not publicly bundled; preserve explicit user input and licensing boundaries. Default new synth score does not reproduce the source song."
+              ],
+              "review": "review.json",
+              "scope": "group",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "standalone source groups; new cross-group connection requires review",
+              "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+              "exit": "includes complete ball/particle/ink release within reviewed source range"
+            },
+            "cardinality": {
+              "calendar": {
+                "max": 7,
+                "min": 7
+              },
+              "capabilities": {
+                "max": 6,
+                "min": 6
+              },
+              "deliverables": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "capabilities": "capabilities",
+              "deliveries": "deliveries",
+              "unbox": "unbox"
+            },
+            "cues": [
+              {
+                "at": 118.85,
+                "id": "capabilities",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 122.35,
+                "id": "unbox",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 124.82,
+                "id": "deliveries",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "calendar-flip",
+              "capability-pop",
+              "box-unboxing",
+              "delivery-stack"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter-plan",
+                "inputPath": "chapters.plan",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter-delivery",
+                "inputPath": "chapters.delivery",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-month",
+                "inputPath": "calendar.heading",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-label",
+                "inputPath": "calendar.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-unit",
+                "inputPath": "calendar.unit",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "calendar-note",
+                "inputPath": "calendar.note",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "timeframe",
+                "inputPath": "timeframe",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "topic-left",
+                "inputPath": "topic.lead",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "topic-right",
+                "inputPath": "topic.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-0",
+                "inputPath": "capabilities.0",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-1",
+                "inputPath": "capabilities.1",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-2",
+                "inputPath": "capabilities.2",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-3",
+                "inputPath": "capabilities.3",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-4",
+                "inputPath": "capabilities.4",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "capability-5",
+                "inputPath": "capabilities.5",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-0",
+                "inputPath": "deliverables.0",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-1",
+                "inputPath": "deliverables.1",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "deliverable-2",
+                "inputPath": "deliverables.2",
+                "maxChars": 2,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "unbox-conclusion",
+                "inputPath": "conclusion",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-heading",
+                "inputPath": "stack.heading",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-disclosure",
+                "inputPath": "stack.disclosure",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stack-prefix",
+                "inputPath": "stack.prefix",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "first-index",
+                "inputPath": "stack.firstIndex",
+                "max": 90,
+                "min": 1,
+                "required": true,
+                "type": "number"
+              }
+            ],
+            "intents": [
+              "plan-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "f2295a8b2eac483773d9eb495c958a8c726156fd31cd5e0c0210a3ad5f5e4a95",
+            "maturity": "candidate",
+            "maxFrames": 856,
+            "minFollowingFrames": 0,
+            "minFrames": 676,
+            "motionWindows": [
+              {
+                "end": 118.45,
+                "start": 115.83333333333333
+              },
+              {
+                "end": 121.2,
+                "start": 118.6
+              },
+              {
+                "end": 126.6,
+                "start": 121.9
+              }
+            ],
+            "profileDigest": "882e1734fda7ebf140c865744f773a740e76979cfa9b8de7b708fd2ea329be3f",
+            "requiredPhases": [
+              "calendar",
+              "capabilities",
+              "unbox",
+              "deliveries"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+            "sceneId": "calendar-to-delivery",
+            "selection": "paper-ball-performance@1.1.1-candidate",
+            "source": {
+              "end": 127.1,
+              "start": 115.83333333333333
+            },
+            "sourceBlockSha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "standalone source groups; new cross-group connection requires review",
+                "entry": "source cut and presenter pose continuation retained; no preceding scene is instantiated",
+                "exit": "includes complete ball/particle/ink release within reviewed source range"
+              },
+              "code": "units/calendar-to-delivery.js",
+              "role": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠"
+            },
+            "sourceFrames": 676,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "七页日历、六类能力、三项开箱与交付堆叠共享小球、粒子和纸面轨迹；内部场景切换不等于独立可调用片段。"
+            },
+            "title": "七步日历 → 六类能力 → 开箱三项 → 内容交付堆叠",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      }
+    ],
+    "version": "1.1.1-candidate"
+  },
+  "releases": {
+    "paper-ball-performance@1.0.0": {
+      "hash": "d027e0191837c1ac3b967c2e2d39086540993f8f3c40847affa08b474bba02e7",
+      "path": "landscape"
+    },
+    "paper-ball-performance@1.1.1-candidate": {
+      "hash": "6e111d26639c9c9f7b83578208acfe791ecdce57492a5f209f10394a6f990bbf",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "landscape": {
+      "brandPalette": {},
+      "colors": [
+        "#17191A",
+        "#1B2220",
+        "#F1EFE9",
+        "#F6F4EF",
+        "#EDEBE4",
+        "#E2DFD7",
+        "#232C29",
+        "#1A201E",
+        "#121614",
+        "#D3CDC0",
+        "#CBC4B6",
+        "#C2BBAC",
+        "#B9B2A2",
+        "#EFE8DA",
+        "#8E4130",
+        "#843B2B",
+        "#7A3526",
+        "#6F3022",
+        "#642B1E",
+        "#D9573C",
+        "#8E3524",
+        "#842F20",
+        "#78291B",
+        "#6E2417"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Anton'",
+          "'Caveat'",
+          "'Geist'",
+          "'Geist Mono'",
+          "Geist,-apple-system,'PingFang SC',sans-serif",
+          "Caveat,'Hannotate SC',cursive",
+          "Anton,Impact,sans-serif",
+          "YSBT,'PingFang SC',sans-serif",
+          "-apple-system,'PingFang SC',sans-serif",
+          "'Geist Mono','PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "fbe5c43983d4a583cd9c760a5c124451505dad21d9a74cd2ae957fd3f7358ac4",
+            "sourceFile": "Anton.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "594b089a80408340296b9ef2f5b589c8c752d1021994ab4707b202462a42249b",
+            "sourceFile": "Caveat.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-500.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-700.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+            "sourceFile": "GeistMono-normal-500.woff2",
+            "storage": "embedded-unmodified"
+          }
+        ]
+      },
+      "geometry": {
+        "height": 1080,
+        "name": "landscape",
+        "runtime": null,
+        "stylesheet": null,
+        "width": 1920
+      },
+      "material": [
+        "16px",
+        "0 22px 40px rgba(30,25,15,.14),0 2px 4px rgba(0,0,0,.05),0 0 0 1px rgba(0,0,0,.04)",
+        "4px",
+        "0 16px 30px rgba(30,25,15,.16),0 0 0 1px rgba(0,0,0,.05)",
+        "2px",
+        "0 16px 28px rgba(60,50,10,.2)",
+        "14px",
+        "0 24px 50px rgba(0,0,0,.45)",
+        "26px",
+        "0 18px 34px rgba(30,25,15,.16)",
+        "5px",
+        "40px"
+      ],
+      "readmeSha256": "4bc43dc37c2a7e7833e98a4d52a189f4e4e59621818b295568132c0af8bc7ff3",
+      "safeZones": {
+        "css": [
+          "\n.pb-host .cam{position:absolute;left:0;top:0;overflow:hidden;background:#111;z-index:5;box-shadow:0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff}",
+          "\n.pb-host .cam.dk{box-shadow:0 0 0 5px #35D0B0,0 0 70px rgba(53,208,176,.5),0 30px 70px rgba(0,0,0,.5)}",
+          "\n.pb-host .cam img{position:absolute;display:block}",
+          "\n.pb-host .cam .lab{position:absolute;left:18px;top:14px;font:500 18px 'Geist Mono','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.55);padding:6px 14px;border-radius:30px;white-space:nowrap;z-index:2}",
+          "\n.pb-host .cam .lab b{color:#35D0B0}"
+        ],
+        "portraitDefault": null,
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    },
+    "portrait": {
+      "brandPalette": {},
+      "colors": [
+        "#17191A",
+        "#1B2220",
+        "#F1EFE9",
+        "#F6F4EF",
+        "#EDEBE4",
+        "#E2DFD7",
+        "#232C29",
+        "#1A201E",
+        "#121614",
+        "#D3CDC0",
+        "#CBC4B6",
+        "#C2BBAC",
+        "#B9B2A2",
+        "#EFE8DA",
+        "#8E4130",
+        "#843B2B",
+        "#7A3526",
+        "#6F3022",
+        "#642B1E",
+        "#D9573C",
+        "#8E3524",
+        "#842F20",
+        "#78291B",
+        "#6E2417"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Anton'",
+          "'Caveat'",
+          "'Geist'",
+          "'Geist Mono'",
+          "Geist,-apple-system,'PingFang SC',sans-serif",
+          "Caveat,'Hannotate SC',cursive",
+          "Anton,Impact,sans-serif",
+          "YSBT,'PingFang SC',sans-serif",
+          "-apple-system,'PingFang SC',sans-serif",
+          "'Geist Mono','PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "fbe5c43983d4a583cd9c760a5c124451505dad21d9a74cd2ae957fd3f7358ac4",
+            "sourceFile": "Anton.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "594b089a80408340296b9ef2f5b589c8c752d1021994ab4707b202462a42249b",
+            "sourceFile": "Caveat.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-500.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-700.woff2",
+            "storage": "embedded-unmodified"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+            "sourceFile": "GeistMono-normal-500.woff2",
+            "storage": "embedded-unmodified"
+          }
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": "portrait.css",
+        "width": 1080
+      },
+      "material": [
+        "16px",
+        "0 22px 40px rgba(30,25,15,.14),0 2px 4px rgba(0,0,0,.05),0 0 0 1px rgba(0,0,0,.04)",
+        "4px",
+        "0 16px 30px rgba(30,25,15,.16),0 0 0 1px rgba(0,0,0,.05)",
+        "2px",
+        "0 16px 28px rgba(60,50,10,.2)",
+        "14px",
+        "0 24px 50px rgba(0,0,0,.45)",
+        "26px",
+        "0 18px 34px rgba(30,25,15,.16)",
+        "5px",
+        "40px"
+      ],
+      "readmeSha256": "38f82c7324726a0110c8aeccbf6cd95a7fa2680aeefcab5cb2b1297fc0b70b13",
+      "safeZones": {
+        "css": [
+          "\n.pb-host .cam{position:absolute;left:0;top:0;overflow:hidden;background:#111;z-index:5;box-shadow:0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff}",
+          "\n.pb-host .cam.dk{box-shadow:0 0 0 5px #35D0B0,0 0 70px rgba(53,208,176,.5),0 30px 70px rgba(0,0,0,.5)}",
+          "\n.pb-host .cam img{position:absolute;display:block}",
+          "\n.pb-host .cam .lab{position:absolute;left:18px;top:14px;font:500 18px 'Geist Mono','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.55);padding:6px 14px;border-radius:30px;white-space:nowrap;z-index:2}",
+          "\n.pb-host .cam .lab b{color:#35D0B0}",
+          "\n.native-subtitles{left:68px!important;right:68px!important;top:auto!important;bottom:110px!important;width:auto!important;max-width:944px!important}",
+          "\n.native-subtitles .sz{font-size:46px!important;line-height:1.28!important;white-space:normal!important}",
+          "\n.native-subtitles .se{font-size:30px!important;line-height:1.28!important;white-space:normal!important}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

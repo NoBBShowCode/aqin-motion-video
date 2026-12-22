@@ -1,0 +1,3794 @@
+{
+  "manifest": {
+    "collections": [
+      "鲜色角色叙事"
+    ],
+    "legacyAliases": [
+      "#05",
+      "#05-A",
+      "#鲜色角色叙事"
+    ],
+    "packageId": "05-A",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "鲜色角色叙事",
+      "角色与物件接力"
+    ],
+    "title": "角色与物件接力",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "keywords": {
+            "max": 6,
+            "min": 6
+          }
+        },
+        "cueRoles": {
+          "conclusion": "conclusion",
+          "keyword-0": "keyword-0",
+          "keyword-1": "keyword-1",
+          "keyword-2": "keyword-2",
+          "keyword-3": "keyword-3",
+          "keyword-4": "keyword-4",
+          "keyword-5": "keyword-5"
+        },
+        "cues": [
+          {
+            "at": 50.9,
+            "id": "keyword-0",
+            "kind": "keyword-0",
+            "required": true
+          },
+          {
+            "at": 52.47,
+            "id": "keyword-1",
+            "kind": "keyword-1",
+            "required": true
+          },
+          {
+            "at": 53.9,
+            "id": "keyword-2",
+            "kind": "keyword-2",
+            "required": true
+          },
+          {
+            "at": 54.6,
+            "id": "keyword-3",
+            "kind": "keyword-3",
+            "required": true
+          },
+          {
+            "at": 55.33,
+            "id": "keyword-4",
+            "kind": "keyword-4",
+            "required": true
+          },
+          {
+            "at": 56.1,
+            "id": "keyword-5",
+            "kind": "keyword-5",
+            "required": true
+          },
+          {
+            "at": 57.03,
+            "id": "conclusion",
+            "kind": "conclusion",
+            "required": true
+          }
+        ],
+        "effects": [
+          "typewriter-pulse",
+          "gold-halo",
+          "conclusion-impact"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "native-transition"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "keyword-0",
+            "inputPath": "keywords.0",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-1",
+            "inputPath": "keywords.1",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-2",
+            "inputPath": "keywords.2",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-3",
+            "inputPath": "keywords.3",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-4",
+            "inputPath": "keywords.4",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-5",
+            "inputPath": "keywords.5",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "prefix",
+            "inputPath": "conclusion.prefix",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "conclusion",
+            "inputPath": "conclusion.title",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "keyword-progression-conclusion"
+        ],
+        "level": "L2",
+        "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+        "maturity": "candidate",
+        "maxFrames": 484,
+        "minFollowingFrames": 0,
+        "minFrames": 484,
+        "motionWindows": [
+          {
+            "end": 58.93,
+            "id": "complete-authored-performance",
+            "start": 50.87
+          }
+        ],
+        "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+        "requiredPhases": [
+          "progression",
+          "accumulation",
+          "conclusion"
+        ],
+        "role": "关键词递进 → 光环聚能 → 金色结论",
+        "sceneId": "keyword-to-conclusion",
+        "selection": "vivid-sticker-performance@0.2.1-candidate",
+        "source": {
+          "end": 58.93,
+          "start": 50.87
+        },
+        "sourceBlockSha256": "4575bed5fb799126b1c8646a383f3c28798dfb9837765838d71f9597d660f52d",
+        "sourceFrames": 484,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "关键词序列、光环增长和结论冲击构成同一次推理；仅结论段缺少聚能前态。"
+        },
+        "title": "关键词递进 → 光环聚能 → 金色结论",
+        "unitId": "05-A:keyword-to-conclusion",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "keywords": {
+                "max": 6,
+                "min": 6
+              }
+            },
+            "cueRoles": {
+              "conclusion": "conclusion",
+              "keyword-0": "keyword-0",
+              "keyword-1": "keyword-1",
+              "keyword-2": "keyword-2",
+              "keyword-3": "keyword-3",
+              "keyword-4": "keyword-4",
+              "keyword-5": "keyword-5"
+            },
+            "cues": [
+              {
+                "at": 50.9,
+                "id": "keyword-0",
+                "kind": "keyword-0",
+                "required": true
+              },
+              {
+                "at": 52.47,
+                "id": "keyword-1",
+                "kind": "keyword-1",
+                "required": true
+              },
+              {
+                "at": 53.9,
+                "id": "keyword-2",
+                "kind": "keyword-2",
+                "required": true
+              },
+              {
+                "at": 54.6,
+                "id": "keyword-3",
+                "kind": "keyword-3",
+                "required": true
+              },
+              {
+                "at": 55.33,
+                "id": "keyword-4",
+                "kind": "keyword-4",
+                "required": true
+              },
+              {
+                "at": 56.1,
+                "id": "keyword-5",
+                "kind": "keyword-5",
+                "required": true
+              },
+              {
+                "at": 57.03,
+                "id": "conclusion",
+                "kind": "conclusion",
+                "required": true
+              }
+            ],
+            "effects": [
+              "typewriter-pulse",
+              "gold-halo",
+              "conclusion-impact"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "keyword-0",
+                "inputPath": "keywords.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-1",
+                "inputPath": "keywords.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-2",
+                "inputPath": "keywords.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-3",
+                "inputPath": "keywords.3",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-4",
+                "inputPath": "keywords.4",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-5",
+                "inputPath": "keywords.5",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "prefix",
+                "inputPath": "conclusion.prefix",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "conclusion",
+                "inputPath": "conclusion.title",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "keyword-progression-conclusion"
+            ],
+            "level": "L2",
+            "manifestDigest": "b83589a48193d10b5c2b8e4311bca0dcd016e341a10ef6da49c0a673d2584536",
+            "maturity": "candidate",
+            "maxFrames": 484,
+            "minFollowingFrames": 0,
+            "minFrames": 484,
+            "motionWindows": [
+              {
+                "end": 58.93,
+                "id": "complete-authored-performance",
+                "start": 50.87
+              }
+            ],
+            "profileDigest": "37867bbb6407e3d2ebcafde9594436e1e5ac9484cda2ee766269eaf6730d9504",
+            "requiredPhases": [
+              "progression",
+              "accumulation",
+              "conclusion"
+            ],
+            "role": "关键词递进 → 光环聚能 → 金色结论",
+            "sceneId": "keyword-to-conclusion",
+            "selection": "vivid-sticker-performance@0.2.0-candidate",
+            "source": {
+              "end": 58.93,
+              "start": 50.87
+            },
+            "sourceBlockSha256": "4575bed5fb799126b1c8646a383f3c28798dfb9837765838d71f9597d660f52d",
+            "sourceFrames": 484,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "关键词序列、光环增长和结论冲击构成同一次推理；仅结论段缺少聚能前态。"
+            },
+            "title": "关键词递进 → 光环聚能 → 金色结论",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "keywords": {
+                "max": 6,
+                "min": 6
+              }
+            },
+            "cueRoles": {
+              "conclusion": "conclusion",
+              "keyword-0": "keyword-0",
+              "keyword-1": "keyword-1",
+              "keyword-2": "keyword-2",
+              "keyword-3": "keyword-3",
+              "keyword-4": "keyword-4",
+              "keyword-5": "keyword-5"
+            },
+            "cues": [
+              {
+                "at": 50.9,
+                "id": "keyword-0",
+                "kind": "keyword-0",
+                "required": true
+              },
+              {
+                "at": 52.47,
+                "id": "keyword-1",
+                "kind": "keyword-1",
+                "required": true
+              },
+              {
+                "at": 53.9,
+                "id": "keyword-2",
+                "kind": "keyword-2",
+                "required": true
+              },
+              {
+                "at": 54.6,
+                "id": "keyword-3",
+                "kind": "keyword-3",
+                "required": true
+              },
+              {
+                "at": 55.33,
+                "id": "keyword-4",
+                "kind": "keyword-4",
+                "required": true
+              },
+              {
+                "at": 56.1,
+                "id": "keyword-5",
+                "kind": "keyword-5",
+                "required": true
+              },
+              {
+                "at": 57.03,
+                "id": "conclusion",
+                "kind": "conclusion",
+                "required": true
+              }
+            ],
+            "effects": [
+              "typewriter-pulse",
+              "gold-halo",
+              "conclusion-impact"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "keyword-0",
+                "inputPath": "keywords.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-1",
+                "inputPath": "keywords.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-2",
+                "inputPath": "keywords.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-3",
+                "inputPath": "keywords.3",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-4",
+                "inputPath": "keywords.4",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword-5",
+                "inputPath": "keywords.5",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "prefix",
+                "inputPath": "conclusion.prefix",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "conclusion",
+                "inputPath": "conclusion.title",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "keyword-progression-conclusion"
+            ],
+            "level": "L2",
+            "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+            "maturity": "candidate",
+            "maxFrames": 484,
+            "minFollowingFrames": 0,
+            "minFrames": 484,
+            "motionWindows": [
+              {
+                "end": 58.93,
+                "id": "complete-authored-performance",
+                "start": 50.87
+              }
+            ],
+            "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+            "requiredPhases": [
+              "progression",
+              "accumulation",
+              "conclusion"
+            ],
+            "role": "关键词递进 → 光环聚能 → 金色结论",
+            "sceneId": "keyword-to-conclusion",
+            "selection": "vivid-sticker-performance@0.2.1-candidate",
+            "source": {
+              "end": 58.93,
+              "start": 50.87
+            },
+            "sourceBlockSha256": "4575bed5fb799126b1c8646a383f3c28798dfb9837765838d71f9597d660f52d",
+            "sourceFrames": 484,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "关键词序列、光环增长和结论冲击构成同一次推理；仅结论段缺少聚能前态。"
+            },
+            "title": "关键词递进 → 光环聚能 → 金色结论",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "creators": {
+            "max": 2,
+            "min": 2
+          },
+          "illustrations": {
+            "max": 3,
+            "min": 3
+          },
+          "receivers": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "arrival": "arrival",
+          "confirmation": "confirmation",
+          "creator-0": "creator-0",
+          "creator-1": "creator-1",
+          "giver": "giver",
+          "object": "object",
+          "receivers": "receivers",
+          "title": "title",
+          "transfer": "transfer"
+        },
+        "cues": [
+          {
+            "at": 101.55,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 103.23,
+            "id": "creator-0",
+            "kind": "creator-0",
+            "required": true
+          },
+          {
+            "at": 103.43,
+            "id": "creator-1",
+            "kind": "creator-1",
+            "required": true
+          },
+          {
+            "at": 103.9,
+            "id": "giver",
+            "kind": "giver",
+            "required": true
+          },
+          {
+            "at": 104.6,
+            "id": "object",
+            "kind": "object",
+            "required": true
+          },
+          {
+            "at": 105.77,
+            "id": "transfer",
+            "kind": "transfer",
+            "required": true
+          },
+          {
+            "at": 105.9,
+            "id": "receivers",
+            "kind": "receivers",
+            "required": true
+          },
+          {
+            "at": 106.6,
+            "id": "arrival",
+            "kind": "arrival",
+            "required": true
+          },
+          {
+            "at": 107.91,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          }
+        ],
+        "effects": [
+          "sticker-entrance",
+          "object-handoff",
+          "receiver-stagger",
+          "stamp-impact"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "native-transition"
+        },
+        "exit": {
+          "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+          "requiresNext": [
+            "keyword-to-conclusion",
+            "prepared-to-reuse",
+            "feedback-to-update",
+            "prepared-to-reuse-natural-end",
+            "feedback-to-update-natural-end"
+          ]
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "creator-0",
+            "inputPath": "creators.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "creator-1",
+            "inputPath": "creators.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "badge",
+            "inputPath": "creatorBadge",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "object-label",
+            "inputPath": "transferLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-0",
+            "inputPath": "receivers.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-1",
+            "inputPath": "receivers.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-2",
+            "inputPath": "receivers.2",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "stamp",
+            "inputPath": "confirmation",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "giver",
+            "inputPath": "illustrations.giver",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "transfer",
+            "inputPath": "illustrations.transfer",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "receiver",
+            "inputPath": "illustrations.receiver",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "prepare-transfer-reuse"
+        ],
+        "level": "L2",
+        "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+        "maturity": "candidate",
+        "maxFrames": 424,
+        "minFollowingFrames": 73,
+        "minFrames": 424,
+        "motionWindows": [
+          {
+            "end": 108.6,
+            "id": "complete-authored-performance",
+            "start": 101.53
+          }
+        ],
+        "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+        "requiredPhases": [
+          "preparation",
+          "transfer",
+          "reuse",
+          "confirmation"
+        ],
+        "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+        "sceneId": "prepared-to-reuse",
+        "selection": "vivid-sticker-performance@0.2.1-candidate",
+        "source": {
+          "end": 108.6,
+          "start": 101.53
+        },
+        "sourceBlockSha256": "3eb48eba79b8cc090aeaf356e82292343d9645a1a976bfeada15259f7c0cf4e5",
+        "sourceFrames": 424,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+        },
+        "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+        "unitId": "05-A:prepared-to-reuse",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "creators": {
+                "max": 2,
+                "min": 2
+              },
+              "illustrations": {
+                "max": 3,
+                "min": 3
+              },
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "arrival": "arrival",
+              "confirmation": "confirmation",
+              "creator-0": "creator-0",
+              "creator-1": "creator-1",
+              "giver": "giver",
+              "object": "object",
+              "receivers": "receivers",
+              "title": "title",
+              "transfer": "transfer"
+            },
+            "cues": [
+              {
+                "at": 101.55,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 103.23,
+                "id": "creator-0",
+                "kind": "creator-0",
+                "required": true
+              },
+              {
+                "at": 103.43,
+                "id": "creator-1",
+                "kind": "creator-1",
+                "required": true
+              },
+              {
+                "at": 103.9,
+                "id": "giver",
+                "kind": "giver",
+                "required": true
+              },
+              {
+                "at": 104.6,
+                "id": "object",
+                "kind": "object",
+                "required": true
+              },
+              {
+                "at": 105.77,
+                "id": "transfer",
+                "kind": "transfer",
+                "required": true
+              },
+              {
+                "at": 105.9,
+                "id": "receivers",
+                "kind": "receivers",
+                "required": true
+              },
+              {
+                "at": 106.6,
+                "id": "arrival",
+                "kind": "arrival",
+                "required": true
+              },
+              {
+                "at": 107.91,
+                "id": "confirmation",
+                "kind": "confirmation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "sticker-entrance",
+              "object-handoff",
+              "receiver-stagger",
+              "stamp-impact"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "requiresNext": [
+                "keyword-to-conclusion",
+                "prepared-to-reuse",
+                "feedback-to-update",
+                "prepared-to-reuse-natural-end",
+                "feedback-to-update-natural-end"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-0",
+                "inputPath": "creators.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-1",
+                "inputPath": "creators.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "badge",
+                "inputPath": "creatorBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "object-label",
+                "inputPath": "transferLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-0",
+                "inputPath": "receivers.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-1",
+                "inputPath": "receivers.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-2",
+                "inputPath": "receivers.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stamp",
+                "inputPath": "confirmation",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "giver",
+                "inputPath": "illustrations.giver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "transfer",
+                "inputPath": "illustrations.transfer",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "receiver",
+                "inputPath": "illustrations.receiver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "prepare-transfer-reuse"
+            ],
+            "level": "L2",
+            "manifestDigest": "b83589a48193d10b5c2b8e4311bca0dcd016e341a10ef6da49c0a673d2584536",
+            "maturity": "candidate",
+            "maxFrames": 424,
+            "minFollowingFrames": 73,
+            "minFrames": 424,
+            "motionWindows": [
+              {
+                "end": 108.6,
+                "id": "complete-authored-performance",
+                "start": 101.53
+              }
+            ],
+            "profileDigest": "37867bbb6407e3d2ebcafde9594436e1e5ac9484cda2ee766269eaf6730d9504",
+            "requiredPhases": [
+              "preparation",
+              "transfer",
+              "reuse",
+              "confirmation"
+            ],
+            "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "sceneId": "prepared-to-reuse",
+            "selection": "vivid-sticker-performance@0.2.0-candidate",
+            "source": {
+              "end": 108.6,
+              "start": 101.53
+            },
+            "sourceBlockSha256": "3eb48eba79b8cc090aeaf356e82292343d9645a1a976bfeada15259f7c0cf4e5",
+            "sourceFrames": 424,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+            },
+            "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "creators": {
+                "max": 2,
+                "min": 2
+              },
+              "illustrations": {
+                "max": 3,
+                "min": 3
+              },
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "arrival": "arrival",
+              "confirmation": "confirmation",
+              "creator-0": "creator-0",
+              "creator-1": "creator-1",
+              "giver": "giver",
+              "object": "object",
+              "receivers": "receivers",
+              "title": "title",
+              "transfer": "transfer"
+            },
+            "cues": [
+              {
+                "at": 101.55,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 103.23,
+                "id": "creator-0",
+                "kind": "creator-0",
+                "required": true
+              },
+              {
+                "at": 103.43,
+                "id": "creator-1",
+                "kind": "creator-1",
+                "required": true
+              },
+              {
+                "at": 103.9,
+                "id": "giver",
+                "kind": "giver",
+                "required": true
+              },
+              {
+                "at": 104.6,
+                "id": "object",
+                "kind": "object",
+                "required": true
+              },
+              {
+                "at": 105.77,
+                "id": "transfer",
+                "kind": "transfer",
+                "required": true
+              },
+              {
+                "at": 105.9,
+                "id": "receivers",
+                "kind": "receivers",
+                "required": true
+              },
+              {
+                "at": 106.6,
+                "id": "arrival",
+                "kind": "arrival",
+                "required": true
+              },
+              {
+                "at": 107.91,
+                "id": "confirmation",
+                "kind": "confirmation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "sticker-entrance",
+              "object-handoff",
+              "receiver-stagger",
+              "stamp-impact"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "requiresNext": [
+                "keyword-to-conclusion",
+                "prepared-to-reuse",
+                "feedback-to-update",
+                "prepared-to-reuse-natural-end",
+                "feedback-to-update-natural-end"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-0",
+                "inputPath": "creators.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-1",
+                "inputPath": "creators.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "badge",
+                "inputPath": "creatorBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "object-label",
+                "inputPath": "transferLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-0",
+                "inputPath": "receivers.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-1",
+                "inputPath": "receivers.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-2",
+                "inputPath": "receivers.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stamp",
+                "inputPath": "confirmation",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "giver",
+                "inputPath": "illustrations.giver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "transfer",
+                "inputPath": "illustrations.transfer",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "receiver",
+                "inputPath": "illustrations.receiver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "prepare-transfer-reuse"
+            ],
+            "level": "L2",
+            "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+            "maturity": "candidate",
+            "maxFrames": 424,
+            "minFollowingFrames": 73,
+            "minFrames": 424,
+            "motionWindows": [
+              {
+                "end": 108.6,
+                "id": "complete-authored-performance",
+                "start": 101.53
+              }
+            ],
+            "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+            "requiredPhases": [
+              "preparation",
+              "transfer",
+              "reuse",
+              "confirmation"
+            ],
+            "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "sceneId": "prepared-to-reuse",
+            "selection": "vivid-sticker-performance@0.2.1-candidate",
+            "source": {
+              "end": 108.6,
+              "start": 101.53
+            },
+            "sourceBlockSha256": "3eb48eba79b8cc090aeaf356e82292343d9645a1a976bfeada15259f7c0cf4e5",
+            "sourceFrames": 424,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+            },
+            "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "feedback": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "aggregation": "aggregation",
+          "container": "container",
+          "feedback-0": "feedback-0",
+          "feedback-1": "feedback-1",
+          "feedback-2": "feedback-2",
+          "title": "title",
+          "update": "update"
+        },
+        "cues": [
+          {
+            "at": 121.9,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 122.85,
+            "id": "feedback-0",
+            "kind": "feedback-0",
+            "required": true
+          },
+          {
+            "at": 123.97,
+            "id": "feedback-1",
+            "kind": "feedback-1",
+            "required": true
+          },
+          {
+            "at": 124.5,
+            "id": "feedback-2",
+            "kind": "feedback-2",
+            "required": true
+          },
+          {
+            "at": 125.73,
+            "id": "container",
+            "kind": "container",
+            "required": true
+          },
+          {
+            "at": 125.9,
+            "id": "aggregation",
+            "kind": "aggregation",
+            "required": true
+          },
+          {
+            "at": 126.63,
+            "id": "update",
+            "kind": "update",
+            "required": true
+          }
+        ],
+        "effects": [
+          "message-pop",
+          "object-absorption",
+          "version-pulse",
+          "celebration"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "native-transition"
+        },
+        "exit": {
+          "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+          "requiresNext": [
+            "keyword-to-conclusion",
+            "prepared-to-reuse",
+            "feedback-to-update",
+            "prepared-to-reuse-natural-end",
+            "feedback-to-update-natural-end"
+          ]
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-0",
+            "inputPath": "feedback.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-1",
+            "inputPath": "feedback.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-2",
+            "inputPath": "feedback.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "path",
+            "inputPath": "container.path",
+            "maxChars": 21,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "name",
+            "inputPath": "container.name",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "old-version",
+            "inputPath": "versions.before",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "new-version",
+            "inputPath": "versions.after",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "badge",
+            "inputPath": "updateBadge",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "feedback-aggregation-update"
+        ],
+        "level": "L2",
+        "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+        "maturity": "candidate",
+        "maxFrames": 350,
+        "minFollowingFrames": 68,
+        "minFrames": 350,
+        "motionWindows": [
+          {
+            "end": 127.67,
+            "id": "complete-authored-performance",
+            "start": 121.83
+          }
+        ],
+        "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+        "requiredPhases": [
+          "feedback",
+          "aggregation",
+          "update"
+        ],
+        "role": "三条反馈 → 汇入容器 → 版本升级",
+        "sceneId": "feedback-to-update",
+        "selection": "vivid-sticker-performance@0.2.1-candidate",
+        "source": {
+          "end": 127.67,
+          "start": 121.83
+        },
+        "sourceBlockSha256": "c2c59c3866b3e1b3ccdd636803e2e41a7d2b93fdeb727d790fbfe23c445f0444",
+        "sourceFrames": 350,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+        },
+        "title": "三条反馈 → 汇入容器 → 版本升级",
+        "unitId": "05-A:feedback-to-update",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "feedback": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "aggregation": "aggregation",
+              "container": "container",
+              "feedback-0": "feedback-0",
+              "feedback-1": "feedback-1",
+              "feedback-2": "feedback-2",
+              "title": "title",
+              "update": "update"
+            },
+            "cues": [
+              {
+                "at": 121.9,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 122.85,
+                "id": "feedback-0",
+                "kind": "feedback-0",
+                "required": true
+              },
+              {
+                "at": 123.97,
+                "id": "feedback-1",
+                "kind": "feedback-1",
+                "required": true
+              },
+              {
+                "at": 124.5,
+                "id": "feedback-2",
+                "kind": "feedback-2",
+                "required": true
+              },
+              {
+                "at": 125.73,
+                "id": "container",
+                "kind": "container",
+                "required": true
+              },
+              {
+                "at": 125.9,
+                "id": "aggregation",
+                "kind": "aggregation",
+                "required": true
+              },
+              {
+                "at": 126.63,
+                "id": "update",
+                "kind": "update",
+                "required": true
+              }
+            ],
+            "effects": [
+              "message-pop",
+              "object-absorption",
+              "version-pulse",
+              "celebration"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "requiresNext": [
+                "keyword-to-conclusion",
+                "prepared-to-reuse",
+                "feedback-to-update",
+                "prepared-to-reuse-natural-end",
+                "feedback-to-update-natural-end"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-0",
+                "inputPath": "feedback.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-1",
+                "inputPath": "feedback.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-2",
+                "inputPath": "feedback.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path",
+                "inputPath": "container.path",
+                "maxChars": 21,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "name",
+                "inputPath": "container.name",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "old-version",
+                "inputPath": "versions.before",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "new-version",
+                "inputPath": "versions.after",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "badge",
+                "inputPath": "updateBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "feedback-aggregation-update"
+            ],
+            "level": "L2",
+            "manifestDigest": "b83589a48193d10b5c2b8e4311bca0dcd016e341a10ef6da49c0a673d2584536",
+            "maturity": "candidate",
+            "maxFrames": 350,
+            "minFollowingFrames": 68,
+            "minFrames": 350,
+            "motionWindows": [
+              {
+                "end": 127.67,
+                "id": "complete-authored-performance",
+                "start": 121.83
+              }
+            ],
+            "profileDigest": "37867bbb6407e3d2ebcafde9594436e1e5ac9484cda2ee766269eaf6730d9504",
+            "requiredPhases": [
+              "feedback",
+              "aggregation",
+              "update"
+            ],
+            "role": "三条反馈 → 汇入容器 → 版本升级",
+            "sceneId": "feedback-to-update",
+            "selection": "vivid-sticker-performance@0.2.0-candidate",
+            "source": {
+              "end": 127.67,
+              "start": 121.83
+            },
+            "sourceBlockSha256": "c2c59c3866b3e1b3ccdd636803e2e41a7d2b93fdeb727d790fbfe23c445f0444",
+            "sourceFrames": 350,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+            },
+            "title": "三条反馈 → 汇入容器 → 版本升级",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "completed payoff; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "feedback": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "aggregation": "aggregation",
+              "container": "container",
+              "feedback-0": "feedback-0",
+              "feedback-1": "feedback-1",
+              "feedback-2": "feedback-2",
+              "title": "title",
+              "update": "update"
+            },
+            "cues": [
+              {
+                "at": 121.9,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 122.85,
+                "id": "feedback-0",
+                "kind": "feedback-0",
+                "required": true
+              },
+              {
+                "at": 123.97,
+                "id": "feedback-1",
+                "kind": "feedback-1",
+                "required": true
+              },
+              {
+                "at": 124.5,
+                "id": "feedback-2",
+                "kind": "feedback-2",
+                "required": true
+              },
+              {
+                "at": 125.73,
+                "id": "container",
+                "kind": "container",
+                "required": true
+              },
+              {
+                "at": 125.9,
+                "id": "aggregation",
+                "kind": "aggregation",
+                "required": true
+              },
+              {
+                "at": 126.63,
+                "id": "update",
+                "kind": "update",
+                "required": true
+              }
+            ],
+            "effects": [
+              "message-pop",
+              "object-absorption",
+              "version-pulse",
+              "celebration"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "requiresNext": [
+                "keyword-to-conclusion",
+                "prepared-to-reuse",
+                "feedback-to-update",
+                "prepared-to-reuse-natural-end",
+                "feedback-to-update-natural-end"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-0",
+                "inputPath": "feedback.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-1",
+                "inputPath": "feedback.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-2",
+                "inputPath": "feedback.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path",
+                "inputPath": "container.path",
+                "maxChars": 21,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "name",
+                "inputPath": "container.name",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "old-version",
+                "inputPath": "versions.before",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "new-version",
+                "inputPath": "versions.after",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "badge",
+                "inputPath": "updateBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "feedback-aggregation-update"
+            ],
+            "level": "L2",
+            "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+            "maturity": "candidate",
+            "maxFrames": 350,
+            "minFollowingFrames": 68,
+            "minFrames": 350,
+            "motionWindows": [
+              {
+                "end": 127.67,
+                "id": "complete-authored-performance",
+                "start": 121.83
+              }
+            ],
+            "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+            "requiredPhases": [
+              "feedback",
+              "aggregation",
+              "update"
+            ],
+            "role": "三条反馈 → 汇入容器 → 版本升级",
+            "sceneId": "feedback-to-update",
+            "selection": "vivid-sticker-performance@0.2.1-candidate",
+            "source": {
+              "end": 127.67,
+              "start": 121.83
+            },
+            "sourceBlockSha256": "c2c59c3866b3e1b3ccdd636803e2e41a7d2b93fdeb727d790fbfe23c445f0444",
+            "sourceFrames": 350,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+            },
+            "title": "三条反馈 → 汇入容器 → 版本升级",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "creators": {
+            "max": 2,
+            "min": 2
+          },
+          "illustrations": {
+            "max": 3,
+            "min": 3
+          },
+          "receivers": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "arrival": "arrival",
+          "confirmation": "confirmation",
+          "creator-0": "creator-0",
+          "creator-1": "creator-1",
+          "giver": "giver",
+          "object": "object",
+          "receivers": "receivers",
+          "title": "title",
+          "transfer": "transfer"
+        },
+        "cues": [
+          {
+            "at": 101.55,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 103.23,
+            "id": "creator-0",
+            "kind": "creator-0",
+            "required": true
+          },
+          {
+            "at": 103.43,
+            "id": "creator-1",
+            "kind": "creator-1",
+            "required": true
+          },
+          {
+            "at": 103.9,
+            "id": "giver",
+            "kind": "giver",
+            "required": true
+          },
+          {
+            "at": 104.6,
+            "id": "object",
+            "kind": "object",
+            "required": true
+          },
+          {
+            "at": 105.77,
+            "id": "transfer",
+            "kind": "transfer",
+            "required": true
+          },
+          {
+            "at": 105.9,
+            "id": "receivers",
+            "kind": "receivers",
+            "required": true
+          },
+          {
+            "at": 106.6,
+            "id": "arrival",
+            "kind": "arrival",
+            "required": true
+          },
+          {
+            "at": 107.91,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          }
+        ],
+        "effects": [
+          "sticker-entrance",
+          "object-handoff",
+          "receiver-stagger",
+          "stamp-impact",
+          "result-reading-settle"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "native-transition"
+        },
+        "exit": {
+          "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+          "state": "settled independent result, original object retained"
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "creator-0",
+            "inputPath": "creators.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "creator-1",
+            "inputPath": "creators.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "badge",
+            "inputPath": "creatorBadge",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "object-label",
+            "inputPath": "transferLabel",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-0",
+            "inputPath": "receivers.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-1",
+            "inputPath": "receivers.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receiver-2",
+            "inputPath": "receivers.2",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "stamp",
+            "inputPath": "confirmation",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "giver",
+            "inputPath": "illustrations.giver",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "transfer",
+            "inputPath": "illustrations.transfer",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "receiver",
+            "inputPath": "illustrations.receiver",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "prepare-transfer-reuse"
+        ],
+        "level": "L2",
+        "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+        "maturity": "candidate",
+        "maxFrames": 1114,
+        "minFollowingFrames": 0,
+        "minFrames": 514,
+        "motionWindows": [
+          {
+            "end": 108.6,
+            "id": "complete-authored-performance",
+            "start": 101.53
+          },
+          {
+            "end": 109.19999999999999,
+            "id": "terminal-settle",
+            "start": 108.6
+          },
+          {
+            "end": 110.1,
+            "id": "terminal-balance",
+            "start": 109.64999999999999
+          }
+        ],
+        "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+        "requiredPhases": [
+          "preparation",
+          "transfer",
+          "reuse",
+          "confirmation"
+        ],
+        "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章; reviewed reading and independent terminal composition",
+        "sceneId": "prepared-to-reuse-natural-end",
+        "selection": "vivid-sticker-performance@0.2.1-candidate",
+        "source": {
+          "end": 110.1,
+          "start": 101.53
+        },
+        "sourceBlockSha256": "bd745e6ee176f2d4e11ef5e8ff5bf7dfdca4c11440f3e7916b5d0c0c6cccc299",
+        "sourceFrames": 514,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+        },
+        "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+        "unitId": "05-A:prepared-to-reuse-natural-end",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "creators": {
+                "max": 2,
+                "min": 2
+              },
+              "illustrations": {
+                "max": 3,
+                "min": 3
+              },
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "arrival": "arrival",
+              "confirmation": "confirmation",
+              "creator-0": "creator-0",
+              "creator-1": "creator-1",
+              "giver": "giver",
+              "object": "object",
+              "receivers": "receivers",
+              "title": "title",
+              "transfer": "transfer"
+            },
+            "cues": [
+              {
+                "at": 101.55,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 103.23,
+                "id": "creator-0",
+                "kind": "creator-0",
+                "required": true
+              },
+              {
+                "at": 103.43,
+                "id": "creator-1",
+                "kind": "creator-1",
+                "required": true
+              },
+              {
+                "at": 103.9,
+                "id": "giver",
+                "kind": "giver",
+                "required": true
+              },
+              {
+                "at": 104.6,
+                "id": "object",
+                "kind": "object",
+                "required": true
+              },
+              {
+                "at": 105.77,
+                "id": "transfer",
+                "kind": "transfer",
+                "required": true
+              },
+              {
+                "at": 105.9,
+                "id": "receivers",
+                "kind": "receivers",
+                "required": true
+              },
+              {
+                "at": 106.6,
+                "id": "arrival",
+                "kind": "arrival",
+                "required": true
+              },
+              {
+                "at": 107.91,
+                "id": "confirmation",
+                "kind": "confirmation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "sticker-entrance",
+              "object-handoff",
+              "receiver-stagger",
+              "stamp-impact",
+              "result-reading-settle"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-0",
+                "inputPath": "creators.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-1",
+                "inputPath": "creators.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "badge",
+                "inputPath": "creatorBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "object-label",
+                "inputPath": "transferLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-0",
+                "inputPath": "receivers.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-1",
+                "inputPath": "receivers.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-2",
+                "inputPath": "receivers.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stamp",
+                "inputPath": "confirmation",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "giver",
+                "inputPath": "illustrations.giver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "transfer",
+                "inputPath": "illustrations.transfer",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "receiver",
+                "inputPath": "illustrations.receiver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "prepare-transfer-reuse"
+            ],
+            "level": "L2",
+            "manifestDigest": "b83589a48193d10b5c2b8e4311bca0dcd016e341a10ef6da49c0a673d2584536",
+            "maturity": "candidate",
+            "maxFrames": 1114,
+            "minFollowingFrames": 0,
+            "minFrames": 514,
+            "motionWindows": [
+              {
+                "end": 108.6,
+                "id": "complete-authored-performance",
+                "start": 101.53
+              },
+              {
+                "end": 109.19999999999999,
+                "id": "terminal-settle",
+                "start": 108.6
+              },
+              {
+                "end": 110.1,
+                "id": "terminal-balance",
+                "start": 109.64999999999999
+              }
+            ],
+            "profileDigest": "37867bbb6407e3d2ebcafde9594436e1e5ac9484cda2ee766269eaf6730d9504",
+            "requiredPhases": [
+              "preparation",
+              "transfer",
+              "reuse",
+              "confirmation"
+            ],
+            "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章; reviewed reading and independent terminal composition",
+            "sceneId": "prepared-to-reuse-natural-end",
+            "selection": "vivid-sticker-performance@0.2.0-candidate",
+            "source": {
+              "end": 110.1,
+              "start": 101.53
+            },
+            "sourceBlockSha256": "bd745e6ee176f2d4e11ef5e8ff5bf7dfdca4c11440f3e7916b5d0c0c6cccc299",
+            "sourceFrames": 514,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+            },
+            "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "creators": {
+                "max": 2,
+                "min": 2
+              },
+              "illustrations": {
+                "max": 3,
+                "min": 3
+              },
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "arrival": "arrival",
+              "confirmation": "confirmation",
+              "creator-0": "creator-0",
+              "creator-1": "creator-1",
+              "giver": "giver",
+              "object": "object",
+              "receivers": "receivers",
+              "title": "title",
+              "transfer": "transfer"
+            },
+            "cues": [
+              {
+                "at": 101.55,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 103.23,
+                "id": "creator-0",
+                "kind": "creator-0",
+                "required": true
+              },
+              {
+                "at": 103.43,
+                "id": "creator-1",
+                "kind": "creator-1",
+                "required": true
+              },
+              {
+                "at": 103.9,
+                "id": "giver",
+                "kind": "giver",
+                "required": true
+              },
+              {
+                "at": 104.6,
+                "id": "object",
+                "kind": "object",
+                "required": true
+              },
+              {
+                "at": 105.77,
+                "id": "transfer",
+                "kind": "transfer",
+                "required": true
+              },
+              {
+                "at": 105.9,
+                "id": "receivers",
+                "kind": "receivers",
+                "required": true
+              },
+              {
+                "at": 106.6,
+                "id": "arrival",
+                "kind": "arrival",
+                "required": true
+              },
+              {
+                "at": 107.91,
+                "id": "confirmation",
+                "kind": "confirmation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "sticker-entrance",
+              "object-handoff",
+              "receiver-stagger",
+              "stamp-impact",
+              "result-reading-settle"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-0",
+                "inputPath": "creators.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "creator-1",
+                "inputPath": "creators.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "badge",
+                "inputPath": "creatorBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "object-label",
+                "inputPath": "transferLabel",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-0",
+                "inputPath": "receivers.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-1",
+                "inputPath": "receivers.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receiver-2",
+                "inputPath": "receivers.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "stamp",
+                "inputPath": "confirmation",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "giver",
+                "inputPath": "illustrations.giver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "transfer",
+                "inputPath": "illustrations.transfer",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "receiver",
+                "inputPath": "illustrations.receiver",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "prepare-transfer-reuse"
+            ],
+            "level": "L2",
+            "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+            "maturity": "candidate",
+            "maxFrames": 1114,
+            "minFollowingFrames": 0,
+            "minFrames": 514,
+            "motionWindows": [
+              {
+                "end": 108.6,
+                "id": "complete-authored-performance",
+                "start": 101.53
+              },
+              {
+                "end": 109.19999999999999,
+                "id": "terminal-settle",
+                "start": 108.6
+              },
+              {
+                "end": 110.1,
+                "id": "terminal-balance",
+                "start": 109.64999999999999
+              }
+            ],
+            "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+            "requiredPhases": [
+              "preparation",
+              "transfer",
+              "reuse",
+              "confirmation"
+            ],
+            "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章; reviewed reading and independent terminal composition",
+            "sceneId": "prepared-to-reuse-natural-end",
+            "selection": "vivid-sticker-performance@0.2.1-candidate",
+            "source": {
+              "end": 110.1,
+              "start": 101.53
+            },
+            "sourceBlockSha256": "bd745e6ee176f2d4e11ef5e8ff5bf7dfdca4c11440f3e7916b5d0c0c6cccc299",
+            "sourceFrames": 514,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "角色、物件弧线、接收者和印章必须共用同一交接关系，不能从飞行中间切开。"
+            },
+            "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "feedback": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "aggregation": "aggregation",
+          "container": "container",
+          "feedback-0": "feedback-0",
+          "feedback-1": "feedback-1",
+          "feedback-2": "feedback-2",
+          "title": "title",
+          "update": "update"
+        },
+        "cues": [
+          {
+            "at": 121.9,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 122.85,
+            "id": "feedback-0",
+            "kind": "feedback-0",
+            "required": true
+          },
+          {
+            "at": 123.97,
+            "id": "feedback-1",
+            "kind": "feedback-1",
+            "required": true
+          },
+          {
+            "at": 124.5,
+            "id": "feedback-2",
+            "kind": "feedback-2",
+            "required": true
+          },
+          {
+            "at": 125.73,
+            "id": "container",
+            "kind": "container",
+            "required": true
+          },
+          {
+            "at": 125.9,
+            "id": "aggregation",
+            "kind": "aggregation",
+            "required": true
+          },
+          {
+            "at": 126.63,
+            "id": "update",
+            "kind": "update",
+            "required": true
+          }
+        ],
+        "effects": [
+          "message-pop",
+          "object-absorption",
+          "version-pulse",
+          "celebration",
+          "result-reading-settle"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "native-transition"
+        },
+        "exit": {
+          "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+          "state": "settled independent result, original object retained"
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-0",
+            "inputPath": "feedback.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-1",
+            "inputPath": "feedback.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "feedback-2",
+            "inputPath": "feedback.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "path",
+            "inputPath": "container.path",
+            "maxChars": 21,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "name",
+            "inputPath": "container.name",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "old-version",
+            "inputPath": "versions.before",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "new-version",
+            "inputPath": "versions.after",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "badge",
+            "inputPath": "updateBadge",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "feedback-aggregation-update"
+        ],
+        "level": "L2",
+        "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+        "maturity": "candidate",
+        "maxFrames": 1040,
+        "minFollowingFrames": 0,
+        "minFrames": 440,
+        "motionWindows": [
+          {
+            "end": 127.67,
+            "id": "complete-authored-performance",
+            "start": 121.83
+          },
+          {
+            "end": 128.27,
+            "id": "terminal-settle",
+            "start": 127.67
+          },
+          {
+            "end": 129.17,
+            "id": "terminal-balance",
+            "start": 128.72
+          }
+        ],
+        "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+        "requiredPhases": [
+          "feedback",
+          "aggregation",
+          "update"
+        ],
+        "role": "三条反馈 → 汇入容器 → 版本升级; reviewed reading and independent terminal composition",
+        "sceneId": "feedback-to-update-natural-end",
+        "selection": "vivid-sticker-performance@0.2.1-candidate",
+        "source": {
+          "end": 129.17,
+          "start": 121.83
+        },
+        "sourceBlockSha256": "f3c0e803a2f332af66f39173f36bbc383a7dbfc7e6e05a53182a5cc8f95a8acc",
+        "sourceFrames": 440,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+        },
+        "title": "三条反馈 → 汇入容器 → 版本升级",
+        "unitId": "05-A:feedback-to-update-natural-end",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "feedback": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "aggregation": "aggregation",
+              "container": "container",
+              "feedback-0": "feedback-0",
+              "feedback-1": "feedback-1",
+              "feedback-2": "feedback-2",
+              "title": "title",
+              "update": "update"
+            },
+            "cues": [
+              {
+                "at": 121.9,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 122.85,
+                "id": "feedback-0",
+                "kind": "feedback-0",
+                "required": true
+              },
+              {
+                "at": 123.97,
+                "id": "feedback-1",
+                "kind": "feedback-1",
+                "required": true
+              },
+              {
+                "at": 124.5,
+                "id": "feedback-2",
+                "kind": "feedback-2",
+                "required": true
+              },
+              {
+                "at": 125.73,
+                "id": "container",
+                "kind": "container",
+                "required": true
+              },
+              {
+                "at": 125.9,
+                "id": "aggregation",
+                "kind": "aggregation",
+                "required": true
+              },
+              {
+                "at": 126.63,
+                "id": "update",
+                "kind": "update",
+                "required": true
+              }
+            ],
+            "effects": [
+              "message-pop",
+              "object-absorption",
+              "version-pulse",
+              "celebration",
+              "result-reading-settle"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-0",
+                "inputPath": "feedback.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-1",
+                "inputPath": "feedback.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-2",
+                "inputPath": "feedback.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path",
+                "inputPath": "container.path",
+                "maxChars": 21,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "name",
+                "inputPath": "container.name",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "old-version",
+                "inputPath": "versions.before",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "new-version",
+                "inputPath": "versions.after",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "badge",
+                "inputPath": "updateBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "feedback-aggregation-update"
+            ],
+            "level": "L2",
+            "manifestDigest": "b83589a48193d10b5c2b8e4311bca0dcd016e341a10ef6da49c0a673d2584536",
+            "maturity": "candidate",
+            "maxFrames": 1040,
+            "minFollowingFrames": 0,
+            "minFrames": 440,
+            "motionWindows": [
+              {
+                "end": 127.67,
+                "id": "complete-authored-performance",
+                "start": 121.83
+              },
+              {
+                "end": 128.27,
+                "id": "terminal-settle",
+                "start": 127.67
+              },
+              {
+                "end": 129.17,
+                "id": "terminal-balance",
+                "start": 128.72
+              }
+            ],
+            "profileDigest": "37867bbb6407e3d2ebcafde9594436e1e5ac9484cda2ee766269eaf6730d9504",
+            "requiredPhases": [
+              "feedback",
+              "aggregation",
+              "update"
+            ],
+            "role": "三条反馈 → 汇入容器 → 版本升级; reviewed reading and independent terminal composition",
+            "sceneId": "feedback-to-update-natural-end",
+            "selection": "vivid-sticker-performance@0.2.0-candidate",
+            "source": {
+              "end": 129.17,
+              "start": 121.83
+            },
+            "sourceBlockSha256": "f3c0e803a2f332af66f39173f36bbc383a7dbfc7e6e05a53182a5cc8f95a8acc",
+            "sourceFrames": 440,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+            },
+            "title": "三条反馈 → 汇入容器 → 版本升级",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "源动作SFX、冲击与混响尾音保留；默认新合成配乐，旧录音不分发。相邻组与最终音画须听审。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "explicit preceding presenter key; independent private host",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "feedback": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "aggregation": "aggregation",
+              "container": "container",
+              "feedback-0": "feedback-0",
+              "feedback-1": "feedback-1",
+              "feedback-2": "feedback-2",
+              "title": "title",
+              "update": "update"
+            },
+            "cues": [
+              {
+                "at": 121.9,
+                "id": "title",
+                "kind": "title",
+                "required": true
+              },
+              {
+                "at": 122.85,
+                "id": "feedback-0",
+                "kind": "feedback-0",
+                "required": true
+              },
+              {
+                "at": 123.97,
+                "id": "feedback-1",
+                "kind": "feedback-1",
+                "required": true
+              },
+              {
+                "at": 124.5,
+                "id": "feedback-2",
+                "kind": "feedback-2",
+                "required": true
+              },
+              {
+                "at": 125.73,
+                "id": "container",
+                "kind": "container",
+                "required": true
+              },
+              {
+                "at": 125.9,
+                "id": "aggregation",
+                "kind": "aggregation",
+                "required": true
+              },
+              {
+                "at": 126.63,
+                "id": "update",
+                "kind": "update",
+                "required": true
+              }
+            ],
+            "effects": [
+              "message-pop",
+              "object-absorption",
+              "version-pulse",
+              "celebration",
+              "result-reading-settle"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition"
+            },
+            "exit": {
+              "reason": "源音效发生后仍有生成器/混响支持，不能作为最后一组直接截断。",
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title",
+                "inputPath": "title",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-0",
+                "inputPath": "feedback.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-1",
+                "inputPath": "feedback.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "feedback-2",
+                "inputPath": "feedback.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path",
+                "inputPath": "container.path",
+                "maxChars": 21,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "name",
+                "inputPath": "container.name",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "old-version",
+                "inputPath": "versions.before",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "new-version",
+                "inputPath": "versions.after",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "badge",
+                "inputPath": "updateBadge",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "feedback-aggregation-update"
+            ],
+            "level": "L2",
+            "manifestDigest": "42970db410421f86bd368c13ce91e6d2a66d12504edf2fc65fb8f59c152eaf86",
+            "maturity": "candidate",
+            "maxFrames": 1040,
+            "minFollowingFrames": 0,
+            "minFrames": 440,
+            "motionWindows": [
+              {
+                "end": 127.67,
+                "id": "complete-authored-performance",
+                "start": 121.83
+              },
+              {
+                "end": 128.27,
+                "id": "terminal-settle",
+                "start": 127.67
+              },
+              {
+                "end": 129.17,
+                "id": "terminal-balance",
+                "start": 128.72
+              }
+            ],
+            "profileDigest": "552c05eebbff45388647ecd00f1850b63161cb320d30fb4415adca78df10c3de",
+            "requiredPhases": [
+              "feedback",
+              "aggregation",
+              "update"
+            ],
+            "role": "三条反馈 → 汇入容器 → 版本升级; reviewed reading and independent terminal composition",
+            "sceneId": "feedback-to-update-natural-end",
+            "selection": "vivid-sticker-performance@0.2.1-candidate",
+            "source": {
+              "end": 129.17,
+              "start": 121.83
+            },
+            "sourceBlockSha256": "f3c0e803a2f332af66f39173f36bbc383a7dbfc7e6e05a53182a5cc8f95a8acc",
+            "sourceFrames": 440,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三个反馈的吸入终点等于同一个更新容器；升级必须发生在反馈到达后。"
+            },
+            "title": "三条反馈 → 汇入容器 → 版本升级",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      }
+    ],
+    "version": "0.2.1-candidate"
+  },
+  "releases": {
+    "vivid-sticker-performance@0.2.0-candidate": {
+      "hash": "d3c17020b83408e945aaa64cf057037bd65fe35052fcfabda248be527f97bbb6",
+      "path": "landscape"
+    },
+    "vivid-sticker-performance@0.2.1-candidate": {
+      "hash": "c8c874fc314622dc4d309a7067e90c121e923868938f2f4f1bc5727e06a6eec4",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "landscape": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#06070A",
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#FF4D1F",
+        "#F1F0EC"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Geist'",
+          "'Geist Mono'",
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "ui-monospace,'PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC"
+        ]
+      },
+      "geometry": {
+        "height": 1080,
+        "name": "landscape",
+        "runtime": null,
+        "stylesheet": null,
+        "width": 1920
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "30px",
+        "50%",
+        "0 40px 90px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.06)",
+        "14px",
+        "0 18px 40px rgba(0,0,0,.28)"
+      ],
+      "readmeSha256": "728f90a21a4707c809d895259e6c14c1206dda551f9a6198a789ce8c2449b7bf",
+      "safeZones": {
+        "css": [
+          "\n.sticker-host .tkc{position:absolute;overflow:hidden;background:#111;transform-origin:50% 50%}",
+          "\n.sticker-host .tkc img{position:absolute;max-width:none;display:block}",
+          "\n.sticker-host .tkc .tlab{position:absolute;left:16px;top:14px;font:500 16px 'Geist Mono',ui-monospace,monospace;color:#fff;background:rgba(10,10,10,.5);padding:6px 13px;border-radius:30px;display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:1.5px}",
+          "\n.sticker-host .tkc .tlab i{width:9px;height:9px;border-radius:50%;display:block}"
+        ],
+        "portraitDefault": null,
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    },
+    "portrait": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#06070A",
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#FF4D1F",
+        "#F1F0EC"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Geist'",
+          "'Geist Mono'",
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "ui-monospace,'PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC"
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": "portrait.css",
+        "width": 1080
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "30px",
+        "50%",
+        "0 40px 90px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.06)",
+        "14px",
+        "0 18px 40px rgba(0,0,0,.28)"
+      ],
+      "readmeSha256": "17832253976da3cab3fee10a55655f06268ac1972d4859625df92d265acb648d",
+      "safeZones": {
+        "css": [
+          "\n.sticker-host .tkc{position:absolute;overflow:hidden;background:#111;transform-origin:50% 50%}",
+          "\n.sticker-host .tkc img{position:absolute;max-width:none;display:block}",
+          "\n.sticker-host .tkc .tlab{position:absolute;left:16px;top:14px;font:500 16px 'Geist Mono',ui-monospace,monospace;color:#fff;background:rgba(10,10,10,.5);padding:6px 13px;border-radius:30px;display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:1.5px}",
+          "\n.sticker-host .tkc .tlab i{width:9px;height:9px;border-radius:50%;display:block}",
+          "\n.native-subtitles{left:68px!important;right:68px!important;top:auto!important;bottom:110px!important;width:auto!important;max-width:944px!important}",
+          "\n.native-subtitles .sz{font-size:46px!important;line-height:1.28!important;white-space:normal!important}",
+          "\n.native-subtitles .se{font-size:30px!important;line-height:1.28!important;white-space:normal!important}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

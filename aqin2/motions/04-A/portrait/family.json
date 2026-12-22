@@ -1,0 +1,2804 @@
+{
+  "art.js": "d0cb3df0eeb3cae3094cd354ac9bc95f7926936921f802c2546db713b7bb4176",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "portrait",
+  "layout.js": "c59a2f055945c218fb3990dd021a8dfa784bff967761e569ac2554cae2bf6986",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "doubao-console-performance@0.3.1-candidate",
+  "styleId": "04-A",
+  "theme.css": "a69ba314a2600585cb1c0e02f8f56c203295470f9d08196804926171f5b55f12",
+  "units": {
+    "delivery-reading-complete": {
+      "bindings": {
+        "authorship": "newly-authored-ending-extension; original action preserved; not original-source byte replay",
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time"
+        },
+        "cues": [
+          {
+            "at": 50.7,
+            "id": "definition",
+            "kind": "define-manual",
+            "required": true
+          },
+          {
+            "at": 50.9,
+            "id": "manual",
+            "kind": "show-manual",
+            "required": true
+          },
+          {
+            "at": 51.65,
+            "id": "definition-slam",
+            "kind": "manual-equivalence",
+            "required": true
+          },
+          {
+            "at": 53.13,
+            "id": "agent-0",
+            "kind": "executor-first",
+            "required": true
+          },
+          {
+            "at": 53.93,
+            "id": "agent-1",
+            "kind": "executor-second",
+            "required": true
+          },
+          {
+            "at": 54.87,
+            "id": "agent-2",
+            "kind": "executor-third",
+            "required": true
+          },
+          {
+            "at": 57.1,
+            "id": "check-0",
+            "kind": "procedure-step-1",
+            "required": true
+          },
+          {
+            "at": 57.33,
+            "id": "check-1",
+            "kind": "procedure-step-2",
+            "required": true
+          },
+          {
+            "at": 57.56,
+            "id": "check-2",
+            "kind": "procedure-step-3",
+            "required": true
+          },
+          {
+            "at": 57.79,
+            "id": "check-3",
+            "kind": "procedure-step-4",
+            "required": true
+          },
+          {
+            "at": 58.02,
+            "id": "check-4",
+            "kind": "procedure-step-5",
+            "required": true
+          },
+          {
+            "at": 58.25,
+            "id": "check-5",
+            "kind": "procedure-step-6",
+            "required": true
+          },
+          {
+            "at": 58.480000000000004,
+            "id": "check-6",
+            "kind": "procedure-step-7",
+            "required": true
+          },
+          {
+            "at": 58.9,
+            "id": "close",
+            "kind": "manual-close",
+            "required": true
+          },
+          {
+            "at": 60.5,
+            "id": "delivery",
+            "kind": "result-delivery",
+            "required": true
+          },
+          {
+            "at": 60.8,
+            "id": "success",
+            "kind": "delivery-impact",
+            "required": true
+          }
+        ],
+        "id": "delivery-reading-complete",
+        "inputExample": {
+          "agentRolePrefix": "ROLE · ",
+          "agents": [
+            "主笔",
+            "剪辑",
+            "复核"
+          ],
+          "chapter": "03 — 共同执行",
+          "completionLabel": "PASS",
+          "delivery": {
+            "fileName": "本期交付.mp4",
+            "status": "READY ✓"
+          },
+          "manual": {
+            "format": "GUIDE.md",
+            "name": "episode-playbook",
+            "tagline": "同一套步骤 · 三方照着做"
+          },
+          "steps": [
+            "确认目标",
+            "读入素材",
+            "组织段落",
+            "分配场景",
+            "对齐声音",
+            "检查成片",
+            "输出交付"
+          ],
+          "title": {
+            "lead": "规范 =",
+            "payoff": "共同操作指南"
+          }
+        },
+        "limits": [
+          "1920x1080 at 60fps only; portrait version not reviewed.",
+          "Whole source group stays atomic at 1x: no new safe hold or internal split is asserted.",
+          "Every required text/media/cue binding must come from the new episode; source examples are not new input.",
+          "Original score/fonts/texture are external inputs with explicit rights and identity requirements.",
+          "Cue time quantization follows the engine frame policy; no scene speed-up is licensed by minFrames rounding."
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 868,
+        "motionWindows": [
+          {
+            "end": 62.01,
+            "id": "complete-authored-performance",
+            "start": 50.54
+          },
+          {
+            "end": 62.61,
+            "id": "terminal-settle",
+            "start": 62.01
+          },
+          {
+            "end": 65.01,
+            "id": "terminal-balance",
+            "start": 64.56
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/doubao-console/extract.py",
+          "adapterSha256": "99b4031a47a1f7d3fad42dafd1277454dc1825c674c56f4d5fde3da876b781cf",
+          "boundedTypographyFromVersion": "0.1.1-candidate",
+          "helperSha256": "216f4750f6d1ca797cf2ea358e177a4ac52d6b72f8b7037cf2e98a4a4319cb06",
+          "initialTalkKey": "tkKey(48.09, 'RC', .5);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "new narration RMS glow",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 466,
+            "start": 420
+          },
+          "sourceStatementSha256": "8ed898c8c1f7b36be65de024e747a1fe1f3fa6e9cd80b4acfa5b07156007ba49"
+        },
+        "requiresFaceTracking": true,
+        "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39811,
+                "renderContext": "text",
+                "start": 39799
+              }
+            ],
+            "sourceText": "// 09 — 工作手册",
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "label": "标题 · 引导句",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39886,
+                "renderContext": "html",
+                "start": 39879
+              }
+            ],
+            "sourceText": "Skill =",
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "label": "标题 · 结果句",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39896,
+                "renderContext": "html",
+                "start": 39890
+              }
+            ],
+            "sourceText": "一本工作手册",
+            "type": "text"
+          },
+          {
+            "id": "manual-format",
+            "inputPath": "manual.format",
+            "label": "手册 · 格式",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40417,
+                "renderContext": "html",
+                "start": 40409
+              }
+            ],
+            "sourceText": "SKILL.md",
+            "type": "text"
+          },
+          {
+            "id": "manual-name",
+            "inputPath": "manual.name",
+            "label": "手册 · 名称",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40504,
+                "renderContext": "html",
+                "start": 40488
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "manual-tagline",
+            "inputPath": "manual.tagline",
+            "label": "手册 · 说明",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40588,
+                "renderContext": "html",
+                "start": 40576
+              }
+            ],
+            "sourceText": "工作手册 · 照着做就行",
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "label": "步骤 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39946,
+                "renderContext": "html",
+                "start": 39942
+              }
+            ],
+            "sourceText": "读取素材",
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "label": "步骤 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39954,
+                "renderContext": "html",
+                "start": 39950
+              }
+            ],
+            "sourceText": "对齐口播",
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "label": "步骤 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39961,
+                "renderContext": "html",
+                "start": 39958
+              }
+            ],
+            "sourceText": "写分镜",
+            "type": "text"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "label": "步骤 · 4",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39968,
+                "renderContext": "html",
+                "start": 39965
+              }
+            ],
+            "sourceText": "做动效",
+            "type": "text"
+          },
+          {
+            "id": "step-4",
+            "inputPath": "steps.4",
+            "label": "步骤 · 5",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39976,
+                "renderContext": "html",
+                "start": 39972
+              }
+            ],
+            "sourceText": "配乐踩点",
+            "type": "text"
+          },
+          {
+            "id": "step-5",
+            "inputPath": "steps.5",
+            "label": "步骤 · 6",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39984,
+                "renderContext": "html",
+                "start": 39980
+              }
+            ],
+            "sourceText": "渲染导出",
+            "type": "text"
+          },
+          {
+            "id": "step-6",
+            "inputPath": "steps.6",
+            "label": "步骤 · 7",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39992,
+                "renderContext": "html",
+                "start": 39988
+              }
+            ],
+            "sourceText": "逐项核验",
+            "type": "text"
+          },
+          {
+            "id": "agent-0",
+            "inputPath": "agents.0",
+            "label": "执行者 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41453,
+                "renderContext": "html",
+                "start": 41451
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "agent-1",
+            "inputPath": "agents.1",
+            "label": "执行者 · 2",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41490,
+                "renderContext": "html",
+                "start": 41481
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "agent-2",
+            "inputPath": "agents.2",
+            "label": "执行者 · 3",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41522,
+                "renderContext": "html",
+                "start": 41517
+              }
+            ],
+            "sourceText": "Codex",
+            "type": "text"
+          },
+          {
+            "id": "agent-role",
+            "inputPath": "agentRolePrefix",
+            "label": "执行者角色前缀",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41773,
+                "renderContext": "html",
+                "start": 41765
+              }
+            ],
+            "sourceText": "AGENT · ",
+            "type": "text"
+          },
+          {
+            "id": "check-status",
+            "inputPath": "completionLabel",
+            "label": "完成说明",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41127,
+                "renderContext": "html",
+                "start": 41123
+              }
+            ],
+            "sourceText": "DONE",
+            "type": "text"
+          },
+          {
+            "id": "delivery-file",
+            "inputPath": "delivery.fileName",
+            "label": "交付 · 文件名",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42260,
+                "renderContext": "html",
+                "start": 42254
+              }
+            ],
+            "sourceText": "成片.mp4",
+            "type": "text"
+          },
+          {
+            "id": "delivery-status",
+            "inputPath": "delivery.status",
+            "label": "交付 · 状态",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42357,
+                "renderContext": "html",
+                "start": 42346
+              }
+            ],
+            "sourceText": "DELIVERED ✓",
+            "type": "text"
+          },
+          {
+            "id": "output-thumbnail",
+            "label": "图片 · 输出缩略图",
+            "required": true,
+            "sourceAsset": "assets/f_0300.jpg",
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 65.01,
+          "start": 50.54
+        },
+        "sourceBlockSha256": "096661d5b1771b786211b641ff97591c919af14ef1da4efb399638604eacb6bc",
+        "sourceCodeFile": "units/delivery-reading-complete.js",
+        "sourceRevision": "f55059465bef56a00e9675726c10f4a3f6738d8c8e0a0a94b0f6a41e0cd6a950",
+        "variantOf": "manual-agents-delivery"
+      },
+      "code": "e399adda8b0b3006be82df16475b838e49a66872b0fa3b474eca924714919874",
+      "model": {
+        "end": 2334,
+        "frameCount": 868,
+        "height": 1920,
+        "id": "delivery-reading-complete",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "doubao-console-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u4p1",
+            "label": "章节",
+            "maxLength": 20,
+            "slot": "chapter",
+            "type": "text",
+            "value": "03 — 共同执行"
+          },
+          {
+            "inputPath": "title.lead",
+            "key": "u4p2",
+            "label": "标题 · 引导句",
+            "maxLength": 10,
+            "slot": "title-lead",
+            "type": "text",
+            "value": "规范 ="
+          },
+          {
+            "inputPath": "title.payoff",
+            "key": "u4p3",
+            "label": "标题 · 结果句",
+            "maxLength": 9,
+            "slot": "title-payoff",
+            "type": "text",
+            "value": "共同操作指南"
+          },
+          {
+            "inputPath": "manual.format",
+            "key": "u4p4",
+            "label": "手册 · 格式",
+            "maxLength": 12,
+            "slot": "manual-format",
+            "type": "text",
+            "value": "GUIDE.md"
+          },
+          {
+            "inputPath": "manual.name",
+            "key": "u4p5",
+            "label": "手册 · 名称",
+            "maxLength": 20,
+            "slot": "manual-name",
+            "type": "text",
+            "value": "episode-playbook"
+          },
+          {
+            "inputPath": "manual.tagline",
+            "key": "u4p6",
+            "label": "手册 · 说明",
+            "maxLength": 18,
+            "slot": "manual-tagline",
+            "type": "text",
+            "value": "同一套步骤 · 三方照着做"
+          },
+          {
+            "inputPath": "steps.0",
+            "key": "u4p7",
+            "label": "步骤 · 1",
+            "maxLength": 6,
+            "slot": "step-0",
+            "type": "text",
+            "value": "确认目标"
+          },
+          {
+            "inputPath": "steps.1",
+            "key": "u4p8",
+            "label": "步骤 · 2",
+            "maxLength": 6,
+            "slot": "step-1",
+            "type": "text",
+            "value": "读入素材"
+          },
+          {
+            "inputPath": "steps.2",
+            "key": "u4p9",
+            "label": "步骤 · 3",
+            "maxLength": 6,
+            "slot": "step-2",
+            "type": "text",
+            "value": "组织段落"
+          },
+          {
+            "inputPath": "steps.3",
+            "key": "u4p10",
+            "label": "步骤 · 4",
+            "maxLength": 6,
+            "slot": "step-3",
+            "type": "text",
+            "value": "分配场景"
+          },
+          {
+            "inputPath": "steps.4",
+            "key": "u4p11",
+            "label": "步骤 · 5",
+            "maxLength": 6,
+            "slot": "step-4",
+            "type": "text",
+            "value": "对齐声音"
+          },
+          {
+            "inputPath": "steps.5",
+            "key": "u4p12",
+            "label": "步骤 · 6",
+            "maxLength": 6,
+            "slot": "step-5",
+            "type": "text",
+            "value": "检查成片"
+          },
+          {
+            "inputPath": "steps.6",
+            "key": "u4p13",
+            "label": "步骤 · 7",
+            "maxLength": 6,
+            "slot": "step-6",
+            "type": "text",
+            "value": "输出交付"
+          },
+          {
+            "inputPath": "agents.0",
+            "key": "u4p14",
+            "label": "执行者 · 1",
+            "maxLength": 10,
+            "slot": "agent-0",
+            "type": "text",
+            "value": "主笔"
+          },
+          {
+            "inputPath": "agents.1",
+            "key": "u4p15",
+            "label": "执行者 · 2",
+            "maxLength": 10,
+            "slot": "agent-1",
+            "type": "text",
+            "value": "剪辑"
+          },
+          {
+            "inputPath": "agents.2",
+            "key": "u4p16",
+            "label": "执行者 · 3",
+            "maxLength": 10,
+            "slot": "agent-2",
+            "type": "text",
+            "value": "复核"
+          },
+          {
+            "inputPath": "agentRolePrefix",
+            "key": "u4p17",
+            "label": "执行者角色前缀",
+            "maxLength": 10,
+            "slot": "agent-role",
+            "type": "text",
+            "value": "ROLE ·"
+          },
+          {
+            "inputPath": "completionLabel",
+            "key": "u4p18",
+            "label": "完成说明",
+            "maxLength": 8,
+            "slot": "check-status",
+            "type": "text",
+            "value": "PASS"
+          },
+          {
+            "inputPath": "delivery.fileName",
+            "key": "u4p19",
+            "label": "交付 · 文件名",
+            "maxLength": 16,
+            "slot": "delivery-file",
+            "type": "text",
+            "value": "本期交付.mp4"
+          },
+          {
+            "inputPath": "delivery.status",
+            "key": "u4p20",
+            "label": "交付 · 状态",
+            "maxLength": 16,
+            "slot": "delivery-status",
+            "type": "text",
+            "value": "READY ✓"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#7CC8FF"
+          }
+        ],
+        "source": {
+          "end": 65.01,
+          "start": 50.54
+        },
+        "start": 1466,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 3
+    },
+    "fusion-success": {
+      "bindings": {
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Source opening starts at 0 with tkKey(0,R,.01); no previous scene is needed. Camera shake/flash and Canvas stage must be present.",
+          "exit": "Last authored check at 3.05; original next scene flash pre-roll begins at 3.75. Do not invent a visual outro. Preserve source riser 1.9–2.95 and crash/check tails; end-of-video mix must provide tail-safe outro."
+        },
+        "cues": [
+          {
+            "at": 0.1,
+            "id": "title",
+            "kind": "opening-title",
+            "required": true
+          },
+          {
+            "at": 0.55,
+            "id": "left",
+            "kind": "first-input",
+            "required": true
+          },
+          {
+            "at": 0.75,
+            "id": "right",
+            "kind": "second-input",
+            "required": true
+          },
+          {
+            "at": 1.46,
+            "id": "status",
+            "kind": "processing-status",
+            "required": true
+          },
+          {
+            "at": 2.6,
+            "id": "payoff",
+            "kind": "result-claim",
+            "required": true
+          },
+          {
+            "at": 2.95,
+            "id": "fusion",
+            "kind": "merge-impact",
+            "required": true
+          },
+          {
+            "at": 3.05,
+            "id": "delivery",
+            "kind": "success-output",
+            "required": true
+          }
+        ],
+        "id": "fusion-success",
+        "inputExample": {
+          "chapter": "01 — 合作成片",
+          "delivery": {
+            "label": "本期成片 · 16:9"
+          },
+          "kicker": "// TEAMWORK · 本期方法",
+          "labels": {
+            "agent": "MAKE",
+            "engine": "IDEA",
+            "status": "STAGE"
+          },
+          "products": {
+            "left": "创意",
+            "right": "执行"
+          },
+          "status": {
+            "done": "COMPLETE ✓",
+            "working": "WORKING…"
+          },
+          "title": {
+            "lead": "创意 × 执行",
+            "payoff": "方法落地，完成了"
+          }
+        },
+        "limits": [
+          "1920x1080 at 60fps only; portrait version not reviewed.",
+          "Whole source group stays atomic at 1x: no new safe hold or internal split is asserted.",
+          "Every required text/media/cue binding must come from the new episode; source examples are not new input.",
+          "Original score/fonts/texture are external inputs with explicit rights and identity requirements.",
+          "Cue time quantization follows the engine frame policy; no scene speed-up is licensed by minFrames rounding."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 42,
+        "minFrames": 234,
+        "motionWindows": [
+          {
+            "end": 3.9,
+            "id": "complete-authored-performance",
+            "start": 0
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/doubao-console/extract.py",
+          "adapterSha256": "99b4031a47a1f7d3fad42dafd1277454dc1825c674c56f4d5fde3da876b781cf",
+          "boundedTypographyFromVersion": "0.1.1-candidate",
+          "helperSha256": "216f4750f6d1ca797cf2ea358e177a4ac52d6b72f8b7037cf2e98a4a4319cb06",
+          "initialTalkKey": null,
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "new narration RMS glow",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 48,
+            "start": 19
+          },
+          "sourceStatementSha256": "e744e99ace0305617b1a232bb3a747f7dc7c8ec2b55fd06b048f7f8d5f0e4c0f"
+        },
+        "requiresFaceTracking": true,
+        "role": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39734,
+                "renderContext": "text",
+                "start": 39724
+              }
+            ],
+            "sourceText": "// 01 — 实测",
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "label": "标题 · 引导句",
+            "maxChars": 17,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39826,
+                "renderContext": "html",
+                "start": 39812
+              }
+            ],
+            "sourceText": "豆包 × WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "label": "标题 · 结果句",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39838,
+                "renderContext": "html",
+                "start": 39830
+              }
+            ],
+            "sourceText": "自动剪辑，成功了",
+            "type": "text"
+          },
+          {
+            "id": "kicker",
+            "inputPath": "kicker",
+            "label": "辅助说明",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39880,
+                "renderContext": "html",
+                "start": 39860
+              }
+            ],
+            "sourceText": "// AI AUTO-EDIT · 实测",
+            "type": "text"
+          },
+          {
+            "id": "left-product",
+            "inputPath": "products.left",
+            "label": "产品 · 左侧",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39979,
+                "renderContext": "html",
+                "start": 39977
+              },
+              {
+                "end": 40259,
+                "renderContext": "html",
+                "start": 40257
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "right-product",
+            "inputPath": "products.right",
+            "label": "产品 · 右侧",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40012,
+                "renderContext": "html",
+                "start": 40003
+              },
+              {
+                "end": 40354,
+                "renderContext": "html",
+                "start": 40345
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "output-label",
+            "inputPath": "delivery.label",
+            "label": "交付 · 名称",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40537,
+                "renderContext": "html",
+                "start": 40523
+              }
+            ],
+            "sourceText": "成片 · 1920×1080",
+            "type": "text"
+          },
+          {
+            "id": "engine-label",
+            "inputPath": "labels.engine",
+            "label": "标签 · 执行引擎",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39973,
+                "renderContext": "html",
+                "start": 39967
+              }
+            ],
+            "sourceText": "ENGINE",
+            "type": "text"
+          },
+          {
+            "id": "agent-label",
+            "inputPath": "labels.agent",
+            "label": "标签 · 执行者",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39999,
+                "renderContext": "html",
+                "start": 39994
+              }
+            ],
+            "sourceText": "AGENT",
+            "type": "text"
+          },
+          {
+            "id": "status-label",
+            "inputPath": "labels.status",
+            "label": "标签 · 状态",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40046,
+                "renderContext": "html",
+                "start": 40040
+              }
+            ],
+            "sourceText": "STATUS",
+            "type": "text"
+          },
+          {
+            "id": "status-working",
+            "inputPath": "status.working",
+            "label": "状态 · 工作状态",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40075,
+                "renderContext": "html",
+                "start": 40067
+              },
+              {
+                "end": 41085,
+                "renderContext": "html",
+                "start": 41077
+              }
+            ],
+            "sourceText": "EDITING…",
+            "type": "text"
+          },
+          {
+            "id": "status-done",
+            "inputPath": "status.done",
+            "label": "状态 · 完成状态",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41126,
+                "renderContext": "html",
+                "start": 41117
+              }
+            ],
+            "sourceText": "SUCCESS ✓",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 3.9,
+          "start": 0
+        },
+        "sourceBlockSha256": "d533a3090e2ded2a878a41ce6949a06c7a23f1dd9a62f08157cd6973a405e5f3",
+        "sourceCodeFile": "units/fusion-success.js",
+        "sourceRevision": "f55059465bef56a00e9675726c10f4a3f6738d8c8e0a0a94b0f6a41e0cd6a950"
+      },
+      "code": "0099650acb7095ef4e21ce459760413267b4d38ae219feeb253860106c69f172",
+      "model": {
+        "end": 234,
+        "frameCount": 234,
+        "height": 1920,
+        "id": "fusion-success",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "doubao-console-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u1p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "01 — 合作成片"
+          },
+          {
+            "inputPath": "title.lead",
+            "key": "u1p2",
+            "label": "标题 · 引导句",
+            "maxLength": 17,
+            "slot": "title-lead",
+            "type": "text",
+            "value": "创意 × 执行"
+          },
+          {
+            "inputPath": "title.payoff",
+            "key": "u1p3",
+            "label": "标题 · 结果句",
+            "maxLength": 10,
+            "slot": "title-payoff",
+            "type": "text",
+            "value": "方法落地，完成了"
+          },
+          {
+            "inputPath": "kicker",
+            "key": "u1p4",
+            "label": "辅助说明",
+            "maxLength": 26,
+            "slot": "kicker",
+            "type": "text",
+            "value": "TEAMWORK · 本期方法"
+          },
+          {
+            "inputPath": "products.left",
+            "key": "u1p5",
+            "label": "产品 · 左侧",
+            "maxLength": 9,
+            "slot": "left-product",
+            "type": "text",
+            "value": "创意"
+          },
+          {
+            "inputPath": "products.right",
+            "key": "u1p6",
+            "label": "产品 · 右侧",
+            "maxLength": 10,
+            "slot": "right-product",
+            "type": "text",
+            "value": "执行"
+          },
+          {
+            "inputPath": "delivery.label",
+            "key": "u1p7",
+            "label": "交付 · 名称",
+            "maxLength": 20,
+            "slot": "output-label",
+            "type": "text",
+            "value": "本期成片 · 16:9"
+          },
+          {
+            "inputPath": "labels.engine",
+            "key": "u1p8",
+            "label": "标签 · 执行引擎",
+            "maxLength": 8,
+            "slot": "engine-label",
+            "type": "text",
+            "value": "IDEA"
+          },
+          {
+            "inputPath": "labels.agent",
+            "key": "u1p9",
+            "label": "标签 · 执行者",
+            "maxLength": 8,
+            "slot": "agent-label",
+            "type": "text",
+            "value": "MAKE"
+          },
+          {
+            "inputPath": "labels.status",
+            "key": "u1p10",
+            "label": "标签 · 状态",
+            "maxLength": 8,
+            "slot": "status-label",
+            "type": "text",
+            "value": "STAGE"
+          },
+          {
+            "inputPath": "status.working",
+            "key": "u1p11",
+            "label": "状态 · 工作状态",
+            "maxLength": 10,
+            "slot": "status-working",
+            "type": "text",
+            "value": "WORKING…"
+          },
+          {
+            "inputPath": "status.done",
+            "key": "u1p12",
+            "label": "状态 · 完成状态",
+            "maxLength": 10,
+            "slot": "status-done",
+            "type": "text",
+            "value": "COMPLETE ✓"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#7CC8FF"
+          }
+        ],
+        "source": {
+          "end": 3.9,
+          "start": 0
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 0
+    },
+    "manual-agents-delivery": {
+      "bindings": {
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+          "exit": "Output moves from the manual at 60.47–61.0; keep the same output through success burst 60.8 and final hold to 62.01. Achieve tail and incoming original next-circle pre-roll 61.76 need boundary review in a new sequence."
+        },
+        "cues": [
+          {
+            "at": 50.7,
+            "id": "definition",
+            "kind": "define-manual",
+            "required": true
+          },
+          {
+            "at": 50.9,
+            "id": "manual",
+            "kind": "show-manual",
+            "required": true
+          },
+          {
+            "at": 51.65,
+            "id": "definition-slam",
+            "kind": "manual-equivalence",
+            "required": true
+          },
+          {
+            "at": 53.13,
+            "id": "agent-0",
+            "kind": "executor-first",
+            "required": true
+          },
+          {
+            "at": 53.93,
+            "id": "agent-1",
+            "kind": "executor-second",
+            "required": true
+          },
+          {
+            "at": 54.87,
+            "id": "agent-2",
+            "kind": "executor-third",
+            "required": true
+          },
+          {
+            "at": 57.1,
+            "id": "check-0",
+            "kind": "procedure-step-1",
+            "required": true
+          },
+          {
+            "at": 57.33,
+            "id": "check-1",
+            "kind": "procedure-step-2",
+            "required": true
+          },
+          {
+            "at": 57.56,
+            "id": "check-2",
+            "kind": "procedure-step-3",
+            "required": true
+          },
+          {
+            "at": 57.79,
+            "id": "check-3",
+            "kind": "procedure-step-4",
+            "required": true
+          },
+          {
+            "at": 58.02,
+            "id": "check-4",
+            "kind": "procedure-step-5",
+            "required": true
+          },
+          {
+            "at": 58.25,
+            "id": "check-5",
+            "kind": "procedure-step-6",
+            "required": true
+          },
+          {
+            "at": 58.480000000000004,
+            "id": "check-6",
+            "kind": "procedure-step-7",
+            "required": true
+          },
+          {
+            "at": 58.9,
+            "id": "close",
+            "kind": "manual-close",
+            "required": true
+          },
+          {
+            "at": 60.5,
+            "id": "delivery",
+            "kind": "result-delivery",
+            "required": true
+          },
+          {
+            "at": 60.8,
+            "id": "success",
+            "kind": "delivery-impact",
+            "required": true
+          }
+        ],
+        "id": "manual-agents-delivery",
+        "inputExample": {
+          "agentRolePrefix": "ROLE · ",
+          "agents": [
+            "主笔",
+            "剪辑",
+            "复核"
+          ],
+          "chapter": "03 — 共同执行",
+          "completionLabel": "PASS",
+          "delivery": {
+            "fileName": "本期交付.mp4",
+            "status": "READY ✓"
+          },
+          "manual": {
+            "format": "GUIDE.md",
+            "name": "episode-playbook",
+            "tagline": "同一套步骤 · 三方照着做"
+          },
+          "steps": [
+            "确认目标",
+            "读入素材",
+            "组织段落",
+            "分配场景",
+            "对齐声音",
+            "检查成片",
+            "输出交付"
+          ],
+          "title": {
+            "lead": "规范 =",
+            "payoff": "共同操作指南"
+          }
+        },
+        "limits": [
+          "1920x1080 at 60fps only; portrait version not reviewed.",
+          "Whole source group stays atomic at 1x: no new safe hold or internal split is asserted.",
+          "Every required text/media/cue binding must come from the new episode; source examples are not new input.",
+          "Original score/fonts/texture are external inputs with explicit rights and identity requirements.",
+          "Cue time quantization follows the engine frame policy; no scene speed-up is licensed by minFrames rounding."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 66,
+        "minFrames": 688,
+        "motionWindows": [
+          {
+            "end": 62.01,
+            "id": "complete-authored-performance",
+            "start": 50.54
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/doubao-console/extract.py",
+          "adapterSha256": "99b4031a47a1f7d3fad42dafd1277454dc1825c674c56f4d5fde3da876b781cf",
+          "boundedTypographyFromVersion": "0.1.1-candidate",
+          "helperSha256": "216f4750f6d1ca797cf2ea358e177a4ac52d6b72f8b7037cf2e98a4a4319cb06",
+          "initialTalkKey": "tkKey(48.09, 'RC', .5);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "new narration RMS glow",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 466,
+            "start": 420
+          },
+          "sourceStatementSha256": "8ed898c8c1f7b36be65de024e747a1fe1f3fa6e9cd80b4acfa5b07156007ba49"
+        },
+        "requiresFaceTracking": true,
+        "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39811,
+                "renderContext": "text",
+                "start": 39799
+              }
+            ],
+            "sourceText": "// 09 — 工作手册",
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "label": "标题 · 引导句",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39886,
+                "renderContext": "html",
+                "start": 39879
+              }
+            ],
+            "sourceText": "Skill =",
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "label": "标题 · 结果句",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39896,
+                "renderContext": "html",
+                "start": 39890
+              }
+            ],
+            "sourceText": "一本工作手册",
+            "type": "text"
+          },
+          {
+            "id": "manual-format",
+            "inputPath": "manual.format",
+            "label": "手册 · 格式",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40417,
+                "renderContext": "html",
+                "start": 40409
+              }
+            ],
+            "sourceText": "SKILL.md",
+            "type": "text"
+          },
+          {
+            "id": "manual-name",
+            "inputPath": "manual.name",
+            "label": "手册 · 名称",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40504,
+                "renderContext": "html",
+                "start": 40488
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "manual-tagline",
+            "inputPath": "manual.tagline",
+            "label": "手册 · 说明",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40588,
+                "renderContext": "html",
+                "start": 40576
+              }
+            ],
+            "sourceText": "工作手册 · 照着做就行",
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "label": "步骤 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39946,
+                "renderContext": "html",
+                "start": 39942
+              }
+            ],
+            "sourceText": "读取素材",
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "label": "步骤 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39954,
+                "renderContext": "html",
+                "start": 39950
+              }
+            ],
+            "sourceText": "对齐口播",
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "label": "步骤 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39961,
+                "renderContext": "html",
+                "start": 39958
+              }
+            ],
+            "sourceText": "写分镜",
+            "type": "text"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "label": "步骤 · 4",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39968,
+                "renderContext": "html",
+                "start": 39965
+              }
+            ],
+            "sourceText": "做动效",
+            "type": "text"
+          },
+          {
+            "id": "step-4",
+            "inputPath": "steps.4",
+            "label": "步骤 · 5",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39976,
+                "renderContext": "html",
+                "start": 39972
+              }
+            ],
+            "sourceText": "配乐踩点",
+            "type": "text"
+          },
+          {
+            "id": "step-5",
+            "inputPath": "steps.5",
+            "label": "步骤 · 6",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39984,
+                "renderContext": "html",
+                "start": 39980
+              }
+            ],
+            "sourceText": "渲染导出",
+            "type": "text"
+          },
+          {
+            "id": "step-6",
+            "inputPath": "steps.6",
+            "label": "步骤 · 7",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39992,
+                "renderContext": "html",
+                "start": 39988
+              }
+            ],
+            "sourceText": "逐项核验",
+            "type": "text"
+          },
+          {
+            "id": "agent-0",
+            "inputPath": "agents.0",
+            "label": "执行者 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41453,
+                "renderContext": "html",
+                "start": 41451
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "agent-1",
+            "inputPath": "agents.1",
+            "label": "执行者 · 2",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41490,
+                "renderContext": "html",
+                "start": 41481
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "agent-2",
+            "inputPath": "agents.2",
+            "label": "执行者 · 3",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41522,
+                "renderContext": "html",
+                "start": 41517
+              }
+            ],
+            "sourceText": "Codex",
+            "type": "text"
+          },
+          {
+            "id": "agent-role",
+            "inputPath": "agentRolePrefix",
+            "label": "执行者角色前缀",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41773,
+                "renderContext": "html",
+                "start": 41765
+              }
+            ],
+            "sourceText": "AGENT · ",
+            "type": "text"
+          },
+          {
+            "id": "check-status",
+            "inputPath": "completionLabel",
+            "label": "完成说明",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41127,
+                "renderContext": "html",
+                "start": 41123
+              }
+            ],
+            "sourceText": "DONE",
+            "type": "text"
+          },
+          {
+            "id": "delivery-file",
+            "inputPath": "delivery.fileName",
+            "label": "交付 · 文件名",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42260,
+                "renderContext": "html",
+                "start": 42254
+              }
+            ],
+            "sourceText": "成片.mp4",
+            "type": "text"
+          },
+          {
+            "id": "delivery-status",
+            "inputPath": "delivery.status",
+            "label": "交付 · 状态",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42357,
+                "renderContext": "html",
+                "start": 42346
+              }
+            ],
+            "sourceText": "DELIVERED ✓",
+            "type": "text"
+          },
+          {
+            "id": "output-thumbnail",
+            "label": "图片 · 输出缩略图",
+            "required": true,
+            "sourceAsset": "assets/f_0300.jpg",
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 62.01,
+          "start": 50.54
+        },
+        "sourceBlockSha256": "d3b095f146b40534d61e6656cb6d0e21ffeb8f65a64b7a71e37374b55e3a3745",
+        "sourceCodeFile": "units/manual-agents-delivery.js",
+        "sourceRevision": "f55059465bef56a00e9675726c10f4a3f6738d8c8e0a0a94b0f6a41e0cd6a950"
+      },
+      "code": "65b0056f6fbf68a06cc6d287b4922a700b7c4b7a2e5a13c7d8e3f5f59396b332",
+      "model": {
+        "end": 1466,
+        "frameCount": 688,
+        "height": 1920,
+        "id": "manual-agents-delivery",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "doubao-console-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u3p1",
+            "label": "章节",
+            "maxLength": 20,
+            "slot": "chapter",
+            "type": "text",
+            "value": "03 — 共同执行"
+          },
+          {
+            "inputPath": "title.lead",
+            "key": "u3p2",
+            "label": "标题 · 引导句",
+            "maxLength": 10,
+            "slot": "title-lead",
+            "type": "text",
+            "value": "规范 ="
+          },
+          {
+            "inputPath": "title.payoff",
+            "key": "u3p3",
+            "label": "标题 · 结果句",
+            "maxLength": 9,
+            "slot": "title-payoff",
+            "type": "text",
+            "value": "共同操作指南"
+          },
+          {
+            "inputPath": "manual.format",
+            "key": "u3p4",
+            "label": "手册 · 格式",
+            "maxLength": 12,
+            "slot": "manual-format",
+            "type": "text",
+            "value": "GUIDE.md"
+          },
+          {
+            "inputPath": "manual.name",
+            "key": "u3p5",
+            "label": "手册 · 名称",
+            "maxLength": 20,
+            "slot": "manual-name",
+            "type": "text",
+            "value": "episode-playbook"
+          },
+          {
+            "inputPath": "manual.tagline",
+            "key": "u3p6",
+            "label": "手册 · 说明",
+            "maxLength": 18,
+            "slot": "manual-tagline",
+            "type": "text",
+            "value": "同一套步骤 · 三方照着做"
+          },
+          {
+            "inputPath": "steps.0",
+            "key": "u3p7",
+            "label": "步骤 · 1",
+            "maxLength": 6,
+            "slot": "step-0",
+            "type": "text",
+            "value": "确认目标"
+          },
+          {
+            "inputPath": "steps.1",
+            "key": "u3p8",
+            "label": "步骤 · 2",
+            "maxLength": 6,
+            "slot": "step-1",
+            "type": "text",
+            "value": "读入素材"
+          },
+          {
+            "inputPath": "steps.2",
+            "key": "u3p9",
+            "label": "步骤 · 3",
+            "maxLength": 6,
+            "slot": "step-2",
+            "type": "text",
+            "value": "组织段落"
+          },
+          {
+            "inputPath": "steps.3",
+            "key": "u3p10",
+            "label": "步骤 · 4",
+            "maxLength": 6,
+            "slot": "step-3",
+            "type": "text",
+            "value": "分配场景"
+          },
+          {
+            "inputPath": "steps.4",
+            "key": "u3p11",
+            "label": "步骤 · 5",
+            "maxLength": 6,
+            "slot": "step-4",
+            "type": "text",
+            "value": "对齐声音"
+          },
+          {
+            "inputPath": "steps.5",
+            "key": "u3p12",
+            "label": "步骤 · 6",
+            "maxLength": 6,
+            "slot": "step-5",
+            "type": "text",
+            "value": "检查成片"
+          },
+          {
+            "inputPath": "steps.6",
+            "key": "u3p13",
+            "label": "步骤 · 7",
+            "maxLength": 6,
+            "slot": "step-6",
+            "type": "text",
+            "value": "输出交付"
+          },
+          {
+            "inputPath": "agents.0",
+            "key": "u3p14",
+            "label": "执行者 · 1",
+            "maxLength": 10,
+            "slot": "agent-0",
+            "type": "text",
+            "value": "主笔"
+          },
+          {
+            "inputPath": "agents.1",
+            "key": "u3p15",
+            "label": "执行者 · 2",
+            "maxLength": 10,
+            "slot": "agent-1",
+            "type": "text",
+            "value": "剪辑"
+          },
+          {
+            "inputPath": "agents.2",
+            "key": "u3p16",
+            "label": "执行者 · 3",
+            "maxLength": 10,
+            "slot": "agent-2",
+            "type": "text",
+            "value": "复核"
+          },
+          {
+            "inputPath": "agentRolePrefix",
+            "key": "u3p17",
+            "label": "执行者角色前缀",
+            "maxLength": 10,
+            "slot": "agent-role",
+            "type": "text",
+            "value": "ROLE ·"
+          },
+          {
+            "inputPath": "completionLabel",
+            "key": "u3p18",
+            "label": "完成说明",
+            "maxLength": 8,
+            "slot": "check-status",
+            "type": "text",
+            "value": "PASS"
+          },
+          {
+            "inputPath": "delivery.fileName",
+            "key": "u3p19",
+            "label": "交付 · 文件名",
+            "maxLength": 16,
+            "slot": "delivery-file",
+            "type": "text",
+            "value": "本期交付.mp4"
+          },
+          {
+            "inputPath": "delivery.status",
+            "key": "u3p20",
+            "label": "交付 · 状态",
+            "maxLength": 16,
+            "slot": "delivery-status",
+            "type": "text",
+            "value": "READY ✓"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#7CC8FF"
+          }
+        ],
+        "source": {
+          "end": 62.01,
+          "start": 50.54
+        },
+        "start": 778,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 2
+    },
+    "three-step-chat": {
+      "bindings": {
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native wipe td=.45 begins at 17.525, .225 seconds before scene start. Presenter enters from prior exact tkKey(3.90,RC,.75) to R over .75 seconds. Adapter carries prior pose; new adjacency must review wipe pre-roll.",
+          "exit": "Achieve and completion burst occur at 26.7, only .11 seconds before source end; original next flash begins 26.66. Sound tail extends beyond group. Use explicit overlap/tail-aware continuation or a reviewed outro; a hard final cut is not accepted."
+        },
+        "cues": [
+          {
+            "at": 17.85,
+            "id": "panel",
+            "kind": "dialogue-intro",
+            "required": true
+          },
+          {
+            "at": 19.43,
+            "id": "method",
+            "kind": "method-submission",
+            "required": true
+          },
+          {
+            "at": 20.47,
+            "id": "path",
+            "kind": "input-address",
+            "required": true
+          },
+          {
+            "at": 23.87,
+            "id": "alternative",
+            "kind": "input-alternative",
+            "required": true
+          },
+          {
+            "at": 24.2,
+            "id": "file",
+            "kind": "input-file",
+            "required": true
+          },
+          {
+            "at": 25.43,
+            "id": "receipt",
+            "kind": "execution-receipt",
+            "required": true
+          },
+          {
+            "at": 25.7,
+            "id": "progress",
+            "kind": "execution-progress",
+            "required": true
+          },
+          {
+            "at": 26.7,
+            "id": "done",
+            "kind": "execution-complete",
+            "required": true
+          }
+        ],
+        "id": "three-step-chat",
+        "inputExample": {
+          "chapter": "02 — 三步提交",
+          "chat": {
+            "tier": "制作中",
+            "title": "制作助手 · 对话"
+          },
+          "checks": [
+            "理素材",
+            "写分镜",
+            "做动画",
+            "对字幕",
+            "配声音",
+            "查成片"
+          ],
+          "input": {
+            "alternative": "— 也可以 —",
+            "fileMeta": "时长与尺寸按本期素材填写",
+            "fileName": "本期素材.mov",
+            "message": "请使用本期已选素材目录，或上传同一份素材文件。"
+          },
+          "method": {
+            "contents": "说明书 · 素材要求 · 操作步骤",
+            "icon": "GUIDE",
+            "name": "episode-playbook"
+          },
+          "receipt": "收到，开始制作",
+          "steps": [
+            "提交方法",
+            "填地址 / 传素材",
+            "开始执行"
+          ]
+        },
+        "limits": [
+          "1920x1080 at 60fps only; portrait version not reviewed.",
+          "Whole source group stays atomic at 1x: no new safe hold or internal split is asserted.",
+          "Every required text/media/cue binding must come from the new episode; source examples are not new input.",
+          "Original score/fonts/texture are external inputs with explicit rights and identity requirements.",
+          "Cue time quantization follows the engine frame policy; no scene speed-up is licensed by minFrames rounding."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 132,
+        "minFrames": 544,
+        "motionWindows": [
+          {
+            "end": 26.81,
+            "id": "complete-authored-performance",
+            "start": 17.75
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/doubao-console/extract.py",
+          "adapterSha256": "99b4031a47a1f7d3fad42dafd1277454dc1825c674c56f4d5fde3da876b781cf",
+          "boundedTypographyFromVersion": "0.1.1-candidate",
+          "helperSha256": "216f4750f6d1ca797cf2ea358e177a4ac52d6b72f8b7037cf2e98a4a4319cb06",
+          "initialTalkKey": "tkKey(3.90, 'RC', .75);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "new narration RMS glow",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 197,
+            "start": 154
+          },
+          "sourceStatementSha256": "a809393d058069adda2f3769870720b10b394ee96db41c719424121e544eb6c4"
+        },
+        "requiresFaceTracking": true,
+        "role": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+        "slots": [
+          {
+            "id": "method-contents",
+            "inputPath": "method.contents",
+            "label": "方法 · 目录内容",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41463,
+                "renderContext": "html",
+                "start": 41432
+              }
+            ],
+            "sourceText": "SKILL.md · references · scripts",
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 39815,
+                "renderContext": "text",
+                "start": 39805
+              }
+            ],
+            "sourceText": "// 04 — 三步",
+            "type": "text"
+          },
+          {
+            "id": "chat-title",
+            "inputPath": "chat.title",
+            "label": "对话 · 标题",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40188,
+                "renderContext": "html",
+                "start": 40181
+              }
+            ],
+            "sourceText": "豆包 · 对话",
+            "type": "text"
+          },
+          {
+            "id": "chat-tier",
+            "inputPath": "chat.tier",
+            "label": "对话 · 版本",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40208,
+                "renderContext": "html",
+                "start": 40205
+              }
+            ],
+            "sourceText": "免费版",
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "label": "步骤 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40239,
+                "renderContext": "html",
+                "start": 40232
+              }
+            ],
+            "sourceText": "发 skill",
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "label": "步骤 · 2",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40252,
+                "renderContext": "html",
+                "start": 40243
+              }
+            ],
+            "sourceText": "给地址 / 发文件",
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "label": "步骤 · 3",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40260,
+                "renderContext": "html",
+                "start": 40256
+              }
+            ],
+            "sourceText": "自动剪辑",
+            "type": "text"
+          },
+          {
+            "id": "method-icon",
+            "inputPath": "method.icon",
+            "label": "方法 · 图标",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41247,
+                "renderContext": "html",
+                "start": 41242
+              }
+            ],
+            "sourceText": "SKILL",
+            "type": "text"
+          },
+          {
+            "id": "method-name",
+            "inputPath": "method.name",
+            "label": "方法 · 名称",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41331,
+                "renderContext": "html",
+                "start": 41315
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "path-message",
+            "inputPath": "input.message",
+            "label": "输入 · 消息",
+            "maxChars": 52,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43470,
+                "renderContext": "html",
+                "start": 43458
+              }
+            ],
+            "sourceText": "本期素材路径由使用者填写",
+            "type": "text"
+          },
+          {
+            "id": "alternative",
+            "inputPath": "input.alternative",
+            "label": "输入 · 另一方案",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41804,
+                "renderContext": "html",
+                "start": 41798
+              }
+            ],
+            "sourceText": "— 或者 —",
+            "type": "text"
+          },
+          {
+            "id": "file-name",
+            "inputPath": "input.fileName",
+            "label": "输入 · 文件名",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42323,
+                "renderContext": "html",
+                "start": 42314
+              }
+            ],
+            "sourceText": "10月2日.mov",
+            "type": "text"
+          },
+          {
+            "id": "file-meta",
+            "inputPath": "input.fileMeta",
+            "label": "输入 · 文件信息",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42412,
+                "renderContext": "html",
+                "start": 42389
+              }
+            ],
+            "sourceText": "口播 · 129.9s · 1080×1920",
+            "type": "text"
+          },
+          {
+            "id": "receipt",
+            "inputPath": "receipt",
+            "label": "接收确认",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42683,
+                "renderContext": "html",
+                "start": 42676
+              }
+            ],
+            "sourceText": "收到，开始剪辑",
+            "type": "text"
+          },
+          {
+            "id": "check-0",
+            "inputPath": "checks.0",
+            "label": "检查项 · 1",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43080,
+                "renderContext": "html",
+                "start": 43076
+              }
+            ],
+            "sourceText": "对齐口播",
+            "type": "text"
+          },
+          {
+            "id": "check-1",
+            "inputPath": "checks.1",
+            "label": "检查项 · 2",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43086,
+                "renderContext": "html",
+                "start": 43084
+              }
+            ],
+            "sourceText": "分镜",
+            "type": "text"
+          },
+          {
+            "id": "check-2",
+            "inputPath": "checks.2",
+            "label": "检查项 · 3",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43092,
+                "renderContext": "html",
+                "start": 43090
+              }
+            ],
+            "sourceText": "动效",
+            "type": "text"
+          },
+          {
+            "id": "check-3",
+            "inputPath": "checks.3",
+            "label": "检查项 · 4",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43098,
+                "renderContext": "html",
+                "start": 43096
+              }
+            ],
+            "sourceText": "字幕",
+            "type": "text"
+          },
+          {
+            "id": "check-4",
+            "inputPath": "checks.4",
+            "label": "检查项 · 5",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43104,
+                "renderContext": "html",
+                "start": 43102
+              }
+            ],
+            "sourceText": "混音",
+            "type": "text"
+          },
+          {
+            "id": "check-5",
+            "inputPath": "checks.5",
+            "label": "检查项 · 6",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 43110,
+                "renderContext": "html",
+                "start": 43108
+              }
+            ],
+            "sourceText": "导出",
+            "type": "text"
+          },
+          {
+            "id": "input-thumbnail",
+            "label": "图片 · 输入缩略图",
+            "required": true,
+            "sourceAsset": "assets/f_02000.jpg",
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 26.81,
+          "start": 17.75
+        },
+        "sourceBlockSha256": "aa53b1ab1b19e25ac8b5bafbf30499ac4380c638cfd18969ad9fb416b906c93a",
+        "sourceCodeFile": "units/three-step-chat.js",
+        "sourceRevision": "f55059465bef56a00e9675726c10f4a3f6738d8c8e0a0a94b0f6a41e0cd6a950"
+      },
+      "code": "68eb41ced1d4510b22c6cb1dd662f5d2835b4f2a3a6fee9fe69b352fc59f67f4",
+      "model": {
+        "end": 778,
+        "frameCount": 544,
+        "height": 1920,
+        "id": "three-step-chat",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "doubao-console-performance",
+        "params": [
+          {
+            "inputPath": "method.contents",
+            "key": "u2p1",
+            "label": "方法 · 目录内容",
+            "maxLength": 32,
+            "slot": "method-contents",
+            "type": "text",
+            "value": "说明书 · 素材要求 · 操作步骤"
+          },
+          {
+            "inputPath": "chapter",
+            "key": "u2p2",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "02 — 三步提交"
+          },
+          {
+            "inputPath": "chat.title",
+            "key": "u2p3",
+            "label": "对话 · 标题",
+            "maxLength": 14,
+            "slot": "chat-title",
+            "type": "text",
+            "value": "制作助手 · 对话"
+          },
+          {
+            "inputPath": "chat.tier",
+            "key": "u2p4",
+            "label": "对话 · 版本",
+            "maxLength": 6,
+            "slot": "chat-tier",
+            "type": "text",
+            "value": "制作中"
+          },
+          {
+            "inputPath": "steps.0",
+            "key": "u2p5",
+            "label": "步骤 · 1",
+            "maxLength": 8,
+            "slot": "step-0",
+            "type": "text",
+            "value": "提交方法"
+          },
+          {
+            "inputPath": "steps.1",
+            "key": "u2p6",
+            "label": "步骤 · 2",
+            "maxLength": 12,
+            "slot": "step-1",
+            "type": "text",
+            "value": "填地址 · 传素材"
+          },
+          {
+            "inputPath": "steps.2",
+            "key": "u2p7",
+            "label": "步骤 · 3",
+            "maxLength": 8,
+            "slot": "step-2",
+            "type": "text",
+            "value": "开始执行"
+          },
+          {
+            "inputPath": "method.icon",
+            "key": "u2p8",
+            "label": "方法 · 图标",
+            "maxLength": 6,
+            "slot": "method-icon",
+            "type": "text",
+            "value": "GUIDE"
+          },
+          {
+            "inputPath": "method.name",
+            "key": "u2p9",
+            "label": "方法 · 名称",
+            "maxLength": 18,
+            "slot": "method-name",
+            "type": "text",
+            "value": "episode-playbook"
+          },
+          {
+            "inputPath": "input.alternative",
+            "key": "u2p11",
+            "label": "输入 · 另一方案",
+            "maxLength": 10,
+            "slot": "alternative",
+            "type": "text",
+            "value": "— 也可以 —"
+          },
+          {
+            "inputPath": "input.fileName",
+            "key": "u2p12",
+            "label": "输入 · 文件名",
+            "maxLength": 18,
+            "slot": "file-name",
+            "type": "text",
+            "value": "本期素材.mov"
+          },
+          {
+            "inputPath": "input.fileMeta",
+            "key": "u2p13",
+            "label": "输入 · 文件信息",
+            "maxLength": 30,
+            "slot": "file-meta",
+            "type": "text",
+            "value": "时长与尺寸按本期素材填写"
+          },
+          {
+            "inputPath": "receipt",
+            "key": "u2p14",
+            "label": "接收确认",
+            "maxLength": 10,
+            "slot": "receipt",
+            "type": "text",
+            "value": "收到，开始制作"
+          },
+          {
+            "inputPath": "checks.0",
+            "key": "u2p15",
+            "label": "检查项 · 1",
+            "maxLength": 5,
+            "slot": "check-0",
+            "type": "text",
+            "value": "理素材"
+          },
+          {
+            "inputPath": "checks.1",
+            "key": "u2p16",
+            "label": "检查项 · 2",
+            "maxLength": 5,
+            "slot": "check-1",
+            "type": "text",
+            "value": "写分镜"
+          },
+          {
+            "inputPath": "checks.2",
+            "key": "u2p17",
+            "label": "检查项 · 3",
+            "maxLength": 5,
+            "slot": "check-2",
+            "type": "text",
+            "value": "做动画"
+          },
+          {
+            "inputPath": "checks.3",
+            "key": "u2p18",
+            "label": "检查项 · 4",
+            "maxLength": 5,
+            "slot": "check-3",
+            "type": "text",
+            "value": "对字幕"
+          },
+          {
+            "inputPath": "checks.4",
+            "key": "u2p19",
+            "label": "检查项 · 5",
+            "maxLength": 5,
+            "slot": "check-4",
+            "type": "text",
+            "value": "配声音"
+          },
+          {
+            "inputPath": "checks.5",
+            "key": "u2p20",
+            "label": "检查项 · 6",
+            "maxLength": 5,
+            "slot": "check-5",
+            "type": "text",
+            "value": "查成片"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#7CC8FF"
+          }
+        ],
+        "source": {
+          "end": 26.81,
+          "start": 17.75
+        },
+        "start": 234,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 1
+    }
+  },
+  "version": "0.3.1-candidate"
+}

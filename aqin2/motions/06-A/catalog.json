@@ -1,0 +1,2329 @@
+{
+  "manifest": {
+    "collections": [
+      "活力色彩"
+    ],
+    "legacyAliases": [
+      "#06",
+      "#06-A",
+      "#活力色彩"
+    ],
+    "packageId": "06-A",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "活力色彩",
+      "原生竖屏"
+    ],
+    "title": "原生竖屏",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {},
+        "cueRoles": {
+          "answer": "answer",
+          "question": "question",
+          "rejection": "rejection"
+        },
+        "cues": [
+          {
+            "at": 61.3,
+            "id": "answer",
+            "kind": "answer",
+            "required": true
+          },
+          {
+            "at": 61.75,
+            "id": "rejection",
+            "kind": "rejection",
+            "required": true
+          },
+          {
+            "at": 62.72,
+            "id": "question",
+            "kind": "question",
+            "required": true
+          }
+        ],
+        "effects": [
+          "title-impact",
+          "strike-through",
+          "highlight-reveal"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {
+          "reason": "Preserve source generator plus reverb tail",
+          "requiresNext": [
+            "answer-to-question",
+            "steps-to-uniformity",
+            "echo-focus",
+            "cost-to-verdict",
+            "basic-keyword",
+            "basic-points",
+            "basic-summary"
+          ]
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "answer",
+            "inputPath": "answer",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "question",
+            "inputPath": "question",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "answer-to-question"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 157,
+        "minFollowingFrames": 3,
+        "minFrames": 157,
+        "motionWindows": [
+          {
+            "end": 63.82,
+            "id": "complete-authored-performance",
+            "start": 61.2
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "answer",
+          "rejection",
+          "question"
+        ],
+        "role": "划掉答案 → 提出问题",
+        "sceneId": "answer-to-question",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 63.82,
+          "start": 61.2
+        },
+        "sourceBlockSha256": "e3b5c0c2424c3f7e9f31998dfde883dc6e1776a258ee408627e70d65eb3a13b9",
+        "sourceFrames": 157,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+        },
+        "title": "划掉答案 → 提出问题",
+        "unitId": "06-A:answer-to-question",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+              "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {},
+            "cueRoles": {
+              "answer": "answer",
+              "question": "question",
+              "rejection": "rejection"
+            },
+            "cues": [
+              {
+                "at": 61.3,
+                "id": "answer",
+                "kind": "answer",
+                "required": true
+              },
+              {
+                "at": 61.75,
+                "id": "rejection",
+                "kind": "rejection",
+                "required": true
+              },
+              {
+                "at": 62.72,
+                "id": "question",
+                "kind": "question",
+                "required": true
+              }
+            ],
+            "effects": [
+              "title-impact",
+              "strike-through",
+              "highlight-reveal"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {
+              "reason": "Preserve source generator plus reverb tail",
+              "requiresNext": [
+                "answer-to-question",
+                "steps-to-uniformity",
+                "echo-focus",
+                "cost-to-verdict",
+                "basic-keyword",
+                "basic-points",
+                "basic-summary"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "answer",
+                "inputPath": "answer",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "question",
+                "inputPath": "question",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "answer-to-question"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 157,
+            "minFollowingFrames": 3,
+            "minFrames": 157,
+            "motionWindows": [
+              {
+                "end": 63.82,
+                "id": "complete-authored-performance",
+                "start": 61.2
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "answer",
+              "rejection",
+              "question"
+            ],
+            "role": "划掉答案 → 提出问题",
+            "sceneId": "answer-to-question",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 63.82,
+              "start": 61.2
+            },
+            "sourceBlockSha256": "e3b5c0c2424c3f7e9f31998dfde883dc6e1776a258ee408627e70d65eb3a13b9",
+            "sourceFrames": 157,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+            },
+            "title": "划掉答案 → 提出问题",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "steps": {
+            "max": 4,
+            "min": 4
+          }
+        },
+        "cueRoles": {
+          "confirmation": "confirmation",
+          "consequence": "consequence",
+          "step-0": "step-0",
+          "step-1": "step-1",
+          "step-2": "step-2",
+          "step-3": "step-3",
+          "summary": "summary",
+          "uniformity": "uniformity"
+        },
+        "cues": [
+          {
+            "at": 64.98,
+            "id": "step-0",
+            "kind": "step-0",
+            "required": true
+          },
+          {
+            "at": 66.22,
+            "id": "step-1",
+            "kind": "step-1",
+            "required": true
+          },
+          {
+            "at": 66.98,
+            "id": "step-2",
+            "kind": "step-2",
+            "required": true
+          },
+          {
+            "at": 67.64,
+            "id": "step-3",
+            "kind": "step-3",
+            "required": true
+          },
+          {
+            "at": 69.18,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          },
+          {
+            "at": 70.9,
+            "id": "uniformity",
+            "kind": "uniformity",
+            "required": true
+          },
+          {
+            "at": 71.66,
+            "id": "summary",
+            "kind": "summary",
+            "required": true
+          },
+          {
+            "at": 72.0,
+            "id": "consequence",
+            "kind": "consequence",
+            "required": true
+          }
+        ],
+        "effects": [
+          "staggered-pills",
+          "stamp-impact",
+          "shape-grid-unification",
+          "title-impact"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {
+          "reason": "Preserve source generator plus reverb tail",
+          "requiresNext": [
+            "answer-to-question",
+            "steps-to-uniformity",
+            "echo-focus",
+            "cost-to-verdict",
+            "basic-keyword",
+            "basic-points",
+            "basic-summary"
+          ]
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-title",
+            "inputPath": "figure.title",
+            "maxChars": 36,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-sub",
+            "inputPath": "figure.subtitle",
+            "maxChars": 38,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "confirmation",
+            "inputPath": "confirmation",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "summary",
+            "inputPath": "summary",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "result-label",
+            "inputPath": "result.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "result-value",
+            "inputPath": "result.value",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "automation-to-uniformity"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 510,
+        "minFollowingFrames": 75,
+        "minFrames": 510,
+        "motionWindows": [
+          {
+            "end": 72.32,
+            "id": "complete-authored-performance",
+            "start": 63.82
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "steps",
+          "confirmation",
+          "uniformity",
+          "consequence"
+        ],
+        "role": "四步骤 → 完成确认 → 同质化结果",
+        "sceneId": "steps-to-uniformity",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 72.32,
+          "start": 63.82
+        },
+        "sourceBlockSha256": "c4705feb90db5ff25de1be1a5a1bc8518fe694c08f4476e03250d31d1b5bd5af",
+        "sourceFrames": 510,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+        },
+        "title": "四步骤 → 完成确认 → 同质化结果",
+        "unitId": "06-A:steps-to-uniformity",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+              "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "steps": {
+                "max": 4,
+                "min": 4
+              }
+            },
+            "cueRoles": {
+              "confirmation": "confirmation",
+              "consequence": "consequence",
+              "step-0": "step-0",
+              "step-1": "step-1",
+              "step-2": "step-2",
+              "step-3": "step-3",
+              "summary": "summary",
+              "uniformity": "uniformity"
+            },
+            "cues": [
+              {
+                "at": 64.98,
+                "id": "step-0",
+                "kind": "step-0",
+                "required": true
+              },
+              {
+                "at": 66.22,
+                "id": "step-1",
+                "kind": "step-1",
+                "required": true
+              },
+              {
+                "at": 66.98,
+                "id": "step-2",
+                "kind": "step-2",
+                "required": true
+              },
+              {
+                "at": 67.64,
+                "id": "step-3",
+                "kind": "step-3",
+                "required": true
+              },
+              {
+                "at": 69.18,
+                "id": "confirmation",
+                "kind": "confirmation",
+                "required": true
+              },
+              {
+                "at": 70.9,
+                "id": "uniformity",
+                "kind": "uniformity",
+                "required": true
+              },
+              {
+                "at": 71.66,
+                "id": "summary",
+                "kind": "summary",
+                "required": true
+              },
+              {
+                "at": 72.0,
+                "id": "consequence",
+                "kind": "consequence",
+                "required": true
+              }
+            ],
+            "effects": [
+              "staggered-pills",
+              "stamp-impact",
+              "shape-grid-unification",
+              "title-impact"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {
+              "reason": "Preserve source generator plus reverb tail",
+              "requiresNext": [
+                "answer-to-question",
+                "steps-to-uniformity",
+                "echo-focus",
+                "cost-to-verdict",
+                "basic-keyword",
+                "basic-points",
+                "basic-summary"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "figure-title",
+                "inputPath": "figure.title",
+                "maxChars": 36,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "figure-sub",
+                "inputPath": "figure.subtitle",
+                "maxChars": 38,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "step-3",
+                "inputPath": "steps.3",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "confirmation",
+                "inputPath": "confirmation",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "summary",
+                "inputPath": "summary",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "result-label",
+                "inputPath": "result.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "result-value",
+                "inputPath": "result.value",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "automation-to-uniformity"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 510,
+            "minFollowingFrames": 75,
+            "minFrames": 510,
+            "motionWindows": [
+              {
+                "end": 72.32,
+                "id": "complete-authored-performance",
+                "start": 63.82
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "steps",
+              "confirmation",
+              "uniformity",
+              "consequence"
+            ],
+            "role": "四步骤 → 完成确认 → 同质化结果",
+            "sceneId": "steps-to-uniformity",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 72.32,
+              "start": 63.82
+            },
+            "sourceBlockSha256": "c4705feb90db5ff25de1be1a5a1bc8518fe694c08f4476e03250d31d1b5bd5af",
+            "sourceFrames": 510,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+            },
+            "title": "四步骤 → 完成确认 → 同质化结果",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {},
+        "cueRoles": {
+          "explanation": "explanation",
+          "focus": "focus"
+        },
+        "cues": [
+          {
+            "at": 98.64,
+            "id": "focus",
+            "kind": "focus",
+            "required": true
+          },
+          {
+            "at": 100.1,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "effects": [
+          "echo-type",
+          "impact",
+          "presenter-settle"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "focus",
+            "inputPath": "focus",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "core-emphasis"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 198,
+        "minFollowingFrames": 0,
+        "minFrames": 198,
+        "motionWindows": [
+          {
+            "end": 101.3,
+            "id": "complete-authored-performance",
+            "start": 98
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "focus",
+          "explanation"
+        ],
+        "role": "回声大字 → 核心解释",
+        "sceneId": "echo-focus",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 101.3,
+          "start": 98
+        },
+        "sourceBlockSha256": "361fc0828eda633cdbd173faaab984f318c343316fa664f4f8cd7c4a2f7d1b4f",
+        "sourceFrames": 198,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+        },
+        "title": "回声大字 → 核心解释",
+        "unitId": "06-A:echo-focus",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+              "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {},
+            "cueRoles": {
+              "explanation": "explanation",
+              "focus": "focus"
+            },
+            "cues": [
+              {
+                "at": 98.64,
+                "id": "focus",
+                "kind": "focus",
+                "required": true
+              },
+              {
+                "at": 100.1,
+                "id": "explanation",
+                "kind": "explanation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "echo-type",
+              "impact",
+              "presenter-settle"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "focus",
+                "inputPath": "focus",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "explanation",
+                "inputPath": "explanation",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "core-emphasis"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 198,
+            "minFollowingFrames": 0,
+            "minFrames": 198,
+            "motionWindows": [
+              {
+                "end": 101.3,
+                "id": "complete-authored-performance",
+                "start": 98
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "focus",
+              "explanation"
+            ],
+            "role": "回声大字 → 核心解释",
+            "sceneId": "echo-focus",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 101.3,
+              "start": 98
+            },
+            "sourceBlockSha256": "361fc0828eda633cdbd173faaab984f318c343316fa664f4f8cd7c4a2f7d1b4f",
+            "sourceFrames": 198,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+            },
+            "title": "回声大字 → 核心解释",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "items": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "accumulation": "accumulation",
+          "impact": "impact",
+          "item-0": "item-0",
+          "item-1": "item-1",
+          "item-2": "item-2",
+          "verdict": "verdict"
+        },
+        "cues": [
+          {
+            "at": 126.04,
+            "id": "accumulation",
+            "kind": "accumulation",
+            "required": true
+          },
+          {
+            "at": 128.12,
+            "id": "item-0",
+            "kind": "item-0",
+            "required": true
+          },
+          {
+            "at": 128.66,
+            "id": "item-1",
+            "kind": "item-1",
+            "required": true
+          },
+          {
+            "at": 132.1,
+            "id": "item-2",
+            "kind": "item-2",
+            "required": true
+          },
+          {
+            "at": 134.44,
+            "id": "impact",
+            "kind": "impact",
+            "required": true
+          },
+          {
+            "at": 134.88,
+            "id": "verdict",
+            "kind": "verdict",
+            "required": true
+          }
+        ],
+        "effects": [
+          "meter-fill",
+          "card-stagger",
+          "coin-impact",
+          "highlight-verdict"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {
+          "reason": "Preserve source generator plus reverb tail",
+          "requiresNext": [
+            "answer-to-question",
+            "steps-to-uniformity",
+            "echo-focus",
+            "cost-to-verdict",
+            "basic-keyword",
+            "basic-points",
+            "basic-summary"
+          ]
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-title",
+            "inputPath": "figure.title",
+            "maxChars": 32,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-sub",
+            "inputPath": "figure.subtitle",
+            "maxChars": 25,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-0",
+            "inputPath": "items.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-1",
+            "inputPath": "items.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-2",
+            "inputPath": "items.2",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "card-type",
+            "inputPath": "cardType",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "meter-label",
+            "inputPath": "meterLabel",
+            "maxChars": 28,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "impact",
+            "inputPath": "impact",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "verdict",
+            "inputPath": "verdict",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "cost-accumulation-verdict"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 650,
+        "minFollowingFrames": 59,
+        "minFrames": 650,
+        "motionWindows": [
+          {
+            "end": 135.42,
+            "id": "complete-authored-performance",
+            "start": 124.58
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "accumulation",
+          "items",
+          "impact",
+          "verdict"
+        ],
+        "role": "三项成本 → 累积 → 结论",
+        "sceneId": "cost-to-verdict",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 135.42,
+          "start": 124.58
+        },
+        "sourceBlockSha256": "4b9376a600e18d4b556a9b0cc55f766fb107ae11d8e2de7dc0634e03bf2d9952",
+        "sourceFrames": 650,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+        },
+        "title": "三项成本 → 累积 → 结论",
+        "unitId": "06-A:cost-to-verdict",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source SFX duration; default replacement synth, review real new narration/music and seams.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+              "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "items": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "accumulation": "accumulation",
+              "impact": "impact",
+              "item-0": "item-0",
+              "item-1": "item-1",
+              "item-2": "item-2",
+              "verdict": "verdict"
+            },
+            "cues": [
+              {
+                "at": 126.04,
+                "id": "accumulation",
+                "kind": "accumulation",
+                "required": true
+              },
+              {
+                "at": 128.12,
+                "id": "item-0",
+                "kind": "item-0",
+                "required": true
+              },
+              {
+                "at": 128.66,
+                "id": "item-1",
+                "kind": "item-1",
+                "required": true
+              },
+              {
+                "at": 132.1,
+                "id": "item-2",
+                "kind": "item-2",
+                "required": true
+              },
+              {
+                "at": 134.44,
+                "id": "impact",
+                "kind": "impact",
+                "required": true
+              },
+              {
+                "at": 134.88,
+                "id": "verdict",
+                "kind": "verdict",
+                "required": true
+              }
+            ],
+            "effects": [
+              "meter-fill",
+              "card-stagger",
+              "coin-impact",
+              "highlight-verdict"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {
+              "reason": "Preserve source generator plus reverb tail",
+              "requiresNext": [
+                "answer-to-question",
+                "steps-to-uniformity",
+                "echo-focus",
+                "cost-to-verdict",
+                "basic-keyword",
+                "basic-points",
+                "basic-summary"
+              ]
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "figure-title",
+                "inputPath": "figure.title",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "figure-sub",
+                "inputPath": "figure.subtitle",
+                "maxChars": 25,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "item-0",
+                "inputPath": "items.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "item-1",
+                "inputPath": "items.1",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "item-2",
+                "inputPath": "items.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "card-type",
+                "inputPath": "cardType",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "meter-label",
+                "inputPath": "meterLabel",
+                "maxChars": 28,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "impact",
+                "inputPath": "impact",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "verdict",
+                "inputPath": "verdict",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "cost-accumulation-verdict"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 650,
+            "minFollowingFrames": 59,
+            "minFrames": 650,
+            "motionWindows": [
+              {
+                "end": 135.42,
+                "id": "complete-authored-performance",
+                "start": 124.58
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "accumulation",
+              "items",
+              "impact",
+              "verdict"
+            ],
+            "role": "三项成本 → 累积 → 结论",
+            "sceneId": "cost-to-verdict",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 135.42,
+              "start": 124.58
+            },
+            "sourceBlockSha256": "4b9376a600e18d4b556a9b0cc55f766fb107ae11d8e2de7dc0634e03bf2d9952",
+            "sourceFrames": 650,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Cause, object states and result share a complete authored clock; fragments have no independent initialization."
+            },
+            "title": "三项成本 → 累积 → 结论",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "New restrained SFX; no original recording.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cardinality": {},
+        "cueRoles": {
+          "explanation": "explanation",
+          "keyword": "keyword"
+        },
+        "cues": [
+          {
+            "at": 300.16,
+            "id": "keyword",
+            "kind": "keyword",
+            "required": true
+          },
+          {
+            "at": 300.55,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "effects": [
+          "echo-type",
+          "keyword-impact"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword",
+            "inputPath": "keyword",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 48,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "keyword-emphasis"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 780,
+        "minFollowingFrames": 0,
+        "minFrames": 180,
+        "motionWindows": [
+          {
+            "end": 301.1,
+            "id": "entrance",
+            "start": 300
+          },
+          {
+            "end": 303,
+            "id": "exit",
+            "start": 302.4
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "keyword",
+          "explanation"
+        ],
+        "role": "回声关键词与解释",
+        "sceneId": "basic-keyword",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 303,
+          "start": 300
+        },
+        "sourceBlockSha256": "50725cc14ae2244cd33f39180568de4ed4d48d6d6fdce75a6f8b04ce880b248e",
+        "sourceFrames": 180,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+        },
+        "title": "回声关键词与解释",
+        "unitId": "06-A:basic-keyword",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "New restrained SFX; no original recording.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent newly authored native portrait pose",
+              "exit": "Complete deterministic exit with sound support",
+              "mode": "new-style-extension"
+            },
+            "cardinality": {},
+            "cueRoles": {
+              "explanation": "explanation",
+              "keyword": "keyword"
+            },
+            "cues": [
+              {
+                "at": 300.16,
+                "id": "keyword",
+                "kind": "keyword",
+                "required": true
+              },
+              {
+                "at": 300.55,
+                "id": "explanation",
+                "kind": "explanation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "echo-type",
+              "keyword-impact"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "keyword",
+                "inputPath": "keyword",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "explanation",
+                "inputPath": "explanation",
+                "maxChars": 48,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "keyword-emphasis"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 780,
+            "minFollowingFrames": 0,
+            "minFrames": 180,
+            "motionWindows": [
+              {
+                "end": 301.1,
+                "id": "entrance",
+                "start": 300
+              },
+              {
+                "end": 303,
+                "id": "exit",
+                "start": 302.4
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "keyword",
+              "explanation"
+            ],
+            "role": "回声关键词与解释",
+            "sceneId": "basic-keyword",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 303,
+              "start": 300
+            },
+            "sourceBlockSha256": "50725cc14ae2244cd33f39180568de4ed4d48d6d6fdce75a6f8b04ce880b248e",
+            "sourceFrames": 180,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+            },
+            "title": "回声关键词与解释",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "New restrained SFX; no original recording.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cardinality": {
+          "points": {
+            "max": 2,
+            "min": 2
+          }
+        },
+        "cueRoles": {
+          "heading": "heading",
+          "point-0": "point-0",
+          "point-1": "point-1"
+        },
+        "cues": [
+          {
+            "at": 310.1,
+            "id": "heading",
+            "kind": "heading",
+            "required": true
+          },
+          {
+            "at": 310.65,
+            "id": "point-0",
+            "kind": "point-0",
+            "required": true
+          },
+          {
+            "at": 311.4,
+            "id": "point-1",
+            "kind": "point-1",
+            "required": true
+          }
+        ],
+        "effects": [
+          "color-block",
+          "staggered-points"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "heading",
+            "inputPath": "heading",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "point-0",
+            "inputPath": "points.0",
+            "maxChars": 56,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "point-1",
+            "inputPath": "points.1",
+            "maxChars": 56,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "two-point-explanation"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 840,
+        "minFollowingFrames": 0,
+        "minFrames": 240,
+        "motionWindows": [
+          {
+            "end": 311.95,
+            "id": "entrance",
+            "start": 310
+          },
+          {
+            "end": 314,
+            "id": "exit",
+            "start": 313.4
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "heading",
+          "point-0",
+          "point-1"
+        ],
+        "role": "两项要点逐次出现",
+        "sceneId": "basic-points",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 314,
+          "start": 310
+        },
+        "sourceBlockSha256": "2afff59bc7af98a7960379c1760047eca516a495cf4d2d4d1c6b732487552042",
+        "sourceFrames": 240,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+        },
+        "title": "两项要点逐次出现",
+        "unitId": "06-A:basic-points",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "New restrained SFX; no original recording.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent newly authored native portrait pose",
+              "exit": "Complete deterministic exit with sound support",
+              "mode": "new-style-extension"
+            },
+            "cardinality": {
+              "points": {
+                "max": 2,
+                "min": 2
+              }
+            },
+            "cueRoles": {
+              "heading": "heading",
+              "point-0": "point-0",
+              "point-1": "point-1"
+            },
+            "cues": [
+              {
+                "at": 310.1,
+                "id": "heading",
+                "kind": "heading",
+                "required": true
+              },
+              {
+                "at": 310.65,
+                "id": "point-0",
+                "kind": "point-0",
+                "required": true
+              },
+              {
+                "at": 311.4,
+                "id": "point-1",
+                "kind": "point-1",
+                "required": true
+              }
+            ],
+            "effects": [
+              "color-block",
+              "staggered-points"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "heading",
+                "inputPath": "heading",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "point-0",
+                "inputPath": "points.0",
+                "maxChars": 56,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "point-1",
+                "inputPath": "points.1",
+                "maxChars": 56,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "two-point-explanation"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 840,
+            "minFollowingFrames": 0,
+            "minFrames": 240,
+            "motionWindows": [
+              {
+                "end": 311.95,
+                "id": "entrance",
+                "start": 310
+              },
+              {
+                "end": 314,
+                "id": "exit",
+                "start": 313.4
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "heading",
+              "point-0",
+              "point-1"
+            ],
+            "role": "两项要点逐次出现",
+            "sceneId": "basic-points",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 314,
+              "start": 310
+            },
+            "sourceBlockSha256": "2afff59bc7af98a7960379c1760047eca516a495cf4d2d4d1c6b732487552042",
+            "sourceFrames": 240,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+            },
+            "title": "两项要点逐次出现",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "New restrained SFX; no original recording.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cardinality": {},
+        "cueRoles": {
+          "explanation": "explanation",
+          "summary": "summary"
+        },
+        "cues": [
+          {
+            "at": 320.16,
+            "id": "summary",
+            "kind": "summary",
+            "required": true
+          },
+          {
+            "at": 320.65,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "effects": [
+          "summary-impact",
+          "reading-hold"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "summary",
+            "inputPath": "summary",
+            "maxChars": 36,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 96,
+            "mustChange": true,
+            "required": true,
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "summary-explanation"
+        ],
+        "level": "L2",
+        "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+        "maturity": "candidate",
+        "maxFrames": 810,
+        "minFollowingFrames": 0,
+        "minFrames": 210,
+        "motionWindows": [
+          {
+            "end": 321.2,
+            "id": "entrance",
+            "start": 320
+          },
+          {
+            "end": 323.5,
+            "id": "exit",
+            "start": 322.9
+          }
+        ],
+        "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+        "requiredPhases": [
+          "summary",
+          "explanation"
+        ],
+        "role": "结论字块与展开说明",
+        "sceneId": "basic-summary",
+        "selection": "vibrant-color-performance@0.1.1-candidate",
+        "source": {
+          "end": 323.5,
+          "start": 320
+        },
+        "sourceBlockSha256": "511fa0fa10a64a19dbc0c9f5402d08f069eb9258a818212d1f77878274a7ed5c",
+        "sourceFrames": 210,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+        },
+        "title": "结论字块与展开说明",
+        "unitId": "06-A:basic-summary",
+        "validation": {
+          "independentUse": "pending",
+          "newContent": "pending",
+          "sourceReplay": "pending"
+        },
+        "variants": {
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "New restrained SFX; no original recording.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "Independent newly authored native portrait pose",
+              "exit": "Complete deterministic exit with sound support",
+              "mode": "new-style-extension"
+            },
+            "cardinality": {},
+            "cueRoles": {
+              "explanation": "explanation",
+              "summary": "summary"
+            },
+            "cues": [
+              {
+                "at": 320.16,
+                "id": "summary",
+                "kind": "summary",
+                "required": true
+              },
+              {
+                "at": 320.65,
+                "id": "explanation",
+                "kind": "explanation",
+                "required": true
+              }
+            ],
+            "effects": [
+              "summary-impact",
+              "reading-hold"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "summary",
+                "inputPath": "summary",
+                "maxChars": 36,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "explanation",
+                "inputPath": "explanation",
+                "maxChars": 96,
+                "mustChange": true,
+                "required": true,
+                "type": "dynamicText"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "inputPath": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "summary-explanation"
+            ],
+            "level": "L2",
+            "manifestDigest": "d89a447083a1ad4d065e00d300138b1e25387b52a71a7c38626c8ee6899c5234",
+            "maturity": "candidate",
+            "maxFrames": 810,
+            "minFollowingFrames": 0,
+            "minFrames": 210,
+            "motionWindows": [
+              {
+                "end": 321.2,
+                "id": "entrance",
+                "start": 320
+              },
+              {
+                "end": 323.5,
+                "id": "exit",
+                "start": 322.9
+              }
+            ],
+            "profileDigest": "8a8762426110573d620f5a73fda27d74181d9d886b93943f8fdf73eead6b6998",
+            "requiredPhases": [
+              "summary",
+              "explanation"
+            ],
+            "role": "结论字块与展开说明",
+            "sceneId": "basic-summary",
+            "selection": "vibrant-color-performance@0.1.1-candidate",
+            "source": {
+              "end": 323.5,
+              "start": 320
+            },
+            "sourceBlockSha256": "511fa0fa10a64a19dbc0c9f5402d08f069eb9258a818212d1f77878274a7ed5c",
+            "sourceFrames": 210,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Independent complete basic scene; extend reading gap while preserving entrance/exit"
+            },
+            "title": "结论字块与展开说明",
+            "validation": {
+              "independentUse": "pending",
+              "newContent": "pending",
+              "sourceReplay": "pending"
+            }
+          }
+        }
+      }
+    ],
+    "version": "0.1.1-candidate"
+  },
+  "releases": {
+    "vibrant-color-performance@0.1.1-candidate": {
+      "hash": "1de0e8c2fc5bfba0d617b26f860021bbd53ffcecc8879221483f5e48b2200d2d",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "portrait": {
+      "brandPalette": {
+        "blue": "#2827D2",
+        "g1": "#8C8C8C",
+        "ink": "#0A0A0C",
+        "lime": "#D6FF42",
+        "line": "#CFCAC2",
+        "paper": "#ECE8E0",
+        "red": "#E8231E"
+      },
+      "colors": [
+        "#ECE8E0",
+        "#0A0A0C",
+        "#E8231E",
+        "#2827D2",
+        "#D6FF42",
+        "#8C8C8C",
+        "#CFCAC2",
+        "#1c1c1e",
+        "#2a2a2c"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Anton'",
+          "'Geist Mono'",
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "'Anton','PingFang SC',sans-serif"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC or owner-specified CJK font"
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": null,
+        "width": 1080
+      },
+      "material": [
+        "30px",
+        "50%",
+        "18px",
+        "0 40px 90px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06)",
+        "12px"
+      ],
+      "readmeSha256": "b0935dddf8ea8408710bb61dce7100a2a08d5bf320d9a694d7d0ed02f87c762f",
+      "safeZones": {
+        "css": [
+          "\n.vibrant-host .tkc{position:absolute;left:0;top:0;overflow:hidden;background:#111;transform-origin:50% 50%}",
+          "\n.vibrant-host .tkc img{position:absolute;max-width:none;display:block}",
+          "\n.vibrant-host .tkc .tlab{position:absolute;left:18px;top:16px;font:500 18px 'Geist Mono',ui-monospace,monospace;color:#fff;background:rgba(10,10,10,.5);padding:6px 13px;border-radius:30px;display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:1.5px}",
+          "\n.vibrant-host .tkc .tlab i{width:10px;height:10px;border-radius:50%;display:block}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

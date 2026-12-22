@@ -1,0 +1,4210 @@
+{
+  "manifest": {
+    "collections": [
+      "深色科技控制台"
+    ],
+    "legacyAliases": [
+      "#04",
+      "#04-A",
+      "#深色科技控制台"
+    ],
+    "packageId": "04-A",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "深色科技控制台",
+      "仪器台演示"
+    ],
+    "title": "仪器台演示",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Keep source rise 1.9–2.95, fusion crash and 3.05 check at 1x. Source score is external, not bundled; end tails require continuation.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Source opening starts at 0 with tkKey(0,R,.01); no previous scene is needed. Camera shake/flash and Canvas stage must be present.",
+          "exit": "Last authored check at 3.05; original next scene flash pre-roll begins at 3.75. Do not invent a visual outro. Preserve source riser 1.9–2.95 and crash/check tails; end-of-video mix must provide tail-safe outro."
+        },
+        "cardinality": {
+          "inputs": {
+            "max": 2,
+            "min": 2
+          },
+          "outputs": {
+            "max": 1,
+            "min": 1
+          },
+          "statusPanels": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "delivery": "success-output",
+          "fusion": "merge-impact",
+          "left": "first-input",
+          "payoff": "result-claim",
+          "right": "second-input",
+          "status": "processing-status",
+          "title": "opening-title"
+        },
+        "cues": [
+          {
+            "at": 0.1,
+            "id": "title",
+            "kind": "opening-title",
+            "required": true
+          },
+          {
+            "at": 0.55,
+            "id": "left",
+            "kind": "first-input",
+            "required": true
+          },
+          {
+            "at": 0.75,
+            "id": "right",
+            "kind": "second-input",
+            "required": true
+          },
+          {
+            "at": 1.46,
+            "id": "status",
+            "kind": "processing-status",
+            "required": true
+          },
+          {
+            "at": 2.6,
+            "id": "payoff",
+            "kind": "result-claim",
+            "required": true
+          },
+          {
+            "at": 2.95,
+            "id": "fusion",
+            "kind": "merge-impact",
+            "required": true
+          },
+          {
+            "at": 3.05,
+            "id": "delivery",
+            "kind": "success-output",
+            "required": true
+          }
+        ],
+        "effects": [
+          "glow-orbit-merge",
+          "title-slam",
+          "particle-burst",
+          "status-chip"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent",
+          "review": "code-reviewed; reordered adjacency remains experimental"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "maxChars": 17,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "kicker",
+            "inputPath": "kicker",
+            "maxChars": 26,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "left-product",
+            "inputPath": "products.left",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "right-product",
+            "inputPath": "products.right",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "output-label",
+            "inputPath": "delivery.label",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "engine-label",
+            "inputPath": "labels.engine",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-label",
+            "inputPath": "labels.agent",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "status-label",
+            "inputPath": "labels.status",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "status-working",
+            "inputPath": "status.working",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "status-done",
+            "inputPath": "status.done",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "collaboration-result",
+          "two-input-merge"
+        ],
+        "level": "L2",
+        "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+        "maturity": "candidate",
+        "maxFrames": 234,
+        "minFollowingFrames": 42,
+        "minFrames": 234,
+        "motionWindows": [
+          {
+            "end": 3.9,
+            "id": "complete-authored-performance",
+            "start": 0
+          }
+        ],
+        "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+        "requiredPhases": [
+          "two-input-introduction",
+          "merge",
+          "success-result"
+        ],
+        "role": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+        "sceneId": "fusion-success",
+        "selection": "doubao-console-performance@0.3.1-candidate",
+        "source": {
+          "end": 3.9,
+          "start": 0
+        },
+        "sourceBlockSha256": "d533a3090e2ded2a878a41ce6949a06c7a23f1dd9a62f08157cd6973a405e5f3",
+        "sourceFrames": 234,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Two orbiting entities merge into the same output with synchronized title slam, crash and success chip; internal cuts destroy the cause/result handoff."
+        },
+        "title": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+        "unitId": "04-A:fusion-success",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source rise 1.9–2.95, fusion crash and 3.05 check at 1x. Source score is external, not bundled; end tails require continuation.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Source opening starts at 0 with tkKey(0,R,.01); no previous scene is needed. Camera shake/flash and Canvas stage must be present.",
+              "exit": "Last authored check at 3.05; original next scene flash pre-roll begins at 3.75. Do not invent a visual outro. Preserve source riser 1.9–2.95 and crash/check tails; end-of-video mix must provide tail-safe outro."
+            },
+            "cardinality": {
+              "inputs": {
+                "max": 2,
+                "min": 2
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "statusPanels": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "delivery": "success-output",
+              "fusion": "merge-impact",
+              "left": "first-input",
+              "payoff": "result-claim",
+              "right": "second-input",
+              "status": "processing-status",
+              "title": "opening-title"
+            },
+            "cues": [
+              {
+                "at": 0.1,
+                "id": "title",
+                "kind": "opening-title",
+                "required": true
+              },
+              {
+                "at": 0.55,
+                "id": "left",
+                "kind": "first-input",
+                "required": true
+              },
+              {
+                "at": 0.75,
+                "id": "right",
+                "kind": "second-input",
+                "required": true
+              },
+              {
+                "at": 1.46,
+                "id": "status",
+                "kind": "processing-status",
+                "required": true
+              },
+              {
+                "at": 2.6,
+                "id": "payoff",
+                "kind": "result-claim",
+                "required": true
+              },
+              {
+                "at": 2.95,
+                "id": "fusion",
+                "kind": "merge-impact",
+                "required": true
+              },
+              {
+                "at": 3.05,
+                "id": "delivery",
+                "kind": "success-output",
+                "required": true
+              }
+            ],
+            "effects": [
+              "glow-orbit-merge",
+              "title-slam",
+              "particle-burst",
+              "status-chip"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 17,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "kicker",
+                "inputPath": "kicker",
+                "maxChars": 26,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "left-product",
+                "inputPath": "products.left",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right-product",
+                "inputPath": "products.right",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-label",
+                "inputPath": "delivery.label",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "engine-label",
+                "inputPath": "labels.engine",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-label",
+                "inputPath": "labels.agent",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-label",
+                "inputPath": "labels.status",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-working",
+                "inputPath": "status.working",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-done",
+                "inputPath": "status.done",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "collaboration-result",
+              "two-input-merge"
+            ],
+            "level": "L2",
+            "manifestDigest": "6c6800c1e56da926542a04fdbed312e542cfa206facddc288d529fa5c7605cee",
+            "maturity": "candidate",
+            "maxFrames": 234,
+            "minFollowingFrames": 42,
+            "minFrames": 234,
+            "motionWindows": [
+              {
+                "end": 3.9,
+                "id": "complete-authored-performance",
+                "start": 0
+              }
+            ],
+            "profileDigest": "7a7681cf852492c98836463f31b7897d07087e23865b210c4affa9ba188c1e95",
+            "requiredPhases": [
+              "two-input-introduction",
+              "merge",
+              "success-result"
+            ],
+            "role": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+            "sceneId": "fusion-success",
+            "selection": "doubao-console-performance@0.3.0-candidate",
+            "source": {
+              "end": 3.9,
+              "start": 0
+            },
+            "sourceBlockSha256": "d533a3090e2ded2a878a41ce6949a06c7a23f1dd9a62f08157cd6973a405e5f3",
+            "sourceFrames": 234,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Two orbiting entities merge into the same output with synchronized title slam, crash and success chip; internal cuts destroy the cause/result handoff."
+            },
+            "title": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Keep source rise 1.9–2.95, fusion crash and 3.05 check at 1x. Source score is external, not bundled; end tails require continuation.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Source opening starts at 0 with tkKey(0,R,.01); no previous scene is needed. Camera shake/flash and Canvas stage must be present.",
+              "exit": "Last authored check at 3.05; original next scene flash pre-roll begins at 3.75. Do not invent a visual outro. Preserve source riser 1.9–2.95 and crash/check tails; end-of-video mix must provide tail-safe outro."
+            },
+            "cardinality": {
+              "inputs": {
+                "max": 2,
+                "min": 2
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "statusPanels": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "delivery": "success-output",
+              "fusion": "merge-impact",
+              "left": "first-input",
+              "payoff": "result-claim",
+              "right": "second-input",
+              "status": "processing-status",
+              "title": "opening-title"
+            },
+            "cues": [
+              {
+                "at": 0.1,
+                "id": "title",
+                "kind": "opening-title",
+                "required": true
+              },
+              {
+                "at": 0.55,
+                "id": "left",
+                "kind": "first-input",
+                "required": true
+              },
+              {
+                "at": 0.75,
+                "id": "right",
+                "kind": "second-input",
+                "required": true
+              },
+              {
+                "at": 1.46,
+                "id": "status",
+                "kind": "processing-status",
+                "required": true
+              },
+              {
+                "at": 2.6,
+                "id": "payoff",
+                "kind": "result-claim",
+                "required": true
+              },
+              {
+                "at": 2.95,
+                "id": "fusion",
+                "kind": "merge-impact",
+                "required": true
+              },
+              {
+                "at": 3.05,
+                "id": "delivery",
+                "kind": "success-output",
+                "required": true
+              }
+            ],
+            "effects": [
+              "glow-orbit-merge",
+              "title-slam",
+              "particle-burst",
+              "status-chip"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 17,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "kicker",
+                "inputPath": "kicker",
+                "maxChars": 26,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "left-product",
+                "inputPath": "products.left",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right-product",
+                "inputPath": "products.right",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-label",
+                "inputPath": "delivery.label",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "engine-label",
+                "inputPath": "labels.engine",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-label",
+                "inputPath": "labels.agent",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-label",
+                "inputPath": "labels.status",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-working",
+                "inputPath": "status.working",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "status-done",
+                "inputPath": "status.done",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "collaboration-result",
+              "two-input-merge"
+            ],
+            "level": "L2",
+            "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+            "maturity": "candidate",
+            "maxFrames": 234,
+            "minFollowingFrames": 42,
+            "minFrames": 234,
+            "motionWindows": [
+              {
+                "end": 3.9,
+                "id": "complete-authored-performance",
+                "start": 0
+              }
+            ],
+            "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+            "requiredPhases": [
+              "two-input-introduction",
+              "merge",
+              "success-result"
+            ],
+            "role": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+            "sceneId": "fusion-success",
+            "selection": "doubao-console-performance@0.3.1-candidate",
+            "source": {
+              "end": 3.9,
+              "start": 0
+            },
+            "sourceBlockSha256": "d533a3090e2ded2a878a41ce6949a06c7a23f1dd9a62f08157cd6973a405e5f3",
+            "sourceFrames": 234,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Two orbiting entities merge into the same output with synchronized title slam, crash and success chip; internal cuts destroy the cause/result handoff."
+            },
+            "title": "双输入亮相 → 轨迹汇聚 → 合体冲击 → 成功结果",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Preserve typing duration 2.8s, fill 1s and achieve at26.7 plus source 0.9s reverb. Achieve crosses the original boundary, so a simple cut ending this group is not AV accepted.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native wipe td=.45 begins at 17.525, .225 seconds before scene start. Presenter enters from prior exact tkKey(3.90,RC,.75) to R over .75 seconds. Adapter carries prior pose; new adjacency must review wipe pre-roll.",
+          "exit": "Achieve and completion burst occur at 26.7, only .11 seconds before source end; original next flash begins 26.66. Sound tail extends beyond group. Use explicit overlap/tail-aware continuation or a reviewed outro; a hard final cut is not accepted."
+        },
+        "cardinality": {
+          "checks": {
+            "max": 6,
+            "min": 6
+          },
+          "inputAlternatives": {
+            "max": 2,
+            "min": 2
+          },
+          "steps": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "alternative": "input-alternative",
+          "done": "execution-complete",
+          "file": "input-file",
+          "method": "method-submission",
+          "panel": "dialogue-intro",
+          "path": "input-address",
+          "progress": "execution-progress",
+          "receipt": "execution-receipt"
+        },
+        "cues": [
+          {
+            "at": 17.85,
+            "id": "panel",
+            "kind": "dialogue-intro",
+            "required": true
+          },
+          {
+            "at": 19.43,
+            "id": "method",
+            "kind": "method-submission",
+            "required": true
+          },
+          {
+            "at": 20.47,
+            "id": "path",
+            "kind": "input-address",
+            "required": true
+          },
+          {
+            "at": 23.87,
+            "id": "alternative",
+            "kind": "input-alternative",
+            "required": true
+          },
+          {
+            "at": 24.2,
+            "id": "file",
+            "kind": "input-file",
+            "required": true
+          },
+          {
+            "at": 25.43,
+            "id": "receipt",
+            "kind": "execution-receipt",
+            "required": true
+          },
+          {
+            "at": 25.7,
+            "id": "progress",
+            "kind": "execution-progress",
+            "required": true
+          },
+          {
+            "at": 26.7,
+            "id": "done",
+            "kind": "execution-complete",
+            "required": true
+          }
+        ],
+        "effects": [
+          "glass-chat",
+          "message-arc",
+          "typewriter",
+          "step-beam",
+          "progress-checklist"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "native-transition",
+          "review": "code-reviewed; reordered adjacency remains experimental"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "method-contents",
+            "inputPath": "method.contents",
+            "maxChars": 32,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chat-title",
+            "inputPath": "chat.title",
+            "maxChars": 14,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "chat-tier",
+            "inputPath": "chat.tier",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "method-icon",
+            "inputPath": "method.icon",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "method-name",
+            "inputPath": "method.name",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "path-message",
+            "inputPath": "input.message",
+            "maxChars": 52,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "alternative",
+            "inputPath": "input.alternative",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "file-name",
+            "inputPath": "input.fileName",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "file-meta",
+            "inputPath": "input.fileMeta",
+            "maxChars": 30,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "receipt",
+            "inputPath": "receipt",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-0",
+            "inputPath": "checks.0",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-1",
+            "inputPath": "checks.1",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-2",
+            "inputPath": "checks.2",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-3",
+            "inputPath": "checks.3",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-4",
+            "inputPath": "checks.4",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-5",
+            "inputPath": "checks.5",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "input-thumbnail",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "three-step-instruction",
+          "method-input-execution"
+        ],
+        "level": "L2",
+        "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+        "maturity": "candidate",
+        "maxFrames": 544,
+        "minFollowingFrames": 132,
+        "minFrames": 544,
+        "motionWindows": [
+          {
+            "end": 26.81,
+            "id": "complete-authored-performance",
+            "start": 17.75
+          }
+        ],
+        "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+        "requiredPhases": [
+          "submit-method",
+          "choose-address-or-file",
+          "execute-six-checks"
+        ],
+        "role": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+        "sceneId": "three-step-chat",
+        "selection": "doubao-console-performance@0.3.1-candidate",
+        "source": {
+          "end": 26.81,
+          "start": 17.75
+        },
+        "sourceBlockSha256": "aa53b1ab1b19e25ac8b5bafbf30499ac4380c638cfd18969ad9fb416b906c93a",
+        "sourceFrames": 544,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Method submission, address typing and alternative file form one input decision; receipt drives the same progress bar and six checks. Trimming typing or completion changes semantic/action timing."
+        },
+        "title": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+        "unitId": "04-A:three-step-chat",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Preserve typing duration 2.8s, fill 1s and achieve at26.7 plus source 0.9s reverb. Achieve crosses the original boundary, so a simple cut ending this group is not AV accepted.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native wipe td=.45 begins at 17.525, .225 seconds before scene start. Presenter enters from prior exact tkKey(3.90,RC,.75) to R over .75 seconds. Adapter carries prior pose; new adjacency must review wipe pre-roll.",
+              "exit": "Achieve and completion burst occur at 26.7, only .11 seconds before source end; original next flash begins 26.66. Sound tail extends beyond group. Use explicit overlap/tail-aware continuation or a reviewed outro; a hard final cut is not accepted."
+            },
+            "cardinality": {
+              "checks": {
+                "max": 6,
+                "min": 6
+              },
+              "inputAlternatives": {
+                "max": 2,
+                "min": 2
+              },
+              "steps": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "alternative": "input-alternative",
+              "done": "execution-complete",
+              "file": "input-file",
+              "method": "method-submission",
+              "panel": "dialogue-intro",
+              "path": "input-address",
+              "progress": "execution-progress",
+              "receipt": "execution-receipt"
+            },
+            "cues": [
+              {
+                "at": 17.85,
+                "id": "panel",
+                "kind": "dialogue-intro",
+                "required": true
+              },
+              {
+                "at": 19.43,
+                "id": "method",
+                "kind": "method-submission",
+                "required": true
+              },
+              {
+                "at": 20.47,
+                "id": "path",
+                "kind": "input-address",
+                "required": true
+              },
+              {
+                "at": 23.87,
+                "id": "alternative",
+                "kind": "input-alternative",
+                "required": true
+              },
+              {
+                "at": 24.2,
+                "id": "file",
+                "kind": "input-file",
+                "required": true
+              },
+              {
+                "at": 25.43,
+                "id": "receipt",
+                "kind": "execution-receipt",
+                "required": true
+              },
+              {
+                "at": 25.7,
+                "id": "progress",
+                "kind": "execution-progress",
+                "required": true
+              },
+              {
+                "at": 26.7,
+                "id": "done",
+                "kind": "execution-complete",
+                "required": true
+              }
+            ],
+            "effects": [
+              "glass-chat",
+              "message-arc",
+              "typewriter",
+              "step-beam",
+              "progress-checklist"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "method-contents",
+                "inputPath": "method.contents",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chat-title",
+                "inputPath": "chat.title",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chat-tier",
+                "inputPath": "chat.tier",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "method-icon",
+                "inputPath": "method.icon",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "method-name",
+                "inputPath": "method.name",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path-message",
+                "inputPath": "input.message",
+                "maxChars": 52,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "alternative",
+                "inputPath": "input.alternative",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "file-name",
+                "inputPath": "input.fileName",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "file-meta",
+                "inputPath": "input.fileMeta",
+                "maxChars": 30,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receipt",
+                "inputPath": "receipt",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-0",
+                "inputPath": "checks.0",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-1",
+                "inputPath": "checks.1",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-2",
+                "inputPath": "checks.2",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-3",
+                "inputPath": "checks.3",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-4",
+                "inputPath": "checks.4",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-5",
+                "inputPath": "checks.5",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "input-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "three-step-instruction",
+              "method-input-execution"
+            ],
+            "level": "L2",
+            "manifestDigest": "6c6800c1e56da926542a04fdbed312e542cfa206facddc288d529fa5c7605cee",
+            "maturity": "candidate",
+            "maxFrames": 544,
+            "minFollowingFrames": 132,
+            "minFrames": 544,
+            "motionWindows": [
+              {
+                "end": 26.81,
+                "id": "complete-authored-performance",
+                "start": 17.75
+              }
+            ],
+            "profileDigest": "7a7681cf852492c98836463f31b7897d07087e23865b210c4affa9ba188c1e95",
+            "requiredPhases": [
+              "submit-method",
+              "choose-address-or-file",
+              "execute-six-checks"
+            ],
+            "role": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+            "sceneId": "three-step-chat",
+            "selection": "doubao-console-performance@0.3.0-candidate",
+            "source": {
+              "end": 26.81,
+              "start": 17.75
+            },
+            "sourceBlockSha256": "aa53b1ab1b19e25ac8b5bafbf30499ac4380c638cfd18969ad9fb416b906c93a",
+            "sourceFrames": 544,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Method submission, address typing and alternative file form one input decision; receipt drives the same progress bar and six checks. Trimming typing or completion changes semantic/action timing."
+            },
+            "title": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Preserve typing duration 2.8s, fill 1s and achieve at26.7 plus source 0.9s reverb. Achieve crosses the original boundary, so a simple cut ending this group is not AV accepted.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native wipe td=.45 begins at 17.525, .225 seconds before scene start. Presenter enters from prior exact tkKey(3.90,RC,.75) to R over .75 seconds. Adapter carries prior pose; new adjacency must review wipe pre-roll.",
+              "exit": "Achieve and completion burst occur at 26.7, only .11 seconds before source end; original next flash begins 26.66. Sound tail extends beyond group. Use explicit overlap/tail-aware continuation or a reviewed outro; a hard final cut is not accepted."
+            },
+            "cardinality": {
+              "checks": {
+                "max": 6,
+                "min": 6
+              },
+              "inputAlternatives": {
+                "max": 2,
+                "min": 2
+              },
+              "steps": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "alternative": "input-alternative",
+              "done": "execution-complete",
+              "file": "input-file",
+              "method": "method-submission",
+              "panel": "dialogue-intro",
+              "path": "input-address",
+              "progress": "execution-progress",
+              "receipt": "execution-receipt"
+            },
+            "cues": [
+              {
+                "at": 17.85,
+                "id": "panel",
+                "kind": "dialogue-intro",
+                "required": true
+              },
+              {
+                "at": 19.43,
+                "id": "method",
+                "kind": "method-submission",
+                "required": true
+              },
+              {
+                "at": 20.47,
+                "id": "path",
+                "kind": "input-address",
+                "required": true
+              },
+              {
+                "at": 23.87,
+                "id": "alternative",
+                "kind": "input-alternative",
+                "required": true
+              },
+              {
+                "at": 24.2,
+                "id": "file",
+                "kind": "input-file",
+                "required": true
+              },
+              {
+                "at": 25.43,
+                "id": "receipt",
+                "kind": "execution-receipt",
+                "required": true
+              },
+              {
+                "at": 25.7,
+                "id": "progress",
+                "kind": "execution-progress",
+                "required": true
+              },
+              {
+                "at": 26.7,
+                "id": "done",
+                "kind": "execution-complete",
+                "required": true
+              }
+            ],
+            "effects": [
+              "glass-chat",
+              "message-arc",
+              "typewriter",
+              "step-beam",
+              "progress-checklist"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "method-contents",
+                "inputPath": "method.contents",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chat-title",
+                "inputPath": "chat.title",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "chat-tier",
+                "inputPath": "chat.tier",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "method-icon",
+                "inputPath": "method.icon",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "method-name",
+                "inputPath": "method.name",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "path-message",
+                "inputPath": "input.message",
+                "maxChars": 52,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "alternative",
+                "inputPath": "input.alternative",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "file-name",
+                "inputPath": "input.fileName",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "file-meta",
+                "inputPath": "input.fileMeta",
+                "maxChars": 30,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "receipt",
+                "inputPath": "receipt",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-0",
+                "inputPath": "checks.0",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-1",
+                "inputPath": "checks.1",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-2",
+                "inputPath": "checks.2",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-3",
+                "inputPath": "checks.3",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-4",
+                "inputPath": "checks.4",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-5",
+                "inputPath": "checks.5",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "input-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "three-step-instruction",
+              "method-input-execution"
+            ],
+            "level": "L2",
+            "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+            "maturity": "candidate",
+            "maxFrames": 544,
+            "minFollowingFrames": 132,
+            "minFrames": 544,
+            "motionWindows": [
+              {
+                "end": 26.81,
+                "id": "complete-authored-performance",
+                "start": 17.75
+              }
+            ],
+            "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+            "requiredPhases": [
+              "submit-method",
+              "choose-address-or-file",
+              "execute-six-checks"
+            ],
+            "role": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+            "sceneId": "three-step-chat",
+            "selection": "doubao-console-performance@0.3.1-candidate",
+            "source": {
+              "end": 26.81,
+              "start": 17.75
+            },
+            "sourceBlockSha256": "aa53b1ab1b19e25ac8b5bafbf30499ac4380c638cfd18969ad9fb416b906c93a",
+            "sourceFrames": 544,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Method submission, address typing and alternative file form one input decision; receipt drives the same progress bar and six checks. Trimming typing or completion changes semantic/action timing."
+            },
+            "title": "提交方法 → 提供地址或文件两种输入 → 确认并执行六项检查",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+          "exit": "Output moves from the manual at 60.47–61.0; keep the same output through success burst 60.8 and final hold to 62.01. Achieve tail and incoming original next-circle pre-roll 61.76 need boundary review in a new sequence."
+        },
+        "cardinality": {
+          "executors": {
+            "max": 3,
+            "min": 3
+          },
+          "outputs": {
+            "max": 1,
+            "min": 1
+          },
+          "steps": {
+            "max": 7,
+            "min": 7
+          }
+        },
+        "cueRoles": {
+          "agent-0": "executor-first",
+          "agent-1": "executor-second",
+          "agent-2": "executor-third",
+          "check-0": "procedure-step-1",
+          "check-1": "procedure-step-2",
+          "check-2": "procedure-step-3",
+          "check-3": "procedure-step-4",
+          "check-4": "procedure-step-5",
+          "check-5": "procedure-step-6",
+          "check-6": "procedure-step-7",
+          "close": "manual-close",
+          "definition": "define-manual",
+          "definition-slam": "manual-equivalence",
+          "delivery": "result-delivery",
+          "manual": "show-manual",
+          "success": "delivery-impact"
+        },
+        "cues": [
+          {
+            "at": 50.7,
+            "id": "definition",
+            "kind": "define-manual",
+            "required": true
+          },
+          {
+            "at": 50.9,
+            "id": "manual",
+            "kind": "show-manual",
+            "required": true
+          },
+          {
+            "at": 51.65,
+            "id": "definition-slam",
+            "kind": "manual-equivalence",
+            "required": true
+          },
+          {
+            "at": 53.13,
+            "id": "agent-0",
+            "kind": "executor-first",
+            "required": true
+          },
+          {
+            "at": 53.93,
+            "id": "agent-1",
+            "kind": "executor-second",
+            "required": true
+          },
+          {
+            "at": 54.87,
+            "id": "agent-2",
+            "kind": "executor-third",
+            "required": true
+          },
+          {
+            "at": 57.1,
+            "id": "check-0",
+            "kind": "procedure-step-1",
+            "required": true
+          },
+          {
+            "at": 57.33,
+            "id": "check-1",
+            "kind": "procedure-step-2",
+            "required": true
+          },
+          {
+            "at": 57.56,
+            "id": "check-2",
+            "kind": "procedure-step-3",
+            "required": true
+          },
+          {
+            "at": 57.79,
+            "id": "check-3",
+            "kind": "procedure-step-4",
+            "required": true
+          },
+          {
+            "at": 58.02,
+            "id": "check-4",
+            "kind": "procedure-step-5",
+            "required": true
+          },
+          {
+            "at": 58.25,
+            "id": "check-5",
+            "kind": "procedure-step-6",
+            "required": true
+          },
+          {
+            "at": 58.480000000000004,
+            "id": "check-6",
+            "kind": "procedure-step-7",
+            "required": true
+          },
+          {
+            "at": 58.9,
+            "id": "close",
+            "kind": "manual-close",
+            "required": true
+          },
+          {
+            "at": 60.5,
+            "id": "delivery",
+            "kind": "result-delivery",
+            "required": true
+          },
+          {
+            "at": 60.8,
+            "id": "success",
+            "kind": "delivery-impact",
+            "required": true
+          }
+        ],
+        "effects": [
+          "tilted-manual",
+          "agent-orbits",
+          "energy-beams",
+          "sequential-checks",
+          "delivery-ejection"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "native-transition",
+          "review": "code-reviewed; reordered adjacency remains experimental"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-format",
+            "inputPath": "manual.format",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-name",
+            "inputPath": "manual.name",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-tagline",
+            "inputPath": "manual.tagline",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-4",
+            "inputPath": "steps.4",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-5",
+            "inputPath": "steps.5",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-6",
+            "inputPath": "steps.6",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-0",
+            "inputPath": "agents.0",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-1",
+            "inputPath": "agents.1",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-2",
+            "inputPath": "agents.2",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-role",
+            "inputPath": "agentRolePrefix",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-status",
+            "inputPath": "completionLabel",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "delivery-file",
+            "inputPath": "delivery.fileName",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "delivery-status",
+            "inputPath": "delivery.status",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "output-thumbnail",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "shared-manual-execution",
+          "procedure-to-delivery"
+        ],
+        "level": "L2",
+        "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+        "maturity": "candidate",
+        "maxFrames": 688,
+        "minFollowingFrames": 66,
+        "minFrames": 688,
+        "motionWindows": [
+          {
+            "end": 62.01,
+            "id": "complete-authored-performance",
+            "start": 50.54
+          }
+        ],
+        "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+        "requiredPhases": [
+          "define-manual",
+          "introduce-three-executors",
+          "complete-seven-steps",
+          "deliver-result"
+        ],
+        "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+        "sceneId": "manual-agents-delivery",
+        "selection": "doubao-console-performance@0.3.1-candidate",
+        "source": {
+          "end": 62.01,
+          "start": 50.54
+        },
+        "sourceBlockSha256": "d3b095f146b40534d61e6656cb6d0e21ffeb8f65a64b7a71e37374b55e3a3745",
+        "sourceFrames": 688,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+        },
+        "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+        "unitId": "04-A:manual-agents-delivery",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+              "exit": "Output moves from the manual at 60.47–61.0; keep the same output through success burst 60.8 and final hold to 62.01. Achieve tail and incoming original next-circle pre-roll 61.76 need boundary review in a new sequence."
+            },
+            "cardinality": {
+              "executors": {
+                "max": 3,
+                "min": 3
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "steps": {
+                "max": 7,
+                "min": 7
+              }
+            },
+            "cueRoles": {
+              "agent-0": "executor-first",
+              "agent-1": "executor-second",
+              "agent-2": "executor-third",
+              "check-0": "procedure-step-1",
+              "check-1": "procedure-step-2",
+              "check-2": "procedure-step-3",
+              "check-3": "procedure-step-4",
+              "check-4": "procedure-step-5",
+              "check-5": "procedure-step-6",
+              "check-6": "procedure-step-7",
+              "close": "manual-close",
+              "definition": "define-manual",
+              "definition-slam": "manual-equivalence",
+              "delivery": "result-delivery",
+              "manual": "show-manual",
+              "success": "delivery-impact"
+            },
+            "cues": [
+              {
+                "at": 50.7,
+                "id": "definition",
+                "kind": "define-manual",
+                "required": true
+              },
+              {
+                "at": 50.9,
+                "id": "manual",
+                "kind": "show-manual",
+                "required": true
+              },
+              {
+                "at": 51.65,
+                "id": "definition-slam",
+                "kind": "manual-equivalence",
+                "required": true
+              },
+              {
+                "at": 53.13,
+                "id": "agent-0",
+                "kind": "executor-first",
+                "required": true
+              },
+              {
+                "at": 53.93,
+                "id": "agent-1",
+                "kind": "executor-second",
+                "required": true
+              },
+              {
+                "at": 54.87,
+                "id": "agent-2",
+                "kind": "executor-third",
+                "required": true
+              },
+              {
+                "at": 57.1,
+                "id": "check-0",
+                "kind": "procedure-step-1",
+                "required": true
+              },
+              {
+                "at": 57.33,
+                "id": "check-1",
+                "kind": "procedure-step-2",
+                "required": true
+              },
+              {
+                "at": 57.56,
+                "id": "check-2",
+                "kind": "procedure-step-3",
+                "required": true
+              },
+              {
+                "at": 57.79,
+                "id": "check-3",
+                "kind": "procedure-step-4",
+                "required": true
+              },
+              {
+                "at": 58.02,
+                "id": "check-4",
+                "kind": "procedure-step-5",
+                "required": true
+              },
+              {
+                "at": 58.25,
+                "id": "check-5",
+                "kind": "procedure-step-6",
+                "required": true
+              },
+              {
+                "at": 58.480000000000004,
+                "id": "check-6",
+                "kind": "procedure-step-7",
+                "required": true
+              },
+              {
+                "at": 58.9,
+                "id": "close",
+                "kind": "manual-close",
+                "required": true
+              },
+              {
+                "at": 60.5,
+                "id": "delivery",
+                "kind": "result-delivery",
+                "required": true
+              },
+              {
+                "at": 60.8,
+                "id": "success",
+                "kind": "delivery-impact",
+                "required": true
+              }
+            ],
+            "effects": [
+              "tilted-manual",
+              "agent-orbits",
+              "energy-beams",
+              "sequential-checks",
+              "delivery-ejection"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-format",
+                "inputPath": "manual.format",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-name",
+                "inputPath": "manual.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-tagline",
+                "inputPath": "manual.tagline",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-3",
+                "inputPath": "steps.3",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-4",
+                "inputPath": "steps.4",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-5",
+                "inputPath": "steps.5",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-6",
+                "inputPath": "steps.6",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-0",
+                "inputPath": "agents.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-1",
+                "inputPath": "agents.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-2",
+                "inputPath": "agents.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-role",
+                "inputPath": "agentRolePrefix",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-status",
+                "inputPath": "completionLabel",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-file",
+                "inputPath": "delivery.fileName",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-status",
+                "inputPath": "delivery.status",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "shared-manual-execution",
+              "procedure-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "6c6800c1e56da926542a04fdbed312e542cfa206facddc288d529fa5c7605cee",
+            "maturity": "candidate",
+            "maxFrames": 688,
+            "minFollowingFrames": 66,
+            "minFrames": 688,
+            "motionWindows": [
+              {
+                "end": 62.01,
+                "id": "complete-authored-performance",
+                "start": 50.54
+              }
+            ],
+            "profileDigest": "7a7681cf852492c98836463f31b7897d07087e23865b210c4affa9ba188c1e95",
+            "requiredPhases": [
+              "define-manual",
+              "introduce-three-executors",
+              "complete-seven-steps",
+              "deliver-result"
+            ],
+            "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+            "sceneId": "manual-agents-delivery",
+            "selection": "doubao-console-performance@0.3.0-candidate",
+            "source": {
+              "end": 62.01,
+              "start": 50.54
+            },
+            "sourceBlockSha256": "d3b095f146b40534d61e6656cb6d0e21ffeb8f65a64b7a71e37374b55e3a3745",
+            "sourceFrames": 688,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+            },
+            "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+              "exit": "Output moves from the manual at 60.47–61.0; keep the same output through success burst 60.8 and final hold to 62.01. Achieve tail and incoming original next-circle pre-roll 61.76 need boundary review in a new sequence."
+            },
+            "cardinality": {
+              "executors": {
+                "max": 3,
+                "min": 3
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "steps": {
+                "max": 7,
+                "min": 7
+              }
+            },
+            "cueRoles": {
+              "agent-0": "executor-first",
+              "agent-1": "executor-second",
+              "agent-2": "executor-third",
+              "check-0": "procedure-step-1",
+              "check-1": "procedure-step-2",
+              "check-2": "procedure-step-3",
+              "check-3": "procedure-step-4",
+              "check-4": "procedure-step-5",
+              "check-5": "procedure-step-6",
+              "check-6": "procedure-step-7",
+              "close": "manual-close",
+              "definition": "define-manual",
+              "definition-slam": "manual-equivalence",
+              "delivery": "result-delivery",
+              "manual": "show-manual",
+              "success": "delivery-impact"
+            },
+            "cues": [
+              {
+                "at": 50.7,
+                "id": "definition",
+                "kind": "define-manual",
+                "required": true
+              },
+              {
+                "at": 50.9,
+                "id": "manual",
+                "kind": "show-manual",
+                "required": true
+              },
+              {
+                "at": 51.65,
+                "id": "definition-slam",
+                "kind": "manual-equivalence",
+                "required": true
+              },
+              {
+                "at": 53.13,
+                "id": "agent-0",
+                "kind": "executor-first",
+                "required": true
+              },
+              {
+                "at": 53.93,
+                "id": "agent-1",
+                "kind": "executor-second",
+                "required": true
+              },
+              {
+                "at": 54.87,
+                "id": "agent-2",
+                "kind": "executor-third",
+                "required": true
+              },
+              {
+                "at": 57.1,
+                "id": "check-0",
+                "kind": "procedure-step-1",
+                "required": true
+              },
+              {
+                "at": 57.33,
+                "id": "check-1",
+                "kind": "procedure-step-2",
+                "required": true
+              },
+              {
+                "at": 57.56,
+                "id": "check-2",
+                "kind": "procedure-step-3",
+                "required": true
+              },
+              {
+                "at": 57.79,
+                "id": "check-3",
+                "kind": "procedure-step-4",
+                "required": true
+              },
+              {
+                "at": 58.02,
+                "id": "check-4",
+                "kind": "procedure-step-5",
+                "required": true
+              },
+              {
+                "at": 58.25,
+                "id": "check-5",
+                "kind": "procedure-step-6",
+                "required": true
+              },
+              {
+                "at": 58.480000000000004,
+                "id": "check-6",
+                "kind": "procedure-step-7",
+                "required": true
+              },
+              {
+                "at": 58.9,
+                "id": "close",
+                "kind": "manual-close",
+                "required": true
+              },
+              {
+                "at": 60.5,
+                "id": "delivery",
+                "kind": "result-delivery",
+                "required": true
+              },
+              {
+                "at": 60.8,
+                "id": "success",
+                "kind": "delivery-impact",
+                "required": true
+              }
+            ],
+            "effects": [
+              "tilted-manual",
+              "agent-orbits",
+              "energy-beams",
+              "sequential-checks",
+              "delivery-ejection"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-format",
+                "inputPath": "manual.format",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-name",
+                "inputPath": "manual.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-tagline",
+                "inputPath": "manual.tagline",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-3",
+                "inputPath": "steps.3",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-4",
+                "inputPath": "steps.4",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-5",
+                "inputPath": "steps.5",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-6",
+                "inputPath": "steps.6",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-0",
+                "inputPath": "agents.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-1",
+                "inputPath": "agents.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-2",
+                "inputPath": "agents.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-role",
+                "inputPath": "agentRolePrefix",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-status",
+                "inputPath": "completionLabel",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-file",
+                "inputPath": "delivery.fileName",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-status",
+                "inputPath": "delivery.status",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "shared-manual-execution",
+              "procedure-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+            "maturity": "candidate",
+            "maxFrames": 688,
+            "minFollowingFrames": 66,
+            "minFrames": 688,
+            "motionWindows": [
+              {
+                "end": 62.01,
+                "id": "complete-authored-performance",
+                "start": 50.54
+              }
+            ],
+            "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+            "requiredPhases": [
+              "define-manual",
+              "introduce-three-executors",
+              "complete-seven-steps",
+              "deliver-result"
+            ],
+            "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+            "sceneId": "manual-agents-delivery",
+            "selection": "doubao-console-performance@0.3.1-candidate",
+            "source": {
+              "end": 62.01,
+              "start": 50.54
+            },
+            "sourceBlockSha256": "d3b095f146b40534d61e6656cb6d0e21ffeb8f65a64b7a71e37374b55e3a3745",
+            "sourceFrames": 688,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+            },
+            "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+          "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time"
+        },
+        "cardinality": {
+          "executors": {
+            "max": 3,
+            "min": 3
+          },
+          "outputs": {
+            "max": 1,
+            "min": 1
+          },
+          "steps": {
+            "max": 7,
+            "min": 7
+          }
+        },
+        "cueRoles": {
+          "agent-0": "executor-first",
+          "agent-1": "executor-second",
+          "agent-2": "executor-third",
+          "check-0": "procedure-step-1",
+          "check-1": "procedure-step-2",
+          "check-2": "procedure-step-3",
+          "check-3": "procedure-step-4",
+          "check-4": "procedure-step-5",
+          "check-5": "procedure-step-6",
+          "check-6": "procedure-step-7",
+          "close": "manual-close",
+          "definition": "define-manual",
+          "definition-slam": "manual-equivalence",
+          "delivery": "result-delivery",
+          "manual": "show-manual",
+          "success": "delivery-impact"
+        },
+        "cues": [
+          {
+            "at": 50.7,
+            "id": "definition",
+            "kind": "define-manual",
+            "required": true
+          },
+          {
+            "at": 50.9,
+            "id": "manual",
+            "kind": "show-manual",
+            "required": true
+          },
+          {
+            "at": 51.65,
+            "id": "definition-slam",
+            "kind": "manual-equivalence",
+            "required": true
+          },
+          {
+            "at": 53.13,
+            "id": "agent-0",
+            "kind": "executor-first",
+            "required": true
+          },
+          {
+            "at": 53.93,
+            "id": "agent-1",
+            "kind": "executor-second",
+            "required": true
+          },
+          {
+            "at": 54.87,
+            "id": "agent-2",
+            "kind": "executor-third",
+            "required": true
+          },
+          {
+            "at": 57.1,
+            "id": "check-0",
+            "kind": "procedure-step-1",
+            "required": true
+          },
+          {
+            "at": 57.33,
+            "id": "check-1",
+            "kind": "procedure-step-2",
+            "required": true
+          },
+          {
+            "at": 57.56,
+            "id": "check-2",
+            "kind": "procedure-step-3",
+            "required": true
+          },
+          {
+            "at": 57.79,
+            "id": "check-3",
+            "kind": "procedure-step-4",
+            "required": true
+          },
+          {
+            "at": 58.02,
+            "id": "check-4",
+            "kind": "procedure-step-5",
+            "required": true
+          },
+          {
+            "at": 58.25,
+            "id": "check-5",
+            "kind": "procedure-step-6",
+            "required": true
+          },
+          {
+            "at": 58.480000000000004,
+            "id": "check-6",
+            "kind": "procedure-step-7",
+            "required": true
+          },
+          {
+            "at": 58.9,
+            "id": "close",
+            "kind": "manual-close",
+            "required": true
+          },
+          {
+            "at": 60.5,
+            "id": "delivery",
+            "kind": "result-delivery",
+            "required": true
+          },
+          {
+            "at": 60.8,
+            "id": "success",
+            "kind": "delivery-impact",
+            "required": true
+          }
+        ],
+        "effects": [
+          "tilted-manual",
+          "agent-orbits",
+          "energy-beams",
+          "sequential-checks",
+          "delivery-ejection",
+          "result-reading-settle"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "native-transition",
+          "review": "code-reviewed; reordered adjacency remains experimental"
+        },
+        "exit": {
+          "state": "settled independent result, original object retained"
+        },
+        "fields": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-lead",
+            "inputPath": "title.lead",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "title-payoff",
+            "inputPath": "title.payoff",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-format",
+            "inputPath": "manual.format",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-name",
+            "inputPath": "manual.name",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "manual-tagline",
+            "inputPath": "manual.tagline",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-4",
+            "inputPath": "steps.4",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-5",
+            "inputPath": "steps.5",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-6",
+            "inputPath": "steps.6",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-0",
+            "inputPath": "agents.0",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-1",
+            "inputPath": "agents.1",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-2",
+            "inputPath": "agents.2",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "agent-role",
+            "inputPath": "agentRolePrefix",
+            "maxChars": 10,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "check-status",
+            "inputPath": "completionLabel",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "delivery-file",
+            "inputPath": "delivery.fileName",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "delivery-status",
+            "inputPath": "delivery.status",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "output-thumbnail",
+            "required": true,
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "shared-manual-execution",
+          "procedure-to-delivery"
+        ],
+        "level": "L2",
+        "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+        "maturity": "candidate",
+        "maxFrames": 1468,
+        "minFollowingFrames": 0,
+        "minFrames": 868,
+        "motionWindows": [
+          {
+            "end": 62.01,
+            "id": "complete-authored-performance",
+            "start": 50.54
+          },
+          {
+            "end": 62.61,
+            "id": "terminal-settle",
+            "start": 62.01
+          },
+          {
+            "end": 65.01,
+            "id": "terminal-balance",
+            "start": 64.56
+          }
+        ],
+        "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+        "requiredPhases": [
+          "define-manual",
+          "introduce-three-executors",
+          "complete-seven-steps",
+          "deliver-result"
+        ],
+        "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+        "sceneId": "delivery-reading-complete",
+        "selection": "doubao-console-performance@0.3.1-candidate",
+        "source": {
+          "end": 65.01,
+          "start": 50.54
+        },
+        "sourceBlockSha256": "096661d5b1771b786211b641ff97591c919af14ef1da4efb399638604eacb6bc",
+        "sourceFrames": 868,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+        },
+        "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+        "unitId": "04-A:delivery-reading-complete",
+        "validation": {
+          "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+          "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+          "status": "candidate; human continuous AV acceptance pending",
+          "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time"
+            },
+            "cardinality": {
+              "executors": {
+                "max": 3,
+                "min": 3
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "steps": {
+                "max": 7,
+                "min": 7
+              }
+            },
+            "cueRoles": {
+              "agent-0": "executor-first",
+              "agent-1": "executor-second",
+              "agent-2": "executor-third",
+              "check-0": "procedure-step-1",
+              "check-1": "procedure-step-2",
+              "check-2": "procedure-step-3",
+              "check-3": "procedure-step-4",
+              "check-4": "procedure-step-5",
+              "check-5": "procedure-step-6",
+              "check-6": "procedure-step-7",
+              "close": "manual-close",
+              "definition": "define-manual",
+              "definition-slam": "manual-equivalence",
+              "delivery": "result-delivery",
+              "manual": "show-manual",
+              "success": "delivery-impact"
+            },
+            "cues": [
+              {
+                "at": 50.7,
+                "id": "definition",
+                "kind": "define-manual",
+                "required": true
+              },
+              {
+                "at": 50.9,
+                "id": "manual",
+                "kind": "show-manual",
+                "required": true
+              },
+              {
+                "at": 51.65,
+                "id": "definition-slam",
+                "kind": "manual-equivalence",
+                "required": true
+              },
+              {
+                "at": 53.13,
+                "id": "agent-0",
+                "kind": "executor-first",
+                "required": true
+              },
+              {
+                "at": 53.93,
+                "id": "agent-1",
+                "kind": "executor-second",
+                "required": true
+              },
+              {
+                "at": 54.87,
+                "id": "agent-2",
+                "kind": "executor-third",
+                "required": true
+              },
+              {
+                "at": 57.1,
+                "id": "check-0",
+                "kind": "procedure-step-1",
+                "required": true
+              },
+              {
+                "at": 57.33,
+                "id": "check-1",
+                "kind": "procedure-step-2",
+                "required": true
+              },
+              {
+                "at": 57.56,
+                "id": "check-2",
+                "kind": "procedure-step-3",
+                "required": true
+              },
+              {
+                "at": 57.79,
+                "id": "check-3",
+                "kind": "procedure-step-4",
+                "required": true
+              },
+              {
+                "at": 58.02,
+                "id": "check-4",
+                "kind": "procedure-step-5",
+                "required": true
+              },
+              {
+                "at": 58.25,
+                "id": "check-5",
+                "kind": "procedure-step-6",
+                "required": true
+              },
+              {
+                "at": 58.480000000000004,
+                "id": "check-6",
+                "kind": "procedure-step-7",
+                "required": true
+              },
+              {
+                "at": 58.9,
+                "id": "close",
+                "kind": "manual-close",
+                "required": true
+              },
+              {
+                "at": 60.5,
+                "id": "delivery",
+                "kind": "result-delivery",
+                "required": true
+              },
+              {
+                "at": 60.8,
+                "id": "success",
+                "kind": "delivery-impact",
+                "required": true
+              }
+            ],
+            "effects": [
+              "tilted-manual",
+              "agent-orbits",
+              "energy-beams",
+              "sequential-checks",
+              "delivery-ejection",
+              "result-reading-settle"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-format",
+                "inputPath": "manual.format",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-name",
+                "inputPath": "manual.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-tagline",
+                "inputPath": "manual.tagline",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-3",
+                "inputPath": "steps.3",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-4",
+                "inputPath": "steps.4",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-5",
+                "inputPath": "steps.5",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-6",
+                "inputPath": "steps.6",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-0",
+                "inputPath": "agents.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-1",
+                "inputPath": "agents.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-2",
+                "inputPath": "agents.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-role",
+                "inputPath": "agentRolePrefix",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-status",
+                "inputPath": "completionLabel",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-file",
+                "inputPath": "delivery.fileName",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-status",
+                "inputPath": "delivery.status",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "shared-manual-execution",
+              "procedure-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "6c6800c1e56da926542a04fdbed312e542cfa206facddc288d529fa5c7605cee",
+            "maturity": "candidate",
+            "maxFrames": 1468,
+            "minFollowingFrames": 0,
+            "minFrames": 868,
+            "motionWindows": [
+              {
+                "end": 62.01,
+                "id": "complete-authored-performance",
+                "start": 50.54
+              },
+              {
+                "end": 62.61,
+                "id": "terminal-settle",
+                "start": 62.01
+              },
+              {
+                "end": 65.01,
+                "id": "terminal-balance",
+                "start": 64.56
+              }
+            ],
+            "profileDigest": "7a7681cf852492c98836463f31b7897d07087e23865b210c4affa9ba188c1e95",
+            "requiredPhases": [
+              "define-manual",
+              "introduce-three-executors",
+              "complete-seven-steps",
+              "deliver-result"
+            ],
+            "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+            "sceneId": "delivery-reading-complete",
+            "selection": "doubao-console-performance@0.3.0-candidate",
+            "source": {
+              "end": 65.01,
+              "start": 50.54
+            },
+            "sourceBlockSha256": "096661d5b1771b786211b641ff97591c919af14ef1da4efb399638604eacb6bc",
+            "sourceFrames": 868,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+            },
+            "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "Seven checks retain0.23s spacing and output achieve60.8 keeps generator/reverb tail. External music must be explicitly mapped; new narration VOX is rebuilt, never copied from source.",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "Source original-order boundary is documented. Arbitrary reordered adjacency has not received continuous audiovisual review.",
+              "entry": "Native flash td=.25 begins at 50.415. Presenter RC is inherited from exact tkKey(48.09,RC,.5); local tkKey maintains this pose. Adapter carries pose without replaying previous title.",
+              "exit": "independent terminal: same delivered object remains, presenters/captions use output time"
+            },
+            "cardinality": {
+              "executors": {
+                "max": 3,
+                "min": 3
+              },
+              "outputs": {
+                "max": 1,
+                "min": 1
+              },
+              "steps": {
+                "max": 7,
+                "min": 7
+              }
+            },
+            "cueRoles": {
+              "agent-0": "executor-first",
+              "agent-1": "executor-second",
+              "agent-2": "executor-third",
+              "check-0": "procedure-step-1",
+              "check-1": "procedure-step-2",
+              "check-2": "procedure-step-3",
+              "check-3": "procedure-step-4",
+              "check-4": "procedure-step-5",
+              "check-5": "procedure-step-6",
+              "check-6": "procedure-step-7",
+              "close": "manual-close",
+              "definition": "define-manual",
+              "definition-slam": "manual-equivalence",
+              "delivery": "result-delivery",
+              "manual": "show-manual",
+              "success": "delivery-impact"
+            },
+            "cues": [
+              {
+                "at": 50.7,
+                "id": "definition",
+                "kind": "define-manual",
+                "required": true
+              },
+              {
+                "at": 50.9,
+                "id": "manual",
+                "kind": "show-manual",
+                "required": true
+              },
+              {
+                "at": 51.65,
+                "id": "definition-slam",
+                "kind": "manual-equivalence",
+                "required": true
+              },
+              {
+                "at": 53.13,
+                "id": "agent-0",
+                "kind": "executor-first",
+                "required": true
+              },
+              {
+                "at": 53.93,
+                "id": "agent-1",
+                "kind": "executor-second",
+                "required": true
+              },
+              {
+                "at": 54.87,
+                "id": "agent-2",
+                "kind": "executor-third",
+                "required": true
+              },
+              {
+                "at": 57.1,
+                "id": "check-0",
+                "kind": "procedure-step-1",
+                "required": true
+              },
+              {
+                "at": 57.33,
+                "id": "check-1",
+                "kind": "procedure-step-2",
+                "required": true
+              },
+              {
+                "at": 57.56,
+                "id": "check-2",
+                "kind": "procedure-step-3",
+                "required": true
+              },
+              {
+                "at": 57.79,
+                "id": "check-3",
+                "kind": "procedure-step-4",
+                "required": true
+              },
+              {
+                "at": 58.02,
+                "id": "check-4",
+                "kind": "procedure-step-5",
+                "required": true
+              },
+              {
+                "at": 58.25,
+                "id": "check-5",
+                "kind": "procedure-step-6",
+                "required": true
+              },
+              {
+                "at": 58.480000000000004,
+                "id": "check-6",
+                "kind": "procedure-step-7",
+                "required": true
+              },
+              {
+                "at": 58.9,
+                "id": "close",
+                "kind": "manual-close",
+                "required": true
+              },
+              {
+                "at": 60.5,
+                "id": "delivery",
+                "kind": "result-delivery",
+                "required": true
+              },
+              {
+                "at": 60.8,
+                "id": "success",
+                "kind": "delivery-impact",
+                "required": true
+              }
+            ],
+            "effects": [
+              "tilted-manual",
+              "agent-orbits",
+              "energy-beams",
+              "sequential-checks",
+              "delivery-ejection",
+              "result-reading-settle"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "native-transition",
+              "review": "code-reviewed; reordered adjacency remains experimental"
+            },
+            "exit": {
+              "state": "settled independent result, original object retained"
+            },
+            "fields": [
+              {
+                "id": "chapter",
+                "inputPath": "chapter",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-lead",
+                "inputPath": "title.lead",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "title-payoff",
+                "inputPath": "title.payoff",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-format",
+                "inputPath": "manual.format",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-name",
+                "inputPath": "manual.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "manual-tagline",
+                "inputPath": "manual.tagline",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-3",
+                "inputPath": "steps.3",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-4",
+                "inputPath": "steps.4",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-5",
+                "inputPath": "steps.5",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-6",
+                "inputPath": "steps.6",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-0",
+                "inputPath": "agents.0",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-1",
+                "inputPath": "agents.1",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-2",
+                "inputPath": "agents.2",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "agent-role",
+                "inputPath": "agentRolePrefix",
+                "maxChars": 10,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "check-status",
+                "inputPath": "completionLabel",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-file",
+                "inputPath": "delivery.fileName",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "delivery-status",
+                "inputPath": "delivery.status",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "output-thumbnail",
+                "required": true,
+                "type": "image"
+              },
+              {
+                "id": "presenter",
+                "required": true,
+                "type": "talk"
+              },
+              {
+                "id": "grainTexture",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "shared-manual-execution",
+              "procedure-to-delivery"
+            ],
+            "level": "L2",
+            "manifestDigest": "ff66019462ed3fa7e7ca8f1bb56867d222e7100fb84a70c15235b8d32210f921",
+            "maturity": "candidate",
+            "maxFrames": 1468,
+            "minFollowingFrames": 0,
+            "minFrames": 868,
+            "motionWindows": [
+              {
+                "end": 62.01,
+                "id": "complete-authored-performance",
+                "start": 50.54
+              },
+              {
+                "end": 62.61,
+                "id": "terminal-settle",
+                "start": 62.01
+              },
+              {
+                "end": 65.01,
+                "id": "terminal-balance",
+                "start": 64.56
+              }
+            ],
+            "profileDigest": "7f45a10b1edf9100acffdc54c275333ec3c086a73d40c015b1ec5526b2259d22",
+            "requiredPhases": [
+              "define-manual",
+              "introduce-three-executors",
+              "complete-seven-steps",
+              "deliver-result"
+            ],
+            "role": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+            "sceneId": "delivery-reading-complete",
+            "selection": "doubao-console-performance@0.3.1-candidate",
+            "source": {
+              "end": 65.01,
+              "start": 50.54
+            },
+            "sourceBlockSha256": "096661d5b1771b786211b641ff97591c919af14ef1da4efb399638604eacb6bc",
+            "sourceFrames": 868,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "Three agent beams remain tied to one manual; the seven checks, manual closure and outgoing result are a single cause/effect chain. An internal gap is not a safe split or hold."
+            },
+            "title": "定义手册 → 三名执行者连接同一手册 → 依序完成七步 → 同一手册收束并交付; reviewed reading and independent terminal composition",
+            "validation": {
+              "browser": "actual declared-font native portrait, software raster, all knots and reverse seek; local QA records",
+              "sourceCoverage": "See per-group source identity; new authored variants do not increase original source coverage",
+              "status": "candidate; human continuous AV acceptance pending",
+              "structural": "tests/test_quality_packs.py and test_quality_integration.py"
+            }
+          }
+        }
+      }
+    ],
+    "version": "0.3.1-candidate"
+  },
+  "releases": {
+    "doubao-console-performance@0.3.0-candidate": {
+      "hash": "d1d0f10e272fc6749eef3d12218904bee39f5e136b3c3b9720f0e031d7add9af",
+      "path": "landscape"
+    },
+    "doubao-console-performance@0.3.1-candidate": {
+      "hash": "663ea9ed2a69a7d56b4ff71a05d27d1bdcb5146d39099cc70df2a76e165b6b2a",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "landscape": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#06070A",
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#0b0c10",
+        "#EDEEF2",
+        "#c9ccd4",
+        "#7d818c",
+        "#aab0bb",
+        "#F3F4F6",
+        "#0A0B0E",
+        "#7CC8FF",
+        "#6c707b",
+        "#FFB648",
+        "#15171c",
+        "#1d2027"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Geist'",
+          "'Geist Mono'",
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "ui-monospace,'PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC"
+        ]
+      },
+      "geometry": {
+        "height": 1080,
+        "name": "landscape",
+        "runtime": null,
+        "stylesheet": null,
+        "width": 1920
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "30px",
+        "50%",
+        "20px",
+        "0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)",
+        "14px",
+        "10px",
+        "0 0 24px rgba(255,255,255,.25)",
+        "2px"
+      ],
+      "readmeSha256": "bb1f23c36226e77762f6fc6901c0dfaa5dd54c322d4f2c637ba83cb597593144",
+      "safeZones": {
+        "css": [
+          "\n.doubao-host .tkc{position:absolute;overflow:hidden;background:#0b0c10;transform-origin:50% 50%}",
+          "\n.doubao-host .tkc img{position:absolute;max-width:none;display:block}",
+          "\n.doubao-host .tkc .tsh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,7,10,.0) 60%,rgba(6,7,10,.35));pointer-events:none}",
+          "\n.doubao-host .tkc .tlab{position:absolute;left:16px;top:14px;font:500 16px 'Geist Mono',ui-monospace,monospace;color:#fff;background:rgba(6,7,10,.55);padding:6px 13px;border-radius:30px;display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:1.5px;border:1px solid rgba(255,255,255,.12)}",
+          "\n.doubao-host .tkc .tlab i{width:9px;height:9px;border-radius:50%;display:block}",
+          "\n.doubao-host .tkc .tcor b{position:absolute;width:26px;height:26px;border-color:rgba(124,200,255,.85);border-style:solid;border-width:0}",
+          "\n.doubao-host .tkc .tcor b:nth-child(1){left:12px;bottom:12px;border-left-width:2px;border-bottom-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(2){right:12px;bottom:12px;border-right-width:2px;border-bottom-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(3){right:12px;top:12px;border-right-width:2px;border-top-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(4){display:none}"
+        ],
+        "portraitDefault": null,
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    },
+    "portrait": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#06070A",
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#0b0c10",
+        "#EDEEF2",
+        "#c9ccd4",
+        "#7d818c",
+        "#aab0bb",
+        "#F3F4F6",
+        "#0A0B0E",
+        "#7CC8FF",
+        "#6c707b",
+        "#FFB648",
+        "#15171c",
+        "#1d2027"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Geist'",
+          "'Geist Mono'",
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "ui-monospace,'PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC"
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": "portrait.css",
+        "width": 1080
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "30px",
+        "50%",
+        "20px",
+        "0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)",
+        "14px",
+        "10px",
+        "0 0 24px rgba(255,255,255,.25)",
+        "2px"
+      ],
+      "readmeSha256": "7ea832b7d8bd55b9a32062c92aa4b38435d2da0c337a34f38fc4b5020d454ebf",
+      "safeZones": {
+        "css": [
+          "\n.doubao-host .tkc{position:absolute;overflow:hidden;background:#0b0c10;transform-origin:50% 50%}",
+          "\n.doubao-host .tkc img{position:absolute;max-width:none;display:block}",
+          "\n.doubao-host .tkc .tsh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,7,10,.0) 60%,rgba(6,7,10,.35));pointer-events:none}",
+          "\n.doubao-host .tkc .tlab{position:absolute;left:16px;top:14px;font:500 16px 'Geist Mono',ui-monospace,monospace;color:#fff;background:rgba(6,7,10,.55);padding:6px 13px;border-radius:30px;display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:1.5px;border:1px solid rgba(255,255,255,.12)}",
+          "\n.doubao-host .tkc .tlab i{width:9px;height:9px;border-radius:50%;display:block}",
+          "\n.doubao-host .tkc .tcor b{position:absolute;width:26px;height:26px;border-color:rgba(124,200,255,.85);border-style:solid;border-width:0}",
+          "\n.doubao-host .tkc .tcor b:nth-child(1){left:12px;bottom:12px;border-left-width:2px;border-bottom-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(2){right:12px;bottom:12px;border-right-width:2px;border-bottom-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(3){right:12px;top:12px;border-right-width:2px;border-top-width:2px}",
+          "\n.doubao-host .tkc .tcor b:nth-child(4){display:none}",
+          "\n.native-subtitles{left:68px!important;right:68px!important;top:auto!important;bottom:110px!important;width:auto!important;max-width:944px!important}",
+          "\n.native-subtitles .sz{font-size:46px!important;line-height:1.28!important;white-space:normal!important}",
+          "\n.native-subtitles .se{font-size:30px!important;line-height:1.28!important;white-space:normal!important}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

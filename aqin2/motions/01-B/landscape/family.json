@@ -1,0 +1,1221 @@
+{
+  "art.js": "c4a2de69a04faeaf29c834bd1da3f0955901c0a892e6d123918504c4a9f16598",
+  "assets": {},
+  "illustrations.json": "157cc9a075978c175c5d7d0f2b41c39dcf011b33f6a5cc601880deaea75cf38e",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "continuous-performance@1.0.0",
+  "styleId": "01-B",
+  "theme.css": "af13f91bc3cc5d199f2df2875f18e8bfa0e96153626b96ec34244756ee2528c4",
+  "units": {
+    "claim-into-container": {
+      "bindings": {
+        "boundaries": {
+          "entry": "independent initial state; new narration presenter",
+          "exit": "same source objects complete their role changes; next group starts independently",
+          "mode": "complete-original-scene"
+        },
+        "capacityStatus": "candidate: declared limits are conservative source-derived bounds; only documented new-content cases have been reviewed",
+        "cues": [
+          {
+            "at": 4.65,
+            "id": "container",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 8.566,
+            "id": "proof",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 12.53,
+            "id": "response",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": true,
+        "id": "claim-into-container",
+        "inputExample": {
+          "chapter": "01",
+          "claim": {
+            "context": "读书方法 · 内容示意",
+            "line1": "读过的书",
+            "line2": "留下什么"
+          },
+          "container": {
+            "contents": "摘录　＋　关联　＋　回顾",
+            "heading": "把读过的书，留在笔记里",
+            "mark": "笔记",
+            "name": "我的笔记盒",
+            "source": "书页 → 我的记录"
+          },
+          "label": "读书方法",
+          "parts": [
+            "摘录",
+            "关联",
+            "回顾"
+          ],
+          "presenterLabel": "// on air · 主讲人",
+          "proof": {
+            "context": "本期整理过程 · 内容示意",
+            "heading": "整理之后，能回看",
+            "label": "笔记实践"
+          },
+          "receivers": [
+            "本周读书",
+            "工作记录",
+            "零碎想法"
+          ],
+          "response": {
+            "context": "个人整理",
+            "impact": "还记得",
+            "resolve": "读过的内容，可以接着思考。",
+            "setup": "再打开的时候"
+          }
+        },
+        "limits": [
+          "macOS 1080p60 candidate; complete AV review and independent use pending.",
+          "Principal movements retain source 1x. Only declared reading gaps may change; the subtle rig drift and decorative waves retain source phase.",
+          "Bind helper-container name, mark and parts as well as main headings; no old brand or Skill metaphor is a fallback.",
+          "The opening reuses the same three labels in the first deck and evidence tracks; select three enduring aspects."
+        ],
+        "maxHoldFrames": 360,
+        "minFrames": 835,
+        "motionWindows": [
+          {
+            "end": 7.95,
+            "id": "action-01",
+            "start": 0
+          },
+          {
+            "end": 13.9,
+            "id": "action-02",
+            "start": 8.48
+          }
+        ],
+        "provenance": {
+          "helperSha256": "563f2bb0cdb35bf1488d4457500f9d99e5796d12bbe43eba19f6fc8b52dd08c8",
+          "sourceFile": "scenes-open.js",
+          "sourceLines": {
+            "end": 65,
+            "start": 7
+          },
+          "sourceStatementSha256": "925109a325b964b6d9e4e499b74558ea5db56a368d0fb14ad6a11c317af3c2cd"
+        },
+        "requiresFaceTracking": true,
+        "role": "主张与人物→容器展开→三对象接力→证据→容器变为回应",
+        "semanticUse": {
+          "avoid": "Keyword matching does not establish semantic fit. The persistent container, decomposition or interruption must correspond to the new narration.",
+          "purpose": "主张与人物→容器展开→三对象接力→证据→容器变为回应"
+        },
+        "slots": [
+          {
+            "id": "text-00",
+            "inputTemplate": "// {chapter} — {label}",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 376,
+                "renderContext": "html",
+                "start": 363
+              }
+            ],
+            "sourceText": "// 01 — 把方法公开",
+            "type": "text"
+          },
+          {
+            "id": "text-01",
+            "inputPath": "claim.line1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 410,
+                "renderContext": "html",
+                "start": 406
+              }
+            ],
+            "sourceText": "公开复用",
+            "type": "text"
+          },
+          {
+            "id": "text-02",
+            "inputPath": "claim.line2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 449,
+                "renderContext": "html",
+                "start": 445
+              }
+            ],
+            "sourceText": "剪辑能力",
+            "type": "text"
+          },
+          {
+            "id": "text-03",
+            "inputPath": "parts.0",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 587,
+                "renderContext": "html",
+                "start": 585
+              },
+              {
+                "end": 3729,
+                "renderContext": "html",
+                "start": 3727
+              }
+            ],
+            "sourceText": "画面",
+            "type": "text"
+          },
+          {
+            "id": "text-04",
+            "inputPath": "parts.1",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 592,
+                "renderContext": "html",
+                "start": 590
+              },
+              {
+                "end": 3734,
+                "renderContext": "html",
+                "start": 3732
+              }
+            ],
+            "sourceText": "动作",
+            "type": "text"
+          },
+          {
+            "id": "text-05",
+            "inputPath": "parts.2",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 597,
+                "renderContext": "html",
+                "start": 595
+              },
+              {
+                "end": 3739,
+                "renderContext": "html",
+                "start": 3737
+              }
+            ],
+            "sourceText": "声音",
+            "type": "text"
+          },
+          {
+            "id": "text-06",
+            "inputPath": "claim.context",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 876,
+                "renderContext": "html",
+                "start": 863
+              }
+            ],
+            "sourceText": "从动画工程，提炼出制作方法",
+            "type": "text"
+          },
+          {
+            "id": "text-07",
+            "inputPath": "presenterLabel",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1065,
+                "renderContext": "html",
+                "start": 1047
+              }
+            ],
+            "sourceText": "// on air · 阿杜Next",
+            "type": "text"
+          },
+          {
+            "id": "text-08",
+            "inputPath": "container.heading",
+            "maxChars": 17,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1150,
+                "renderContext": "html",
+                "start": 1138
+              }
+            ],
+            "sourceText": "把方法，装进 Skill",
+            "type": "text"
+          },
+          {
+            "id": "text-09",
+            "inputPath": "container.source",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1825,
+                "renderContext": "html",
+                "start": 1805
+              }
+            ],
+            "sourceText": "Animation → SKILL.md",
+            "type": "text"
+          },
+          {
+            "id": "text-10",
+            "inputPath": "container.name",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1970,
+                "renderContext": "html",
+                "start": 1954
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "text-11",
+            "inputPath": "container.contents",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2100,
+                "renderContext": "html",
+                "start": 2082
+              }
+            ],
+            "sourceText": "场景配方　＋　声音编排　＋　导出工具",
+            "type": "text"
+          },
+          {
+            "id": "text-12",
+            "inputPath": "container.mark",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2336,
+                "renderContext": "html",
+                "start": 2331
+              }
+            ],
+            "sourceText": "Skill",
+            "type": "text"
+          },
+          {
+            "id": "text-13",
+            "inputPath": "receivers.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2919,
+                "renderContext": "html",
+                "start": 2914
+              }
+            ],
+            "sourceText": "Codex",
+            "type": "text"
+          },
+          {
+            "id": "text-14",
+            "inputPath": "receivers.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2924,
+                "renderContext": "html",
+                "start": 2922
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "text-15",
+            "inputPath": "receivers.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2931,
+                "renderContext": "html",
+                "start": 2927
+              }
+            ],
+            "sourceText": "更多助手",
+            "type": "text"
+          },
+          {
+            "id": "text-16",
+            "inputPath": "proof.heading",
+            "maxChars": 13,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3600,
+                "renderContext": "html",
+                "start": 3591
+              }
+            ],
+            "sourceText": "这条视频，就在用它",
+            "type": "text"
+          },
+          {
+            "id": "text-17",
+            "inputPath": "proof.context",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3657,
+                "renderContext": "html",
+                "start": 3647
+              }
+            ],
+            "sourceText": "本集正在验证这套流程",
+            "type": "text"
+          },
+          {
+            "id": "text-18",
+            "inputPath": "proof.label",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4519,
+                "renderContext": "html",
+                "start": 4515
+              }
+            ],
+            "sourceText": "本片实践",
+            "type": "text"
+          },
+          {
+            "id": "text-19",
+            "inputPath": "response.context",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4570,
+                "renderContext": "html",
+                "start": 4566
+              }
+            ],
+            "sourceText": "个人吐槽",
+            "type": "text"
+          },
+          {
+            "id": "text-20",
+            "inputPath": "response.setup",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4648,
+                "renderContext": "html",
+                "start": 4644
+              }
+            ],
+            "sourceText": "可能进入",
+            "type": "text"
+          },
+          {
+            "id": "text-21",
+            "inputPath": "response.impact",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4702,
+                "renderContext": "html",
+                "start": 4696
+              }
+            ],
+            "sourceText": "永久黑名单？",
+            "type": "text"
+          },
+          {
+            "id": "text-22",
+            "inputPath": "response.resolve",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4767,
+                "renderContext": "html",
+                "start": 4754
+              }
+            ],
+            "sourceText": "但方法，还是想分享给大家。",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 15.466,
+          "start": 0
+        },
+        "sourceBlockSha256": "917fb644defb4d5b4d5637a7b0b5eb3e037c959431fd40b57698df98ae1c6c6b",
+        "sourceCodeFile": "units/claim-into-container.js",
+        "sourceRevision": "4aa66c0f53d5d0b9a60c5a45f3fd0118ab2b5ece0f36591861dbd7fee0b699be",
+        "title": "主张与人物→容器展开→三对象接力→证据→容器变为回应"
+      },
+      "code": "c2debf78b07bce3ab1c03057447ed08029c7a725e2e53291a25d05edd14b15b9",
+      "model": {
+        "end": 928,
+        "frameCount": 928,
+        "height": 1080,
+        "id": "claim-into-container",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "continuous-performance",
+        "params": [
+          {
+            "inputPath": "claim.line1",
+            "key": "title",
+            "label": "主标题",
+            "maxLength": 6,
+            "slot": "text-01",
+            "type": "text",
+            "value": "读过的书"
+          },
+          {
+            "inputPath": "claim.line2",
+            "key": "subtitle",
+            "label": "第二行",
+            "maxLength": 6,
+            "slot": "text-02",
+            "type": "text",
+            "value": "留下什么"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 15.466,
+          "start": 0
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    },
+    "decompose-and-consolidate": {
+      "bindings": {
+        "boundaries": {
+          "entry": "independent initial state; new narration presenter",
+          "exit": "same source objects complete their role changes; next group starts independently",
+          "mode": "complete-original-scene"
+        },
+        "capacityStatus": "candidate: declared limits are conservative source-derived bounds; only documented new-content cases have been reviewed",
+        "cues": [
+          {
+            "at": 86.533,
+            "id": "concept",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 89.9,
+            "id": "decompose",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 99.55,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": true,
+        "id": "decompose-and-consolidate",
+        "inputExample": {
+          "chapter": "02",
+          "concept": "留下来",
+          "container": {
+            "mark": "笔记",
+            "name": "我的笔记盒"
+          },
+          "context": "读书方法 · 内容示意",
+          "decomposeHeading": {
+            "line1": "把笔记，拆成",
+            "line2": "三个支点"
+          },
+          "evidence": {
+            "title": "本期整理过程 · 请提供实际素材",
+            "video": null
+          },
+          "explanation": {
+            "line1": "将读过的内容，",
+            "line2": "变为可以回看的记录"
+          },
+          "label": "建立笔记",
+          "parts": [
+            {
+              "detail": "原句 · 记下",
+              "instruction": "摘录  →  记下值得留下的原句",
+              "label": "摘录",
+              "sample": "书页"
+            },
+            {
+              "detail": "联系 · 思考",
+              "instruction": "关联  →  联系已有知识",
+              "label": "关联"
+            },
+            {
+              "detail": "回看 · 积累",
+              "instruction": "回顾  →  再次打开自己的记录",
+              "label": "回顾"
+            }
+          ],
+          "question": "读完之后，怎么办？",
+          "result": "记录下来，再接着思考",
+          "resultHeading": {
+            "line1": "从读过的书，到",
+            "line2": "可以回看的笔记"
+          },
+          "ruleHeading": "摘录、关联、回顾，形成自己的理解"
+        },
+        "limits": [
+          "macOS 1080p60 candidate; complete AV review and independent use pending.",
+          "Principal movements retain source 1x. Only declared reading gaps may change; the subtle rig drift and decorative waves retain source phase.",
+          "Bind helper-container name, mark and parts as well as main headings; no old brand or Skill metaphor is a fallback.",
+          "The opening reuses the same three labels in the first deck and evidence tracks; select three enduring aspects."
+        ],
+        "maxHoldFrames": 360,
+        "minFrames": 1014,
+        "motionWindows": [
+          {
+            "end": 100.65,
+            "id": "action-01",
+            "start": 84.3
+          }
+        ],
+        "provenance": {
+          "helperSha256": "f01643e0a04b0d2cbf1762cc48360122dab1b2ea29c66248e91c760d9246d693",
+          "sourceFile": "scenes-b.js",
+          "sourceLines": {
+            "end": 78,
+            "start": 33
+          },
+          "sourceStatementSha256": "3e2a0bec83637a634d1c2f6b6137812b47bf17b036600a65e75d9e9c6690023d"
+        },
+        "requiresFaceTracking": true,
+        "role": "真实证据→同对象拆为三层→三层汇入规则→同一容器闭合",
+        "semanticUse": {
+          "avoid": "Keyword matching does not establish semantic fit. The persistent container, decomposition or interruption must correspond to the new narration.",
+          "purpose": "真实证据→同对象拆为三层→三层汇入规则→同一容器闭合"
+        },
+        "slots": [
+          {
+            "id": "text-00",
+            "inputPath": "chapter",
+            "maxChars": 2,
+            "mustChange": false,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3302,
+                "renderContext": "html",
+                "start": 3300
+              }
+            ],
+            "sourceText": "06",
+            "type": "text"
+          },
+          {
+            "id": "text-01",
+            "inputPath": "label",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3310,
+                "renderContext": "html",
+                "start": 3305
+              }
+            ],
+            "sourceText": "把方法拆开",
+            "type": "text"
+          },
+          {
+            "id": "text-02",
+            "inputPath": "context",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3351,
+                "renderContext": "html",
+                "start": 3340
+              }
+            ],
+            "sourceText": "个人观察 · 方法类比",
+            "type": "text"
+          },
+          {
+            "id": "text-03",
+            "inputPath": "question",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3386,
+                "renderContext": "html",
+                "start": 3379
+              }
+            ],
+            "sourceText": "它的实现逻辑？",
+            "type": "text"
+          },
+          {
+            "id": "text-04",
+            "inputPath": "concept",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3437,
+                "renderContext": "html",
+                "start": 3435
+              }
+            ],
+            "sourceText": "蒸馏",
+            "type": "text"
+          },
+          {
+            "id": "text-05",
+            "inputPath": "explanation.line1",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3498,
+                "renderContext": "html",
+                "start": 3491
+              }
+            ],
+            "sourceText": "把熟悉的方法，",
+            "type": "text"
+          },
+          {
+            "id": "text-06",
+            "inputPath": "explanation.line2",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3510,
+                "renderContext": "html",
+                "start": 3502
+              }
+            ],
+            "sourceText": "变成可重复的步骤",
+            "type": "text"
+          },
+          {
+            "id": "text-07",
+            "inputPath": "evidence.title",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3586,
+                "renderContext": "html",
+                "start": 3575
+              }
+            ],
+            "sourceText": "原片动效 · 视觉配方",
+            "type": "text"
+          },
+          {
+            "id": "text-08",
+            "inputPath": "decomposeHeading.line1",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3617,
+                "renderContext": "html",
+                "start": 3611
+              }
+            ],
+            "sourceText": "把画面，拆成",
+            "type": "text"
+          },
+          {
+            "id": "text-09",
+            "inputPath": "decomposeHeading.line2",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3651,
+                "renderContext": "html",
+                "start": 3645
+              }
+            ],
+            "sourceText": "可复用的配方",
+            "type": "text"
+          },
+          {
+            "id": "text-10",
+            "inputPath": "parts.0.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2446,
+                "renderContext": "html",
+                "start": 2444
+              },
+              {
+                "end": 3705,
+                "renderContext": "html",
+                "start": 3703
+              }
+            ],
+            "sourceText": "排版",
+            "type": "text"
+          },
+          {
+            "id": "text-11",
+            "inputPath": "parts.1.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2451,
+                "renderContext": "html",
+                "start": 2449
+              },
+              {
+                "end": 3710,
+                "renderContext": "html",
+                "start": 3708
+              }
+            ],
+            "sourceText": "运动",
+            "type": "text"
+          },
+          {
+            "id": "text-12",
+            "inputPath": "parts.2.label",
+            "maxChars": 5,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2456,
+                "renderContext": "html",
+                "start": 2454
+              },
+              {
+                "end": 3715,
+                "renderContext": "html",
+                "start": 3713
+              }
+            ],
+            "sourceText": "声音",
+            "type": "text"
+          },
+          {
+            "id": "text-13",
+            "inputPath": "parts.0.detail",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4185,
+                "renderContext": "html",
+                "start": 4178
+              }
+            ],
+            "sourceText": "标题 · 构图",
+            "type": "text"
+          },
+          {
+            "id": "text-14",
+            "inputPath": "parts.1.detail",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4195,
+                "renderContext": "html",
+                "start": 4188
+              }
+            ],
+            "sourceText": "时序 · 曲线",
+            "type": "text"
+          },
+          {
+            "id": "text-15",
+            "inputPath": "parts.2.detail",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4205,
+                "renderContext": "html",
+                "start": 4198
+              }
+            ],
+            "sourceText": "配乐 · 音效",
+            "type": "text"
+          },
+          {
+            "id": "text-16",
+            "inputPath": "parts.0.sample",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4390,
+                "renderContext": "html",
+                "start": 4388
+              }
+            ],
+            "sourceText": "动画",
+            "type": "text"
+          },
+          {
+            "id": "text-17",
+            "inputPath": "ruleHeading",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5406,
+                "renderContext": "html",
+                "start": 5393
+              }
+            ],
+            "sourceText": "视觉配方 → 可执行的步骤",
+            "type": "text"
+          },
+          {
+            "id": "text-18",
+            "inputPath": "parts.0.instruction",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5439,
+                "renderContext": "html",
+                "start": 5416
+              }
+            ],
+            "sourceText": "layout  →  标题 / 人物 / 素材",
+            "type": "text"
+          },
+          {
+            "id": "text-19",
+            "inputPath": "parts.1.instruction",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5465,
+                "renderContext": "html",
+                "start": 5442
+              }
+            ],
+            "sourceText": "motion  →  曲线 / 时序 / 转场",
+            "type": "text"
+          },
+          {
+            "id": "text-20",
+            "inputPath": "parts.2.instruction",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5491,
+                "renderContext": "html",
+                "start": 5468
+              }
+            ],
+            "sourceText": "audio   →  配乐 / 节拍 / 音效",
+            "type": "text"
+          },
+          {
+            "id": "text-21",
+            "inputPath": "resultHeading.line1",
+            "maxChars": 11,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5747,
+                "renderContext": "html",
+                "start": 5740
+              }
+            ],
+            "sourceText": "从视觉配方，到",
+            "type": "text"
+          },
+          {
+            "id": "text-22",
+            "inputPath": "resultHeading.line2",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5784,
+                "renderContext": "html",
+                "start": 5775
+              }
+            ],
+            "sourceText": "可复用 Skill",
+            "type": "text"
+          },
+          {
+            "id": "text-23",
+            "inputPath": "result",
+            "maxChars": 22,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 5851,
+                "renderContext": "html",
+                "start": 5839
+              }
+            ],
+            "sourceText": "规则 + 配方 + 工具",
+            "type": "text"
+          },
+          {
+            "id": "text-24",
+            "inputPath": "container.name",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2196,
+                "renderContext": "html",
+                "start": 2180
+              }
+            ],
+            "sourceText": "adu-motion-video",
+            "type": "text"
+          },
+          {
+            "id": "text-25",
+            "inputPath": "container.mark",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2327,
+                "renderContext": "html",
+                "start": 2322
+              }
+            ],
+            "sourceText": "Skill",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "evidence",
+            "inputPath": "evidence.video",
+            "playback": {
+              "end": 90.6,
+              "fps": 30,
+              "rate": 1,
+              "start": 84.3
+            },
+            "sourceAsset": "prev",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 101.666,
+          "start": 84.3
+        },
+        "sourceBlockSha256": "3949f08a380e4c647dfb7b57afe32983c742b76fc61b65174435968ac1520f2e",
+        "sourceCodeFile": "units/decompose-and-consolidate.js",
+        "sourceRevision": "4aa66c0f53d5d0b9a60c5a45f3fd0118ab2b5ece0f36591861dbd7fee0b699be",
+        "title": "真实证据→同对象拆为三层→三层汇入规则→同一容器闭合"
+      },
+      "code": "27b7a1459a2889b3ee04cf05afc9c6e0c4f3a176bc39a807b7afad322a51c0f8",
+      "model": {
+        "end": 1970,
+        "frameCount": 1042,
+        "height": 1080,
+        "id": "decompose-and-consolidate",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "continuous-performance",
+        "params": [
+          {
+            "inputPath": "question",
+            "key": "question",
+            "label": "引导问题",
+            "maxLength": 10,
+            "slot": "text-03",
+            "type": "text",
+            "value": "读完之后，怎么办？"
+          },
+          {
+            "inputPath": "concept",
+            "key": "concept",
+            "label": "核心词",
+            "maxLength": 3,
+            "slot": "text-04",
+            "type": "text",
+            "value": "留下来"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 101.666,
+          "start": 84.3
+        },
+        "start": 928,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 1
+    }
+  },
+  "version": "1.0.0"
+}

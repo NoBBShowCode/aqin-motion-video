@@ -4,7 +4,7 @@ import unittest
 import wave
 
 from aqin2 import brandhouse as bh
-from aqin2.bridge import Bridge
+from aqin2.catalog import Catalog
 from aqin2.designs import lookup
 from aqin2.packages import MotionLibrary, unpack
 from aqin2.reuse import new_motion
@@ -64,7 +64,7 @@ class BrandHouse(unittest.TestCase):
         import json
         path=self.root/"series.motion.md.zip"
         overrides={"story-4":{"brand":"栏目甲"},"house-3":{"brand":"栏目乙"}}
-        Bridge(self.lib).export_board("07-A",path,layout="portrait",params={"byUnit":overrides})
+        Catalog(self.lib).export_board("07-A",path,layout="portrait",params={"byUnit":overrides})
         manifest,files,_=unpack(path)
         self.assertEqual(len(manifest["units"]),10)
         units=json.loads(files["units.js"].removeprefix(b"window.catalog=").removesuffix(b";"))
@@ -75,7 +75,7 @@ class BrandHouse(unittest.TestCase):
 
     def test_portable_guide(self):
         path=self.root/"house.motion.md.zip"
-        Bridge(self.lib).export_board("07-A:house-3",path,layout="portrait",params={"brand":"观察室"})
+        Catalog(self.lib).export_board("07-A:house-3",path,layout="portrait",params={"brand":"观察室"})
         m,files,_=unpack(path)
         self.assertEqual(len(m["units"]),1)
         self.assertIn("THREE-LICENSE.txt",files)

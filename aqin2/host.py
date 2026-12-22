@@ -10,7 +10,7 @@ import threading
 from uuid import uuid4
 
 from . import designs, studio
-from .bridge import Bridge
+from .catalog import Catalog
 from .coordination import transaction
 from .delivery import preview, submit_export
 from .playback import make_playback
@@ -290,7 +290,7 @@ class Desktop:
             require(folder.resolve()==folder,"invalid-board-directory")
             path=folder/(key.replace(":","-")+"-"+layout+"-"+uuid4().hex+".motion.md.zip")
             with self.guard:
-                bridge=Bridge(self.library)
+                bridge=Catalog(self.library)
                 if not bridge.index.exists():
                     bridge.scan()
                 bridge.export_board(key,path,layout=layout,params=d.get("params"))
@@ -350,10 +350,10 @@ class Desktop:
                 require(template["ref"]["contentSha256"]==ref["contentSha256"],"stale-catalog-version")
                 return self.api("board",dict(selection=uid,layout=layout,params=studio.index(scene)["motion"]["props"]))
             require(ref["packageId"] in SERIES and scene["productionMode"]=="direct-reuse","not-catalog-motion")
-            manifest,_,unit=Bridge(self.library).unit(uid)
+            manifest,_,unit=Catalog(self.library).unit(uid)
             require(sha(canonical(manifest))==ref["contentSha256"],"stale-catalog-version")
             from .reuse import player
-            spec=player(Bridge(self.library),uid,layout)
+            spec=player(Catalog(self.library),uid,layout)
             fields=next(u["params"] for u in spec["units"] if u["id"]==unit["sceneId"])
             values=studio.index(scene)["motion"]["props"]
             return self.api("board",dict(selection=uid,layout=layout,params={f["key"]:values[f["key"]] for f in fields}))

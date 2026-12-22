@@ -1,0 +1,3330 @@
+{
+  "manifest": {
+    "collections": [
+      "现代图文口播"
+    ],
+    "legacyAliases": [
+      "#01",
+      "#01-A",
+      "#现代图文",
+      "#现代图文口播"
+    ],
+    "packageId": "01-A",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "现代图文",
+      "原片节奏"
+    ],
+    "title": "原片节奏",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "independent initial state; new narration presenter",
+          "exit": "retained source response and reading; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "receivers": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "container": "container",
+          "proof": "proof",
+          "response": "response"
+        },
+        "cues": [
+          {
+            "at": 4.52,
+            "id": "container",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 8.566,
+            "id": "proof",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 13.2,
+            "id": "response",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "title-impact",
+          "container-reveal",
+          "staggered-distribution",
+          "presenter-reaction"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "text-00",
+            "inputTemplate": "// {chapter} — {label}",
+            "maxChars": 32,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-01",
+            "inputPath": "claim.line1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-02",
+            "inputPath": "claim.line2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-03",
+            "inputPath": "claim.context",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-04",
+            "inputPath": "container.heading",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-05",
+            "inputPath": "container.type",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-06",
+            "inputPath": "container.name",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-07",
+            "inputPath": "container.contents",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-08",
+            "inputPath": "container.status",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-09",
+            "inputPath": "receivers.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-10",
+            "inputPath": "receivers.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-11",
+            "inputPath": "receivers.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-12",
+            "inputPath": "proof.heading",
+            "maxChars": 13,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-13",
+            "inputPath": "proof.chain",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-14",
+            "inputPath": "response.context",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-15",
+            "inputPath": "response.setup",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-16",
+            "inputPath": "response.impact",
+            "maxChars": 9,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-17",
+            "inputPath": "response.resolve",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "intents": [
+          "claim-method-proof-response"
+        ],
+        "level": "L2",
+        "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+        "maturity": "candidate",
+        "maxFrames": 1288,
+        "minFollowingFrames": 0,
+        "minFrames": 836,
+        "motionWindows": [
+          {
+            "end": 4.13,
+            "id": "action-01",
+            "start": 0
+          },
+          {
+            "end": 7.23,
+            "id": "action-02",
+            "start": 4.52
+          },
+          {
+            "end": 14.85,
+            "id": "action-03",
+            "start": 8.3
+          }
+        ],
+        "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+        "requiredPhases": [
+          "claim",
+          "method",
+          "distribution",
+          "proof",
+          "response"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "主张→方法容器→三对象分发→证据→回应",
+        "sceneId": "claim-into-container",
+        "selection": "classic-performance@1.1.1-candidate",
+        "source": {
+          "end": 15.466,
+          "start": 0
+        },
+        "sourceBlockSha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "code": "units/claim-into-container.js",
+          "role": "主张→方法容器→三对象分发→证据→回应"
+        },
+        "sourceFrames": 928,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "主张、容器与三对象分发、证据和人物回应共同构成一次论证；当前只暴露完整组，没有独立子场景初始化与出场合同。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "cardinality": {
+            "receivers": {
+              "max": 3,
+              "min": 3
+            }
+          },
+          "cueRoles": {
+            "container": "container",
+            "proof": "proof",
+            "response": "response"
+          },
+          "cues": [
+            {
+              "at": 4.52,
+              "id": "container",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 8.566,
+              "id": "proof",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 13.2,
+              "id": "response",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "title-impact",
+            "container-reveal",
+            "staggered-distribution",
+            "presenter-reaction"
+          ],
+          "energy": 3,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "text-00",
+              "inputTemplate": "// {chapter} — {label}",
+              "maxChars": 32,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-01",
+              "inputPath": "claim.line1",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-02",
+              "inputPath": "claim.line2",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-03",
+              "inputPath": "claim.context",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-04",
+              "inputPath": "container.heading",
+              "maxChars": 18,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-05",
+              "inputPath": "container.type",
+              "maxChars": 20,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-06",
+              "inputPath": "container.name",
+              "maxChars": 20,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-07",
+              "inputPath": "container.contents",
+              "maxChars": 20,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-08",
+              "inputPath": "container.status",
+              "maxChars": 12,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-09",
+              "inputPath": "receivers.0",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-10",
+              "inputPath": "receivers.1",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-11",
+              "inputPath": "receivers.2",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-12",
+              "inputPath": "proof.heading",
+              "maxChars": 13,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-13",
+              "inputPath": "proof.chain",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-14",
+              "inputPath": "response.context",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-15",
+              "inputPath": "response.setup",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-16",
+              "inputPath": "response.impact",
+              "maxChars": 9,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-17",
+              "inputPath": "response.resolve",
+              "maxChars": 18,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "presenter",
+              "type": "talk"
+            }
+          ],
+          "intents": [
+            "claim-method-proof-response"
+          ],
+          "level": "L2",
+          "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+          "maturity": "stable",
+          "maxFrames": 1288,
+          "minFollowingFrames": 0,
+          "minFrames": 836,
+          "motionWindows": [
+            {
+              "end": 4.13,
+              "id": "action-01",
+              "start": 0
+            },
+            {
+              "end": 7.23,
+              "id": "action-02",
+              "start": 4.52
+            },
+            {
+              "end": 14.85,
+              "id": "action-03",
+              "start": 8.3
+            }
+          ],
+          "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+          "requiredPhases": [
+            "claim",
+            "method",
+            "distribution",
+            "proof",
+            "response"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "主张→方法容器→三对象分发→证据→回应",
+          "sceneId": "claim-into-container",
+          "selection": "classic-performance@1.0.0",
+          "source": {
+            "end": 15.466,
+            "start": 0
+          },
+          "sourceBlockSha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "code": "units/claim-into-container.js",
+            "role": "主张→方法容器→三对象分发→证据→回应"
+          },
+          "sourceFrames": 928,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "主张、容器与三对象分发、证据和人物回应共同构成一次论证；当前只暴露完整组，没有独立子场景初始化与出场合同。"
+          },
+          "title": "主张→方法容器→三对象分发→证据→回应",
+          "validation": {
+            "independentUse": "recorded in review checks",
+            "limits": [
+              "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+              "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+              "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+              "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+              "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+            ],
+            "review": "review.json",
+            "scope": "route-subset",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "主张→方法容器→三对象分发→证据→回应",
+        "unitId": "01-A:claim-into-container",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "container": "container",
+              "proof": "proof",
+              "response": "response"
+            },
+            "cues": [
+              {
+                "at": 4.52,
+                "id": "container",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 8.566,
+                "id": "proof",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 13.2,
+                "id": "response",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "title-impact",
+              "container-reveal",
+              "staggered-distribution",
+              "presenter-reaction"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "claim.line1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "claim.line2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "claim.context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "container.heading",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "container.type",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "container.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "container.contents",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "container.status",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "receivers.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "receivers.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "receivers.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-12",
+                "inputPath": "proof.heading",
+                "maxChars": 13,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-13",
+                "inputPath": "proof.chain",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-14",
+                "inputPath": "response.context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-15",
+                "inputPath": "response.setup",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-16",
+                "inputPath": "response.impact",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-17",
+                "inputPath": "response.resolve",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "claim-method-proof-response"
+            ],
+            "level": "L2",
+            "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+            "maturity": "stable",
+            "maxFrames": 1288,
+            "minFollowingFrames": 0,
+            "minFrames": 836,
+            "motionWindows": [
+              {
+                "end": 4.13,
+                "id": "action-01",
+                "start": 0
+              },
+              {
+                "end": 7.23,
+                "id": "action-02",
+                "start": 4.52
+              },
+              {
+                "end": 14.85,
+                "id": "action-03",
+                "start": 8.3
+              }
+            ],
+            "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+            "requiredPhases": [
+              "claim",
+              "method",
+              "distribution",
+              "proof",
+              "response"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "主张→方法容器→三对象分发→证据→回应",
+            "sceneId": "claim-into-container",
+            "selection": "classic-performance@1.0.0",
+            "source": {
+              "end": 15.466,
+              "start": 0
+            },
+            "sourceBlockSha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/claim-into-container.js",
+              "role": "主张→方法容器→三对象分发→证据→回应"
+            },
+            "sourceFrames": 928,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "主张、容器与三对象分发、证据和人物回应共同构成一次论证；当前只暴露完整组，没有独立子场景初始化与出场合同。"
+            },
+            "title": "主张→方法容器→三对象分发→证据→回应",
+            "validation": {
+              "independentUse": "recorded in review checks",
+              "limits": [
+                "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+                "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+                "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+                "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+                "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+              ],
+              "review": "review.json",
+              "scope": "route-subset",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "receivers": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "container": "container",
+              "proof": "proof",
+              "response": "response"
+            },
+            "cues": [
+              {
+                "at": 4.52,
+                "id": "container",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 8.566,
+                "id": "proof",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 13.2,
+                "id": "response",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "title-impact",
+              "container-reveal",
+              "staggered-distribution",
+              "presenter-reaction"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "claim.line1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "claim.line2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "claim.context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "container.heading",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "container.type",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "container.name",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "container.contents",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "container.status",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "receivers.0",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "receivers.1",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "receivers.2",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-12",
+                "inputPath": "proof.heading",
+                "maxChars": 13,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-13",
+                "inputPath": "proof.chain",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-14",
+                "inputPath": "response.context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-15",
+                "inputPath": "response.setup",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-16",
+                "inputPath": "response.impact",
+                "maxChars": 9,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-17",
+                "inputPath": "response.resolve",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "claim-method-proof-response"
+            ],
+            "level": "L2",
+            "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+            "maturity": "candidate",
+            "maxFrames": 1288,
+            "minFollowingFrames": 0,
+            "minFrames": 836,
+            "motionWindows": [
+              {
+                "end": 4.13,
+                "id": "action-01",
+                "start": 0
+              },
+              {
+                "end": 7.23,
+                "id": "action-02",
+                "start": 4.52
+              },
+              {
+                "end": 14.85,
+                "id": "action-03",
+                "start": 8.3
+              }
+            ],
+            "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+            "requiredPhases": [
+              "claim",
+              "method",
+              "distribution",
+              "proof",
+              "response"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "主张→方法容器→三对象分发→证据→回应",
+            "sceneId": "claim-into-container",
+            "selection": "classic-performance@1.1.1-candidate",
+            "source": {
+              "end": 15.466,
+              "start": 0
+            },
+            "sourceBlockSha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/claim-into-container.js",
+              "role": "主张→方法容器→三对象分发→证据→回应"
+            },
+            "sourceFrames": 928,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "主张、容器与三对象分发、证据和人物回应共同构成一次论证；当前只暴露完整组，没有独立子场景初始化与出场合同。"
+            },
+            "title": "主张→方法容器→三对象分发→证据→回应",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "independent initial state; new narration presenter",
+          "exit": "retained source response and reading; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "evidence": {
+            "max": 3,
+            "min": 3
+          },
+          "observations": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "focus": "focus",
+          "overview": "overview",
+          "result": "result"
+        },
+        "cues": [
+          {
+            "at": 69.2,
+            "id": "overview",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 74.966,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 78.133,
+            "id": "focus",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "video-relay",
+          "sequential-focus",
+          "conclusion-reveal"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "text-00",
+            "inputTemplate": "// {chapter} — {label}",
+            "maxChars": 32,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-01",
+            "inputPath": "entry",
+            "maxChars": 14,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-02",
+            "inputPath": "claim",
+            "maxChars": 15,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-03",
+            "inputPath": "evidence.title",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-04",
+            "inputPath": "observations.0.after",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-05",
+            "inputPath": "observations.1.after",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-06",
+            "inputPath": "observations.2.after",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-07",
+            "inputPath": "observations.0.before",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-08",
+            "inputPath": "observations.1.before",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-09",
+            "inputPath": "observations.2.before",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-10",
+            "inputPath": "conclusion",
+            "maxChars": 14,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-11",
+            "inputPath": "evidence.resultTitle",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "overview",
+            "inputPath": "evidence.overview",
+            "type": "video"
+          },
+          {
+            "id": "detail",
+            "inputPath": "evidence.detail",
+            "type": "video"
+          },
+          {
+            "id": "result",
+            "inputPath": "evidence.result",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "intents": [
+          "evidence-result-observations"
+        ],
+        "level": "L2",
+        "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+        "maturity": "candidate",
+        "maxFrames": 1302,
+        "minFollowingFrames": 0,
+        "minFrames": 880,
+        "motionWindows": [
+          {
+            "end": 68.94,
+            "id": "action-01",
+            "start": 68.6
+          },
+          {
+            "end": 82.97,
+            "id": "action-02",
+            "start": 69.2
+          }
+        ],
+        "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+        "requiredPhases": [
+          "overview",
+          "detail",
+          "result",
+          "observations",
+          "conclusion"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "真实证据播放→三项聚焦→结论",
+        "sceneId": "evidence-focus",
+        "selection": "classic-performance@1.1.1-candidate",
+        "source": {
+          "end": 84.3,
+          "start": 68.6
+        },
+        "sourceBlockSha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "code": "units/evidence-focus.js",
+          "role": "真实证据播放→三项聚焦→结论"
+        },
+        "sourceFrames": 942,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "三段视频按 overview→detail→result 接力，后续三项聚焦建立在结果上；切出单个聚焦会丢失真实证据和收束。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "cardinality": {
+            "evidence": {
+              "max": 3,
+              "min": 3
+            },
+            "observations": {
+              "max": 3,
+              "min": 3
+            }
+          },
+          "cueRoles": {
+            "focus": "focus",
+            "overview": "overview",
+            "result": "result"
+          },
+          "cues": [
+            {
+              "at": 69.2,
+              "id": "overview",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 74.966,
+              "id": "result",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 78.133,
+              "id": "focus",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "video-relay",
+            "sequential-focus",
+            "conclusion-reveal"
+          ],
+          "energy": 2,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "text-00",
+              "inputTemplate": "// {chapter} — {label}",
+              "maxChars": 32,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-01",
+              "inputPath": "entry",
+              "maxChars": 14,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-02",
+              "inputPath": "claim",
+              "maxChars": 15,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-03",
+              "inputPath": "evidence.title",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-04",
+              "inputPath": "observations.0.after",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-05",
+              "inputPath": "observations.1.after",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-06",
+              "inputPath": "observations.2.after",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-07",
+              "inputPath": "observations.0.before",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-08",
+              "inputPath": "observations.1.before",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-09",
+              "inputPath": "observations.2.before",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-10",
+              "inputPath": "conclusion",
+              "maxChars": 14,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-11",
+              "inputPath": "evidence.resultTitle",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "overview",
+              "inputPath": "evidence.overview",
+              "type": "video"
+            },
+            {
+              "id": "detail",
+              "inputPath": "evidence.detail",
+              "type": "video"
+            },
+            {
+              "id": "result",
+              "inputPath": "evidence.result",
+              "type": "video"
+            },
+            {
+              "id": "presenter",
+              "type": "talk"
+            }
+          ],
+          "intents": [
+            "evidence-result-observations"
+          ],
+          "level": "L2",
+          "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+          "maturity": "stable",
+          "maxFrames": 1302,
+          "minFollowingFrames": 0,
+          "minFrames": 880,
+          "motionWindows": [
+            {
+              "end": 68.94,
+              "id": "action-01",
+              "start": 68.6
+            },
+            {
+              "end": 82.97,
+              "id": "action-02",
+              "start": 69.2
+            }
+          ],
+          "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+          "requiredPhases": [
+            "overview",
+            "detail",
+            "result",
+            "observations",
+            "conclusion"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "真实证据播放→三项聚焦→结论",
+          "sceneId": "evidence-focus",
+          "selection": "classic-performance@1.0.0",
+          "source": {
+            "end": 84.3,
+            "start": 68.6
+          },
+          "sourceBlockSha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "code": "units/evidence-focus.js",
+            "role": "真实证据播放→三项聚焦→结论"
+          },
+          "sourceFrames": 942,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "三段视频按 overview→detail→result 接力，后续三项聚焦建立在结果上；切出单个聚焦会丢失真实证据和收束。"
+          },
+          "title": "真实证据播放→三项聚焦→结论",
+          "validation": {
+            "independentUse": "recorded in review checks",
+            "limits": [
+              "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+              "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+              "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+              "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+              "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+            ],
+            "review": "review.json",
+            "scope": "route-subset",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "真实证据播放→三项聚焦→结论",
+        "unitId": "01-A:evidence-focus",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "evidence": {
+                "max": 3,
+                "min": 3
+              },
+              "observations": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "focus": "focus",
+              "overview": "overview",
+              "result": "result"
+            },
+            "cues": [
+              {
+                "at": 69.2,
+                "id": "overview",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 74.966,
+                "id": "result",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 78.133,
+                "id": "focus",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "video-relay",
+              "sequential-focus",
+              "conclusion-reveal"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "entry",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "claim",
+                "maxChars": 15,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "evidence.title",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "observations.0.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "observations.1.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "observations.2.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "observations.0.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "observations.1.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "observations.2.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "conclusion",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "evidence.resultTitle",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "overview",
+                "inputPath": "evidence.overview",
+                "type": "video"
+              },
+              {
+                "id": "detail",
+                "inputPath": "evidence.detail",
+                "type": "video"
+              },
+              {
+                "id": "result",
+                "inputPath": "evidence.result",
+                "type": "video"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "evidence-result-observations"
+            ],
+            "level": "L2",
+            "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+            "maturity": "stable",
+            "maxFrames": 1302,
+            "minFollowingFrames": 0,
+            "minFrames": 880,
+            "motionWindows": [
+              {
+                "end": 68.94,
+                "id": "action-01",
+                "start": 68.6
+              },
+              {
+                "end": 82.97,
+                "id": "action-02",
+                "start": 69.2
+              }
+            ],
+            "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+            "requiredPhases": [
+              "overview",
+              "detail",
+              "result",
+              "observations",
+              "conclusion"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "真实证据播放→三项聚焦→结论",
+            "sceneId": "evidence-focus",
+            "selection": "classic-performance@1.0.0",
+            "source": {
+              "end": 84.3,
+              "start": 68.6
+            },
+            "sourceBlockSha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/evidence-focus.js",
+              "role": "真实证据播放→三项聚焦→结论"
+            },
+            "sourceFrames": 942,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三段视频按 overview→detail→result 接力，后续三项聚焦建立在结果上；切出单个聚焦会丢失真实证据和收束。"
+            },
+            "title": "真实证据播放→三项聚焦→结论",
+            "validation": {
+              "independentUse": "recorded in review checks",
+              "limits": [
+                "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+                "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+                "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+                "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+                "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+              ],
+              "review": "review.json",
+              "scope": "route-subset",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "evidence": {
+                "max": 3,
+                "min": 3
+              },
+              "observations": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "focus": "focus",
+              "overview": "overview",
+              "result": "result"
+            },
+            "cues": [
+              {
+                "at": 69.2,
+                "id": "overview",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 74.966,
+                "id": "result",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 78.133,
+                "id": "focus",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "video-relay",
+              "sequential-focus",
+              "conclusion-reveal"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "entry",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "claim",
+                "maxChars": 15,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "evidence.title",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "observations.0.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "observations.1.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "observations.2.after",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "observations.0.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "observations.1.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "observations.2.before",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "conclusion",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "evidence.resultTitle",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "overview",
+                "inputPath": "evidence.overview",
+                "type": "video"
+              },
+              {
+                "id": "detail",
+                "inputPath": "evidence.detail",
+                "type": "video"
+              },
+              {
+                "id": "result",
+                "inputPath": "evidence.result",
+                "type": "video"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "evidence-result-observations"
+            ],
+            "level": "L2",
+            "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+            "maturity": "candidate",
+            "maxFrames": 1302,
+            "minFollowingFrames": 0,
+            "minFrames": 880,
+            "motionWindows": [
+              {
+                "end": 68.94,
+                "id": "action-01",
+                "start": 68.6
+              },
+              {
+                "end": 82.97,
+                "id": "action-02",
+                "start": 69.2
+              }
+            ],
+            "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+            "requiredPhases": [
+              "overview",
+              "detail",
+              "result",
+              "observations",
+              "conclusion"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "真实证据播放→三项聚焦→结论",
+            "sceneId": "evidence-focus",
+            "selection": "classic-performance@1.1.1-candidate",
+            "source": {
+              "end": 84.3,
+              "start": 68.6
+            },
+            "sourceBlockSha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/evidence-focus.js",
+              "role": "真实证据播放→三项聚焦→结论"
+            },
+            "sourceFrames": 942,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三段视频按 overview→detail→result 接力，后续三项聚焦建立在结果上；切出单个聚焦会丢失真实证据和收束。"
+            },
+            "title": "真实证据播放→三项聚焦→结论",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      },
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "entry": "independent initial state; new narration presenter",
+          "exit": "retained source response and reading; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cardinality": {
+          "parts": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "concept": "concept",
+          "decompose": "decompose",
+          "result": "result"
+        },
+        "cues": [
+          {
+            "at": 86.533,
+            "id": "concept",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 89.966,
+            "id": "decompose",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 98.5,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "keyword-impact",
+          "three-part-demo",
+          "card-archive",
+          "container-reveal"
+        ],
+        "energy": 3,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "text-00",
+            "inputTemplate": "// {chapter} — {label}",
+            "maxChars": 32,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-01",
+            "inputPath": "context",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-02",
+            "inputPath": "question",
+            "maxChars": 13,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-03",
+            "inputPath": "concept",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-04",
+            "inputPath": "explanation",
+            "maxChars": 24,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-05",
+            "inputPath": "decomposeHeading",
+            "maxChars": 14,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-06",
+            "inputPath": "consolidateHeading",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-07",
+            "inputPath": "parts.0.label",
+            "maxChars": 7,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-08",
+            "inputPath": "parts.0.sample",
+            "maxChars": 5,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-09",
+            "inputPath": "parts.1.label",
+            "maxChars": 7,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-10",
+            "inputPath": "parts.2.label",
+            "maxChars": 7,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-11",
+            "inputPath": "result.file",
+            "maxChars": 16,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-12",
+            "inputPath": "result.label",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-13",
+            "inputPath": "result.contents",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-14",
+            "inputPath": "parts.0.record",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-15",
+            "inputPath": "parts.1.record",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-16",
+            "inputPath": "parts.2.record",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "text-17",
+            "inputPath": "result.conclusion",
+            "maxChars": 22,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "intents": [
+          "concept-decomposition"
+        ],
+        "level": "L2",
+        "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+        "maturity": "candidate",
+        "maxFrames": 1402,
+        "minFollowingFrames": 0,
+        "minFrames": 882,
+        "motionWindows": [
+          {
+            "end": 84.84,
+            "id": "action-01",
+            "start": 84.3
+          },
+          {
+            "end": 88.34,
+            "id": "action-02",
+            "start": 86.533
+          },
+          {
+            "end": 101.6,
+            "id": "action-03",
+            "start": 89.8
+          }
+        ],
+        "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+        "requiredPhases": [
+          "concept",
+          "parts",
+          "consolidation",
+          "result"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "关键词冲击→三项演示→分解归档→方法容器",
+        "sceneId": "decompose-and-consolidate",
+        "selection": "classic-performance@1.1.1-candidate",
+        "source": {
+          "end": 101.666,
+          "start": 84.3
+        },
+        "sourceBlockSha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "code": "units/decompose-and-consolidate.js",
+          "role": "关键词冲击→三项演示→分解归档→方法容器"
+        },
+        "sourceFrames": 1042,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "三项样例依次演示后归档到同一方法容器；内部停留只允许读字延长，不能当作可独立拼接的剪点。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "entry": "independent initial state; new narration presenter",
+            "exit": "retained source response and reading; next group establishes its own state",
+            "mode": "complete-original-scene"
+          },
+          "cardinality": {
+            "parts": {
+              "max": 3,
+              "min": 3
+            }
+          },
+          "cueRoles": {
+            "concept": "concept",
+            "decompose": "decompose",
+            "result": "result"
+          },
+          "cues": [
+            {
+              "at": 86.533,
+              "id": "concept",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 89.966,
+              "id": "decompose",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 98.5,
+              "id": "result",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "keyword-impact",
+            "three-part-demo",
+            "card-archive",
+            "container-reveal"
+          ],
+          "energy": 3,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "text-00",
+              "inputTemplate": "// {chapter} — {label}",
+              "maxChars": 32,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-01",
+              "inputPath": "context",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-02",
+              "inputPath": "question",
+              "maxChars": 13,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-03",
+              "inputPath": "concept",
+              "maxChars": 3,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-04",
+              "inputPath": "explanation",
+              "maxChars": 24,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-05",
+              "inputPath": "decomposeHeading",
+              "maxChars": 14,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-06",
+              "inputPath": "consolidateHeading",
+              "maxChars": 16,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-07",
+              "inputPath": "parts.0.label",
+              "maxChars": 7,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-08",
+              "inputPath": "parts.0.sample",
+              "maxChars": 5,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-09",
+              "inputPath": "parts.1.label",
+              "maxChars": 7,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-10",
+              "inputPath": "parts.2.label",
+              "maxChars": 7,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-11",
+              "inputPath": "result.file",
+              "maxChars": 16,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-12",
+              "inputPath": "result.label",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-13",
+              "inputPath": "result.contents",
+              "maxChars": 20,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-14",
+              "inputPath": "parts.0.record",
+              "maxChars": 8,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-15",
+              "inputPath": "parts.1.record",
+              "maxChars": 8,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-16",
+              "inputPath": "parts.2.record",
+              "maxChars": 8,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "text-17",
+              "inputPath": "result.conclusion",
+              "maxChars": 22,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "presenter",
+              "type": "talk"
+            }
+          ],
+          "intents": [
+            "concept-decomposition"
+          ],
+          "level": "L2",
+          "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+          "maturity": "stable",
+          "maxFrames": 1402,
+          "minFollowingFrames": 0,
+          "minFrames": 882,
+          "motionWindows": [
+            {
+              "end": 84.84,
+              "id": "action-01",
+              "start": 84.3
+            },
+            {
+              "end": 88.34,
+              "id": "action-02",
+              "start": 86.533
+            },
+            {
+              "end": 101.6,
+              "id": "action-03",
+              "start": 89.8
+            }
+          ],
+          "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+          "requiredPhases": [
+            "concept",
+            "parts",
+            "consolidation",
+            "result"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "关键词冲击→三项演示→分解归档→方法容器",
+          "sceneId": "decompose-and-consolidate",
+          "selection": "classic-performance@1.0.0",
+          "source": {
+            "end": 101.666,
+            "start": 84.3
+          },
+          "sourceBlockSha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "code": "units/decompose-and-consolidate.js",
+            "role": "关键词冲击→三项演示→分解归档→方法容器"
+          },
+          "sourceFrames": 1042,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "三项样例依次演示后归档到同一方法容器；内部停留只允许读字延长，不能当作可独立拼接的剪点。"
+          },
+          "title": "关键词冲击→三项演示→分解归档→方法容器",
+          "validation": {
+            "independentUse": "recorded in review checks",
+            "limits": [
+              "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+              "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+              "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+              "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+              "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+            ],
+            "review": "review.json",
+            "scope": "route-subset",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "关键词冲击→三项演示→分解归档→方法容器",
+        "unitId": "01-A:decompose-and-consolidate",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "parts": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "concept": "concept",
+              "decompose": "decompose",
+              "result": "result"
+            },
+            "cues": [
+              {
+                "at": 86.533,
+                "id": "concept",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 89.966,
+                "id": "decompose",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 98.5,
+                "id": "result",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "keyword-impact",
+              "three-part-demo",
+              "card-archive",
+              "container-reveal"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "question",
+                "maxChars": 13,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "concept",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "explanation",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "decomposeHeading",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "consolidateHeading",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "parts.0.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "parts.0.sample",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "parts.1.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "parts.2.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "result.file",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-12",
+                "inputPath": "result.label",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-13",
+                "inputPath": "result.contents",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-14",
+                "inputPath": "parts.0.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-15",
+                "inputPath": "parts.1.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-16",
+                "inputPath": "parts.2.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-17",
+                "inputPath": "result.conclusion",
+                "maxChars": 22,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "concept-decomposition"
+            ],
+            "level": "L2",
+            "manifestDigest": "ec8e5c64f5d8dde0ca900a24b431207544529f768935e58c215a2ffa05eb73f8",
+            "maturity": "stable",
+            "maxFrames": 1402,
+            "minFollowingFrames": 0,
+            "minFrames": 882,
+            "motionWindows": [
+              {
+                "end": 84.84,
+                "id": "action-01",
+                "start": 84.3
+              },
+              {
+                "end": 88.34,
+                "id": "action-02",
+                "start": 86.533
+              },
+              {
+                "end": 101.6,
+                "id": "action-03",
+                "start": 89.8
+              }
+            ],
+            "profileDigest": "a5441e5b047ac7a3da6cbfe16f0a40b111fa1c55f29fa9dc203aad6dce0d43ac",
+            "requiredPhases": [
+              "concept",
+              "parts",
+              "consolidation",
+              "result"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "关键词冲击→三项演示→分解归档→方法容器",
+            "sceneId": "decompose-and-consolidate",
+            "selection": "classic-performance@1.0.0",
+            "source": {
+              "end": 101.666,
+              "start": 84.3
+            },
+            "sourceBlockSha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/decompose-and-consolidate.js",
+              "role": "关键词冲击→三项演示→分解归档→方法容器"
+            },
+            "sourceFrames": 1042,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三项样例依次演示后归档到同一方法容器；内部停留只允许读字延长，不能当作可独立拼接的剪点。"
+            },
+            "title": "关键词冲击→三项演示→分解归档→方法容器",
+            "validation": {
+              "independentUse": "recorded in review checks",
+              "limits": [
+                "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+                "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+                "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+                "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+                "The A/B pilot requires at least one independent production: the B film supplies this shared workflow evidence; this is not a separate independent A film."
+              ],
+              "review": "review.json",
+              "scope": "route-subset",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "动作音效随真实关键词锚点与受保护动作映射，保留持续时间及尾音；新相邻组的重叠、音乐起伏与最终编码声画需逐段审核。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "entry": "independent initial state; new narration presenter",
+              "exit": "retained source response and reading; next group establishes its own state",
+              "mode": "complete-original-scene"
+            },
+            "cardinality": {
+              "parts": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "concept": "concept",
+              "decompose": "decompose",
+              "result": "result"
+            },
+            "cues": [
+              {
+                "at": 86.533,
+                "id": "concept",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 89.966,
+                "id": "decompose",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 98.5,
+                "id": "result",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "keyword-impact",
+              "three-part-demo",
+              "card-archive",
+              "container-reveal"
+            ],
+            "energy": 3,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "text-00",
+                "inputTemplate": "// {chapter} — {label}",
+                "maxChars": 32,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-01",
+                "inputPath": "context",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-02",
+                "inputPath": "question",
+                "maxChars": 13,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-03",
+                "inputPath": "concept",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-04",
+                "inputPath": "explanation",
+                "maxChars": 24,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-05",
+                "inputPath": "decomposeHeading",
+                "maxChars": 14,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-06",
+                "inputPath": "consolidateHeading",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-07",
+                "inputPath": "parts.0.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-08",
+                "inputPath": "parts.0.sample",
+                "maxChars": 5,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-09",
+                "inputPath": "parts.1.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-10",
+                "inputPath": "parts.2.label",
+                "maxChars": 7,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-11",
+                "inputPath": "result.file",
+                "maxChars": 16,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-12",
+                "inputPath": "result.label",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-13",
+                "inputPath": "result.contents",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-14",
+                "inputPath": "parts.0.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-15",
+                "inputPath": "parts.1.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-16",
+                "inputPath": "parts.2.record",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "text-17",
+                "inputPath": "result.conclusion",
+                "maxChars": 22,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "presenter",
+                "type": "talk"
+              }
+            ],
+            "intents": [
+              "concept-decomposition"
+            ],
+            "level": "L2",
+            "manifestDigest": "3e21787937e9a13e76cd1a853bc077ea8605bbcdbaae1083f16ec120ef7b964b",
+            "maturity": "candidate",
+            "maxFrames": 1402,
+            "minFollowingFrames": 0,
+            "minFrames": 882,
+            "motionWindows": [
+              {
+                "end": 84.84,
+                "id": "action-01",
+                "start": 84.3
+              },
+              {
+                "end": 88.34,
+                "id": "action-02",
+                "start": 86.533
+              },
+              {
+                "end": 101.6,
+                "id": "action-03",
+                "start": 89.8
+              }
+            ],
+            "profileDigest": "e978a5c9129f08675e4a84b6479f6e66749814d6e2b8f2e2a59399c75f413b6e",
+            "requiredPhases": [
+              "concept",
+              "parts",
+              "consolidation",
+              "result"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "关键词冲击→三项演示→分解归档→方法容器",
+            "sceneId": "decompose-and-consolidate",
+            "selection": "classic-performance@1.1.1-candidate",
+            "source": {
+              "end": 101.666,
+              "start": 84.3
+            },
+            "sourceBlockSha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "entry": "independent initial state; new narration presenter",
+                "exit": "retained source response and reading; next group establishes its own state",
+                "mode": "complete-original-scene"
+              },
+              "code": "units/decompose-and-consolidate.js",
+              "role": "关键词冲击→三项演示→分解归档→方法容器"
+            },
+            "sourceFrames": 1042,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "三项样例依次演示后归档到同一方法容器；内部停留只允许读字延长，不能当作可独立拼接的剪点。"
+            },
+            "title": "关键词冲击→三项演示→分解归档→方法容器",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      }
+    ],
+    "version": "1.1.1-candidate"
+  },
+  "releases": {
+    "classic-performance@1.0.0": {
+      "hash": "70bb89a57873ab47adaac40bc02054d9139b0ba68aec7e9a4d86128b9923d008",
+      "path": "landscape"
+    },
+    "classic-performance@1.1.1-candidate": {
+      "hash": "b3c7289f9926f74db773d20fa20c3258d5f9851eab6a2dd97cdc5b78f5c3a50c",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "landscape": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#1c1c1e",
+        "#2a2a2c",
+        "#d8d8d8"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "'SFM','PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC",
+          "SFNSMono.ttf"
+        ]
+      },
+      "geometry": {
+        "height": 1080,
+        "name": "landscape",
+        "runtime": null,
+        "stylesheet": null,
+        "width": 1920
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "28px",
+        "0 30px 70px rgba(0,0,0,.28)",
+        "50%",
+        "0 0 0 5px #fff,0 24px 50px rgba(0,0,0,.35)",
+        "30px",
+        "blur(8px)",
+        "blur(26px) saturate(1.4)",
+        "26px"
+      ],
+      "readmeSha256": "55194ade3568e647809ed623b9c45ca059ec17ec186ef5e2098083348b5c00e1",
+      "safeZones": {
+        "css": [
+          "\n\n\n\n.cam{position:relative;border-radius:28px;overflow:hidden;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.28)}",
+          "\n.cam img{width:100%;height:100%;object-fit:cover;display:block}",
+          "\n.cam.round{border-radius:50%;box-shadow:0 0 0 5px #fff,0 24px 50px rgba(0,0,0,.35)}",
+          "\n.cam.round img{object-position:50% 50%}",
+          "\n.cam .lab{position:absolute;left:18px;top:16px;font:400 19px 'SFM','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.5);padding:6px 14px;border-radius:30px;-webkit-backdrop-filter:blur(8px)}"
+        ],
+        "portraitDefault": null,
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    },
+    "portrait": {
+      "brandPalette": {
+        "blue": "#2462EA",
+        "blue2": "#5B8CFF",
+        "g1": "#8C8C8C",
+        "g2": "#6B6B6B",
+        "ink": "#0A0A0A",
+        "line": "#E7E7E4",
+        "paper": "#F7F7F5"
+      },
+      "colors": [
+        "#F7F7F5",
+        "#0A0A0A",
+        "#2462EA",
+        "#5B8CFF",
+        "#8C8C8C",
+        "#6B6B6B",
+        "#E7E7E4",
+        "#1a1a1a",
+        "#161616",
+        "#262626",
+        "#0E0E0E",
+        "#1c1c1e",
+        "#2a2a2c",
+        "#d8d8d8"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "-apple-system,'SF Pro Display','PingFang SC',sans-serif",
+          "'SFM','PingFang SC',monospace"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          "PingFang SC",
+          "SFNSMono.ttf"
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": "portrait.css",
+        "width": 1080
+      },
+      "material": [
+        "22px",
+        "40px",
+        "16px",
+        "18px",
+        "28px",
+        "0 30px 70px rgba(0,0,0,.28)",
+        "50%",
+        "0 0 0 5px #fff,0 24px 50px rgba(0,0,0,.35)",
+        "30px",
+        "blur(8px)",
+        "blur(26px) saturate(1.4)",
+        "26px"
+      ],
+      "readmeSha256": "2e700841f520b2ac312aa18c19efcf5246d95088505e5631e51c1758f9ab3324",
+      "safeZones": {
+        "css": [
+          "\n\n\n\n.cam{position:relative;border-radius:28px;overflow:hidden;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.28)}",
+          "\n.cam img{width:100%;height:100%;object-fit:cover;display:block}",
+          "\n.cam.round{border-radius:50%;box-shadow:0 0 0 5px #fff,0 24px 50px rgba(0,0,0,.35)}",
+          "\n.cam.round img{object-position:50% 50%}",
+          "\n.cam .lab{position:absolute;left:18px;top:16px;font:400 19px 'SFM','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.5);padding:6px 14px;border-radius:30px;-webkit-backdrop-filter:blur(8px)}",
+          "\n.native-subtitles{left:68px!important;right:68px!important;top:auto!important;bottom:110px!important;width:auto!important;max-width:944px!important}",
+          "\n.native-subtitles .sz{font-size:46px!important;line-height:1.28!important;white-space:normal!important}",
+          "\n.native-subtitles .se{font-size:30px!important;line-height:1.28!important;white-space:normal!important}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

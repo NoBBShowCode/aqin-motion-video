@@ -66,6 +66,12 @@ def sound_samples(e):
     kind=e.get("soundId",e.get("type"))
     cue=dict(type={"soft-confirm-tick":"tick"}.get(kind,kind),eventId=e["eventId"]+"/"+str(e.get("generatorSeed",0)),
              g=e.get("gain",1),p=e.get("pan",0))
+    if e.get("motionSeed"):
+        if e.get("generatorSeed", 0) == 0:
+            cue["eventId"] = e["motionSeed"]
+        cue["soundFamily"] = e["soundFamily"]
+        if "n" in e:
+            cue["n"] = e["n"]
     if "d" in e:
         if not 0<e["d"]<=60:
             raise ValueError("invalid generator duration")

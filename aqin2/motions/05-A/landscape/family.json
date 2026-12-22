@@ -1,0 +1,2277 @@
+{
+  "art.js": "90e9cd99b1e16f2cd79b593b804654180f02a9cf51803336f9a50ef557881197",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "vivid-sticker-performance@0.2.0-candidate",
+  "styleId": "05-A",
+  "theme.css": "f6a342e87394d64ab7cf3b57903b388ca9c30724882f626ee59795ea4c02710b",
+  "units": {
+    "feedback-to-update": {
+      "bindings": {
+        "audioTailSupport": {
+          "basis": "reviewed native source SFX at unchanged protected action speed",
+          "generatorContractSha256": "a51e314dd7a19ed4ba341546ba1d7628c083532ff2315bff73173ee9bad0e049",
+          "minimumFollowingSourceFrames": 68,
+          "reverbSeconds": 0.9
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 121.9,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 122.85,
+            "id": "feedback-0",
+            "kind": "feedback-0",
+            "required": true
+          },
+          {
+            "at": 123.97,
+            "id": "feedback-1",
+            "kind": "feedback-1",
+            "required": true
+          },
+          {
+            "at": 124.5,
+            "id": "feedback-2",
+            "kind": "feedback-2",
+            "required": true
+          },
+          {
+            "at": 125.73,
+            "id": "container",
+            "kind": "container",
+            "required": true
+          },
+          {
+            "at": 125.9,
+            "id": "aggregation",
+            "kind": "aggregation",
+            "required": true
+          },
+          {
+            "at": 126.63,
+            "id": "update",
+            "kind": "update",
+            "required": true
+          }
+        ],
+        "id": "feedback-to-update",
+        "inputExample": {
+          "chapter": "// 反馈 — 方法迭代",
+          "container": {
+            "name": "制作手册",
+            "path": "guide/"
+          },
+          "feedback": [
+            "清晰度",
+            "覆盖面",
+            "节奏感"
+          ],
+          "title": "收集反馈，改进方法",
+          "updateBadge": "REVISED",
+          "versions": {
+            "after": "v2 · 已更新",
+            "before": "v1"
+          }
+        },
+        "limits": [
+          "Fixed cardinality; new quantities require another reviewed group.",
+          "Full source motion window is protected; shorter durations refuse.",
+          "All text and media must belong to this episode.",
+          "New content and portrait AV acceptance pending."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 68,
+        "minFrames": 350,
+        "motionWindows": [
+          {
+            "end": 127.67,
+            "id": "complete-authored-performance",
+            "start": 121.83
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vivid-sticker/extract.py",
+          "adapterSha256": "114db3fe840c9ca99efefb18b78bb09ce0a781bca560be9f2444645173878b96",
+          "helperSha256": "c6ea27d9f86de93645da7eb505be43ca75477f1114e5f6728be25220e8c0b139",
+          "initialTalkKey": "tkKey(118.43, 'R', .6, { rz: -2 });",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "no source voice envelope consumed",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 676,
+            "start": 658
+          },
+          "sourceStatementSha256": "e6dee5ad51abfa95a2031dc0c5fe0ebf88bd76cbf2ff82dadecf10cbcba6374a"
+        },
+        "requiresFaceTracking": true,
+        "role": "三条反馈 → 汇入容器 → 版本升级",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40999,
+                "renderContext": "text",
+                "start": 40987
+              }
+            ],
+            "sourceText": "// 18 — 给我留言",
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "label": "标题",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41088,
+                "renderContext": "text",
+                "start": 41079
+              }
+            ],
+            "sourceText": "喜欢什么，给我留言",
+            "type": "text"
+          },
+          {
+            "id": "feedback-0",
+            "inputPath": "feedback.0",
+            "label": "反馈 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41154,
+                "renderContext": "text",
+                "start": 41152
+              }
+            ],
+            "sourceText": "风格",
+            "type": "text"
+          },
+          {
+            "id": "feedback-1",
+            "inputPath": "feedback.1",
+            "label": "反馈 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41188,
+                "renderContext": "text",
+                "start": 41186
+              }
+            ],
+            "sourceText": "模板",
+            "type": "text"
+          },
+          {
+            "id": "feedback-2",
+            "inputPath": "feedback.2",
+            "label": "反馈 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41222,
+                "renderContext": "text",
+                "start": 41220
+              }
+            ],
+            "sourceText": "动效",
+            "type": "text"
+          },
+          {
+            "id": "path",
+            "inputPath": "container.path",
+            "label": "容器 · 路径",
+            "maxChars": 21,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41764,
+                "renderContext": "text",
+                "start": 41747
+              }
+            ],
+            "sourceText": "adu-motion-video/",
+            "type": "text"
+          },
+          {
+            "id": "name",
+            "inputPath": "container.name",
+            "label": "容器 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41824,
+                "renderContext": "text",
+                "start": 41819
+              }
+            ],
+            "sourceText": "skill",
+            "type": "text"
+          },
+          {
+            "id": "old-version",
+            "inputPath": "versions.before",
+            "label": "版本 · 变化前",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41932,
+                "renderContext": "text",
+                "start": 41928
+              },
+              {
+                "end": 42711,
+                "renderContext": "text",
+                "start": 42707
+              }
+            ],
+            "sourceText": "v1.0",
+            "type": "text"
+          },
+          {
+            "id": "new-version",
+            "inputPath": "versions.after",
+            "label": "版本 · 变化后",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42702,
+                "renderContext": "text",
+                "start": 42692
+              }
+            ],
+            "sourceText": "v1.1 · 已更新",
+            "type": "dynamicText"
+          },
+          {
+            "id": "badge",
+            "inputPath": "updateBadge",
+            "label": "升级标签",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42753,
+                "renderContext": "text",
+                "start": 42746
+              }
+            ],
+            "sourceText": "UPDATED",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 127.67,
+          "start": 121.83
+        },
+        "sourceBlockSha256": "c2c59c3866b3e1b3ccdd636803e2e41a7d2b93fdeb727d790fbfe23c445f0444",
+        "sourceCodeFile": "units/feedback-to-update.js",
+        "sourceRevision": "da3c1de9239dcc5b2cd7bbbe065fe892442b46f1e88f0128d61ec3889cea75b8",
+        "title": "三条反馈 → 汇入容器 → 版本升级"
+      },
+      "code": "c4f095be54fba88f914f53a30a1eca94b8479c7df629ecaf63654e5e09b425f9",
+      "model": {
+        "end": 1258,
+        "frameCount": 350,
+        "height": 1080,
+        "id": "feedback-to-update",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "vivid-sticker-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u3p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "反馈 — 方法迭代"
+          },
+          {
+            "inputPath": "title",
+            "key": "u3p2",
+            "label": "标题",
+            "maxLength": 16,
+            "slot": "title",
+            "type": "text",
+            "value": "收集反馈，改进方法"
+          },
+          {
+            "inputPath": "feedback.0",
+            "key": "u3p3",
+            "label": "反馈 · 1",
+            "maxLength": 6,
+            "slot": "feedback-0",
+            "type": "text",
+            "value": "清晰度"
+          },
+          {
+            "inputPath": "feedback.1",
+            "key": "u3p4",
+            "label": "反馈 · 2",
+            "maxLength": 6,
+            "slot": "feedback-1",
+            "type": "text",
+            "value": "覆盖面"
+          },
+          {
+            "inputPath": "feedback.2",
+            "key": "u3p5",
+            "label": "反馈 · 3",
+            "maxLength": 6,
+            "slot": "feedback-2",
+            "type": "text",
+            "value": "节奏感"
+          },
+          {
+            "inputPath": "container.path",
+            "key": "u3p6",
+            "label": "容器 · 路径",
+            "maxLength": 21,
+            "slot": "path",
+            "type": "text",
+            "value": "guide/"
+          },
+          {
+            "inputPath": "container.name",
+            "key": "u3p7",
+            "label": "容器 · 名称",
+            "maxLength": 10,
+            "slot": "name",
+            "type": "text",
+            "value": "制作手册"
+          },
+          {
+            "inputPath": "versions.before",
+            "key": "u3p8",
+            "label": "版本 · 变化前",
+            "maxLength": 10,
+            "slot": "old-version",
+            "type": "text",
+            "value": "v1"
+          },
+          {
+            "inputPath": "versions.after",
+            "key": "u3p9",
+            "label": "版本 · 变化后",
+            "maxLength": 10,
+            "slot": "new-version",
+            "type": "text",
+            "value": "v2 · 已更新"
+          },
+          {
+            "inputPath": "updateBadge",
+            "key": "u3p10",
+            "label": "升级标签",
+            "maxLength": 8,
+            "slot": "badge",
+            "type": "text",
+            "value": "REVISED"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#FF8A1F"
+          }
+        ],
+        "source": {
+          "end": 127.67,
+          "start": 121.83
+        },
+        "start": 908,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 2
+    },
+    "feedback-to-update-natural-end": {
+      "bindings": {
+        "audioTailSupport": {
+          "basis": "reviewed native source SFX at unchanged protected action speed",
+          "generatorContractSha256": "a51e314dd7a19ed4ba341546ba1d7628c083532ff2315bff73173ee9bad0e049",
+          "minimumFollowingSourceFrames": 68,
+          "reverbSeconds": 0.9
+        },
+        "authorship": "newly-authored-ending-extension; original action preserved; not original-source byte replay",
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 121.9,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 122.85,
+            "id": "feedback-0",
+            "kind": "feedback-0",
+            "required": true
+          },
+          {
+            "at": 123.97,
+            "id": "feedback-1",
+            "kind": "feedback-1",
+            "required": true
+          },
+          {
+            "at": 124.5,
+            "id": "feedback-2",
+            "kind": "feedback-2",
+            "required": true
+          },
+          {
+            "at": 125.73,
+            "id": "container",
+            "kind": "container",
+            "required": true
+          },
+          {
+            "at": 125.9,
+            "id": "aggregation",
+            "kind": "aggregation",
+            "required": true
+          },
+          {
+            "at": 126.63,
+            "id": "update",
+            "kind": "update",
+            "required": true
+          }
+        ],
+        "id": "feedback-to-update-natural-end",
+        "inputExample": {
+          "chapter": "// 反馈 — 方法迭代",
+          "container": {
+            "name": "制作手册",
+            "path": "guide/"
+          },
+          "feedback": [
+            "清晰度",
+            "覆盖面",
+            "节奏感"
+          ],
+          "title": "收集反馈，改进方法",
+          "updateBadge": "REVISED",
+          "versions": {
+            "after": "v2 · 已更新",
+            "before": "v1"
+          }
+        },
+        "limits": [
+          "Fixed cardinality; new quantities require another reviewed group.",
+          "Full source motion window is protected; shorter durations refuse.",
+          "All text and media must belong to this episode.",
+          "New content and portrait AV acceptance pending."
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 440,
+        "motionWindows": [
+          {
+            "end": 127.67,
+            "id": "complete-authored-performance",
+            "start": 121.83
+          },
+          {
+            "end": 128.27,
+            "id": "terminal-settle",
+            "start": 127.67
+          },
+          {
+            "end": 129.17,
+            "id": "terminal-balance",
+            "start": 128.72
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vivid-sticker/extract.py",
+          "adapterSha256": "114db3fe840c9ca99efefb18b78bb09ce0a781bca560be9f2444645173878b96",
+          "helperSha256": "c6ea27d9f86de93645da7eb505be43ca75477f1114e5f6728be25220e8c0b139",
+          "initialTalkKey": "tkKey(118.43, 'R', .6, { rz: -2 });",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "no source voice envelope consumed",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 676,
+            "start": 658
+          },
+          "sourceStatementSha256": "e6dee5ad51abfa95a2031dc0c5fe0ebf88bd76cbf2ff82dadecf10cbcba6374a"
+        },
+        "requiresFaceTracking": true,
+        "role": "三条反馈 → 汇入容器 → 版本升级; reviewed reading and independent terminal composition",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40999,
+                "renderContext": "text",
+                "start": 40987
+              }
+            ],
+            "sourceText": "// 18 — 给我留言",
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "label": "标题",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41088,
+                "renderContext": "text",
+                "start": 41079
+              }
+            ],
+            "sourceText": "喜欢什么，给我留言",
+            "type": "text"
+          },
+          {
+            "id": "feedback-0",
+            "inputPath": "feedback.0",
+            "label": "反馈 · 1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41154,
+                "renderContext": "text",
+                "start": 41152
+              }
+            ],
+            "sourceText": "风格",
+            "type": "text"
+          },
+          {
+            "id": "feedback-1",
+            "inputPath": "feedback.1",
+            "label": "反馈 · 2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41188,
+                "renderContext": "text",
+                "start": 41186
+              }
+            ],
+            "sourceText": "模板",
+            "type": "text"
+          },
+          {
+            "id": "feedback-2",
+            "inputPath": "feedback.2",
+            "label": "反馈 · 3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41222,
+                "renderContext": "text",
+                "start": 41220
+              }
+            ],
+            "sourceText": "动效",
+            "type": "text"
+          },
+          {
+            "id": "path",
+            "inputPath": "container.path",
+            "label": "容器 · 路径",
+            "maxChars": 21,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41764,
+                "renderContext": "text",
+                "start": 41747
+              }
+            ],
+            "sourceText": "adu-motion-video/",
+            "type": "text"
+          },
+          {
+            "id": "name",
+            "inputPath": "container.name",
+            "label": "容器 · 名称",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41824,
+                "renderContext": "text",
+                "start": 41819
+              }
+            ],
+            "sourceText": "skill",
+            "type": "text"
+          },
+          {
+            "id": "old-version",
+            "inputPath": "versions.before",
+            "label": "版本 · 变化前",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41932,
+                "renderContext": "text",
+                "start": 41928
+              },
+              {
+                "end": 42711,
+                "renderContext": "text",
+                "start": 42707
+              }
+            ],
+            "sourceText": "v1.0",
+            "type": "text"
+          },
+          {
+            "id": "new-version",
+            "inputPath": "versions.after",
+            "label": "版本 · 变化后",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42702,
+                "renderContext": "text",
+                "start": 42692
+              }
+            ],
+            "sourceText": "v1.1 · 已更新",
+            "type": "dynamicText"
+          },
+          {
+            "id": "badge",
+            "inputPath": "updateBadge",
+            "label": "升级标签",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42753,
+                "renderContext": "text",
+                "start": 42746
+              }
+            ],
+            "sourceText": "UPDATED",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 129.17,
+          "start": 121.83
+        },
+        "sourceBlockSha256": "f3c0e803a2f332af66f39173f36bbc383a7dbfc7e6e05a53182a5cc8f95a8acc",
+        "sourceCodeFile": "units/feedback-to-update-natural-end.js",
+        "sourceRevision": "da3c1de9239dcc5b2cd7bbbe065fe892442b46f1e88f0128d61ec3889cea75b8",
+        "title": "三条反馈 → 汇入容器 → 版本升级",
+        "variantOf": "feedback-to-update"
+      },
+      "code": "a17adc27025bacadff8275e14b5d9ce2af7563c3718407306984cebcd7917ab6",
+      "model": {
+        "end": 2212,
+        "frameCount": 440,
+        "height": 1080,
+        "id": "feedback-to-update-natural-end",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "vivid-sticker-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u5p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "反馈 — 方法迭代"
+          },
+          {
+            "inputPath": "title",
+            "key": "u5p2",
+            "label": "标题",
+            "maxLength": 16,
+            "slot": "title",
+            "type": "text",
+            "value": "收集反馈，改进方法"
+          },
+          {
+            "inputPath": "feedback.0",
+            "key": "u5p3",
+            "label": "反馈 · 1",
+            "maxLength": 6,
+            "slot": "feedback-0",
+            "type": "text",
+            "value": "清晰度"
+          },
+          {
+            "inputPath": "feedback.1",
+            "key": "u5p4",
+            "label": "反馈 · 2",
+            "maxLength": 6,
+            "slot": "feedback-1",
+            "type": "text",
+            "value": "覆盖面"
+          },
+          {
+            "inputPath": "feedback.2",
+            "key": "u5p5",
+            "label": "反馈 · 3",
+            "maxLength": 6,
+            "slot": "feedback-2",
+            "type": "text",
+            "value": "节奏感"
+          },
+          {
+            "inputPath": "container.path",
+            "key": "u5p6",
+            "label": "容器 · 路径",
+            "maxLength": 21,
+            "slot": "path",
+            "type": "text",
+            "value": "guide/"
+          },
+          {
+            "inputPath": "container.name",
+            "key": "u5p7",
+            "label": "容器 · 名称",
+            "maxLength": 10,
+            "slot": "name",
+            "type": "text",
+            "value": "制作手册"
+          },
+          {
+            "inputPath": "versions.before",
+            "key": "u5p8",
+            "label": "版本 · 变化前",
+            "maxLength": 10,
+            "slot": "old-version",
+            "type": "text",
+            "value": "v1"
+          },
+          {
+            "inputPath": "versions.after",
+            "key": "u5p9",
+            "label": "版本 · 变化后",
+            "maxLength": 10,
+            "slot": "new-version",
+            "type": "text",
+            "value": "v2 · 已更新"
+          },
+          {
+            "inputPath": "updateBadge",
+            "key": "u5p10",
+            "label": "升级标签",
+            "maxLength": 8,
+            "slot": "badge",
+            "type": "text",
+            "value": "REVISED"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#FF8A1F"
+          }
+        ],
+        "source": {
+          "end": 129.17,
+          "start": 121.83
+        },
+        "start": 1772,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 4
+    },
+    "keyword-to-conclusion": {
+      "bindings": {
+        "audioTailSupport": {
+          "basis": "reviewed native source SFX at unchanged protected action speed",
+          "generatorContractSha256": "a51e314dd7a19ed4ba341546ba1d7628c083532ff2315bff73173ee9bad0e049",
+          "minimumFollowingSourceFrames": 0,
+          "reverbSeconds": 0.9
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 50.9,
+            "id": "keyword-0",
+            "kind": "keyword-0",
+            "required": true
+          },
+          {
+            "at": 52.47,
+            "id": "keyword-1",
+            "kind": "keyword-1",
+            "required": true
+          },
+          {
+            "at": 53.9,
+            "id": "keyword-2",
+            "kind": "keyword-2",
+            "required": true
+          },
+          {
+            "at": 54.6,
+            "id": "keyword-3",
+            "kind": "keyword-3",
+            "required": true
+          },
+          {
+            "at": 55.33,
+            "id": "keyword-4",
+            "kind": "keyword-4",
+            "required": true
+          },
+          {
+            "at": 56.1,
+            "id": "keyword-5",
+            "kind": "keyword-5",
+            "required": true
+          },
+          {
+            "at": 57.03,
+            "id": "conclusion",
+            "kind": "conclusion",
+            "required": true
+          }
+        ],
+        "id": "keyword-to-conclusion",
+        "inputExample": {
+          "chapter": "// 方法 — 从输入到成果",
+          "conclusion": {
+            "prefix": "最终",
+            "title": "让方法可复用"
+          },
+          "keywords": [
+            "输入",
+            "理解",
+            "提炼",
+            "复用",
+            "核验",
+            "交付"
+          ]
+        },
+        "limits": [
+          "Fixed cardinality; new quantities require another reviewed group.",
+          "Full source motion window is protected; shorter durations refuse.",
+          "All text and media must belong to this episode.",
+          "New content and portrait AV acceptance pending."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 484,
+        "motionWindows": [
+          {
+            "end": 58.93,
+            "id": "complete-authored-performance",
+            "start": 50.87
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vivid-sticker/extract.py",
+          "adapterSha256": "114db3fe840c9ca99efefb18b78bb09ce0a781bca560be9f2444645173878b96",
+          "helperSha256": "c6ea27d9f86de93645da7eb505be43ca75477f1114e5f6728be25220e8c0b139",
+          "initialTalkKey": "tkKey(44.63, 'RS', .6);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "no source voice envelope consumed",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 420,
+            "start": 395
+          },
+          "sourceStatementSha256": "44cd2aa3dd04f7522a458481ba40f7303d8220fca4dd00ed2b5b87588a1fd053"
+        },
+        "requiresFaceTracking": true,
+        "role": "关键词递进 → 光环聚能 → 金色结论",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40987,
+                "renderContext": "text",
+                "start": 40976
+              }
+            ],
+            "sourceText": "// 09 — 讲清楚",
+            "type": "text"
+          },
+          {
+            "id": "keyword-0",
+            "inputPath": "keywords.0",
+            "label": "关键词 · 1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41833,
+                "renderContext": "text",
+                "start": 41830
+              }
+            ],
+            "sourceText": "讲清楚",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-1",
+            "inputPath": "keywords.1",
+            "label": "关键词 · 2",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41850,
+                "renderContext": "text",
+                "start": 41846
+              }
+            ],
+            "sourceText": "为什么？",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-2",
+            "inputPath": "keywords.2",
+            "label": "关键词 · 3",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41864,
+                "renderContext": "text",
+                "start": 41862
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-3",
+            "inputPath": "keywords.3",
+            "label": "关键词 · 4",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41885,
+                "renderContext": "text",
+                "start": 41876
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-4",
+            "inputPath": "keywords.4",
+            "label": "关键词 · 5",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41903,
+                "renderContext": "text",
+                "start": 41898
+              }
+            ],
+            "sourceText": "国产大模型",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword-5",
+            "inputPath": "keywords.5",
+            "label": "关键词 · 6",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41922,
+                "renderContext": "text",
+                "start": 41915
+              }
+            ],
+            "sourceText": "写 skill",
+            "type": "dynamicText"
+          },
+          {
+            "id": "prefix",
+            "inputPath": "conclusion.prefix",
+            "label": "结论 · 前缀",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42064,
+                "renderContext": "text",
+                "start": 42062
+              }
+            ],
+            "sourceText": "反而",
+            "type": "text"
+          },
+          {
+            "id": "conclusion",
+            "inputPath": "conclusion.title",
+            "label": "结论 · 标题",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 42294,
+                "renderContext": "text",
+                "start": 42289
+              }
+            ],
+            "sourceText": "更考验技术",
+            "type": "text"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 58.93,
+          "start": 50.87
+        },
+        "sourceBlockSha256": "4575bed5fb799126b1c8646a383f3c28798dfb9837765838d71f9597d660f52d",
+        "sourceCodeFile": "units/keyword-to-conclusion.js",
+        "sourceRevision": "da3c1de9239dcc5b2cd7bbbe065fe892442b46f1e88f0128d61ec3889cea75b8",
+        "title": "关键词递进 → 光环聚能 → 金色结论"
+      },
+      "code": "095ee872c035e2935b1c5ba4d90d2afe0ec116a0319d11ccc98ccd642be78286",
+      "model": {
+        "end": 484,
+        "frameCount": 484,
+        "height": 1080,
+        "id": "keyword-to-conclusion",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "vivid-sticker-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u1p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "方法 — 从输入到成果"
+          },
+          {
+            "inputPath": "keywords.0",
+            "key": "u1p2",
+            "label": "关键词 · 1",
+            "maxLength": 10,
+            "slot": "keyword-0",
+            "type": "text",
+            "value": "输入"
+          },
+          {
+            "inputPath": "keywords.1",
+            "key": "u1p3",
+            "label": "关键词 · 2",
+            "maxLength": 10,
+            "slot": "keyword-1",
+            "type": "text",
+            "value": "理解"
+          },
+          {
+            "inputPath": "keywords.2",
+            "key": "u1p4",
+            "label": "关键词 · 3",
+            "maxLength": 10,
+            "slot": "keyword-2",
+            "type": "text",
+            "value": "提炼"
+          },
+          {
+            "inputPath": "keywords.3",
+            "key": "u1p5",
+            "label": "关键词 · 4",
+            "maxLength": 10,
+            "slot": "keyword-3",
+            "type": "text",
+            "value": "复用"
+          },
+          {
+            "inputPath": "keywords.4",
+            "key": "u1p6",
+            "label": "关键词 · 5",
+            "maxLength": 10,
+            "slot": "keyword-4",
+            "type": "text",
+            "value": "核验"
+          },
+          {
+            "inputPath": "keywords.5",
+            "key": "u1p7",
+            "label": "关键词 · 6",
+            "maxLength": 10,
+            "slot": "keyword-5",
+            "type": "text",
+            "value": "交付"
+          },
+          {
+            "inputPath": "conclusion.prefix",
+            "key": "u1p8",
+            "label": "结论 · 前缀",
+            "maxLength": 6,
+            "slot": "prefix",
+            "type": "text",
+            "value": "最终"
+          },
+          {
+            "inputPath": "conclusion.title",
+            "key": "u1p9",
+            "label": "结论 · 标题",
+            "maxLength": 10,
+            "slot": "conclusion",
+            "type": "text",
+            "value": "让方法可复用"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#FF8A1F"
+          }
+        ],
+        "source": {
+          "end": 58.93,
+          "start": 50.87
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    },
+    "prepared-to-reuse": {
+      "bindings": {
+        "audioTailSupport": {
+          "basis": "reviewed native source SFX at unchanged protected action speed",
+          "generatorContractSha256": "a51e314dd7a19ed4ba341546ba1d7628c083532ff2315bff73173ee9bad0e049",
+          "minimumFollowingSourceFrames": 73,
+          "reverbSeconds": 0.9
+        },
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "completed payoff; next group establishes its own state",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 101.55,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 103.23,
+            "id": "creator-0",
+            "kind": "creator-0",
+            "required": true
+          },
+          {
+            "at": 103.43,
+            "id": "creator-1",
+            "kind": "creator-1",
+            "required": true
+          },
+          {
+            "at": 103.9,
+            "id": "giver",
+            "kind": "giver",
+            "required": true
+          },
+          {
+            "at": 104.6,
+            "id": "object",
+            "kind": "object",
+            "required": true
+          },
+          {
+            "at": 105.77,
+            "id": "transfer",
+            "kind": "transfer",
+            "required": true
+          },
+          {
+            "at": 105.9,
+            "id": "receivers",
+            "kind": "receivers",
+            "required": true
+          },
+          {
+            "at": 106.6,
+            "id": "arrival",
+            "kind": "arrival",
+            "required": true
+          },
+          {
+            "at": 107.91,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          }
+        ],
+        "id": "prepared-to-reuse",
+        "inputExample": {
+          "chapter": "// 交接 — 方法共享",
+          "confirmation": "共同复用 ✓",
+          "creatorBadge": "共同准备",
+          "creators": [
+            "设计组",
+            "工程组"
+          ],
+          "illustrations": {
+            "giver": "",
+            "receiver": "",
+            "transfer": ""
+          },
+          "receivers": [
+            "讲师",
+            "学员",
+            "助教"
+          ],
+          "title": "把成果交出去",
+          "transferLabel": "任务手册"
+        },
+        "limits": [
+          "Fixed cardinality; new quantities require another reviewed group.",
+          "Full source motion window is protected; shorter durations refuse.",
+          "All text and media must belong to this episode.",
+          "New content and portrait AV acceptance pending."
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 73,
+        "minFrames": 424,
+        "motionWindows": [
+          {
+            "end": 108.6,
+            "id": "complete-authored-performance",
+            "start": 101.53
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vivid-sticker/extract.py",
+          "adapterSha256": "114db3fe840c9ca99efefb18b78bb09ce0a781bca560be9f2444645173878b96",
+          "helperSha256": "c6ea27d9f86de93645da7eb505be43ca75477f1114e5f6728be25220e8c0b139",
+          "initialTalkKey": "tkKey(97.3, 'LC', .6);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "no source voice envelope consumed",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 613,
+            "start": 586
+          },
+          "sourceStatementSha256": "4c1cfb76482bb7431f50a6e0283d33f05f7911023108d5a4c60928c6684a4ae0"
+        },
+        "requiresFaceTracking": true,
+        "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40979,
+                "renderContext": "text",
+                "start": 40968
+              }
+            ],
+            "sourceText": "// 16 — 抄作业",
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "label": "标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41066,
+                "renderContext": "text",
+                "start": 41062
+              }
+            ],
+            "sourceText": "说直白点",
+            "type": "text"
+          },
+          {
+            "id": "creator-0",
+            "inputPath": "creators.0",
+            "label": "准备者 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41191,
+                "renderContext": "text",
+                "start": 41185
+              }
+            ],
+            "sourceText": "Claude",
+            "type": "text"
+          },
+          {
+            "id": "creator-1",
+            "inputPath": "creators.1",
+            "label": "准备者 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41225,
+                "renderContext": "text",
+                "start": 41220
+              }
+            ],
+            "sourceText": "Codex",
+            "type": "text"
+          },
+          {
+            "id": "badge",
+            "inputPath": "creatorBadge",
+            "label": "准备者标签",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41254,
+                "renderContext": "text",
+                "start": 41250
+              }
+            ],
+            "sourceText": "最新模型",
+            "type": "text"
+          },
+          {
+            "id": "object-label",
+            "inputPath": "transferLabel",
+            "label": "交接成果",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41491,
+                "renderContext": "text",
+                "start": 41481
+              }
+            ],
+            "sourceText": "作业 · skill",
+            "type": "text"
+          },
+          {
+            "id": "receiver-0",
+            "inputPath": "receivers.0",
+            "label": "接收者 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41690,
+                "renderContext": "text",
+                "start": 41688
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "receiver-1",
+            "inputPath": "receivers.1",
+            "label": "接收者 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41728,
+                "renderContext": "text",
+                "start": 41719
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "receiver-2",
+            "inputPath": "receivers.2",
+            "label": "接收者 · 3",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41765,
+                "renderContext": "text",
+                "start": 41757
+              }
+            ],
+            "sourceText": "DeepSeek",
+            "type": "text"
+          },
+          {
+            "id": "stamp",
+            "inputPath": "confirmation",
+            "label": "确认",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41879,
+                "renderContext": "text",
+                "start": 41874
+              }
+            ],
+            "sourceText": "抄作业 ✓",
+            "type": "text"
+          },
+          {
+            "id": "giver",
+            "inputPath": "illustrations.giver",
+            "label": "插图 · 提供方",
+            "required": true,
+            "sourceAsset": "assets/p_handover.png",
+            "type": "image"
+          },
+          {
+            "id": "transfer",
+            "inputPath": "illustrations.transfer",
+            "label": "插图 · 交接",
+            "required": true,
+            "sourceAsset": "assets/x_notebook.png",
+            "type": "image"
+          },
+          {
+            "id": "receiver",
+            "inputPath": "illustrations.receiver",
+            "label": "插图 · 接收方",
+            "required": true,
+            "sourceAsset": "assets/x_robot.png",
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 108.6,
+          "start": 101.53
+        },
+        "sourceBlockSha256": "3eb48eba79b8cc090aeaf356e82292343d9645a1a976bfeada15259f7c0cf4e5",
+        "sourceCodeFile": "units/prepared-to-reuse.js",
+        "sourceRevision": "da3c1de9239dcc5b2cd7bbbe065fe892442b46f1e88f0128d61ec3889cea75b8",
+        "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章"
+      },
+      "code": "71c91fbd69b24021e8035d2f874ff3c0c77dceda48100bfbf7f44c906f58e3c1",
+      "model": {
+        "end": 908,
+        "frameCount": 424,
+        "height": 1080,
+        "id": "prepared-to-reuse",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "vivid-sticker-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u2p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "交接 — 方法共享"
+          },
+          {
+            "inputPath": "title",
+            "key": "u2p2",
+            "label": "标题",
+            "maxLength": 12,
+            "slot": "title",
+            "type": "text",
+            "value": "把成果交出去"
+          },
+          {
+            "inputPath": "creators.0",
+            "key": "u2p3",
+            "label": "准备者 · 1",
+            "maxLength": 8,
+            "slot": "creator-0",
+            "type": "text",
+            "value": "设计组"
+          },
+          {
+            "inputPath": "creators.1",
+            "key": "u2p4",
+            "label": "准备者 · 2",
+            "maxLength": 8,
+            "slot": "creator-1",
+            "type": "text",
+            "value": "工程组"
+          },
+          {
+            "inputPath": "creatorBadge",
+            "key": "u2p5",
+            "label": "准备者标签",
+            "maxLength": 8,
+            "slot": "badge",
+            "type": "text",
+            "value": "共同准备"
+          },
+          {
+            "inputPath": "transferLabel",
+            "key": "u2p6",
+            "label": "交接成果",
+            "maxLength": 12,
+            "slot": "object-label",
+            "type": "text",
+            "value": "任务手册"
+          },
+          {
+            "inputPath": "receivers.0",
+            "key": "u2p7",
+            "label": "接收者 · 1",
+            "maxLength": 8,
+            "slot": "receiver-0",
+            "type": "text",
+            "value": "讲师"
+          },
+          {
+            "inputPath": "receivers.1",
+            "key": "u2p8",
+            "label": "接收者 · 2",
+            "maxLength": 8,
+            "slot": "receiver-1",
+            "type": "text",
+            "value": "学员"
+          },
+          {
+            "inputPath": "receivers.2",
+            "key": "u2p9",
+            "label": "接收者 · 3",
+            "maxLength": 8,
+            "slot": "receiver-2",
+            "type": "text",
+            "value": "助教"
+          },
+          {
+            "inputPath": "confirmation",
+            "key": "u2p10",
+            "label": "确认",
+            "maxLength": 10,
+            "slot": "stamp",
+            "type": "text",
+            "value": "共同复用 ✓"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#FF8A1F"
+          }
+        ],
+        "source": {
+          "end": 108.6,
+          "start": 101.53
+        },
+        "start": 484,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 1
+    },
+    "prepared-to-reuse-natural-end": {
+      "bindings": {
+        "audioTailSupport": {
+          "basis": "reviewed native source SFX at unchanged protected action speed",
+          "generatorContractSha256": "a51e314dd7a19ed4ba341546ba1d7628c083532ff2315bff73173ee9bad0e049",
+          "minimumFollowingSourceFrames": 73,
+          "reverbSeconds": 0.9
+        },
+        "authorship": "newly-authored-ending-extension; original action preserved; not original-source byte replay",
+        "boundaries": {
+          "entry": "explicit preceding presenter key; independent private host",
+          "exit": "independent terminal: same delivered object remains, presenters/captions use output time",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 101.55,
+            "id": "title",
+            "kind": "title",
+            "required": true
+          },
+          {
+            "at": 103.23,
+            "id": "creator-0",
+            "kind": "creator-0",
+            "required": true
+          },
+          {
+            "at": 103.43,
+            "id": "creator-1",
+            "kind": "creator-1",
+            "required": true
+          },
+          {
+            "at": 103.9,
+            "id": "giver",
+            "kind": "giver",
+            "required": true
+          },
+          {
+            "at": 104.6,
+            "id": "object",
+            "kind": "object",
+            "required": true
+          },
+          {
+            "at": 105.77,
+            "id": "transfer",
+            "kind": "transfer",
+            "required": true
+          },
+          {
+            "at": 105.9,
+            "id": "receivers",
+            "kind": "receivers",
+            "required": true
+          },
+          {
+            "at": 106.6,
+            "id": "arrival",
+            "kind": "arrival",
+            "required": true
+          },
+          {
+            "at": 107.91,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          }
+        ],
+        "id": "prepared-to-reuse-natural-end",
+        "inputExample": {
+          "chapter": "// 交接 — 方法共享",
+          "confirmation": "共同复用 ✓",
+          "creatorBadge": "共同准备",
+          "creators": [
+            "设计组",
+            "工程组"
+          ],
+          "illustrations": {
+            "giver": "",
+            "receiver": "",
+            "transfer": ""
+          },
+          "receivers": [
+            "讲师",
+            "学员",
+            "助教"
+          ],
+          "title": "把成果交出去",
+          "transferLabel": "任务手册"
+        },
+        "limits": [
+          "Fixed cardinality; new quantities require another reviewed group.",
+          "Full source motion window is protected; shorter durations refuse.",
+          "All text and media must belong to this episode.",
+          "New content and portrait AV acceptance pending."
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 514,
+        "motionWindows": [
+          {
+            "end": 108.6,
+            "id": "complete-authored-performance",
+            "start": 101.53
+          },
+          {
+            "end": 109.19999999999999,
+            "id": "terminal-settle",
+            "start": 108.6
+          },
+          {
+            "end": 110.1,
+            "id": "terminal-balance",
+            "start": 109.64999999999999
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vivid-sticker/extract.py",
+          "adapterSha256": "114db3fe840c9ca99efefb18b78bb09ce0a781bca560be9f2444645173878b96",
+          "helperSha256": "c6ea27d9f86de93645da7eb505be43ca75477f1114e5f6728be25220e8c0b139",
+          "initialTalkKey": "tkKey(97.3, 'LC', .6);",
+          "ports": [
+            "private DOM/Scene/canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock geometry and chapter",
+            "native transition plane hook",
+            "no source voice envelope consumed",
+            "source SFX forwarded once",
+            "explicit owner texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 613,
+            "start": 586
+          },
+          "sourceStatementSha256": "4c1cfb76482bb7431f50a6e0283d33f05f7911023108d5a4c60928c6684a4ae0"
+        },
+        "requiresFaceTracking": true,
+        "role": "两位准备者 → 成果交接 → 三位接收者 → 盖章; reviewed reading and independent terminal composition",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "label": "章节",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 40979,
+                "renderContext": "text",
+                "start": 40968
+              }
+            ],
+            "sourceText": "// 16 — 抄作业",
+            "type": "text"
+          },
+          {
+            "id": "title",
+            "inputPath": "title",
+            "label": "标题",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41066,
+                "renderContext": "text",
+                "start": 41062
+              }
+            ],
+            "sourceText": "说直白点",
+            "type": "text"
+          },
+          {
+            "id": "creator-0",
+            "inputPath": "creators.0",
+            "label": "准备者 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41191,
+                "renderContext": "text",
+                "start": 41185
+              }
+            ],
+            "sourceText": "Claude",
+            "type": "text"
+          },
+          {
+            "id": "creator-1",
+            "inputPath": "creators.1",
+            "label": "准备者 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41225,
+                "renderContext": "text",
+                "start": 41220
+              }
+            ],
+            "sourceText": "Codex",
+            "type": "text"
+          },
+          {
+            "id": "badge",
+            "inputPath": "creatorBadge",
+            "label": "准备者标签",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41254,
+                "renderContext": "text",
+                "start": 41250
+              }
+            ],
+            "sourceText": "最新模型",
+            "type": "text"
+          },
+          {
+            "id": "object-label",
+            "inputPath": "transferLabel",
+            "label": "交接成果",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41491,
+                "renderContext": "text",
+                "start": 41481
+              }
+            ],
+            "sourceText": "作业 · skill",
+            "type": "text"
+          },
+          {
+            "id": "receiver-0",
+            "inputPath": "receivers.0",
+            "label": "接收者 · 1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41690,
+                "renderContext": "text",
+                "start": 41688
+              }
+            ],
+            "sourceText": "豆包",
+            "type": "text"
+          },
+          {
+            "id": "receiver-1",
+            "inputPath": "receivers.1",
+            "label": "接收者 · 2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41728,
+                "renderContext": "text",
+                "start": 41719
+              }
+            ],
+            "sourceText": "WorkBuddy",
+            "type": "text"
+          },
+          {
+            "id": "receiver-2",
+            "inputPath": "receivers.2",
+            "label": "接收者 · 3",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41765,
+                "renderContext": "text",
+                "start": 41757
+              }
+            ],
+            "sourceText": "DeepSeek",
+            "type": "text"
+          },
+          {
+            "id": "stamp",
+            "inputPath": "confirmation",
+            "label": "确认",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 41879,
+                "renderContext": "text",
+                "start": 41874
+              }
+            ],
+            "sourceText": "抄作业 ✓",
+            "type": "text"
+          },
+          {
+            "id": "giver",
+            "inputPath": "illustrations.giver",
+            "label": "插图 · 提供方",
+            "required": true,
+            "sourceAsset": "assets/p_handover.png",
+            "type": "image"
+          },
+          {
+            "id": "transfer",
+            "inputPath": "illustrations.transfer",
+            "label": "插图 · 交接",
+            "required": true,
+            "sourceAsset": "assets/x_notebook.png",
+            "type": "image"
+          },
+          {
+            "id": "receiver",
+            "inputPath": "illustrations.receiver",
+            "label": "插图 · 接收方",
+            "required": true,
+            "sourceAsset": "assets/x_robot.png",
+            "type": "image"
+          },
+          {
+            "id": "presenter",
+            "label": "本期口播 · 本期口播",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "label": "图片 · 纹理素材",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 110.1,
+          "start": 101.53
+        },
+        "sourceBlockSha256": "bd745e6ee176f2d4e11ef5e8ff5bf7dfdca4c11440f3e7916b5d0c0c6cccc299",
+        "sourceCodeFile": "units/prepared-to-reuse-natural-end.js",
+        "sourceRevision": "da3c1de9239dcc5b2cd7bbbe065fe892442b46f1e88f0128d61ec3889cea75b8",
+        "title": "两位准备者 → 成果交接 → 三位接收者 → 盖章",
+        "variantOf": "prepared-to-reuse"
+      },
+      "code": "91b78555648d63bd0594ef98dd58f57be7825d723543b41e983df90ea17305af",
+      "model": {
+        "end": 1772,
+        "frameCount": 514,
+        "height": 1080,
+        "id": "prepared-to-reuse-natural-end",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "vivid-sticker-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u4p1",
+            "label": "章节",
+            "maxLength": 18,
+            "slot": "chapter",
+            "type": "text",
+            "value": "交接 — 方法共享"
+          },
+          {
+            "inputPath": "title",
+            "key": "u4p2",
+            "label": "标题",
+            "maxLength": 12,
+            "slot": "title",
+            "type": "text",
+            "value": "把成果交出去"
+          },
+          {
+            "inputPath": "creators.0",
+            "key": "u4p3",
+            "label": "准备者 · 1",
+            "maxLength": 8,
+            "slot": "creator-0",
+            "type": "text",
+            "value": "设计组"
+          },
+          {
+            "inputPath": "creators.1",
+            "key": "u4p4",
+            "label": "准备者 · 2",
+            "maxLength": 8,
+            "slot": "creator-1",
+            "type": "text",
+            "value": "工程组"
+          },
+          {
+            "inputPath": "creatorBadge",
+            "key": "u4p5",
+            "label": "准备者标签",
+            "maxLength": 8,
+            "slot": "badge",
+            "type": "text",
+            "value": "共同准备"
+          },
+          {
+            "inputPath": "transferLabel",
+            "key": "u4p6",
+            "label": "交接成果",
+            "maxLength": 12,
+            "slot": "object-label",
+            "type": "text",
+            "value": "任务手册"
+          },
+          {
+            "inputPath": "receivers.0",
+            "key": "u4p7",
+            "label": "接收者 · 1",
+            "maxLength": 8,
+            "slot": "receiver-0",
+            "type": "text",
+            "value": "讲师"
+          },
+          {
+            "inputPath": "receivers.1",
+            "key": "u4p8",
+            "label": "接收者 · 2",
+            "maxLength": 8,
+            "slot": "receiver-1",
+            "type": "text",
+            "value": "学员"
+          },
+          {
+            "inputPath": "receivers.2",
+            "key": "u4p9",
+            "label": "接收者 · 3",
+            "maxLength": 8,
+            "slot": "receiver-2",
+            "type": "text",
+            "value": "助教"
+          },
+          {
+            "inputPath": "confirmation",
+            "key": "u4p10",
+            "label": "确认",
+            "maxLength": 10,
+            "slot": "stamp",
+            "type": "text",
+            "value": "共同复用 ✓"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#FF8A1F"
+          }
+        ],
+        "source": {
+          "end": 110.1,
+          "start": 101.53
+        },
+        "start": 1258,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 3
+    }
+  },
+  "version": "0.2.0-candidate"
+}

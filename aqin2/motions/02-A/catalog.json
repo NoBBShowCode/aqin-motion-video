@@ -1,0 +1,1340 @@
+{
+  "manifest": {
+    "collections": [
+      "纸面透视讲解"
+    ],
+    "legacyAliases": [
+      "#02",
+      "#02-A",
+      "#纸面透视",
+      "#纸面透视讲解"
+    ],
+    "packageId": "02-A",
+    "schema": "motion-package-v1",
+    "sourceFormat": "aqin-components/2",
+    "tags": [
+      "纸面透视",
+      "纸面天平"
+    ],
+    "title": "纸面天平",
+    "units": [
+      {
+        "audio": {
+          "mode": "source-remap",
+          "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+          "tailPolicy": "preserve"
+        },
+        "boundaries": {
+          "connection": "self-contained continuation; other connections unverified",
+          "entry": "retains source presenter return, question and balance entrance",
+          "exit": "includes all three recap confirmations, ball trail and release",
+          "openingPresenterDelaySeconds": 0.37
+        },
+        "cardinality": {
+          "opposition": {
+            "max": 2,
+            "min": 2
+          },
+          "steps": {
+            "max": 3,
+            "min": 3
+          }
+        },
+        "cueRoles": {
+          "illustration": "illustration",
+          "steps": "steps",
+          "value": "value"
+        },
+        "cues": [
+          {
+            "at": 17.7,
+            "id": "value",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 20.6,
+            "id": "illustration",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 23.43,
+            "id": "steps",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "effects": [
+          "paper-balance",
+          "illustration-reveal",
+          "three-step-confirmation",
+          "ball-release"
+        ],
+        "energy": 2,
+        "entry": {
+          "mode": "independent"
+        },
+        "exit": {},
+        "fields": [
+          {
+            "id": "presenter",
+            "inputPath": "presenterLabel",
+            "maxChars": 20,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "context",
+            "inputPath": "context",
+            "maxChars": 18,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "lead-0",
+            "inputPath": "opposition.leftLead",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "lead-1",
+            "inputPath": "opposition.rightLead",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "left",
+            "inputPath": "opposition.left",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "subject",
+            "inputPath": "opposition.subject",
+            "maxChars": 6,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "right",
+            "inputPath": "opposition.right",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "right-scale",
+            "inputPath": "opposition.rightShort",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "heading",
+            "inputPath": "value.heading",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "lead",
+            "inputPath": "value.lead",
+            "maxChars": 3,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "value",
+            "inputPath": "value.label",
+            "maxChars": 8,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "annotation",
+            "inputPath": "annotation",
+            "maxChars": 12,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "step-summary",
+            "inputPath": "stepSummary",
+            "maxChars": 34,
+            "mustChange": true,
+            "required": true,
+            "type": "text"
+          },
+          {
+            "id": "illustration",
+            "inputPath": "illustration",
+            "required": true,
+            "type": "image"
+          }
+        ],
+        "intents": [
+          "tension-value-steps"
+        ],
+        "level": "L2",
+        "manifestDigest": "ca0879b939d8ddd5bba185878ea89056e25946ff00a4b049761e224c9a75865c",
+        "maturity": "candidate",
+        "maxFrames": 1070,
+        "minFollowingFrames": 0,
+        "minFrames": 710,
+        "motionWindows": [
+          {
+            "end": 14.9,
+            "start": 13.73
+          },
+          {
+            "end": 17.6,
+            "start": 15.4
+          },
+          {
+            "end": 18.1,
+            "start": 17.7
+          },
+          {
+            "end": 20.1,
+            "start": 19.7
+          },
+          {
+            "end": 21.0,
+            "start": 20.6
+          },
+          {
+            "end": 22.0,
+            "start": 21.3
+          },
+          {
+            "end": 25.57,
+            "start": 23.43
+          }
+        ],
+        "profileDigest": "50453ee2a686cec155baa884c75b67d636b64efc02c11f25e4d214f558cb2839",
+        "requiredPhases": [
+          "tension",
+          "value",
+          "illustration",
+          "steps"
+        ],
+        "reviewStatus": "code-reviewed",
+        "role": "表面矛盾 → 实际用途 → 可执行三步",
+        "sceneId": "apparent-tension-to-value",
+        "selection": "paper-balance@1.1.1-candidate",
+        "source": {
+          "end": 25.57,
+          "start": 13.73
+        },
+        "sourceBlockSha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+        "sourceEvidence": {
+          "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+          "boundaryBasis": {
+            "connection": "self-contained continuation; other connections unverified",
+            "entry": "retains source presenter return, question and balance entrance",
+            "exit": "includes all three recap confirmations, ball trail and release",
+            "openingPresenterDelaySeconds": 0.37
+          },
+          "code": "units/apparent-tension-to-value.js",
+          "role": "表面矛盾 → 实际用途 → 可执行三步"
+        },
+        "sourceFrames": 710,
+        "splitPolicy": {
+          "mode": "atomic",
+          "reason": "天平左右矛盾、重心转向实际价值、插图与三步确认共用纸面空间；小球尾迹和释放位于完整组末尾，不能在回顾前截断。"
+        },
+        "stableLandscape": {
+          "audio": {
+            "mode": "source-remap",
+            "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+            "tailPolicy": "preserve"
+          },
+          "boundaries": {
+            "connection": "self-contained continuation; other connections unverified",
+            "entry": "retains source presenter return, question and balance entrance",
+            "exit": "includes all three recap confirmations, ball trail and release",
+            "openingPresenterDelaySeconds": 0.37
+          },
+          "cardinality": {
+            "opposition": {
+              "max": 2,
+              "min": 2
+            },
+            "steps": {
+              "max": 3,
+              "min": 3
+            }
+          },
+          "cueRoles": {
+            "illustration": "illustration",
+            "steps": "steps",
+            "value": "value"
+          },
+          "cues": [
+            {
+              "at": 17.7,
+              "id": "value",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 20.6,
+              "id": "illustration",
+              "kind": "semantic",
+              "required": true
+            },
+            {
+              "at": 23.43,
+              "id": "steps",
+              "kind": "semantic",
+              "required": true
+            }
+          ],
+          "effects": [
+            "paper-balance",
+            "illustration-reveal",
+            "three-step-confirmation",
+            "ball-release"
+          ],
+          "energy": 2,
+          "entry": {
+            "mode": "independent"
+          },
+          "exit": {},
+          "fields": [
+            {
+              "id": "presenter",
+              "inputPath": "presenterLabel",
+              "maxChars": 20,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "context",
+              "inputPath": "context",
+              "maxChars": 18,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "lead-0",
+              "inputPath": "opposition.leftLead",
+              "maxChars": 3,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "lead-1",
+              "inputPath": "opposition.rightLead",
+              "maxChars": 3,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "left",
+              "inputPath": "opposition.left",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "subject",
+              "inputPath": "opposition.subject",
+              "maxChars": 6,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "right",
+              "inputPath": "opposition.right",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "right-scale",
+              "inputPath": "opposition.rightShort",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "heading",
+              "inputPath": "value.heading",
+              "maxChars": 12,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "lead",
+              "inputPath": "value.lead",
+              "maxChars": 3,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "value",
+              "inputPath": "value.label",
+              "maxChars": 8,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "annotation",
+              "inputPath": "annotation",
+              "maxChars": 12,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "step-0",
+              "inputPath": "steps.0.label",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "step-1",
+              "inputPath": "steps.1.label",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "step-2",
+              "inputPath": "steps.2.label",
+              "maxChars": 4,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "step-summary",
+              "inputPath": "stepSummary",
+              "maxChars": 34,
+              "mustChange": true,
+              "required": true,
+              "type": "text"
+            },
+            {
+              "id": "illustration",
+              "inputPath": "illustration",
+              "required": true,
+              "type": "image"
+            }
+          ],
+          "intents": [
+            "tension-value-steps"
+          ],
+          "level": "L2",
+          "manifestDigest": "f988596b7351fbdfdc06d541efcfb4bd49d29dbb20c7da1af1959f874fe36829",
+          "maturity": "stable",
+          "maxFrames": 1070,
+          "minFollowingFrames": 0,
+          "minFrames": 710,
+          "motionWindows": [
+            {
+              "end": 14.9,
+              "start": 13.73
+            },
+            {
+              "end": 17.6,
+              "start": 15.4
+            },
+            {
+              "end": 18.1,
+              "start": 17.7
+            },
+            {
+              "end": 20.1,
+              "start": 19.7
+            },
+            {
+              "end": 21.0,
+              "start": 20.6
+            },
+            {
+              "end": 22.0,
+              "start": 21.3
+            },
+            {
+              "end": 25.57,
+              "start": 23.43
+            }
+          ],
+          "profileDigest": "2c07d2a0c9c66c99b435029c68ee5dc8ec6790aeeb5338ee9f11e6e495ed51cd",
+          "requiredPhases": [
+            "tension",
+            "value",
+            "illustration",
+            "steps"
+          ],
+          "reviewStatus": "code-reviewed",
+          "role": "表面矛盾 → 实际用途 → 可执行三步",
+          "sceneId": "apparent-tension-to-value",
+          "selection": "paper-balance@1.0.0",
+          "source": {
+            "end": 25.57,
+            "start": 13.73
+          },
+          "sourceBlockSha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+          "sourceEvidence": {
+            "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+            "boundaryBasis": {
+              "connection": "self-contained continuation; other connections unverified",
+              "entry": "retains source presenter return, question and balance entrance",
+              "exit": "includes all three recap confirmations, ball trail and release",
+              "openingPresenterDelaySeconds": 0.37
+            },
+            "code": "units/apparent-tension-to-value.js",
+            "role": "表面矛盾 → 实际用途 → 可执行三步"
+          },
+          "sourceFrames": 710,
+          "splitPolicy": {
+            "mode": "atomic",
+            "reason": "天平左右矛盾、重心转向实际价值、插图与三步确认共用纸面空间；小球尾迹和释放位于完整组末尾，不能在回顾前截断。"
+          },
+          "title": "表面矛盾 → 实际用途 → 可执行三步",
+          "validation": {
+            "independentUse": "not required for this single-group increment; no full-route claim",
+            "limits": [
+              "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+              "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+              "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+              "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+              "One narrative group only, with approximately 0.37 seconds of source presenter entry; not a full-route or whole-source release."
+            ],
+            "review": "review.json",
+            "scope": "group",
+            "sourceAndNewContent": "owner-accepted"
+          }
+        },
+        "title": "表面矛盾 → 实际用途 → 可执行三步",
+        "unitId": "02-A:apparent-tension-to-value",
+        "validation": {
+          "episodeAudiovisual": "not-performed",
+          "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+          "review": "review.json",
+          "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+          "status": "candidate"
+        },
+        "variants": {
+          "landscape": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "self-contained continuation; other connections unverified",
+              "entry": "retains source presenter return, question and balance entrance",
+              "exit": "includes all three recap confirmations, ball trail and release",
+              "openingPresenterDelaySeconds": 0.37
+            },
+            "cardinality": {
+              "opposition": {
+                "max": 2,
+                "min": 2
+              },
+              "steps": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "illustration": "illustration",
+              "steps": "steps",
+              "value": "value"
+            },
+            "cues": [
+              {
+                "at": 17.7,
+                "id": "value",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 20.6,
+                "id": "illustration",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 23.43,
+                "id": "steps",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "paper-balance",
+              "illustration-reveal",
+              "three-step-confirmation",
+              "ball-release"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "context",
+                "inputPath": "context",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead-0",
+                "inputPath": "opposition.leftLead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead-1",
+                "inputPath": "opposition.rightLead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "left",
+                "inputPath": "opposition.left",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "subject",
+                "inputPath": "opposition.subject",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right",
+                "inputPath": "opposition.right",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right-scale",
+                "inputPath": "opposition.rightShort",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "heading",
+                "inputPath": "value.heading",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead",
+                "inputPath": "value.lead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "value",
+                "inputPath": "value.label",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "annotation",
+                "inputPath": "annotation",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-summary",
+                "inputPath": "stepSummary",
+                "maxChars": 34,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "illustration",
+                "inputPath": "illustration",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "tension-value-steps"
+            ],
+            "level": "L2",
+            "manifestDigest": "f988596b7351fbdfdc06d541efcfb4bd49d29dbb20c7da1af1959f874fe36829",
+            "maturity": "stable",
+            "maxFrames": 1070,
+            "minFollowingFrames": 0,
+            "minFrames": 710,
+            "motionWindows": [
+              {
+                "end": 14.9,
+                "start": 13.73
+              },
+              {
+                "end": 17.6,
+                "start": 15.4
+              },
+              {
+                "end": 18.1,
+                "start": 17.7
+              },
+              {
+                "end": 20.1,
+                "start": 19.7
+              },
+              {
+                "end": 21.0,
+                "start": 20.6
+              },
+              {
+                "end": 22.0,
+                "start": 21.3
+              },
+              {
+                "end": 25.57,
+                "start": 23.43
+              }
+            ],
+            "profileDigest": "2c07d2a0c9c66c99b435029c68ee5dc8ec6790aeeb5338ee9f11e6e495ed51cd",
+            "requiredPhases": [
+              "tension",
+              "value",
+              "illustration",
+              "steps"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "表面矛盾 → 实际用途 → 可执行三步",
+            "sceneId": "apparent-tension-to-value",
+            "selection": "paper-balance@1.0.0",
+            "source": {
+              "end": 25.57,
+              "start": 13.73
+            },
+            "sourceBlockSha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "self-contained continuation; other connections unverified",
+                "entry": "retains source presenter return, question and balance entrance",
+                "exit": "includes all three recap confirmations, ball trail and release",
+                "openingPresenterDelaySeconds": 0.37
+              },
+              "code": "units/apparent-tension-to-value.js",
+              "role": "表面矛盾 → 实际用途 → 可执行三步"
+            },
+            "sourceFrames": 710,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "天平左右矛盾、重心转向实际价值、插图与三步确认共用纸面空间；小球尾迹和释放位于完整组末尾，不能在回顾前截断。"
+            },
+            "title": "表面矛盾 → 实际用途 → 可执行三步",
+            "validation": {
+              "independentUse": "not required for this single-group increment; no full-route claim",
+              "limits": [
+                "Only the listed recipes are released; other source intervals and candidate recipes retain their previous maturity.",
+                "Verified macOS, installed PingFang/SF Mono, 1920x1080 at 60fps; no Windows/Linux or alternate-font acceptance.",
+                "Human approval applies to the presented new films and short segments, not arbitrary future inputs.",
+                "Existing raster differences and source-authored entry timing remain disclosed; no automated audit result was overridden.",
+                "One narrative group only, with approximately 0.37 seconds of source presenter entry; not a full-route or whole-source release."
+              ],
+              "review": "review.json",
+              "scope": "group",
+              "sourceAndNewContent": "owner-accepted"
+            }
+          },
+          "portrait": {
+            "audio": {
+              "mode": "source-remap",
+              "notes": "保留源码小球碰撞、手写和确认等原动作音效的生成参数与尾音。公开包合成配乐是已披露的新配乐替代，不是原外部BGM；新组合仍须连续试听。",
+              "tailPolicy": "preserve"
+            },
+            "boundaries": {
+              "connection": "self-contained continuation; other connections unverified",
+              "entry": "retains source presenter return, question and balance entrance",
+              "exit": "includes all three recap confirmations, ball trail and release",
+              "openingPresenterDelaySeconds": 0.37
+            },
+            "cardinality": {
+              "opposition": {
+                "max": 2,
+                "min": 2
+              },
+              "steps": {
+                "max": 3,
+                "min": 3
+              }
+            },
+            "cueRoles": {
+              "illustration": "illustration",
+              "steps": "steps",
+              "value": "value"
+            },
+            "cues": [
+              {
+                "at": 17.7,
+                "id": "value",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 20.6,
+                "id": "illustration",
+                "kind": "semantic",
+                "required": true
+              },
+              {
+                "at": 23.43,
+                "id": "steps",
+                "kind": "semantic",
+                "required": true
+              }
+            ],
+            "effects": [
+              "paper-balance",
+              "illustration-reveal",
+              "three-step-confirmation",
+              "ball-release"
+            ],
+            "energy": 2,
+            "entry": {
+              "mode": "independent"
+            },
+            "exit": {},
+            "fields": [
+              {
+                "id": "presenter",
+                "inputPath": "presenterLabel",
+                "maxChars": 20,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "context",
+                "inputPath": "context",
+                "maxChars": 18,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead-0",
+                "inputPath": "opposition.leftLead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead-1",
+                "inputPath": "opposition.rightLead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "left",
+                "inputPath": "opposition.left",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "subject",
+                "inputPath": "opposition.subject",
+                "maxChars": 6,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right",
+                "inputPath": "opposition.right",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "right-scale",
+                "inputPath": "opposition.rightShort",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "heading",
+                "inputPath": "value.heading",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "lead",
+                "inputPath": "value.lead",
+                "maxChars": 3,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "value",
+                "inputPath": "value.label",
+                "maxChars": 8,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "annotation",
+                "inputPath": "annotation",
+                "maxChars": 12,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-0",
+                "inputPath": "steps.0.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-1",
+                "inputPath": "steps.1.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-2",
+                "inputPath": "steps.2.label",
+                "maxChars": 4,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "step-summary",
+                "inputPath": "stepSummary",
+                "maxChars": 34,
+                "mustChange": true,
+                "required": true,
+                "type": "text"
+              },
+              {
+                "id": "illustration",
+                "inputPath": "illustration",
+                "required": true,
+                "type": "image"
+              }
+            ],
+            "intents": [
+              "tension-value-steps"
+            ],
+            "level": "L2",
+            "manifestDigest": "ca0879b939d8ddd5bba185878ea89056e25946ff00a4b049761e224c9a75865c",
+            "maturity": "candidate",
+            "maxFrames": 1070,
+            "minFollowingFrames": 0,
+            "minFrames": 710,
+            "motionWindows": [
+              {
+                "end": 14.9,
+                "start": 13.73
+              },
+              {
+                "end": 17.6,
+                "start": 15.4
+              },
+              {
+                "end": 18.1,
+                "start": 17.7
+              },
+              {
+                "end": 20.1,
+                "start": 19.7
+              },
+              {
+                "end": 21.0,
+                "start": 20.6
+              },
+              {
+                "end": 22.0,
+                "start": 21.3
+              },
+              {
+                "end": 25.57,
+                "start": 23.43
+              }
+            ],
+            "profileDigest": "50453ee2a686cec155baa884c75b67d636b64efc02c11f25e4d214f558cb2839",
+            "requiredPhases": [
+              "tension",
+              "value",
+              "illustration",
+              "steps"
+            ],
+            "reviewStatus": "code-reviewed",
+            "role": "表面矛盾 → 实际用途 → 可执行三步",
+            "sceneId": "apparent-tension-to-value",
+            "selection": "paper-balance@1.1.1-candidate",
+            "source": {
+              "end": 25.57,
+              "start": 13.73
+            },
+            "sourceBlockSha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+            "sourceEvidence": {
+              "adjacencyValidation": "原已记录演出范围以包review为准；本profile不增加任意重排接缝或新文案验收。",
+              "boundaryBasis": {
+                "connection": "self-contained continuation; other connections unverified",
+                "entry": "retains source presenter return, question and balance entrance",
+                "exit": "includes all three recap confirmations, ball trail and release",
+                "openingPresenterDelaySeconds": 0.37
+              },
+              "code": "units/apparent-tension-to-value.js",
+              "role": "表面矛盾 → 实际用途 → 可执行三步"
+            },
+            "sourceFrames": 710,
+            "splitPolicy": {
+              "mode": "atomic",
+              "reason": "天平左右矛盾、重心转向实际价值、插图与三步确认共用纸面空间；小球尾迹和释放位于完整组末尾，不能在回顾前截断。"
+            },
+            "title": "表面矛盾 → 实际用途 → 可执行三步",
+            "validation": {
+              "episodeAudiovisual": "not-performed",
+              "portrait": "passed-synthetic-visible-geometry-565-catalog-seeks",
+              "review": "review.json",
+              "scope": "portrait geometry and inherited source timing; no new episode audiovisual acceptance",
+              "status": "candidate"
+            }
+          }
+        }
+      }
+    ],
+    "version": "1.1.1-candidate"
+  },
+  "releases": {
+    "paper-balance@1.0.0": {
+      "hash": "e0f98e6549da08b358618339f1e3a60316468fcfb204a735e7e2a94336d0ba73",
+      "path": "landscape"
+    },
+    "paper-balance@1.1.1-candidate": {
+      "hash": "4958f3f9147f0a43b32f362dbe9df9db388699ebd0f8d599781d1d5935dc31a8",
+      "path": "portrait"
+    }
+  },
+  "styles": {
+    "landscape": {
+      "brandPalette": {},
+      "colors": [
+        "#F4F2EC",
+        "#16181A",
+        "#22262a",
+        "#141618",
+        "#F6E7A6",
+        "#2FD3B4",
+        "#0d0f12",
+        "#1c1e22"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Anton'",
+          "'Caveat'",
+          "'Geist'",
+          "'Geist Mono'",
+          "Geist,-apple-system,'PingFang SC',sans-serif",
+          "Anton,Impact,sans-serif",
+          "-apple-system,'PingFang SC',sans-serif",
+          "Caveat,cursive",
+          "'Geist Mono',ui-monospace,monospace",
+          "Geist,-apple-system,sans-serif!important"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "fbe5c43983d4a583cd9c760a5c124451505dad21d9a74cd2ae957fd3f7358ac4",
+            "sourceFile": "Anton.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "594b089a80408340296b9ef2f5b589c8c752d1021994ab4707b202462a42249b",
+            "sourceFile": "Caveat.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-500.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-700.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+            "sourceFile": "GeistMono-normal-500.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          }
+        ]
+      },
+      "geometry": {
+        "height": 1080,
+        "name": "landscape",
+        "runtime": null,
+        "stylesheet": null,
+        "width": 1920
+      },
+      "material": [
+        "14px",
+        "0 18px 40px rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.05)",
+        "0 14px 30px rgba(0,0,0,.14)",
+        "3px",
+        "26px",
+        "0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff",
+        "30px",
+        "0 40px 90px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.2)",
+        "6px",
+        "20px"
+      ],
+      "readmeSha256": "1cf0f9f1a7b360d7e904f374025daa216fc72cca29c995093cebbd2b94c677a0",
+      "safeZones": {
+        "css": [
+          "\n.cam{overflow:hidden;border-radius:26px;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff}",
+          "\n.cam img{position:absolute;display:block}",
+          "\n.cam .lab{position:absolute;left:18px;top:14px;font:500 18px 'Geist Mono','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.55);padding:6px 14px;border-radius:30px;white-space:nowrap;z-index:2}",
+          "\n.cam .lab b{color:#2FD3B4}",
+          "\n\n/* Source caption geometry stays below the source portrait card. */\n.sz{padding:0 26px!important;line-height:1.22!important;-webkit-text-stroke:7px rgba(14,15,16,.95)!important}"
+        ],
+        "portraitDefault": null,
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    },
+    "portrait": {
+      "brandPalette": {},
+      "colors": [
+        "#F4F2EC",
+        "#16181A",
+        "#22262a",
+        "#141618",
+        "#F6E7A6",
+        "#2FD3B4",
+        "#0d0f12",
+        "#1c1e22"
+      ],
+      "fontPolicy": {
+        "fallback": "Noto Sans SC",
+        "families": [
+          "'Anton'",
+          "'Caveat'",
+          "'Geist'",
+          "'Geist Mono'",
+          "Geist,-apple-system,'PingFang SC',sans-serif",
+          "Anton,Impact,sans-serif",
+          "-apple-system,'PingFang SC',sans-serif",
+          "Caveat,cursive",
+          "'Geist Mono',ui-monospace,monospace",
+          "Geist,-apple-system,sans-serif!important"
+        ],
+        "mode": "preferred",
+        "recommended": [
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "fbe5c43983d4a583cd9c760a5c124451505dad21d9a74cd2ae957fd3f7358ac4",
+            "sourceFile": "Anton.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "594b089a80408340296b9ef2f5b589c8c752d1021994ab4707b202462a42249b",
+            "sourceFile": "Caveat.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-500.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "0c855f7567881c1f3c41738616d4274cea4afbd2bf6aa198be467aefc157ee6d",
+            "sourceFile": "Geist-normal-700.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          },
+          {
+            "license": "SIL-OFL-1.1",
+            "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+            "sourceFile": "GeistMono-normal-500.woff2",
+            "storage": "unmodified source WOFF2 embedded in CSS"
+          }
+        ]
+      },
+      "geometry": {
+        "height": 1920,
+        "name": "portrait",
+        "runtime": "portrait.js",
+        "stylesheet": "portrait.css",
+        "width": 1080
+      },
+      "material": [
+        "14px",
+        "0 18px 40px rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.05)",
+        "0 14px 30px rgba(0,0,0,.14)",
+        "3px",
+        "26px",
+        "0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff",
+        "30px",
+        "0 40px 90px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.2)",
+        "6px",
+        "20px"
+      ],
+      "readmeSha256": "a3d85521ca7c34ba3a4c013a3cfa77f30bc9890dd822aef921a233efa87a2310",
+      "safeZones": {
+        "css": [
+          "\n.cam{overflow:hidden;border-radius:26px;background:#111;box-shadow:0 30px 70px rgba(0,0,0,.28),0 0 0 6px #fff}",
+          "\n.cam img{position:absolute;display:block}",
+          "\n.cam .lab{position:absolute;left:18px;top:14px;font:500 18px 'Geist Mono','PingFang SC',monospace;color:#fff;background:rgba(10,10,10,.55);padding:6px 14px;border-radius:30px;white-space:nowrap;z-index:2}",
+          "\n.cam .lab b{color:#2FD3B4}",
+          "\n\n/* Source caption geometry stays below the source portrait card. */\n.sz{padding:0 26px!important;line-height:1.22!important;-webkit-text-stroke:7px rgba(14,15,16,.95)!important}",
+          "\n.native-subtitles{left:68px!important;right:68px!important;top:auto!important;bottom:110px!important;width:auto!important;max-width:944px!important}",
+          "\n.native-subtitles .sz{font-size:46px!important;line-height:1.28!important;white-space:normal!important}",
+          "\n.native-subtitles .se{font-size:30px!important;line-height:1.28!important;white-space:normal!important}"
+        ],
+        "portraitDefault": {
+          "bottomRatio": 0.18,
+          "leftRatio": 0.15,
+          "rightRatio": 0.15
+        },
+        "presenter": "presenter-face",
+        "subtitle": "subtitle-safe-zone"
+      }
+    }
+  }
+}

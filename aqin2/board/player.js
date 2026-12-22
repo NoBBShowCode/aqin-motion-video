@@ -1,5 +1,5 @@
-/* Run one reviewed 1.0 scene per instance. This also runs inside a pinned Layer B module.
-   All symbols and DOM queries stay local to that instance. */
+/* One project-local drawing. Its parent timeline supplies a local integer frame,
+   the media bindings and typed editable values. No project-level playback here. */
 function createPerformance(container,info,props,inputs={}) {
   const shadow=container.shadowRoot||container.attachShadow({mode:'open'});
   const {width,height,layout,pack,frameCount,source,id}=info;
@@ -76,14 +76,7 @@ function createPerformance(container,info,props,inputs={}) {
     stage.style.top=(container.clientHeight-height*scale)/2+'px';
   }
   fit();
-  /*LIB*/
-  const assignFrame=setFrame;
-  setFrame=(img,path)=>{
-    img.dataset.binding=/talk|presenter|face/.test(path)?'voice':'screen';
-    assignFrame(img,media(path));
-  };
-  /*RUNTIME*/
-  const ADU_PRESENTER=window.ADU_PRESENTER;
+  /*ART*/
   /*UNITS*/
   function replaceTokens(){
     const walker=owner.createTreeWalker(stage,NodeFilter.SHOW_TEXT);
@@ -94,8 +87,56 @@ function createPerformance(container,info,props,inputs={}) {
     }
   }
   replaceTokens();
-  window.MACRO_SOURCE_SFX.push(SFX.slice());
-  /*CLOCK*/
+  // The drawing is always a single scene. The outer timeline is responsible
+  // for ordering scenes and stretching holds. Never resample a cue's duration.
+  (() => {
+    if (SCENES.length!==1 || !Number.isInteger(frameCount) || frameCount<=0) throw Error('invalid drawing');
+    const scene=SCENES[0], world=$('world'), span=source.end-source.start;
+    const family=pack.includes('paper')?'paper':pack.includes('editorial')?'editorial':
+      pack.includes('console')?'instrument':pack.includes('showcase')?'depth':
+      pack.includes('sticker')?'sticker':pack.includes('kinetic')?'kinetic':'performance';
+    const counts=new Map();
+    for(const cue of SFX.splice(0)){
+      const time=cue.t;
+      const at=time>source.end ? frameCount+Math.round((time-source.end)*60)
+                               : Math.max(0,Math.round(frameCount*((time-source.start)/span)));
+      if(at>=frameCount)continue;
+      const key=JSON.stringify([time,cue.type,cue.d??null,cue.n??null]);
+      const n=counts.get(key)??0;
+      counts.set(key,n+1);
+      SFX.push({...cue,t:at/60,sourceAt:time,sceneInstanceId:id,
+        eventId:JSON.stringify([pack,id,key,n]),soundFamily:family});
+    }
+    SFX.sort((a,b)=>a.t-b.t);
+    window.END=frameCount/60;
+    window.PACK_NUMBERS=info.numbers;
+    window.MACRO_MEDIA_ALIAS={};
+    window.MACRO_VIDEO_CLOCKS=[];
+    scene.el.style.display='block';
+    window.renderAt=t=>{
+      if(!Number.isFinite(t))throw Error('invalid local time');
+      const frame=Math.min(frameCount-1,Math.max(0,Math.floor(t*60+1e-6)));
+      const stamp=lerp(source.start,source.end,frame/frameCount);
+      window.PACK_OUTPUT_TIME=window.MACRO_OUTPUT_T=frame/60;
+      window.MACRO_TEMPLATE_SOURCE_T=stamp;
+      scene.update(stamp);
+      for(const n of scene.el.querySelectorAll('[style]')){
+        const before=n.style.transform;
+        const after=before.replace(/(?:\s+scale\(0(?:,\s*0)?\)){2,}$/,' scale(0, 0)');
+        if(after!==before)n.style.transform=after;
+      }
+      const cam=scene.cam(stamp);
+      world.style.transform=cam?'translate('+(cam.sx||0).toFixed(2)+'px,'+(cam.sy||0).toFixed(2)+
+        'px) scale('+(cam.z||1).toFixed(4)+') translate('+(960-(cam.x||960)).toFixed(2)+
+        'px,'+(540-(cam.y||540)).toFixed(2)+'px)':'';
+      world.style.filter='';
+      scene.macroTransition?.({frame,fps:60,item:MACRO_PLAN.scenes[0],nextItem:null,nextScene:null});
+      window.OVERLAY?.(frame/60);
+    };
+    window.WALL_READY_COUNT=WALL.length;
+    window.READY=owner.fonts.ready.then(()=>window.renderAt(0));
+  })();
+
   /*LAYOUT*/
   const fill=()=>{
     for(const img of document.images){

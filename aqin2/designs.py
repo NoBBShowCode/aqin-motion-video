@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 from uuid import uuid4
 
-from .bridge import Bridge
+from .catalog import Catalog
 from .gateway import require
 from .core import ROOT
 from .packages import run_audit, valid_path
@@ -25,12 +25,12 @@ def matching_guide(lib,card,uid):
     if key==brandhouse.KEY and card.get("source")=="aqin2-brandhouse":
         from .brandhouse.board import recognize
         return recognize(lib,card,uid)
-    if (card.get("source")!="aqin-1.0" or key not in SERIES or cap["level"]!="L2"
+    if (card.get("source")!="aqin-components/2" or key not in SERIES or cap["level"]!="L2"
             or not uid or not uid.startswith(key+":")):
         return None
     size=cap["viewport"]
     layout="portrait" if size["height"]>size["width"] else "landscape"
-    bridge=Bridge(lib)
+    bridge=Catalog(lib)
     if not bridge.index.exists():
         return None
     units=[u["unitId"] for u in card["units"]]
@@ -130,7 +130,7 @@ def template_sheet(lib, key):
         typography = "立体标题与短问句分层展示，支柱标签和屋顶标题保持简短。"
         layouts = ["portrait"]
     else:
-        entry, manifest, _, variants, style = source_for(Bridge(lib), package, layout)
+        entry, manifest, _, variants, style = source_for(Catalog(lib), package, layout)
         code, units = compile_demo(entry, variants, layout)
         intro, typography = SERIES[package][1], TYPE[package]
         layouts = list(manifest["units"][0]["variants"])
@@ -188,11 +188,12 @@ def lookup(lib,key):
         return commerce.lookup(key["unitId"],key.get("layout","portrait"))
     if brandhouse.family(key.get("unitId")):
         return brandhouse.lookup(key["unitId"],key.get("layout","portrait"))
-    b=Bridge(lib)
+    b=Catalog(lib)
     manifest,styles,u=b.unit(key["unitId"])
     layout=key.get("layout","portrait")
     v=u["variants"][layout]
-    spec=player(b,key["unitId"],layout)
+    from .performance import reserve_tail
+    spec=reserve_tail(player(b,key["unitId"],layout), manifest["packageId"], layout)
     if key.get("seriesView") is True:
         from .specimen import compile_demo, source_for
         source=source_for(b,manifest["packageId"],layout)
@@ -246,7 +247,7 @@ def catalog(lib,query):
         add_covers(lib,rows)
         return rows
     from . import brandhouse,commerce
-    bridge=Bridge(lib)
+    bridge=Catalog(lib)
     groups={}
     for r in rows:
         if r["source"]!="builtin":
