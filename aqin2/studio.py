@@ -7,7 +7,7 @@ import subprocess
 import numpy as np
 
 from .audio import pcm
-from .gateway import (apply_ops, check_transform, module_key, require,
+from .gateway import (component_contracts, apply_ops, check_transform, module_key, require,
                       scenes, by_id, validate_value)
 from .legacy import ROOT, evidence
 from .media import nodes
@@ -17,7 +17,8 @@ from .storage import Timeline, canonical
 def js(source, data):
     result = subprocess.run(["node", "--input-type=module", "-e",
         "import fs from 'node:fs';const data=JSON.parse(fs.readFileSync(0,'utf8'));" + source],
-        cwd=ROOT, input=canonical(data).decode(), capture_output=True, encoding="utf-8", timeout=20)
+        cwd=ROOT, input=canonical(data).decode(), capture_output=True, encoding="utf-8", timeout=20,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if result.returncode:
         error = next((line[7:] for line in result.stderr.splitlines() if line.startswith("Error: ")), "invalid-motion")
         raise ValueError(error)
@@ -73,7 +74,8 @@ def new_state(p, data, uploads, design=None):
         if key in uploads:
             assets[key]=p.ingest(uploads[key])
     video = bool(json.loads(subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0",
-                "-show_entries","stream=index","-of","json",str(voice)],encoding="utf-8"))["streams"])
+                "-show_entries","stream=index","-of","json",str(voice)],encoding="utf-8",
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)))["streams"])
     require("music" in assets or data.get("noMusic") is True, "请选择配乐或明确勾选无配乐")
     music = dict(mode="track",assetId="music",assetOffsetSeconds=0) if "music" in assets else dict(mode="none")
     cursor, spans = 0,[]
@@ -117,7 +119,7 @@ def new_state(p, data, uploads, design=None):
                 track[-1]["frame"]=landing
         events.append(dict(eventId=sid+"-land",boundSceneId=sid,boundTrackAnchor="lane-0.landed",
                            soundId="soft-confirm-tick",generatorSeed=i,preserveTailAcrossCut=True))
-    state=dict(canvas=dict(fps=60,durationFrames=frames),assets=assets,contentEvidence=ev,scenes=points,
+    state=dict(runtimeCompat=2,canvas=dict(fps=60,durationFrames=frames),assets=assets,contentEvidence=ev,scenes=points,
                editMap=Timeline.create(source,frames).data,leadingSilenceFrames=lead,locks=[],
                artDirection=direction,designRefs=[design["ref"]] if design else [],
                audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,soundEvents=events))
@@ -182,19 +184,34 @@ def change(p,state,cmd,schemas,design=None):
     kind=cmd["kind"]
     items=index(scene)
     nid=cmd.get("nodeId")
+    sub=cmd.get("subObjectId")
+    if kind=="upgradeRuntime":
+        require(state.get("runtimeCompat",1)==1,"already-upgraded")
+        for part in state["scenes"]:
+            for n in nodes(part["nodes"]):
+                if n["type"]=="subtitle-layer":
+                    n["color"]="#FFFFFF"
+        state["runtimeCompat"]=2
+        return
     if kind=="lock":
         key=sid+"-"+(nid or "scene")
+        if sub is not None:
+            require(isinstance(sub,str) and nid in items and items[nid]["type"]=="component","invalid-sub-object")
+            contract=component_contracts(p,state,[sid])[module_key(items[nid])]
+            require(sub in contract["objects"],"unknown-sub-object")
+            key+=":"+sub
         locks=state.setdefault("locks",[])
         if any(l["lockId"]==key for l in locks):
             locks[:]=[l for l in locks if l["lockId"]!=key]
         else:
-            locks.append(dict(lockId=key,sceneId=sid,nodeId=nid,props=["*"],lockedBy="user"))
+            locks.append(dict(lockId=key,sceneId=sid,nodeId=nid,props=["*"],lockedBy="user",
+                              **({"subObjectId":sub} if sub is not None else {})))
         return
-    check_transform(state,sid,nid,kind)
+    check_transform(state,sid,nid,kind,sub)
     if kind=="set":
         prop,value=cmd["prop"],cmd["value"]
         node=items[nid]
-        if node["type"]=="component":
+        if node["type"]=="component" and prop.startswith("props.") and prop.count(".")==1:
             if prop=="props.items" and (scene.get("designRefs") or [{}])[0].get("packageId")=="07-B":
                 from .commerce import parse
                 entries=parse(scene["designRefs"][0]["unitId"].split(":")[1],value)
@@ -220,11 +237,21 @@ def change(p,state,cmd,schemas,design=None):
                 require(isinstance(value,bool) and (value or node.get("assetId")),"evidence-required")
             node[prop]=value
         else:
-            op=dict(op="set",sceneId=sid,nodeId=nid,prop=prop,value=value)
+            op=dict(op="set",sceneId=sid,nodeId=nid,subObjectId=sub,prop=prop,value=value)
             result=apply_ops(p,state,dict(sceneIds=[sid],assetIds=list(state["assets"])),[sid],[op])
             state.update(result)
             if nid=="polish" and prop=="props.beat":
                 current=scenes(state)[sid]
+                if node.get("contractVersion")==2:
+                    end=current["endFrame"]-current["startFrame"]
+                    fixed=current.get("protectedMotionWindows",[])
+                    tail=fixed[-1]["endFrame"]-fixed[-1]["startFrame"] if len(fixed)>1 else 0
+                    lead=max(54,value+12)
+                    require(lead+tail<=end,"动作落点超出保护窗")
+                    current["protectedMotionWindows"]=[dict(startFrame=0,endFrame=lead)]
+                    if tail:
+                        current["protectedMotionWindows"].append(dict(startFrame=end-tail,endFrame=end))
+                    current["elasticHoldWindows"]=[dict(startFrame=lead,endFrame=end-tail)] if lead<end-tail else []
                 for anchor in current["anchors"]:
                     if anchor["cueId"] in ("polish-land","dir-land"):
                         timeline=Timeline(state["editMap"])
@@ -266,7 +293,7 @@ def change(p,state,cmd,schemas,design=None):
         state.update(apply_ops(p,state,dict(sceneIds=[sid],assetIds=list(state["assets"])),[sid],plan["operations"]))
         scenes(state)[sid]["actionDependencies"]=plan["dependencies"]
     elif kind=="sound":
-        event=next(e for e in state["audioPlan"]["soundEvents"] if e["boundSceneId"]==sid)
+        event=next(e for e in state["audioPlan"]["soundEvents"] if e.get("boundSceneId")==sid)
         require(items[cmd["target"]]["type"]=="card","invalid-anchor")
         event["boundTrackAnchor"]=cmd["target"]+"."+("start" if cmd["edge"]=="start" else "landed")
     elif kind=="style":
@@ -295,7 +322,7 @@ def change(p,state,cmd,schemas,design=None):
         current=scenes(state)[sid]
         mark_id="mark-"+nid
         actual=index(current)
-        if (actual.get(nid,{}).get("type")=="subtitle-layer" and
+        if (not actual.get(nid,{}).get("styleOverrides") and not state.get("artDirection",{}).get("subtitleStyle") and actual.get(nid,{}).get("type")=="subtitle-layer" and
                 state.get("artDirection",{}).get("director",{}).get("polish") and
                 ("polish" in actual or "matte" in actual)):
             from .polish.planner import mark

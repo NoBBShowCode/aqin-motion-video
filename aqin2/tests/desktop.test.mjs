@@ -13,7 +13,7 @@ import {chrome} from '../../scripts/chrome.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const python=process.env.AQIN_PYTHON||path.join(root,'.venv',process.platform==='win32'?'Scripts/python.exe':'bin/python');
-const work=path.join(root,'aqin2/work/wp6');
+const work=process.env.AQIN_TEST_OUTPUT||path.join(root,'aqin2/work/wp6');
 let tmp;
 const file=name=>path.join(tmp,name);
 let workspace;
@@ -49,7 +49,7 @@ const click=(a,id)=>loc('[data-act="'+a+'"]'+(id!=null?'[data-id="'+id+'"]':''))
 const fill=(k,v)=>loc('[name="'+k+'"]').first().fill(String(v));
 const text=t=>page.getByText(t,{exact:false}).first().waitFor();
 const shot=name=>page.screenshot({path:path.join(work,name+'.png')});
-const waitFrame=()=>loc('#screen:not(.loading) img[src]').waitFor({timeout:40000});
+const waitFrame=()=>loc('#screen[data-frame] iframe').waitFor({timeout:40000});
 const tab=name=>click('view',name);
 const nav=name=>click('nav',name);
 const response=async(action,fn,timeout=90000)=>{
@@ -62,8 +62,8 @@ const change=async fn=>{
   await loc('#crumb').getByText(data.state.revisionId).waitFor();await waitFrame();return data;
 };
 const save=async(id,prop,value)=>change(async()=>{
-  const b=loc('button[data-act=save][data-id="'+id+'"][data-key="'+prop+'"]').first();
-  await b.locator('..').locator('input').fill(String(value));await b.click();
+  const b=loc('input[data-auto][data-id="'+id+'"][data-key="'+prop+'"]').first();
+  await b.fill(String(value));await b.press('Enter');
 });
 const node=async id=>{await loc('[name=node]').selectOption(id)};
 const track=(axis,which,v)=>change(async()=>{
@@ -84,6 +84,7 @@ const ingest=async p=>{
 };
 const launchJob=async type=>{
   const {job}=await response(type,()=>click(type));
+  if(type==='export'&&await loc('#screen').count())await nav('tasks');
   await loc('[data-job="'+job+'"]').waitFor();
   return job;
 };
@@ -431,7 +432,8 @@ test('Aqin desktop | five real workflows', {timeout:900000},async()=>{
     await node('signal');b=await save('signal','props.offset',2);
     await node('lane-0');b=await track('x','kf',46);
     assert.equal(b.events[0].outputFrame,46);
-    await tab('时间轴');await fill('boundary',64);b=await change(()=>click('boundary'));
+    await tab('时间轴');await fill('boundary',64);
+    await response('propose',()=>click('boundary'));b=await response('commit',()=>click('commitEdit'));await waitFrame();
     assert.equal(b.state.scenes[1].startFrame,64);
     await loc('#seek').fill('46');await loc('#screen[data-frame="46"]:not(.loading)').waitFor();
     await click('node','lane-0');
@@ -459,6 +461,7 @@ test('Aqin desktop | five real workflows', {timeout:900000},async()=>{
     const redo=await response('redo',()=>click('redo'));await waitFrame();
     assert.ok(JSON.stringify(redo.state).includes('人工值'));
     await click('history',b.info.projectId);
+    if(!await loc('[data-act=restore][data-id="'+human.state.revisionId+'"]').isVisible())await loc('#ordinary summary').click();
     b=await response('restore',()=>click('restore',human.state.revisionId));await waitFrame();
     assert.notEqual(b.state.revisionId,human.state.revisionId);
     console.log('04 PASS scope, locks, stale manual priority, discard, undo/redo/restore',b.state.revisionId);
@@ -592,4 +595,179 @@ test('Owner review | five-second composition, seams, lock, budgets and jobs', {t
     await stop();await browser?.close();
     fs.rmSync(tmp,{recursive:true,force:true});
   }
+});
+
+test('Live Stage | cut voice, revision separation, playback and seek without offline rendering', {timeout:180000},async()=>{
+  tmp=fs.mkdtempSync(path.join(os.tmpdir(),'aqin-live-'));
+  workspace=file('workspace');
+  try{
+    cli(['-m','aqin2.tests.desktop_fixture',tmp]);
+    browser=await chromium.launch({headless:true,executablePath:chrome(),chromiumSandbox:true});
+    await boot();
+    const requests=[];
+    page.on('request',r=>requests.push(new URL(r.url()).pathname));
+    await click('new');
+    const original=await create('第一期','speaker.mp4','客服，库存');
+    const folder=path.join(original.path,'exports','rev-0001-test');
+    fs.mkdirSync(folder);
+    const receipt=path.join(folder,'delivery-receipt.json');
+    fs.writeFileSync(receipt,JSON.stringify({revisionId:'rev-0001',revisionSha256:'sample',
+      verification:{status:'verified'},humanReview:'pending'}));
+    const prior=hash(receipt);
+    await click('cut');
+    const edited=await change(()=>click('applyCut'));
+    assert.equal(edited.state.editMap.kept[0].sourceStartFrame,120);
+    await loc('#screen[data-warm=true]').waitFor({timeout:60000});
+    assert.equal(await loc('#screen iframe').getAttribute('sandbox'),'allow-scripts');
+    assert.match(await loc('#exportStatus').innerText(),/已导出 rev-0001.*当前 rev-0002 未导出/);
+    assert.equal(await loc('#timeline [data-act=film]').count(),0);
+    const seekBar=await loc('#seek').elementHandle();
+    await click('playLive');
+    await page.waitForFunction(()=>+document.querySelector('#screen').dataset.frame>=64);
+    await click('playLive');
+    assert.ok(await seekBar.evaluate(el=>el.isConnected));
+    await seekBar.evaluate(el=>{
+      for(let n=0;n<20;n++){
+        el.value=(n*31)%120;
+        el.dispatchEvent(new Event('input',{bubbles:true}));
+      }
+      el.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+    await loc('#screen[data-frame="109"][data-quality="clear"]').waitFor();
+    assert.equal(await loc('[name=frame]').inputValue(),'109');
+    const stage=page.frameLocator('#screen iframe');
+    assert.equal(await stage.locator('section:not([hidden]) [data-slot=subtitle]').textContent(),'分开办理');
+    await loc('#crumb').getByRole('button',{name:'返回项目中心'}).click();
+    await loc('#projects').getByText('第一期',{exact:true}).waitFor();
+    assert.equal(await loc('#screen').count(),0);
+    assert.equal(await loc('#crumb').innerText(),'项目中心');
+    await nav('edit');
+    await loc('#screen[data-frame="109"] iframe').waitFor();
+    assert.match(await loc('#crumb').innerText(),/rev-0002/);
+    await loc('[name=frame]').focus();
+    await page.keyboard.press(',');
+    assert.equal(await loc('#screen').getAttribute('data-frame'),'109');
+    await loc('[name=frame]').blur();
+    await node('lane-0');
+    const moved=await change(async()=>{
+      for(let i=0;i<4;i++)await page.keyboard.press('Shift+ArrowDown');
+    });
+    assert.equal(moved.state.revisionId,'rev-0003');
+    const lane=state=>state.scenes[1].nodes.find(n=>n.nodeId==='lanes').children[0];
+    assert.equal(lane(moved.state).transformOverride.dy,40);
+    assert.deepEqual(lane(moved.state).tracks,lane(edited.state).tracks);
+    const top=async()=>{
+      // The clear frame replaces the proxy hit targets. Measure after that swap.
+      await loc('#screen[data-frame="109"][data-quality="clear"]').waitFor();
+      return (await loc('.hit[data-id="lane-0"]').first().boundingBox()).y;
+    };
+    const y=await top();
+    const reset=await change(()=>click('resetTransform'));
+    assert.equal(lane(reset.state).transformOverride,undefined);
+    const screen=await loc('#screen').boundingBox();
+    assert.ok(Math.abs((y-await top())*640/screen.height-40)<1);
+    const hit=await loc('.hit[data-id="lane-0"]').first().boundingBox();
+    const x=hit.x+hit.width/2;
+    await page.mouse.move(x,hit.y+20);
+    await page.mouse.down();
+    await page.mouse.move(x,hit.y+40,{steps:4});
+    await page.keyboard.press('Escape');
+    await page.mouse.up();
+    assert.equal(requests.filter(x=>x==='/api/edit').length,3);
+    const dragged=await change(async()=>{
+      await page.mouse.move(x,hit.y+20);
+      await page.mouse.down();
+      await page.mouse.move(x,hit.y+20+screen.height/16,{steps:5});
+      await page.mouse.up();
+    });
+    assert.ok(Math.abs(lane(dragged.state).transformOverride.dy-40)<=1);
+    assert.equal(dragged.state.revisionId,'rev-0005');
+    const undone=await response('undo',()=>page.keyboard.press('Control+z'));
+    assert.equal(lane(undone.state).transformOverride,undefined);
+    await waitFrame();
+    await node('subtitle');
+    await loc('#inspector input[data-key="text"]').fill('保存后返回');
+    const saved=await response('edit',()=>loc('#crumb [data-id="home"]').click());
+    await loc('#projects').waitFor();
+    const reopened=await response('open',()=>click('open'));
+    assert.equal(reopened.state.revisionId,saved.state.revisionId);
+    assert.equal(reopened.state.scenes[1].nodes.find(n=>n.nodeId==='subtitle').text,'保存后返回');
+    assert.equal(hash(receipt),prior);
+    assert.ok(!requests.some(u=>['/api/frame','/api/preview','/api/export'].includes(u)));
+    assert.deepEqual(logs,[]);
+  }finally{
+    await stop();await browser?.close();
+    fs.rmSync(tmp,{recursive:true,force:true});
+  }
+});
+
+test('Precision studio | v2 upgrade, keyed movement, styling, replacement, reopen and verified export', {timeout:900000},async()=>{
+  tmp=fs.mkdtempSync(path.join(os.tmpdir(),'aqin-precision-'));
+  workspace=file('workspace');
+  const savePreview=async(fn)=>{
+    const preview=await response('propose',fn);
+    if(preview.pictures.length)assert.equal(preview.pictures.length,2);
+    const result=await response('commit',()=>click('commitEdit'));
+    await waitFrame();return result;
+  };
+  try{
+    cli(['-m','aqin2.tests.precision_fixture',workspace,'landscape']);
+    browser=await chromium.launch({headless:true,executablePath:chrome(),chromiumSandbox:true});
+    await boot();
+    const initial=await response('open',()=>click('open'));await waitFrame();
+    const frozen=initial.state.scenes[0].nodes[0].component;
+    const width=()=>loc('#tracks').evaluate(el=>el.clientWidth);
+    const before=await width();
+    await loc('.scaleTimeline').selectOption('4');
+    assert.ok(await width()>before);
+    await loc('.scaleTimeline').selectOption('1');
+    const guard=loc('.trackLock[data-lane="sub"]');
+    await guard.click();
+    assert.equal(await guard.getAttribute('aria-pressed'),'true');
+    await guard.click();
+    assert.equal(await loc('canvas[data-wave]').count(),3);
+    await node('polish');
+    let data=await savePreview(()=>click('upgrade'));
+    assert.notEqual(data.state.scenes[0].nodes[0].component,frozen);
+    await tab('画布');
+    await loc('.objectRow [data-sub=left]').click();
+    const locked=await change(()=>click('lock','polish'));
+    assert.equal(locked.state.locks[0].subObjectId,'left');
+    await loc('.objectRow [data-sub=right]').click();
+    await loc('#zoom').selectOption('0.5');await loc('#zoom').blur();
+    data=await change(async()=>{for(let i=0;i<4;i++)await page.keyboard.press('Shift+ArrowDown')});
+    assert.equal(data.state.scenes[0].nodes[0].subObjectOverrides.right.transformOverride.dy,40);
+    assert.equal(data.state.revisionId,'rev-0004');
+    await node('subtitle-0');
+    await click('captionStyle');
+    await loc('[name=scope]').selectOption('all');
+    await loc('[name=styleFont]').selectOption('AqinMono');
+    await fill('captionColor','#FFD544');await fill('word','核对');
+    await loc('[name=use-background]').check();
+    await loc('[name=align]').selectOption('left');
+    data=await savePreview(()=>click('applyStyle'));
+    assert.equal(data.state.artDirection.subtitleStyle.color,'#FFD544');
+    await click('addOverlay');
+    await loc('#newVisual').setInputFiles(path.join(workspace,'demo.mp4'));
+    await fill('endAt',36);
+    data=await savePreview(()=>click('insertOverlay'));
+    const clip=data.state.scenes[0].nodes.find(n=>n.overlay);
+    assert.ok(data.state.assets[clip.assetId].reviewEvidence);
+    await loc('.clip.cue').first().click();await fill('fire',108);await loc('[name=fade]').check();
+    data=await savePreview(()=>click('saveEvent'));
+    assert.equal(data.events[0].outputFrame,108);
+    await stop();await boot();
+    const reopened=await response('open',()=>click('open'));await waitFrame();
+    assert.deepEqual(reopened.state,data.state);
+    await shot('precision-landscape');
+    const job=await launchJob('export');
+    await loc('[data-job="'+job+'"]:is([data-status=completed],[data-status=failed])').waitFor({timeout:480000});
+    await finish(job);
+    assert.deepEqual(logs,[]);
+    const dir=path.join(data.path,'exports'),out=fs.readdirSync(dir).find(name=>name.startsWith(data.state.revisionId));
+    const receipt=read(path.join(dir,out,'delivery-receipt.json'));
+    assert.equal(receipt.verification.status,'verified');
+    assert.ok(receipt.audio.metrics.truePeakDb<=-1.2);
+    console.log('Precision receipt',path.join(dir,out),JSON.stringify(receipt.audio.stemRms));
+  }finally{await stop();await browser?.close()}
 });

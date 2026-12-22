@@ -41,7 +41,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options","nosniff")
         self.send_header("Cross-Origin-Resource-Policy","same-origin")
         self.send_header("Content-Security-Policy","default-src 'none'; script-src 'nonce-"+self.nonce+
-                         "'; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; connect-src 'self' blob:; "
+                         "' blob:; font-src blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src blob:; connect-src 'self' blob:; "
                          "frame-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'")
         if length is not None:
             self.send_header("Content-Length",str(length))
@@ -78,7 +78,7 @@ class Handler(BaseHTTPRequestHandler):
                 icon=b64encode((HERE/"web/aqin.svg").read_bytes()).decode("ascii")
                 html=html.replace("__AQIN_ICON__","data:image/svg+xml;base64,"+icon)
                 for marker,ext in (("/*CSS*/","css"),("/*JS*/","js")):
-                    parts=[(HERE/"web"/(name+"."+ext)).read_text(encoding="utf-8") for name in (("main","studio") if ext=="css" else ("studio","main"))]
+                    parts=[(HERE/"web"/(name+"."+ext)).read_text(encoding="utf-8") for name in (("main","studio","precision") if ext=="css" else ("studio","live","transform","precision","timeline","main"))]
                     html=html.replace(marker,"\n".join(parts))
                 body=html.replace("__NONCE__",self.nonce).replace("__TOKEN__",self.server.token).encode()
                 self.start(200,"text/html; charset=utf-8",len(body))
@@ -160,7 +160,8 @@ def main():
                 with control:
                     control.readline()
             else:
-                subprocess.run(["node",str(HERE/"desktop.mjs")],input=session.decode(),encoding="utf-8",check=True)
+                subprocess.run(["node",str(HERE/"desktop.mjs")],input=session.decode(),encoding="utf-8",check=True,
+                               creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         finally:
             server.shutdown()
             thread.join()

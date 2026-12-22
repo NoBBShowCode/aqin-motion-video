@@ -17,7 +17,7 @@ TOOLS={
     "draft patch":("aqin_propose_draft_patch","Propose a draft. Use the base revision and fingerprint from context.",
         dict(baseRevisionId=STRING,targetSceneIds=IDS,fingerprint=STRING,rationale=STRING,
              operations=dict(type="array",items=dict(type="object",properties=dict(
-                 op={"enum":["set","replace"]},sceneId=STRING,nodeId=STRING,prop=STRING,value={}),
+                 op={"enum":["set","replace"]},sceneId=STRING,nodeId=STRING,subObjectId=STRING,prop=STRING,value={}),
                  required=["op","sceneId","prop","value"],additionalProperties=False))),
         ["baseRevisionId","targetSceneIds","operations"]),
     "draft check":("aqin_check_draft","Audit draft determinism and geometry.",dict(draftId=STRING),["draftId"]),

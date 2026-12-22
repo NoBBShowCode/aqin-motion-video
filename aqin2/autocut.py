@@ -262,7 +262,7 @@ def new_episode(p,options,uploads):
             report["cinema"]=pool.lens.report(shots)
             plan["crew"]=dict(schema="aqin-crew/1",script=script,target=target)
         plan["polish"]=dict(version=2 if cinema else 1,certified=sorted(proofs),**report)
-    state=p._validate(dict(canvas=dict(width=w,height=h,layout=layout,fps=60,durationFrames=frames),
+    state=p._validate(dict(runtimeCompat=2,canvas=dict(width=w,height=h,layout=layout,fps=60,durationFrames=frames),
         scenes=scenes,assets=assets,editMap=Timeline.create(source,frames).data,contentEvidence=ev,locks=[],
         leadingSilenceFrames=0,designRefs=refs,artDirection=dict(director=plan,
         brandPalette=dict(primary="#ED1015"),fontPolicy=dict(mode="preferred",fallback="Noto Sans SC")),

@@ -87,6 +87,17 @@ export async function sandbox(browser,files,entry,viewport,errors) {
 function overlap(a,b){
   return a.left<b.left+b.width && b.left<a.left+a.width && a.top<b.top+b.height && b.top<a.top+a.height;
 }
+function intersects(a,b){
+  if(!overlap(a.box,b.box))return false;
+  if(!a.obb&&!b.obb)return true;
+  const points=({obb,box:{left:x,top:y,width:w,height:h}})=>obb??[{x,y},{x:x+w,y},{x:x+w,y:y+h},{x,y:y+h}];
+  const p=points(a),q=points(b);
+  for(const poly of [p,q])for(const [i,v] of poly.entries()){
+    const w=poly[(i+1)%4],dot=t=>t.x*(v.y-w.y)+t.y*(w.x-v.x);
+    if(Math.max(...p.map(dot))<=Math.min(...q.map(dot))||Math.max(...q.map(dot))<=Math.min(...p.map(dot)))return false;
+  }
+  return true;
+}
 async function geometry(page,project,scene,frame,boxes){
   const issues=[], {width,height}=project.canvas;
   const add=(kind,nodeId,extra={})=>issues.push({revisionId:project.revisionId,sceneId:scene.sceneId,frame,nodeId,kind,...extra});
@@ -97,12 +108,13 @@ async function geometry(page,project,scene,frame,boxes){
     if([...x.text].length*60/(scene.endFrame-scene.startFrame)>(project.maxCps??24)) add('reading-speed',x.selector);
   }
   for(const x of boxes){
+    if(x.interactiveOnly)continue;
     const b=x.box;
     if(x.clippedBy) add('container-clipping',x.nodeId,{container:x.clippedBy,box:b});
-    if(b.left<0||b.top<0||b.left+b.width>width||b.top+b.height>height) add('outside-stage',x.nodeId,{box:b});
-    if(!['foreground-card','foreground-text','evidence-media'].includes(x.semanticRole)) continue;
-    for(const y of boxes) if(['subtitle-safe-zone','presenter-face'].includes(y.semanticRole)&&overlap(b,y.box))
-      add('occlusion',x.nodeId,{componentId:x.componentId,targetId:y.nodeId,targetRole:y.semanticRole,box:b,targetBox:y.box});
+    if(x.auditPolicy!=='allow-bleed'&&(b.left<0||b.top<0||b.left+b.width>width||b.top+b.height>height)) add('outside-stage',x.nodeId,{box:b,warning:!!x.manual});
+    if(x.auditPolicy==='ignore-occlusion'||!['foreground-card','foreground-text','evidence-media'].includes(x.semanticRole)) continue;
+    for(const y of boxes) if(!y.interactiveOnly&&y.auditPolicy!=='ignore-occlusion'&&['subtitle-safe-zone','presenter-face'].includes(y.semanticRole)&&intersects(x,y))
+      add('occlusion',x.nodeId,{warning:!!(x.manual||y.manual),componentId:x.componentId,targetId:y.nodeId,targetRole:y.semanticRole,box:b,targetBox:y.box});
   }
   return {issues,labels:measurements.map(x=>x.text)};
 }
@@ -204,7 +216,7 @@ export async function audit(browser,project,{files=new Map(),demo,props={},onFra
         for(const name of names){
           if(!/^(signal|[a-f0-9]{64})\.mjs$/.test(name))throw Error('invalid-module-name');
           const {meta}=await import('/'+name);
-          entries.push([name,meta.editablePropsSchema]);
+          entries.push([name,{editablePropsSchema:meta.editablePropsSchema,subObjects:meta.subObjects??[]}]);
         }
         return Object.fromEntries(entries);
       },inspectModules);
@@ -260,7 +272,8 @@ export async function audit(browser,project,{files=new Map(),demo,props={},onFra
   }finally{await host.close()}
   for(const message of errors)issues.push({kind:'sandbox',message});
   if(demo&&!animated)issues.push({kind:'no-animated-preview'});
-  return {ok:!issues.length,issues,comparisons,labels:[...labels],canvasLabels:[...canvasLabels],visiblePillars,visibleItems,animated,
+  const warnings=issues.filter(x=>x.warning),blocking=issues.filter(x=>!x.warning);
+  return {ok:!blocking.length,issues:blocking,warnings,comparisons,labels:[...labels],canvasLabels:[...canvasLabels],visiblePillars,visibleItems,animated,
     soundEvents:eventsAt(project),geometryFrames:demo?0:durationFrames,
     fonts:demo?[]:['NotoSansSC.ttf']};
 }

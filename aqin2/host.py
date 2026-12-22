@@ -15,10 +15,12 @@ from .coordination import transaction
 from .delivery import preview, submit_export
 from .playback import make_playback
 from .render_defaults import signature_enabled
-from .gateway import Engine, Refusal, component_schemas, diff, fingerprint, grant, require, scenes
+from .gateway import Engine, Refusal, component_contracts, diff, fingerprint, grant, require, scenes
 from .jobs import JobCenter, Step
 from .legacy import digest
 from .media import prepare
+from .live import LiveCache
+from .storage import asset_sha
 from .packages import MotionLibrary, run_audit
 from .storage import Workspace, read, save, verified, safe_name
 
@@ -36,7 +38,7 @@ def dependencies(p, rid):
             continue
         seen.add(path)
         require(path.parent in (p.path/"source",p.path/"assets"),"invalid-asset")
-        if not path.is_file() or digest(path)["sha256"]!=a["sha256"]:
+        if not path.is_file() or asset_sha(path,interactive=True)!=a["sha256"]:
             yield dict(key=key,sha256=a["sha256"],path=a["path"],missing=not path.exists())
 
 
@@ -88,13 +90,37 @@ def schemas_for(path, identities):
     from .storage import Project
     p=Project(path)
     state={"scenes":[dict(sceneId="inspect",nodes=json.loads(identities))]}
-    return component_schemas(p,state,["inspect"])
+    result=component_contracts(p,state,["inspect"])
+    # Show only controls consumed by this legacy camera variant. Keep the
+    # original schema in the gateway so historical instances still validate.
+    from .contracts import editorial_fields
+    from .media import components
+    for name,data in components(state,root=p.path).items():
+        if b"function receipt(x,y,theta,si,stage)" not in data:
+            continue
+        contract=result.get(name,{})
+        if contract.get("objects"):
+            continue
+        second=data.splitlines()[1:2]
+        if second and second[0].startswith(b"const cfg="):
+            try:
+                kind=json.loads(second[0].split(b"=",1)[1].rstrip(b";"))["kind"]
+                fields=contract["fields"]
+                used=editorial_fields(kind,fields.get("k",{}).get("default"))
+                contract["fields"]={k:v for k,v in fields.items() if k in used}
+            except (ValueError,KeyError,TypeError):
+                continue
+    return result
 
 
-def schemas(p,state):
+def contracts(p,state):
     components=[{k:v for k,v in n.items() if k in ("type","component","componentSha256","componentPath")}
                 for s in state["scenes"] for n in studio.nodes(s["nodes"]) if n["type"]=="component"]
     return schemas_for(p.path,json.dumps(components,sort_keys=True))
+
+
+def schemas(p,state):
+    return {key:value["fields"] for key,value in contracts(p,state).items()}
 
 
 class Desktop:
@@ -105,10 +131,12 @@ class Desktop:
         self.guard=threading.RLock()
         self.playback_lock=threading.Lock()
         self.centers={}
+        self.live=LiveCache(self.ws.root)
 
     def close(self):
         for center in self.centers.values():
             center.pool.shutdown(wait=True)
+        self.live.close()
         self.temp.cleanup()
 
     def center(self,pid):
@@ -137,6 +165,8 @@ class Desktop:
         return path
 
     def media(self,q):
+        if "live" in q:
+            return self.live.resolve(q["live"])
         if "demo" in q:
             return designs.builtin_video(q["demo"])
         if "board" in q:
@@ -198,17 +228,19 @@ class Desktop:
     def project(self,p,rid=None):
         info=p.info
         rid=rid or info["headRevision"]
-        response=dict(info=info,path=str(p.path),deliveries=deliveries(p),missing=list(dependencies(p,rid)))
+        response=dict(info=info,path=str(p.path),revisionId=rid,deliveries=deliveries(p),missing=list(dependencies(p,rid)))
         if response["missing"]:
             return response
-        state=p.snapshot(rid)
+        state=p.snapshot(rid,interactive=True)
         if "crew" in state.get("artDirection",{}).get("director",{}):
             from .polish.quality import status as crew_status
             response["crewStatus"]=crew_status(p,state)
         eng=Engine(p.path)
         scope=eng.scope()["sceneIds"] if eng.grantfile.exists() else []
+        from .audio import music_mode
         return dict(response,state=state,signatureEnabled=signature_enabled(state),
-                    schemas=schemas(p,state),grant=scope,
+                    schemas=schemas(p,state),grant=scope,musicMode=music_mode(state),
+                    subObjects={k:list(v["objects"].values()) for k,v in contracts(p,state).items()},
                     events=studio.validate_timing(deepcopy(state)),drafts=list(review_drafts(eng)))
 
     def api(self,action,d):
@@ -335,11 +367,38 @@ class Desktop:
         if action=="cinemaFrame":
             from .polish.screening import thumbnail
             return thumbnail(p,p.snapshot(rid),d["index"])
+        if action=="signature":
+            from .live import signature
+            canvas=p.snapshot(rid,interactive=True)["canvas"]
+            return signature(canvas["width"],canvas["height"],canvas["durationFrames"])
+        if action=="live":
+            state=p.snapshot(rid,interactive=True)
+            return self.live.manifest(p,state,studio.validate_timing(deepcopy(state)))
+        if action=="liveClear":
+            with tempfile.TemporaryDirectory(dir=self.temp.name) as tmp:
+                return self.live.clear_frames(p,p.snapshot(rid,interactive=True),d["frame"],Path(tmp))
         if action=="frame":
-            state=p.snapshot(rid)
+            state=p.snapshot(rid,interactive=True)
             with tempfile.TemporaryDirectory() as tmp:
                 spec,files,_=prepare(p,state,Path(tmp),still=d["frame"])
                 return run_audit([dict(project=spec,stillFrame=d["frame"])],files)[0]
+        if action=="recoverVisual":
+            from .precision import recover_visual, staging
+            missing=list(dependencies(p,rid))
+            require(len(missing)==1 and missing[0]["sha256"]==d["sha256"] and missing[0]["missing"],
+                    "请先重新关联其他缺失或摘要不符的文件")
+            require(rid==p.info["headRevision"],"历史快照只允许重新关联原文件")
+            state=p._record(rid)
+            source=self.file(d["upload"])
+            if d.get("confirmed") is not True:
+                with staging(p,state,self.temp.name,[missing[0]["path"]]) as staged:
+                    return recover_visual(staged,state,missing[0],source,d)
+            recover_visual(p,state,missing[0],source,d)
+            with transaction(p):
+                require(p.info["headRevision"]==rid and "working" not in p.info["activeDrafts"],"head-advanced")
+                p._draft(state,base=rid,name="working")
+                p._accept("working","user")
+            return self.project(p)
         if action=="relink":
             missing=next(x for x in dependencies(p,rid) if x["sha256"]==d["sha256"])
             path=self.file(d["upload"])
@@ -351,6 +410,13 @@ class Desktop:
             return self.project(p,rid)
         if action=="extract":
             return designs.extract_design(self.library,p,p.snapshot(rid),d["sceneId"])
+        if action=="ackWarnings":
+            job=center.status(d["job"])
+            result=job["completed"].get("review",{})
+            require(result.get("warnings") and job["metadata"]["revisionId"]==rid,"该版本未找到审片提示")
+            save(center.directory(d["job"])/"warnings-ack.json",
+                 dict(revisionId=rid,acknowledgedBy="user",warnings=result["warnings"]),replace=True)
+            return dict(ok=True)
         if action=="cancel":
             center.cancel(d["job"])
             return status(center)
@@ -389,19 +455,47 @@ class Desktop:
                     if exc.code!="scene-conflict":
                         raise
                     after=p._validate(p.load_draft(d["draft"])["state"])
-            elif before["parentRevisionId"]:
+            elif d.get("currentOnly") is not True and before["parentRevisionId"]:
                 before=p.snapshot(before["parentRevisionId"])
-            result=preview(p,before,after,d["sceneId"],d.get("padding",1.5))
+            result=preview(p,before,after,d["sceneId"],d.get("padding",1.5),desktop=True,
+                           current_only=d.get("currentOnly") is True and not d.get("draft"))
             return dict(preview=Path(result["after"]["video"]).parent.name,
                         start=result["firstFrame"],end=result["endFrameExclusive"])
         if action=="restore":
             p.restore(rid)
             return self.project(p)
         require(p.info["headRevision"]==rid,"head-advanced")
+        if action in ("propose","commit"):
+            from .precision import apply, compare, staging
+            from .storage import canonical,sha
+            before=p.snapshot(rid,interactive=True)
+            state=deepcopy(before)
+            command=d["command"]
+            token=sha(canonical([rid,command]))
+            source=self.file(command["upload"]) if command.get("upload") else None
+            if action=="propose":
+                with staging(p,before,self.temp.name) as staged:
+                    result=apply(staged,state,command,source)
+                    require(state!=before,"当前操作没有改动")
+                    pictures=[]
+                    if command["kind"] not in ("voice","voiceLock","music","effects","event"):
+                        pictures=compare(staged,before,state,d["frame"])
+                return dict(result=result,pictures=pictures,token=token)
+            require(d.get("token")==token,"请重新预览")
+            apply(p,state,command,source)
+            require(state!=before,"当前操作没有改动")
+            with transaction(p):
+                require(p.info["headRevision"]==rid and "working" not in p.info["activeDrafts"],"head-advanced")
+                p._draft(state,base=rid,name="working")
+                p._accept("working","user")
+            return self.project(p)
         if action=="edit":
             state=p.snapshot(rid)
             design=designs.lookup(self.library,d["design"]) if d.get("design") else None
             studio.change(p,state,d,schemas(p,state),design)
+            if d.get("prop") in ("trimStartFrame","assetId"):
+                from .precision import validate_media
+                validate_media(p,state)
             if d.get("prop","").startswith("props."):
                 s=scenes(state)[d["sceneId"]]
                 with tempfile.TemporaryDirectory() as directory:

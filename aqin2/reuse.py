@@ -166,7 +166,7 @@ def new_motion(p, data, uploads, design):
              supportingRefs={n["nodeId"]+".text":refs for n in items[1:]},
              productionMode="direct-reuse",designRefs=[ref],anchors=[dict(cueId="speech",clock="narration-source",frame=0)],
              protectedMotionWindows=scene["protectedMotionWindows"],elasticHoldWindows=scene["elasticHoldWindows"])
-    state=p._validate(dict(canvas=dict(fps=60,durationFrames=frames,width=width,height=height,layout=first["layout"]),
+    state=p._validate(dict(runtimeCompat=2,canvas=dict(fps=60,durationFrames=frames,width=width,height=height,layout=first["layout"]),
         assets=assets,contentEvidence=ev,scenes=[s],editMap=Timeline.create(source,frames).data,
         leadingSilenceFrames=0,locks=[],artDirection=direction,designRefs=[ref],
         audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,soundEvents=[],silentSample=sample)))

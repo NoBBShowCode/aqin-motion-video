@@ -1,5 +1,6 @@
 """Owner-controlled scope and draft operations shared by the CLI and stdio server."""
 from copy import deepcopy
+import json
 import math
 from pathlib import Path
 import re
@@ -66,7 +67,7 @@ def validate_value(prop, value, duration):
     if prop in ("text","assetId"):
         require(isinstance(value,str) and 0<len(value)<=4096,"invalid-value")
     elif prop in ("fill","color"):
-        require(isinstance(value,str) and re.fullmatch(r"#[\da-fA-F]{6}",value),"invalid-color")
+        require(isinstance(value,str) and re.fullmatch(r"#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?",value),"invalid-color")
     elif prop.startswith("props."):
         require(len(canonical(value))<=16384,"invalid-component-prop")
     elif prop.startswith("tracks."):
@@ -89,46 +90,150 @@ def validate_value(prop, value, duration):
             require(value>0,"invalid-size")
 
 
-def check_locks(state, sid, nid, prop):
+def number(v):
+    return type(v) in (int,float) and abs(v)<=100000 and math.isfinite(v)
+
+
+def validate_transform(value, capabilities=None):
+    if value is None:
+        return  # reset
+    require(isinstance(value,dict),"invalid-transform")
+    for key,v in value.items():
+        if key=="anchor":
+            require(isinstance(v,dict) and set(v)=={"x","y"} and all(map(number,v.values())),"invalid-anchor")
+            continue
+        cap={"dx":"move","dy":"move","scaleX":"scale","scaleY":"scale","rotationDeg":"rotate"}.get(key)
+        require(cap and number(v) and (cap!="scale" or v>0),"invalid-transform")
+        require(capabilities is None or capabilities.get(cap) is True,"unsupported-transform")
+
+
+def validate_component(spec,v,scope):
+    kind=spec["type"]
+    if kind=="color":
+        validate_value("color",v,1)
+    elif kind in ("number","integer"):
+        require(number(v) and (kind=="number" or type(v) is int)
+                and spec.get("min",v)<=v<=spec.get("max",v),"invalid-component-prop")
+    elif kind=="boolean":
+        require(type(v) is bool,"invalid-component-prop")
+    elif kind=="string":
+        require(isinstance(v,str) and len(v)<=spec.get("maxChars",16384),"invalid-component-prop")
+    elif kind=="enum":
+        require(v in spec["enum"],"invalid-component-prop")
+    elif kind=="assetRef":
+        require(isinstance(v,str) and v in scope.get("assetIds",[]),"asset-not-authorized")
+    elif kind=="gradient":
+        require(isinstance(v,dict) and set(v)=={"angle","stops"} and number(v["angle"])
+                and isinstance(v["stops"],list) and 2<=len(v["stops"])<=16,"invalid-gradient")
+        last=0
+        for stop in v["stops"]:
+            require(isinstance(stop,dict) and set(stop)=={"offset","color"} and number(stop["offset"])
+                    and last<=stop["offset"]<=1,"invalid-gradient")
+            validate_value("color",stop["color"],1)
+            last=stop["offset"]
+    elif kind=="transform":
+        require(v is not None,"invalid-transform")
+        validate_transform(v)
+    elif kind=="array":  # existing Motion components
+        require(isinstance(v,list) and spec.get("minItems",0)<=len(v)<=spec.get("maxItems",1024),"invalid-array")
+        for item in v:
+            require(isinstance(item,dict),"invalid-array")
+            for key,t in spec["items"].items():
+                value=item.get(key)
+                valid=(value in t[5:].split("|") if t.startswith("enum:") else
+                       {"number":number(value),"string":isinstance(value,str),"boolean":type(value) is bool}.get(t))
+                require(valid,"invalid-array")
+    else:
+        raise Refusal("undeclared-prop")
+
+
+def updated_value(old,keys,value):
+    """Copy only an existing nested path. No creation of arbitrary properties."""
+    if not keys:
+        return value
+    result=deepcopy(old)
+    key=keys[0]
+    if isinstance(result,list):
+        require(key.isascii() and key.isdecimal() and len(key)<=5 and int(key)<len(result),"invalid-field")
+        key=int(key)
+    else:
+        require(isinstance(result,dict) and key in result,"invalid-field")
+    result[key]=updated_value(result[key],keys[1:],value)
+    return result
+
+
+def check_locks(state, sid, nid, prop, sub=None):
     for lock in state.get("locks",[]):
         if lock.get("nodeId")=="brand" and prop in ("color","props.accent") and (
                 nid=="signal" or (isinstance(nid,str) and nid.startswith("lane-"))):
             raise Refusal("locked",lockId=lock.get("lockId"),nodeId=nid,prop=prop)
         if lock.get("sceneId") not in (None,sid) or lock.get("nodeId") not in (None,nid):
             continue
+        if sub is not None and lock.get("subObjectId") not in (None,sub):
+            continue
         fields=lock.get("props") or ["*"]
         for key in fields:
             if (key=="*" or key==prop or key.startswith(prop+".") or prop.startswith(key+".")
-                    or prop.removeprefix("tracks.")==key or prop.removeprefix("props.")==key):
+                    or prop.removeprefix("tracks.")==key or prop.removeprefix("props.")==key
+                    or prop.removeprefix("props.").startswith(key+".")):
                 raise Refusal("locked",lockId=lock.get("lockId"),nodeId=nid,prop=prop)
 
 
-def check_transform(state,sid,nid,prop):
-    check_locks(state,sid,nid,prop)
+def check_transform(state,sid,nid,prop,sub=None):
+    check_locks(state,sid,nid,prop,sub)
+    if prop.split(".")[0]=="transformOverride":
+        for field in ("x","y","scale","width","height","rotationDeg"):
+            check_locks(state,sid,nid,field,sub)
+    if sub is not None:
+        return
     axis=prop.removeprefix("tracks.")
-    if axis not in ("x","y","scale","width","height","opacity","inFrame","outFrame"):
+    if axis.split(".")[0] not in ("transformOverride","hidden","x","y","scale","width","height","opacity","inFrame","outFrame"):
         return
     scene=scenes(state).get(sid,{})
     node=next((n for n in nodes(scene.get("nodes",[])) if n["nodeId"]==nid),{})
     for child in nodes(node.get("children",[])):
-        for affected in (("x","y","scale") if axis=="scale" else (axis,)):
+        for affected in (("x","y","scale","width","height",axis) if axis=="scale" or axis.startswith("transformOverride") else (axis,)):
             check_locks(state,sid,child["nodeId"],affected)
 
 
-def component_schemas(project,state,selection):
+def component_contracts(project,state,selection):
     subset={"scenes":[s for s in state["scenes"] if s["sceneId"] in selection]}
     modules=components(subset,root=project.path)
-    names=list(modules)
+    raw={}
+    # Compilers emit a literal JSON declaration. Never execute module code
+    # in the host. Non-literal metadata still goes through the audit sandbox.
+    for name,data in modules.items():
+        match=re.search(rb"^export const meta=(\{[^\r\n]*?\});",data,re.M)
+        if match:
+            try:
+                raw[name]=json.loads(match[1])
+            except ValueError:
+                pass
+    names=[name for name in modules if name not in raw]
     if any(n.get("component")=="signal.mjs" for s in subset["scenes"] for n in nodes(s["nodes"])):
         names.append("signal.mjs")
-    if not names:
-        return {}
-    stub=dict(canvas=dict(width=64,height=64,fps=60,durationFrames=2),
-              scenes=[dict(sceneId="schema",startFrame=0,endFrame=2,nodes=[])])
-    raw=run_audit([dict(project=stub,inspectModules=names)],modules)[0]
-    return {name:{key:{k:v for k,v in spec.items() if k in
-                 ("type","min","max","maxChars","minItems","maxItems","items","default","enum","label")}
-                 for key,spec in schema.items()} for name,schema in raw.items()}
+    if names:
+        stub=dict(canvas=dict(width=64,height=64,fps=60,durationFrames=2),
+                  scenes=[dict(sceneId="schema",startFrame=0,endFrame=2,nodes=[])])
+        raw.update(run_audit([dict(project=stub,inspectModules=names)],modules)[0])
+    contracts={}
+    for name,meta in raw.items():
+        fields={key:{k:v for k,v in spec.items() if k in
+                ("type","min","max","maxChars","minItems","maxItems","items","default","enum","label","visibleWhen")}
+                for key,spec in meta["editablePropsSchema"].items()}
+        objects=meta.get("subObjects",[])
+        for obj in objects:
+            require(isinstance(obj.get("id"),str) and re.fullmatch(r"[\w-]+",obj["id"])
+                    and obj["id"] not in ("constructor","prototype","__proto__")
+                    and obj.get("auditPolicy") in ("strict-inside","allow-bleed","ignore-occlusion")
+                    and isinstance(obj.get("capabilities"),dict) and isinstance(obj.get("editableProps"),list)
+                    and set(obj["editableProps"])<=fields.keys(),"invalid-sub-object")
+        contracts[name]=dict(fields=fields,objects=by_id(objects,"id"))
+    return contracts
+
+
+def component_schemas(project,state,selection):
+    return {k:v["fields"] for k,v in component_contracts(project,state,selection).items()}
 
 
 def module_key(node):
@@ -141,15 +246,19 @@ def apply_ops(project,base,scope,targets,ops):
     result=deepcopy(base)
     index=scenes(result)
     touched=set()
+    contracts=None
     for op in ops:
         require(isinstance(op,dict) and op.get("op") in ("set","replace") and
-                not set(op)-{"op","nodeId","sceneId","prop","value"},"invalid-operation")
+                not set(op)-{"op","nodeId","subObjectId","sceneId","prop","value"},"invalid-operation")
         sid,nid,prop=op["sceneId"],op.get("nodeId"),op["prop"]
         require(sid in targets and sid in index,"out-of-scope")
-        require(isinstance(prop,str) and re.fullmatch(r"[\w-]+(?:\.[\w-]+)?",prop),"invalid-field")
+        require(isinstance(prop,str) and re.fullmatch(r"[\w-]+(?:\.[\w-]+){0,5}",prop)
+                and not set(prop.split(".")) & {"__proto__","constructor","prototype"},"invalid-field")
+        sub=op.get("subObjectId")
+        require(sub is None or isinstance(sub,str) and nid is not None,"invalid-sub-object")
         if prop in ("voice","audioPlan","editMap","narration-source","repairMode"):
             raise Refusal("original-audio-protected")
-        check_transform(base,sid,nid,prop)
+        check_transform(base,sid,nid,prop,sub)
         scene=index[sid]
         value=deepcopy(op["value"])
         touched.add(sid)
@@ -164,16 +273,61 @@ def apply_ops(project,base,scope,targets,ops):
         require(node is not None,"unknown-node")
         if prop=="assetId":
             require(value in scope["assetIds"] and node["type"]=="media-frame","asset-not-authorized")
+        if prop=="color" and node["type"]=="subtitle-layer":
+            require(base.get("runtimeCompat",1)>=2,"runtime-upgrade-required")
         if prop=="text":
             require(node["type"] in ("text","subtitle-layer","card"),"invalid-field")
-        validate_value(prop,value,scene["endFrame"]-scene["startFrame"])
-        if "." in prop:
-            field,key=prop.split(".")
-            if field=="props":
-                require(node["type"]=="component" and key in node.get("props",{}),"undeclared-prop")
-            node.setdefault(field,{})[key]=value
+        duration=scene["endFrame"]-scene["startFrame"]
+        field,*keys=prop.split(".")
+        obj=None
+        if sub is not None or field=="props":
+            require(node["type"]=="component","invalid-component")
+            if contracts is None:
+                contracts=component_contracts(project,base,targets)
+            contract=contracts[module_key(node)]
+            if sub is not None:
+                obj=contract["objects"].get(sub)
+                require(obj is not None,"unknown-sub-object")
+                require(field in ("props","hidden","opacity","transformOverride"),"invalid-field")
+        target=node
+        if obj and field!="props":
+            target=node.setdefault("subObjectOverrides",{}).setdefault(sub,{})
+        if field=="props":
+            require(keys and keys[0] in contract["fields"],"undeclared-prop")
+            key=keys[0]
+            require(not obj or key in obj["editableProps"],"undeclared-prop")
+            for sibling in contract["objects"].values():
+                if key in sibling["editableProps"]:
+                    check_locks(base,sid,nid,prop,sibling["id"])
+            spec=contract["fields"][key]
+            props=node.setdefault("props",{})
+            value=updated_value(props.get(key,spec.get("default")),keys[1:],value)
+            validate_value(prop,value,duration)
+            validate_component(spec,value,scope)
+            props[key]=value
+        elif field=="transformOverride":
+            if keys:
+                require(len(keys)==1 and value is not None,"invalid-field")
+                value={**target.get(field,{}),keys[0]:value}
+            validate_transform(value,obj["capabilities"] if obj else None)
+            if value is None:
+                target.pop(field,None)
+            else:
+                if node["type"]=="component" and any(ref.get("packageId") in ("03-A","07-A") for ref in scene.get("designRefs",[])):
+                    require(not value.get("rotationDeg") and value.get("scaleX",1)==value.get("scaleY",1),"unsupported-transform")
+                target[field]=value
+        elif field=="hidden":
+            require(not keys and type(value) is bool,"invalid-visibility")
+            target[field]=value
         else:
-            node[prop]=value
+            require((field=="tracks" and len(keys)==1) or not keys,"invalid-field")
+            validate_value(prop,value,duration)
+            if node["type"]=="subtitle-layer" and field in ("color","fontSize","y"):
+                node.setdefault("styleOverrides",{})[field]=value
+            if keys:
+                target.setdefault(field,{})[keys[0]]=value
+            else:
+                target[field]=value
         require(node.get("inFrame",0)<node.get("outFrame",scene["endFrame"]-scene["startFrame"]),"invalid-span")
     require(touched==set(targets),"target-mismatch")
     try:
@@ -198,16 +352,17 @@ class Engine:
         scope=self.scope()
         obj=self.project.snapshot()
         selected,refs=[],set()
-        schemas=component_schemas(self.project,obj,scope["sceneIds"])
+        contracts=component_contracts(self.project,obj,scope["sceneIds"])
         def visible(n):
             fields={"nodeId","type","semanticRole","x","y","width","height","fontSize","inFrame","outFrame",
-                    "text","fill","color","tracks","opacity","scale","isSchematic","trimStartFrame","startCueId"}
+                    "text","fill","color","tracks","opacity","scale","isSchematic","trimStartFrame","startCueId","transformOverride","hidden","subObjectOverrides"}
             if n.get("assetId") in scope["assetIds"]:
                 fields.add("assetId")
             node={k:v for k,v in n.items() if k in fields}
             if n["type"]=="component":
                 node.update(component=n["component"],props=n.get("props",{}),
-                            editablePropsSchema=schemas[module_key(n)])
+                            editablePropsSchema=contracts[module_key(n)]["fields"],
+                            subObjects=list(contracts[module_key(n)]["objects"].values()))
             return node
         for scene in obj["scenes"]:
             authorized=scene["sceneId"] in scope["sceneIds"]
@@ -241,7 +396,7 @@ class Engine:
             actual=p.info["revisions"][baseRevisionId]
             require(fingerprint is None or actual==fingerprint,"fingerprint-mismatch")
             for op in operations:
-                check_transform(head,op["sceneId"],op.get("nodeId"),op["prop"])
+                check_transform(head,op["sceneId"],op.get("nodeId"),op["prop"],op.get("subObjectId"))
             state=apply_ops(p,base,scope,targetSceneIds,operations)
             name="draft-"+uuid4().hex
             p._draft(state,base=baseRevisionId,name=name)
