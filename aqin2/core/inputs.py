@@ -287,6 +287,23 @@ def check_aspect(meta: dict, slot: dict, label: str) -> None:
 
 
 
+def presenter(project):
+    """Resolve the current approved native revision, never a preview frame cache."""
+    from ..storage import Project
+    obj = project if isinstance(project, Project) else Project(project)
+    require(obj.info.get("headRevision"), "confirm the narration revision before binding")
+    state = obj.snapshot()
+    edit = state["editMap"]
+    voice = state["audioPlan"]["voice"]["sourceAssetId"]
+    source = state["assets"].get(voice)
+    require(source and source.get("path") == edit["source"].get("path")
+            and source["sha256"] == edit["source"]["sha256"], "narration asset mismatch")
+    probe_media(obj.path / source["path"], "video")
+    return dict(type="presenter-window", assetId=voice, sha256=source["sha256"],
+                revisionId=state["revisionId"], mapFingerprint=edit["fingerprint"],
+                editedFrames=edit["editedFrames"])
+
+
 def slot_bindings(scene: dict, target: dict, spec_dir: Path, project: Path | None,
                   asset_definitions: dict | None = None) -> tuple[dict, list[dict]]:
     asset_definitions = asset_definitions or {}
@@ -334,9 +351,7 @@ def slot_bindings(scene: dict, target: dict, spec_dir: Path, project: Path | Non
         elif kind == "talk":
             require(value is True or value == "@talk", f"{label} must use @talk after the edited narration is imported")
             require(project is not None, f"{label} needs --project to verify imported narration")
-            require((project / "talkmap.js").is_file() and any((project / "talk").rglob("*.jpg")),
-                    f"{label}: import the edited narration first; talkmap.js or talk frames are missing in {project}")
-            value = "@talk"
+            value = presenter(project)
         elif kind in {"sequence", "wall", "wall-sprites"}:
             raw = value.get("path") if isinstance(value, dict) else value
             pattern = value.get("glob", "*.jpg" if kind == "wall-sprites" else "*") if isinstance(value, dict) else ("*.jpg" if kind == "wall-sprites" else "*")

@@ -161,6 +161,11 @@ class Catalog:
         self.check_join(v, previous_plan, bound)
         entities = {k:x["entityId"] for k,x in bound.items() if isinstance(x,dict) and "entityId" in x}
         values, details = timing.slot_bindings(source, target, Path(directory), project, model["assets"])
+        for detail in details:
+            if detail["type"] == "talk":
+                timing.require(type(start) is int and start >= 0 and
+                               start + duration <= detail["value"]["editedFrames"],
+                               "presenter exceeds edited narration")
         plan = timing.timed_scene(source, target, index, start, start+duration, 60, 60, [], values, details)
         plan.update(entities=entities, mediaClocks=timing.media_clocks(source, plan, 60), selection=v["selection"],
                     audio=v["audio"], unitId=uid, entry=v["entry"], exit=v["exit"],
