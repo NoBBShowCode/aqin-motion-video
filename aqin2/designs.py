@@ -193,6 +193,8 @@ def lookup(lib,key):
     layout=key.get("layout","portrait")
     v=u["variants"][layout]
     from .performance import reserve_tail
+    from .certification import approved
+    capability = "L3" if approved(lib.root, key["unitId"], layout, v) else v["level"]
     spec=reserve_tail(player(b,key["unitId"],layout), manifest["packageId"], layout)
     if key.get("seriesView") is True:
         from .specimen import compile_demo, source_for
@@ -206,7 +208,7 @@ def lookup(lib,key):
                 dependencies={k:v[k] for k in ("entry","exit","audio","motionWindows","cardinality","requiredPhases")},
                 editable=v["fields"],ref=dict(packageId=manifest["packageId"],unitId=u["unitId"],
                     title=v["title"],version=v["selection"],contentSha256=sha(canonical(manifest)),
-                    capabilityLevel=v["level"],source="builtin"))
+                    capabilityLevel=capability,source="builtin"))
 
 
 def demo_packet(lib,key,frame,props):

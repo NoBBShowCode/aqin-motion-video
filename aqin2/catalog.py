@@ -125,7 +125,9 @@ class Catalog:
                       following_frames=following_frames)
         if reasons:
             return dict(result, level="L1", productionMode="ai-adapted")
-        return dict(result, level=v["level"], productionMode="direct-reuse", rate=1,
+        from .certification import approved
+        level = "L3" if approved(self.library.root, unit_id, layout, v) else v["level"]
+        return dict(result, level=level, productionMode="direct-reuse", rate=1,
                     binding=deepcopy(v), durationFrames=duration)
 
     @staticmethod

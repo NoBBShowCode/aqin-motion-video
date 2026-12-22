@@ -39,8 +39,13 @@ export async function encode(host,project,options,draw){
 }
 
 async function encodePart(host,options,draw,overlay,{first,last,output},fps,filter,origin,still,stillFrame){
-  const args=['-n','-v','error','-f','image2pipe','-framerate',String(fps),'-c:v','png','-i','pipe:0',
-    '-vf',filter,'-map_metadata','-1','-c:v','libx264','-preset','veryfast','-qp','0','-pix_fmt','yuv420p',
+  // Explicit memory budget for busy workstations. Keep the normal command
+  // byte-for-byte identical when no cap is requested.
+  const limit=process.env.AQIN_RENDER_THREADS;
+  if(limit!==undefined&&!/^(?:[1-9]|[12][0-9]|3[0-2])$/.test(limit))throw Error('invalid-render-threads');
+  const threads=limit?['-threads',limit]:[];
+  const args=['-n','-v','error',...(limit?['-filter_threads',limit]:[]),'-f','image2pipe','-framerate',String(fps),'-c:v','png',...threads,'-i','pipe:0',
+    '-vf',filter,'-map_metadata','-1','-c:v','libx264',...threads,'-preset','veryfast','-qp','0','-pix_fmt','yuv420p',
     '-color_range','tv','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709',
     '-frames:v',String(last-first),'-an','-movflags','+faststart',output];
   const ff=spawn('ffmpeg',args,{stdio:['pipe','ignore','pipe'],windowsHide:true});
@@ -65,7 +70,7 @@ async function encodePart(host,options,draw,overlay,{first,last,output},fps,filt
       if(still&&f===stillFrame)fs.writeFileSync(still,bytes,{flag:'wx'});
       // Keep at most three PNGs in flight. Observe errors even during the next capture.
       pending.push(new Promise(resolve=>ff.stdin.write(bytes,e=>{if(e)writeError=e;resolve()})));
-      if(pending.length>=3)await pending.shift();
+      if(pending.length>=(limit?1:3))await pending.shift();
       if(writeError)throw writeError;
       if(options.progress && (f%6===0||f===last-1))fs.writeFileSync(options.progress,String(f-origin+1));
     }

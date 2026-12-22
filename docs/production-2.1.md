@@ -32,3 +32,11 @@ python -m aqin2.arrange apply segment.json --workspace ws --project ws/projects/
 共享的复用和时钟模块发生变更，重新跑完 07-A、07-B、07-P 的原生 proof，分别核验 10、11、12 组。第一次在低内存下超时，延长逐帧作业的时限后重跑，未跳帧。新增 test_proof_health 防止共享引擎变更后继续误报原凭据有效。
 
 首轮跨入口测试还按 5 个工具断言，现逐个验证 6 个工具并实际调用 aqin_plan_motions。复跑 test_proof_health、test_arrange、test_routing、test_engine 和 test_independent 共 14 项通过，包括复验完成后的 07-P 有声工程。
+
+## P1-3
+
+[逐项记录](production-2.1-coverage.csv) 列出 47 个横屏项和 54 个竖屏项。每项用两套合成文案、配色与声音做独立修订并重开，保存 202 张全分辨率 PNG 的摘要。两版画面逐项有差异，67 项时长也不同。该测试仅采样 46% 位置，不能用于人工验收或证明整段渲染无误。测试命令为 `python -m aqin2.tests.check_variants all cases` 和 `node aqin2/tests/check_variants.mjs cases 101 stills`。首轮 7 项受内存压力影响，按原测试函数补跑通过后，全量重做出图。繁忙机器可设置 `AQIN_RENDER_THREADS=2` 限制 PNG 解码、滤镜和无损编码的线程数，未配置时沿用原参数。
+
+用 `python -m aqin2.certification --workspace ws` 查询本工作区的 01–06 验收。只在所有者已逐一看听认可后，追加 `--unit 06-A:basic-keyword --layout portrait` 和两组 `--reviewed 导出目录 "approved:验收意见"`。命令复验交付清单、工程、音频、几何报告和两版差异，记录仅留在工作区。仅作用于同一镜头、画幅与渲染版本。请勿对样例或未审核影片签发。
+
+本机 test_certification、test_catalog、test_routing 共 10 项通过。实片验证覆盖竖屏 06-A 关键词，两个独立口播区间分别 180、275 帧。第二段在第 41 帧触发遮挡检查，调整字幕位置后通过完整导出。实片文件、用户反馈与本地凭据不进仓库。未在其他工作区或其他 100 项沿用本次结果。
