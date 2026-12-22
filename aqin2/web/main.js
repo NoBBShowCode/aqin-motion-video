@@ -237,7 +237,7 @@ function createForm(key=null,reuse=false){
       <label><input type="checkbox" name="silentSample"> 创建静音样片，先看原版动作与当前参数</label>`:''}
     <div id="material">
     <div class="pair">${input('口播媒体','voice','','file','required accept="audio/*,video/*"')+input('证据录屏（可选）','screen','','file','accept="video/*,image/*"')}</div>
-    <label>逐字稿 · ${reuse?'每行一句字幕，均分本段时长':'每行一个分镜'}<textarea name="transcript" required placeholder="粘贴原文，按行初分时间，稍后可微调"></textarea></label>
+    <label>逐字稿 · ${reuse?'无时间码按字数估时，请复核':'每行一个分镜'}<textarea name="transcript" required placeholder="粘贴原文，按行初分时间，稍后可微调"></textarea></label>
     <div class="pair" id="lanesForm">${input('分镜标题','title','任务分流','text','required')+input('任务类别 · 用逗号分隔','labels','','text','required placeholder="客服，库存"')}</div>
     <div class="pair">${input('配乐（可选）','music','','file','accept="audio/*"')}<label><input type="checkbox" name="noMusic"> 本期无需配乐</label></div></div>
     <div class="between"><small>素材仅保存在当前工作区。缺少录屏时使用示意标记。</small><button class="primary" type="submit">生成分镜</button></div>
@@ -245,6 +245,15 @@ function createForm(key=null,reuse=false){
   if(key?.layout)$('[name=layout]').value=key.layout;
   if(reuse){
     $('#lanesForm').remove();
+    const text=$('[name=transcript]');
+    text.required=false;
+    text.closest('label').insertAdjacentHTML('beforebegin',
+      '<label>校正字幕（优先）<input type="file" name="srt" accept=".srt"></label>'+
+      '<label><input type="checkbox" name="speechRecognition">未选 SRT 时自动转写原声</label>');
+    const cues=design.player.cueOptions||[];
+    if(cues.length)$('#material').insertAdjacentHTML('beforeend',
+      '<details><summary>动作落点 · 填整段口播的第几帧，留空保留原编排</summary>'+
+      cues.map((c,i)=>`<label>${h(c.id)}<input id="beat${i}" type="number" min="0" placeholder="原动作帧 ${c.frame}"></label>`).join('')+'</details>');
     if(design.player.mediaSlots?.length){
       $('[name=screen]').closest('label').remove();
       const list=design.player.mediaSlots;
@@ -296,7 +305,14 @@ function createForm(key=null,reuse=false){
         for(const [i,image] of images.entries())d.uploads['tile'+(i+1)]=await upload(image);
         delete d.screen;
       }
-      for(const k of ['voice','screen','music']){
+      if(reuse&&!d.silentSample){
+        d.cueFrames={};d.speechRecognition=!!d.speechRecognition;
+        for(const [i,c]of (design.player.cueOptions||[]).entries()){
+          const value=$('#beat'+i).value;
+          if(value!=='')d.cueFrames[c.id]=Number(value);
+        }
+      }
+      for(const k of ['voice','screen','music','srt']){
         if(d[k]?.size)d.uploads[k]=await upload(d[k]);
         delete d[k];
       }

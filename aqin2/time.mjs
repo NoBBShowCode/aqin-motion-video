@@ -1,5 +1,5 @@
 // Output is global, choreography is scene-local. Only holds absorb a duration change.
-export function timeMap({startFrame, endFrame, protectedMotionWindows = [], elasticHoldWindows = []}) {
+export function timeMap({startFrame, endFrame, protectedMotionWindows = [], elasticHoldWindows = [], cuePins = []}) {
   const duration = endFrame - startFrame;
   const spans = [...protectedMotionWindows.map(w => ({...w, hold: false})),
                  ...elasticHoldWindows.map(w => ({...w, hold: true}))].sort((a,b) => a.startFrame-b.startFrame);
@@ -10,6 +10,29 @@ export function timeMap({startFrame, endFrame, protectedMotionWindows = [], elas
       throw Error('invalid-window-partition');
     if (!w.hold) fixed += w.endFrame-cursor;
     cursor = w.endFrame;
+  }
+  if(cuePins.length){
+    // Pinned targets are scene-local. Partition at the pins and allocate only
+    // unprotected time between adjacent anchors, preserving a 1:1 action clock.
+    const all=[{source:0,target:0},...cuePins,{source:cursor,target:duration}];
+    const mapped=[{sourceFrame:0,outputFrame:startFrame}];
+    for(let i=1;i<all.length;i++){
+      const a=all[i-1],b=all[i];
+      if(!Number.isInteger(b.source)||!Number.isInteger(b.target)||b.source<a.source||
+         b.target<a.target||b.source>cursor||b.target>duration)throw Error('invalid-cue-order');
+      const parts=spans.map(s=>({...s,startFrame:Math.max(s.startFrame,a.source),
+        endFrame:Math.min(s.endFrame,b.source)})).filter(s=>s.startFrame<s.endFrame);
+      const locked=parts.reduce((n,w)=>n+(w.hold?0:w.endFrame-w.startFrame),0);
+      const free=b.source-a.source-locked, room=b.target-a.target-locked;
+      if(room<0||(!free&&room))throw Error('cue-would-distort-motion');
+      let used=0;
+      for(const w of parts){
+        if(w.hold)used+=w.endFrame-w.startFrame;
+        mapped.push({sourceFrame:w.endFrame,outputFrame:startFrame+a.target+w.endFrame-a.source-used+
+          Math.round(used*room/(free||1))});
+      }
+    }
+    return mapped;
   }
   const elastic = cursor-fixed;
   if (duration < fixed) throw Error('insufficient-action-duration');

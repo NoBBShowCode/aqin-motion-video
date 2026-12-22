@@ -7,7 +7,7 @@ import wave
 
 from .audio import pcm
 from .gateway import require
-from .core import evidence
+from . import captions
 from .specimen import BOARD, compile_demo, describe, set_values, source_for
 from .storage import Timeline, canonical, sha
 
@@ -58,7 +58,8 @@ def player(bridge, uid, layout):
     low = max(extra+v["minFrames"], sum(w["endFrame"]-w["startFrame"] for w in fixed))
     spec = describe(key,v,selected)
     from .catalog_media import slots
-    return dict(code=code, mediaSlots=slots(key, layout, units), selected=sid, controller=(BOARD/"performance.js").read_text(encoding="utf8"),
+    return dict(code=code, mediaSlots=slots(key, layout, units), selected=sid,
+                cueOptions=captions.options(chain, units), controller=(BOARD/"performance.js").read_text(encoding="utf8"),
                 units=units, focus=selected["start"]+round(60*spec["focus"]), rule=spec["rule"],
                 titles=[x["title"] for x in chain], tail=tail, duration=base,
                 minFrames=low if holds else base, maxFrames=extra+v["maxFrames"] if holds else base,
@@ -135,8 +136,7 @@ def new_motion(p, data, uploads, design):
         if not graphics and (not commercial or first["id"]=="quote" and "screen" not in uploads) and json.loads(subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0",
                 "-show_entries","stream=index","-of","json",str(uploads["voice"])],encoding="utf-8"))["streams"]:
             bindings.append(dict(type="presenter-window",assetId="voice"))
-        lines = [x.strip() for x in data["transcript"].splitlines() if x.strip()]
-        require(0<len(lines)<=frames,"invalid-transcript")
+        lines = []
         for key in (("music",) if commercial else ("screen","music")):
             if key in uploads:
                 assets[key]=p.ingest(uploads[key])
@@ -145,7 +145,8 @@ def new_motion(p, data, uploads, design):
         require("music" in assets or data.get("noMusic") is True,"请选择配乐或明确勾选无配乐")
     music = dict(mode="track",assetId="music",assetOffsetSeconds=0) if "music" in assets else dict(mode="none")
     assets["voice"] = source
-    ev = evidence.from_text("".join(lines),[dict(start=0,end=len("".join(lines)))])
+    ev = captions.transcript(data, uploads, frames, lines[0] if sample else None)
+    lines = [x["text"] for x in ev["units"]]
     refs = [e["id"] for e in ev["units"]]
     component = pin(p,scene,{**design.get("defaults",{}),**data.get("motionParams",{})})
     if commercial:
@@ -161,13 +162,15 @@ def new_motion(p, data, uploads, design):
             items.append(dict(nodeId="subtitle" if i==0 else f"subtitle-{i}",type="subtitle-layer",
                 semanticRole="subtitle-safe-zone",text=line,x=round(.06*width),y=height-142,
                 width=round(.88*width),height=100,fontSize=40,color="#FFFFFF",fill="#111827DB",
-                inFrame=round(frames*i/len(lines)),outFrame=round(frames*(i+1)/len(lines))))
+                inFrame=ev["units"][i]["startFrame"],outFrame=ev["units"][i]["endFrame"]))
     ref = dict(design["ref"],layout=first["layout"],chain=[x["id"] for x in scene["units"]],
                sample=sample,tailFrames=scene["tail"])
     direction = design["style"]
     direction.setdefault("brandPalette",{})["primary"] = component["props"]["accent"]
     s = dict(sceneId="s1",nodes=items,startFrame=0,endFrame=frames,ownershipRefs=refs,
-             supportingRefs={n["nodeId"]+".text":refs for n in items[1:]},
+             supportingRefs={n["nodeId"]+".text":[refs[i]] for i,n in enumerate(items[1:])},
+             captionTiming=ev["sourceKind"], cuePins=captions.pins(scene.get("cueOptions", []),
+                 data.get("cueFrames", {}) if not sample else {}, ev, frames),
              productionMode="direct-reuse",designRefs=[ref],anchors=[dict(cueId="speech",clock="narration-source",frame=0)],
              protectedMotionWindows=scene["protectedMotionWindows"],elasticHoldWindows=scene["elasticHoldWindows"])
     events = []
