@@ -1,6 +1,6 @@
-# Aqin 2.0 实作
+# Aqin 2.1 实作
 
-精修新口播先按 [导演精修与审片](director.md) 准备视觉模型并检查分镜。
+先按[2.1 按需制作](production21.md)选择流程。下文保留原生制作与原创镜头方法。精修新口播先按 [导演精修与审片](director.md) 准备视觉模型并检查分镜。
 
 ## 准备本期工程
 
@@ -12,7 +12,7 @@
 $skill = (Resolve-Path -LiteralPath '.agents/skills/aqin-motion-polish').Path
 $python = '.venv/Scripts/python.exe'
 $env:PYTHONPATH = "$pwd;$skill/scripts"
-& $python -m aqin2.autocut $inputVideo --workspace "$env:USERPROFILE/Aqin" --name $title --cinema --draft-only
+& $python "$skill/scripts/polish.py" create --video $inputVideo --workspace "$env:USERPROFILE/Aqin" --name $title
 ```
 
 已有完整工程时跳过自动初剪。首次离线模型缺失可查看 aqin2/setup_asr.py 与本机说明。可追加 --srt 已校正的源轴字幕，配乐参数按需选择 --music 文件、--keep-mix 或 --no-music。保留原混音时不要再加第二层配乐。检查自动初剪的 timeline/speech.json、storyboard.json、faces.json 与画面。自动初剪只提供起点。
@@ -20,9 +20,9 @@ $env:PYTHONPATH = "$pwd;$skill/scripts"
 ## 先固定台词和声画映射
 
 - 按 60fps 整数帧记录左闭右开区间 [a,b)。源素材原始采样率与工程帧率可不同。切点从实听、波形低能量处和语义边界共同选取。不要仅凭字幕间隙裁切。只在本次授权内做内容删减或基础口误修复。保留所有保留段的源时间和编辑后时间。
-- 本期确认修剪时，先在本期计划显式记录 repairPolicy.mode=basic，再由 aqin2.storage.Timeline.create(source, sourceFrames, cuts, mode="basic") 构造映射，状态同步 repairMode="basic"。cuts 是按源时间排序的**删除**区间。无需修剪时沿用未修剪映射。不要再次对已剪映射重复扣减。
+- 本次明确授权基础修剪时通过 `--repair-basic` 传入已确认的空白窗口，让引擎保护字幕、动作与原声并生成映射。复核 timeline/repair.json，禁止手写映射绕过检测。cuts 是按源时间排序的**删除**区间。无需修剪时沿用未修剪映射。不要再次对已剪映射重复扣减。
 - 源保留段从 S 开始，成片对应段从 E 开始，则源帧 f 对应 E+f−S。字幕跨删点要先在原声处拆句、校字再投影，结尾由区间长度算出。使用 timeline.data["editedFrames"] 作为画布总长。48kHz 音频的每帧为 800 个采样。不得单独加速口播、独立挪动字幕或把成片绝对时间当产品视频入点。
-- 按编辑后保留的原文与帧区间重建 contentEvidence 和 speech.srt。可参照 aqin2/autocut.py 的 new_episode，用 evidence.from_text(total, spans, source_kind="corrected-srt")。每段 ownershipRefs 连续、准确、恰好一次。字幕和标题的 supportingRefs 按实际依据绑定。立体章节与品牌屋经本地组件目录核对画幅、项目数量、动作窗和适用帧数后用 aqin2.reuse.pin 绑定。全片只用一套时钟和角标。
+- 按编辑后保留的原文与帧区间重建 contentEvidence 和 speech.srt。可参照 aqin2/autocut.py 的 new_episode，用 evidence.from_text(total, spans, source_kind="corrected-srt")。每段 ownershipRefs 连续、准确、恰好一次。字幕和标题的 supportingRefs 按实际依据绑定。立体章节与品牌屋经本地组件目录核对画幅、项目数量、动作窗和适用帧数后用 aqin2.reuse.pin 绑定。全片只用一套时钟，角标按本机配置与本次要求处理。
 
 ## 在新工程里加入原创镜头
 

@@ -32,6 +32,8 @@ def capabilities(engine, repo):
 def call(engine,repo,action,params):
     info=capabilities(engine,repo)
     if action not in info["available"]:
+        if info["repo"]:
+            raise ValueError(f"当前引擎缺少 {action}，请核对 Aqin 2.1 接口")
         raise ValueError(f"{action} 需要制作引擎。独立模式支持 plan、check、watch 和素材筛选。")
     # The engine has its own interpreter and dependencies. Keep Unicode and exceptions out
     # of the transport framing. Never retry a failed write against a different workspace.

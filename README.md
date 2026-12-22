@@ -29,6 +29,7 @@ python -m aqin2.editions
 
 详见[工作台使用说明](aqin2/README.md)、[技能入口](.agents/skills/aqin-motion-polish/SKILL.md)和[第三方许可](THIRD_PARTY.md)。
 
+导演精修使用 [$aqin-motion-polish 的 2.1 制作流程](.agents/skills/aqin-motion-polish/references/production21.md)。普通口播沿用七角色精修，按本期需求调用选镜、素材绑定、局部换镜、混音试听与动态复核。
 
 ## 导演参考
 

@@ -204,7 +204,7 @@ def plan(project,options,uploads,transcript,regions,faces,layout,sw,sh,*,script=
     return shots,pool,ready
 
 
-def attach(project,shot,scene,layout,proofs,events,index):
+def attach(project,shot,scene,layout,proofs,events,index,*,timeline):
     kind=shot["effect"]
     node,ref=pin(project,shot,layout,proofs[kind])
     scene.update(productionMode="direct-reuse",designRefs=[ref])
@@ -216,7 +216,9 @@ def attach(project,shot,scene,layout,proofs,events,index):
         cues.insert(0,("entry",0,"whoosh" if shot.get("enterWipe") else spec["entry"],.14))
     for j,(name,offset,sound,gain) in enumerate(cues):
         cue="polish-"+name
-        scene["anchors"].append(dict(cueId=cue,clock="narration-source",frame=shot["startFrame"]+offset))
+        # Shot positions are on the edited clock. Store the corresponding source anchor.
+        source_frame=timeline.convert(shot["startFrame"]+offset,inverse=True)
+        scene["anchors"].append(dict(cueId=cue,clock="narration-source",frame=source_frame))
         events.append(dict(eventId=scene["sceneId"]+"-"+cue,boundSceneId=scene["sceneId"],
                            boundTrackAnchor=cue,soundId=sound,gain=gain,generatorSeed=2700+index*3+j,
                            preserveTailAcrossCut=True))

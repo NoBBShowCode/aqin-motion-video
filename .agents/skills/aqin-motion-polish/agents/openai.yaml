@@ -1,4 +1,4 @@
 interface:
   display_name: "口播导演精修"
-  short_description: "独立做分镜、实拍选材和动态审片，可联动 Aqin 2.0 制作工程与成片"
-  default_prompt: "用 $aqin-motion-polish 精修这条口播，检查动作重量、空间层次和接镜。保留旧版，可用 Aqin 2.0 时交付工程、成片和动态复核结果。"
+  short_description: "口播分镜与动态审片，联动 Aqin 2.1 自动选镜、对齐动作、试听并交付"
+  default_prompt: "用 $aqin-motion-polish 精修这条口播，检查动作重量、空间层次和接镜。保留旧版，可用 Aqin 2.1 时按本期原声和真实素材选镜，核对动作与混音，交付工程、成片和动态复核结果。"

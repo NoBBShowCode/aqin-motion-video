@@ -213,9 +213,9 @@ def new_episode(p,options,uploads):
         y=h-(255 if h>w else 180)
         if shot.get("camera"):
             from .polish.direction import attach
-            attach(p,shot,s,events,i)
+            attach(p,shot,s,events,i,timeline=timeline)
         elif shot["kind"]=="polish":
-            refs.append(planner.attach(p,shot,s,layout,proofs,events,i))
+            refs.append(planner.attach(p,shot,s,layout,proofs,events,i,timeline=timeline))
         elif shot["kind"]=="presenter":
             host,y=presenter(w,h,sw,sh,faces,shot)
             nodes.append(dict(nodeId="matte",type="group",semanticRole="background-decor",x=0,y=0,width=w,height=h,fill="#111318"))

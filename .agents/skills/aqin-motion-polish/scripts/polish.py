@@ -39,7 +39,18 @@ def parser():
         sub.add_argument("--reference")
         sub.add_argument("--out",required=True)
         sub.add_argument("--watch",required=key=="watch",help="本地回看页 .html")
+    sub=native("route")
+    sub.add_argument("--workspace",required=True)
+    sub.add_argument("--brief",required=True)
+    sub.add_argument("--out")
     sub=native("create")
+    sub.add_argument("--brief",help="本期分段选镜或 07 数量与字段 JSON")
+    sub.add_argument("--template",help="已提炼的目录模板，与本期 brief 一起使用")
+    sub.add_argument("--asset",action="append",default=[],metavar="名称=文件")
+    sub.add_argument("--repair-basic",help="本次已确认空白窗口 JSON")
+    sub.add_argument("--ofl-font",help="已核实授权的字幕 TTF")
+    sub.add_argument("--exact-font-sha256")
+    sub.add_argument("--no-signature",action="store_true")
     sub.add_argument("--video",required=True)
     sub.add_argument("--workspace",required=True)
     sub.add_argument("--name")
@@ -55,12 +66,22 @@ def parser():
     music.add_argument("--music")
     music.add_argument("--no-music",action="store_true")
     music.add_argument("--keep-mix",action="store_true")
-    for name in ("status","preview","rereview","export"):
+    for name in ("status","preview","rereview","export","listen","extract","propose","apply"):
         sub=native(name)
         sub.add_argument("--project",required=True)
-        if name=="preview":
+        if name in ("preview","extract","propose"):
             sub.add_argument("--shot",type=int,required=True,help="镜号从 1 开始")
+        if name in ("preview","listen","extract","propose"):
             sub.add_argument("--out",required=True)
+        if name in ("propose","apply"):
+            mode=sub.add_mutually_exclusive_group(required=True)
+            mode.add_argument("--segment",help="换镜的本期选镜与绑定 JSON")
+            mode.add_argument("--upgrade",action="store_true",help="预览或确认目录组件的对象升级")
+            sub.add_argument("--asset",action="append",default=[],metavar="名称=文件")
+        if name=="apply":
+            sub.add_argument("--saved",required=True,help="已对照确认的 proposal.json")
+        if name=="export":
+            sub.add_argument("--reference",help="动态回看的本地参考片")
     return app
 
 
@@ -90,7 +111,7 @@ def execute(args):
         return dict(out=args.out,watch=args.watch,frames=report["frames"],
                     windows=len(motion["windows"]),framesChecked=motion["framesChecked"],
                     alerts=len(motion["alerts"]),humanReview=motion["humanReview"])
-    if action=="preview" and args.shot<1:
+    if a.get("shot",1)<1:
         raise ValueError("镜号从 1 开始")
     return bridge.call(engine,repo,action,a)
 

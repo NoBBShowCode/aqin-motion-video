@@ -194,7 +194,7 @@ class Index:
                     samples={f"cutaway{i+1}":rows for i,rows in self.samples.items()})
 
 
-def attach(project,shot,scene,events,index):
+def attach(project,shot,scene,events,index,*,timeline):
     kind=shot["camera"]
     inputs=shot["cameraInputs"]
     bindings=[dict(type="presenter-window",assetId=k) if k=="voice" else
@@ -215,7 +215,9 @@ def attach(project,shot,scene,events,index):
         if name=="entry" and kind=="host":
             continue
         cue="dir-"+name
-        scene["anchors"].append(dict(cueId=cue,clock="narration-source",frame=shot["startFrame"]+offset))
+        # Shot positions are on the edited clock. Store the corresponding source anchor.
+        source_frame=timeline.convert(shot["startFrame"]+offset,inverse=True)
+        scene["anchors"].append(dict(cueId=cue,clock="narration-source",frame=source_frame))
         events.append(dict(eventId=scene["sceneId"]+"-"+cue,boundSceneId=scene["sceneId"],
                            boundTrackAnchor=cue,soundId=sound,gain=.18 if offset else .13,
                            generatorSeed=4700+index*3+bool(offset),preserveTailAcrossCut=True))
