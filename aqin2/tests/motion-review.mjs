@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {chromium} from 'playwright-core';
-import {chrome} from '../../scripts/chrome.mjs';
+import {chrome} from '../core/chrome.mjs';
 
 const browser=await chromium.launch({executablePath:chrome(),headless:true});
 try{

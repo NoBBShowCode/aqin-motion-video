@@ -5,7 +5,7 @@ from uuid import uuid4
 
 from .bridge import Bridge
 from .gateway import require
-from .legacy import ROOT
+from .core import ROOT
 from .packages import run_audit, valid_path
 from .search import search
 from .reuse import player

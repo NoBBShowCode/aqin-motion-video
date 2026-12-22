@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import subprocess
 
-from .legacy import color_management, digest
+from .core import color_management, digest
 from .storage import sha, asset_sha
 
 
@@ -149,7 +149,7 @@ def prepare(project, state, tmp, *, delivery=False, still=None, interval=None):
 
 
 def font_assets(project,state):
-    from .legacy import ROOT
+    from .core import ROOT
     used={n.get("styleOverrides",{}).get("font") for s in state["scenes"] for n in nodes(s["nodes"])}
     used.add(state.get("artDirection",{}).get("subtitleStyle",{}).get("font"))
     result={}

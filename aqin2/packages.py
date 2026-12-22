@@ -12,7 +12,7 @@ import unicodedata
 import zipfile
 import zlib
 
-from .legacy import ROOT, digest
+from .core import ROOT, digest
 from .storage import canonical, read, sha, write, save, verified
 
 SCHEMA = "motion-package-v1"

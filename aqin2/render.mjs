@@ -1,8 +1,8 @@
 // Production worker. Keep audit.mjs as the CPU reference for template proofs.
 import fs from 'node:fs';
 import {chromium} from 'playwright-core';
-import {chrome} from '../scripts/chrome.mjs';
-import {launchRenderBrowser,localRenderDefaults} from '../scripts/render_browser.mjs';
+import {chrome} from './core/chrome.mjs';
+import {launchRenderBrowser,localRenderDefaults} from './core/render_browser.mjs';
 import {audit} from './audit.mjs';
 
 const request = JSON.parse(fs.readFileSync(0, 'utf8'));

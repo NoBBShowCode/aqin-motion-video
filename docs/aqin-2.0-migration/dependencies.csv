@@ -1,22 +1,22 @@
 ﻿任务,源文件,基线行号,线索,导入项或引用节选,建议去向,状态,去向与证据
-M1.2,aqin2/audio.py,14,旧 Python 导入,"ROOT, audiolib, digest, mix_recipe, music_policy",直接调用混音模块，移除旧命令行子进程,待排查,
-M1.2,aqin2/audio.py,174,目录、脚本或资源,"result=subprocess.run([str(python),""-X"",""utf8"",str(ROOT/""scripts/pipeline.py""),""mix"",str(directory),""1""],",直接调用混音模块，移除旧命令行子进程,待排查,
-M1.1,aqin2/autocut.py,14,旧 Python 导入,"evidence, color_management, music_policy",直接使用 2.0 领域模块,待排查,
+M1.2,aqin2/audio.py,14,旧 Python 导入,"ROOT, audiolib, digest, mix_recipe, music_policy",直接调用混音模块，移除旧命令行子进程,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.2,aqin2/audio.py,174,目录、脚本或资源,"result=subprocess.run([str(python),""-X"",""utf8"",str(ROOT/""scripts/pipeline.py""),""mix"",str(directory),""1""],",直接调用混音模块，移除旧命令行子进程,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/autocut.py,14,旧 Python 导入,"evidence, color_management, music_policy",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M2.1,aqin2/bridge.py,6,旧 Python 导入,"ROOT, adaptation, auto_templates, frame_of, pack_layout",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/bridge.py,87,桥接或只读登记,"self.path = library.root / ""builtin-1.0-bridge""",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/bridge.py,93,目录、脚本或资源,"catalog = read(self.root / ""references/template-catalog.json"")",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/bridge.py,112,目录、脚本或资源,"stable = self.root / ""packs"" / family / ""1.0.0"" / ""manifest.json""",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/bridge.py,115,目录、脚本或资源,"profile = adaptation.load_profile(old, self.root / ""adaptation-profiles"")",原生组件、检索、样式板与设计包导入导出,待排查,
-M1.3,aqin2/delivery.py,13,旧 Python 导入,"color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,待排查,
+M1.3,aqin2/delivery.py,13,旧 Python 导入,"color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M2.1,aqin2/designs.py,6,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/designs.py,8,旧 Python 导入,ROOT,原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/gallery.py,70,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/host.py,13,桥接或只读登记,from .bridge import Bridge,转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
-M1.1,aqin2/host.py,20,旧 Python 导入,digest,直接使用 2.0 领域模块,待排查,
+M1.1,aqin2/host.py,20,旧 Python 导入,digest,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M4.2,aqin2/host.py,272,桥接或只读登记,"return self.ws.register_legacy(d[""path""])",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
-M1.3,aqin2/incremental.py,5,旧 Python 导入,"ROOT, color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/incremental.py,18,目录、脚本或资源,"paths += [ROOT/""scripts/render_browser.mjs"", ROOT/""assets/fonts/NotoSansSC.ttf""]",统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/incremental.py,20,目录、脚本或资源,"paths += [ROOT/""scripts/output-signature.mjs"", *sorted((ROOT/""template/brand"").glob(""*.webm""))]",统一浏览器、审片、资源定位和交付,待排查,
+M1.3,aqin2/incremental.py,5,旧 Python 导入,"ROOT, color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/incremental.py,18,目录、脚本或资源,"paths += [ROOT/""scripts/render_browser.mjs"", ROOT/""assets/fonts/NotoSansSC.ttf""]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/incremental.py,20,目录、脚本或资源,"paths += [ROOT/""scripts/output-signature.mjs"", *sorted((ROOT/""template/brand"").glob(""*.webm""))]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M5.2,aqin2/legacy.py,9,旧模块入口,import adaptation,拆分到各域，清空调用后移除中转层,待排查,
 M5.2,aqin2/legacy.py,10,旧模块入口,import auto_templates,拆分到各域，清空调用后移除中转层,待排查,
 M5.2,aqin2/legacy.py,11,旧模块入口,import content_evidence as evidence,拆分到各域，清空调用后移除中转层,待排查,
@@ -31,30 +31,30 @@ M5.2,aqin2/legacy.py,19,旧模块入口,import verify_delivery,拆分到各域�
 M5.2,aqin2/legacy.py,20,旧模块入口,"from build_macro_project import bind_authored_block, scene_parts",拆分到各域，清空调用后移除中转层,待排查,
 M5.2,aqin2/legacy.py,21,旧模块入口,from adapt_project import frame_of,拆分到各域，清空调用后移除中转层,待排查,
 M5.2,aqin2/legacy.py,22,旧模块入口,from source_registry import digest,拆分到各域，清空调用后移除中转层,待排查,
-M1.3,aqin2/live.py,12,旧 Python 导入,"ROOT, color_management, audiolib",统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/live.py,252,目录、脚本或资源,"source=""""""import {createSignature} from './scripts/output-signature.mjs';",统一浏览器、审片、资源定位和交付,待排查,
-M1.1,aqin2/media.py,7,旧 Python 导入,"color_management, digest",直接使用 2.0 领域模块,待排查,
-M1.1,aqin2/media.py,152,旧 Python 导入,ROOT,直接使用 2.0 领域模块,待排查,
-M1.1,aqin2/packages.py,15,旧 Python 导入,"ROOT, digest",直接使用 2.0 领域模块,待排查,
+M1.3,aqin2/live.py,12,旧 Python 导入,"ROOT, color_management, audiolib",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/live.py,252,目录、脚本或资源,"source=""""""import {createSignature} from './scripts/output-signature.mjs';",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/media.py,7,旧 Python 导入,"color_management, digest",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/media.py,152,旧 Python 导入,ROOT,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/packages.py,15,旧 Python 导入,"ROOT, digest",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M2.1,aqin2/performance.py,6,旧 Python 导入,"ROOT, adaptation, bind_authored_block, scene_parts",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/performance.py,134,目录、脚本或资源,"public=ROOT/""examples""",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/performance.py,200,目录、脚本或资源,"""/*CLOCK*/"":(ROOT/""scripts/macro_runtime.js"").read_text(encoding=""utf-8""),",原生组件、检索、样式板与设计包导入导出,待排查,
-M1.3,aqin2/playback.py,6,旧 Python 导入,"digest, export_project",统一浏览器、审片、资源定位和交付,待排查,
-M1.1,aqin2/polish/footage.py,137,旧 Python 导入,digest,直接使用 2.0 领域模块,待排查,
-M1.1,aqin2/precision.py,17,旧 Python 导入,color_management,直接使用 2.0 领域模块,待排查,
+M1.3,aqin2/playback.py,6,旧 Python 导入,"digest, export_project",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/polish/footage.py,137,旧 Python 导入,digest,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.1,aqin2/precision.py,17,旧 Python 导入,color_management,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M2.1,aqin2/reuse.py,10,旧 Python 导入,evidence,原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/search.py,4,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/specimen.py,11,桥接或只读登记,"from .bridge import Bridge, frozen",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/specimen.py,12,旧 Python 导入,"ROOT, auto_templates",原生组件、检索、样式板与设计包导入导出,待排查,
 M2.1,aqin2/specimen.py,291,目录、脚本或资源,"inputs=[Path(__file__), BOARD.parent/""performance.py"", ROOT/""scripts/macro_runtime.js"",",原生组件、检索、样式板与设计包导入导出,待排查,
-M1.1,aqin2/storage.py,14,旧 Python 导入,"digest, evidence, narration",直接使用 2.0 领域模块,待排查,
+M1.1,aqin2/storage.py,14,旧 Python 导入,"digest, evidence, narration",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M4.2,aqin2/storage.py,151,桥接或只读登记,"def register_legacy(self, path):",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
 M4.2,aqin2/storage.py,160,目录、脚本或资源,"name=path.name, openWith=""scripts/pipeline.py"")",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
-M1.1,aqin2/studio.py,12,旧 Python 导入,"ROOT, evidence",直接使用 2.0 领域模块,待排查,
-M1.3,aqin2/audit.mjs,5,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/audit.mjs,6,目录、脚本或资源,"import {collectAuditFrames,representativeFrames} from '../scripts/audit_macro_project.mjs';",统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/audit.mjs,7,目录、脚本或资源,import {measureTypography} from '../scripts/typography_audit.mjs';,统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/desktop.mjs,3,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/encode.mjs,3,目录、脚本或资源,import {createSignature} from '../scripts/output-signature.mjs';,统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/render.mjs,4,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,待排查,
-M1.3,aqin2/render.mjs,5,目录、脚本或资源,"import {launchRenderBrowser,localRenderDefaults} from '../scripts/render_browser.mjs';",统一浏览器、审片、资源定位和交付,待排查,
+M1.1,aqin2/studio.py,12,旧 Python 导入,"ROOT, evidence",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/audit.mjs,5,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/audit.mjs,6,目录、脚本或资源,"import {collectAuditFrames,representativeFrames} from '../scripts/audit_macro_project.mjs';",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/audit.mjs,7,目录、脚本或资源,import {measureTypography} from '../scripts/typography_audit.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/desktop.mjs,3,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/encode.mjs,3,目录、脚本或资源,import {createSignature} from '../scripts/output-signature.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/render.mjs,4,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
+M1.3,aqin2/render.mjs,5,目录、脚本或资源,"import {launchRenderBrowser,localRenderDefaults} from '../scripts/render_browser.mjs';",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md

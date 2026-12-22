@@ -9,7 +9,7 @@ import threading
 from uuid import uuid4
 
 from . import audio
-from .legacy import ROOT, color_management, audiolib
+from .core import ROOT, color_management, audiolib
 from .media import components, media_windows, render_spec
 from .storage import asset_sha, canonical, sha
 
@@ -249,7 +249,7 @@ class LiveCache:
 
 def signature(width,height,frames):
     import json
-    source="""import {createSignature} from './scripts/output-signature.mjs';
+    source="""import {createSignature} from './aqin2/core/output-signature.mjs';
     const [width,height,frames]=process.argv.slice(1).map(Number);
     await createSignature({evaluate(fn,data){
       const source=fn.toString().replace('await createImageBitmap(await (await fetch(sample)).blob())','sample');

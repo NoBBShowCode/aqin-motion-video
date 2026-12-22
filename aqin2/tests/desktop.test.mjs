@@ -9,7 +9,7 @@ import {createInterface} from 'node:readline';
 import {spawn,execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {chromium} from 'playwright-core';
-import {chrome} from '../../scripts/chrome.mjs';
+import {chrome} from '../core/chrome.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const python=process.env.AQIN_PYTHON||path.join(root,'.venv',process.platform==='win32'?'Scripts/python.exe':'bin/python');

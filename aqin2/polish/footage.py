@@ -134,7 +134,7 @@ class Pool:
             collect(self,options["sourcePage"])
 
     def add(self,path,item):
-        from ..legacy import digest
+        from ..core import digest
         try:
             total=inspect(path,item["start"])
             checksum=digest(path)["sha256"]

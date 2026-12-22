@@ -9,7 +9,7 @@ import numpy as np
 from .audio import pcm
 from .gateway import (component_contracts, apply_ops, check_transform, module_key, require,
                       scenes, by_id, validate_value)
-from .legacy import ROOT, evidence
+from .core import ROOT, evidence
 from .media import nodes
 from .storage import Timeline, canonical
 

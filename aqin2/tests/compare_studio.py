@@ -6,7 +6,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from aqin2.legacy import color_management
+from aqin2.core import color_management
 from aqin2.storage import Workspace, read
 
 

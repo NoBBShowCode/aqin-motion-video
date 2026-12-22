@@ -9,7 +9,7 @@ from aqin2.delivery import submit_export
 from aqin2.incremental import segments
 from aqin2.jobs import JobCenter
 from aqin2.playback import make_playback
-from aqin2.legacy import verify_delivery, export_project
+from aqin2.core import verify_delivery, export_project
 from aqin2.storage import read, Timeline
 from aqin2.tests.fixture import build
 

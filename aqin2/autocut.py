@@ -11,7 +11,7 @@ import numpy as np
 
 from . import director
 from .audio import pcm
-from .legacy import evidence, color_management, music_policy
+from .core import evidence, color_management, music_policy
 from .setup_asr import HOME, PYTHON, FILES, FACE_SHA, valid
 from .storage import Workspace, Timeline, canonical, write
 from .studio import validate_timing

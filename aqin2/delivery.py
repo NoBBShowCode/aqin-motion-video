@@ -10,7 +10,7 @@ from .audio import asset_path, mix, pcm
 from . import incremental
 from .playback import make_playback
 from .jobs import Step
-from .legacy import color_management, digest, export_project, verify_delivery
+from .core import color_management, digest, export_project, verify_delivery
 from .media import prepare
 from .packages import run_audit
 from .storage import canonical, read, sha, write

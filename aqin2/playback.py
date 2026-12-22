@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from uuid import uuid4
 
-from .legacy import digest, export_project
+from .core import digest, export_project
 from .render_defaults import encoder_mode
 
 run = export_project.run

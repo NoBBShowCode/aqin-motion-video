@@ -7,7 +7,7 @@ import wave
 
 from .audio import pcm
 from .gateway import require
-from .legacy import evidence
+from .core import evidence
 from .specimen import BOARD, compile_demo, describe, set_values, source_for
 from .storage import Timeline, canonical, sha
 

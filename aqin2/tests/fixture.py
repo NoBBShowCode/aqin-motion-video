@@ -4,7 +4,7 @@ import numpy as np
 
 from aqin2.audio import wav
 from aqin2.gateway import Engine, grant
-from aqin2.legacy import evidence
+from aqin2.core import evidence
 from aqin2.storage import Workspace, Timeline
 from aqin2.tests.test_packages import sample
 

@@ -3,7 +3,7 @@ import base64
 import re
 from pathlib import Path
 
-from .legacy import ROOT, adaptation, bind_authored_block, scene_parts
+from .core import ROOT
 from .packages import clean
 from .storage import canonical
 
@@ -53,6 +53,7 @@ LABELS = {"claim":"主张","question":"问题","keyword":"关键词","entry":"�
 
 
 def demo_copy(key, scene):
+    from .legacy import adaptation
     sid=scene["id"]
     if scene.get("inputExample"):
         values=adaptation.expand_inputs(scene,dict(inputs=scene["inputExample"],cues={},slots={}))["slots"]
@@ -76,6 +77,7 @@ def demo_copy(key, scene):
 
 def compile_unit(key, sc, block, index, overrides):
     """Review text spans via the existing 1.0 binder, then create typed slots, never eval."""
+    from .legacy import bind_authored_block
     values=demo_copy(key,sc)
     fields,markers=[],{}
     for i,s in enumerate(sc["slots"]):
@@ -123,6 +125,7 @@ def compile_unit(key, sc, block, index, overrides):
 
 
 def source_blocks(entry):
+    from .legacy import scene_parts
     m,p=entry["manifest"],entry["path"]
     if m.get("sourceFormat")=="authored-unit/1":
         return "",{s["id"]:(p/s["sourceCodeFile"]).read_text(encoding="utf-8") for s in m["scenes"]}

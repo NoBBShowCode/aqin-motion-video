@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import zipfile
 
-from aqin2.legacy import ROOT, evidence
+from aqin2.core import ROOT, evidence
 from aqin2.packages import MotionLibrary, bundle, check_editable, viewport
 from aqin2.storage import Workspace, Project, Timeline, canonical, sha
 from aqin2.tests.test_packages import sample

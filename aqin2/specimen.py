@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 from .bridge import Bridge, frozen
-from .legacy import ROOT, auto_templates
+from .core import ROOT
 from .packages import MotionLibrary, clean, public_package, valid_path
 from .performance import SERIES, factory
 from .storage import Workspace, canonical, read, sha
@@ -63,6 +63,7 @@ def seconds(frame):
 
 
 def source_for(bridge, selection, layout):
+    from .legacy import auto_templates
     key, _, sid = selection.removeprefix("#").partition(":")
     if key not in SERIES or layout not in ("portrait","landscape"):
         raise ValueError("unsupported-board")

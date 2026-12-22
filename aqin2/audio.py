@@ -1,17 +1,16 @@
-"""Prepare sample-exact stems, keep event lengths, then use the v1 sidechain recipe."""
+"""Prepare sample-exact stems, keep event lengths, then apply sidechain compression."""
 import json
 import math
-import os
 from pathlib import Path
 import re
 import subprocess
-import sys
 import threading
 import wave
 
 import numpy as np
 
-from .legacy import ROOT, audiolib, digest, mix_recipe, music_policy
+from .core.mixdown import mix_stems
+from .core import audiolib, digest, mix_recipe, music_policy
 from .storage import sha
 
 _GENERATOR = threading.Lock()
@@ -166,17 +165,7 @@ def mix(project,state,events,directory):
     levels=dict(voice=rms(np.frombuffer(voice,"<i2")/32768*10**(db/20)),
                 music=rms(np.frombuffer(bgm,"<i2")/32768),
                 effects=rms(np.frombuffer(pcm(directory/"sfx.wav"),"<i2")/32768))
-    # Run v1 in a new private stem directory. Nothing supplied by the project is imported as Python.
-    # Give the mix worker a hidden console that its own FFmpeg children inherit.
-    python=Path(sys.executable)
-    if python.name.lower()=="pythonw.exe":
-        python=python.with_name("python.exe")
-    result=subprocess.run([str(python),"-X","utf8",str(ROOT/"scripts/pipeline.py"),"mix",str(directory),"1"],
-                          creationflags=_NO_WINDOW,
-                          env=dict(os.environ,END=str(duration),AQIN_VOICE_DB=str(db),VOICE="file",PYTHONUTF8="1",PYTHONIOENCODING="utf-8"),
-                          stdin=subprocess.DEVNULL,encoding="utf-8",capture_output=True,timeout=600)
-    if result.returncode:
-        raise ValueError("mix failed: "+result.stderr[-400:])
+    mix_stems(directory, duration, db)
     recipe=mix_recipe.read(directory)
     if recipe["filterComplex"].count("sidechaincompress")!=2:
         raise ValueError("sidechain missing")

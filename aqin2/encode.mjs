@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {spawn} from 'node:child_process';
-import {createSignature} from '../scripts/output-signature.mjs';
+import {createSignature} from './core/output-signature.mjs';
 import {eventsAt} from './time.mjs';
 
 // Only the host supplies output paths. The browser receives no filesystem handles.

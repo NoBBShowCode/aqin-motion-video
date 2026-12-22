@@ -5,7 +5,7 @@ from aqin2.bridge import Bridge
 from aqin2.audio import wav
 from aqin2.composition import borrow_action
 from aqin2.gateway import grant
-from aqin2.legacy import evidence,export_project
+from aqin2.core import evidence,export_project
 from aqin2.storage import Timeline
 from aqin2.tests.fixture import build
 

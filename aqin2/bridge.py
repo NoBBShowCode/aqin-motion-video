@@ -3,12 +3,13 @@ from copy import deepcopy
 from pathlib import Path
 import re
 
-from .legacy import ROOT, adaptation, auto_templates, frame_of, pack_layout
+from .core import ROOT
 from .packages import bundle
 from .storage import canonical, read, sha, write
 
 
 def frozen(entry):
+    from .legacy import adaptation
     path, manifest = entry["path"], entry["manifest"]
     for name, expected in manifest["files"].items():
         source = (path / name).resolve()
@@ -23,6 +24,7 @@ def frozen(entry):
 
 
 def style_rules(entry, layout):
+    from .legacy import pack_layout
     m, path = entry["manifest"], entry["path"]
     geometry = pack_layout.resolve_layout(m, {"layout": layout})
     css = (path / "style.css").read_text(encoding="utf-8")
@@ -46,6 +48,7 @@ def style_rules(entry, layout):
 
 
 def variants(entry):
+    from .legacy import frame_of
     manifest = entry["manifest"]
     proof = frozen(entry)
     sources = {s["id"]: s for s in manifest["scenes"]}
@@ -88,6 +91,7 @@ class Bridge:
         self.index = self.path / "index.json"
 
     def scan(self):
+        from .legacy import adaptation, auto_templates
         entries = {layout: {e["styleId"]: e for e in auto_templates.library(self.root, layout)}
                    for layout in ("landscape", "portrait")}
         catalog = read(self.root / "references/template-catalog.json")
@@ -174,6 +178,7 @@ class Bridge:
 
     def select(self, unit_id, counts, duration, *, layout="portrait", style=None,
                previous=None, following=None, stable=False, following_frames=None):
+        from .legacy import adaptation
         _, _, unit = self.unit(unit_id)
         variant = unit["variants"].get(layout)
         if stable and layout == "landscape":
@@ -210,6 +215,7 @@ class Bridge:
 
     def bind(self, choice, *, inputs, cues, directory, project=None, start=0, slots=None):
         """Resolve real named inputs and retime the complete frozen scene at 1x."""
+        from .legacy import adaptation, auto_templates
         if choice.get("productionMode") != "direct-reuse":
             raise ValueError("L1 is design data only")
         uid = choice["unitId"]

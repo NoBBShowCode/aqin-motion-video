@@ -11,7 +11,7 @@ import tempfile
 from uuid import uuid4
 
 from functools import lru_cache
-from .legacy import digest, evidence, narration
+from .core import digest, evidence, narration
 from .coordination import transaction
 
 

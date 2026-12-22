@@ -2,7 +2,7 @@
 from pathlib import Path
 import tempfile
 
-from .legacy import ROOT, color_management, digest, export_project, verify_delivery
+from .core import ROOT, color_management, digest, export_project, verify_delivery
 from .media import font_assets, media_windows, render_spec
 from .packages import run_audit
 from .render_defaults import incremental_enabled, signature_enabled
@@ -15,9 +15,9 @@ def environment(project, state, graphics):
     paths = [ROOT/"aqin2"/name for name in (
         "audit.mjs", "render.mjs", "encode.mjs", "runtime.mjs", "signal.mjs", "time.mjs", "media.py",
         "incremental.py")]
-    paths += [ROOT/"scripts/render_browser.mjs", ROOT/"assets/fonts/NotoSansSC.ttf"]
+    paths += [ROOT/"aqin2/core/render_browser.mjs", ROOT/"assets/fonts/NotoSansSC.ttf"]
     if signature_enabled(state):
-        paths += [ROOT/"scripts/output-signature.mjs", *sorted((ROOT/"template/brand").glob("*.webm"))]
+        paths += [ROOT/"aqin2/core/output-signature.mjs", *sorted((ROOT/"aqin2/brand").glob("*.webm"))]
     return dict(graphics=graphics, ffmpeg=run(["ffmpeg", "-version"]).splitlines()[0],
                 files={p.name:digest(p)["sha256"] for p in paths},
                 fonts={name:digest(p)["sha256"] for name,p in font_assets(project,state).items()},

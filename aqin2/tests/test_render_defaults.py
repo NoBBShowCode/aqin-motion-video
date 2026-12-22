@@ -13,7 +13,7 @@ from aqin2.studio import js
 class Defaults(unittest.TestCase):
     def test_host_scope_and_overrides(self):
         def browser_mode():
-            return js("""import {launchRenderBrowser,localRenderDefaults} from './scripts/render_browser.mjs';
+            return js("""import {launchRenderBrowser,localRenderDefaults} from './aqin2/core/render_browser.mjs';
                 const gpu={auxAttributes:{glRenderer:'hardware'},
                     featureStatus:{'2d_canvas':'enabled',gpu_compositing:'enabled'}};
                 const chromium={launch:async()=>({newBrowserCDPSession:async()=>({

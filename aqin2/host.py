@@ -17,7 +17,7 @@ from .playback import make_playback
 from .render_defaults import signature_enabled
 from .gateway import Engine, Refusal, component_contracts, diff, fingerprint, grant, require, scenes
 from .jobs import JobCenter, Step
-from .legacy import digest
+from .core import digest
 from .media import prepare
 from .live import LiveCache
 from .storage import asset_sha

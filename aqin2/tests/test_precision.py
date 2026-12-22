@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 from aqin2 import audio, studio, precision
-from aqin2.legacy import evidence
+from aqin2.core import evidence
 from aqin2.storage import Workspace, sha
 from aqin2.gateway import Refusal
 from aqin2.tests.fixture import build

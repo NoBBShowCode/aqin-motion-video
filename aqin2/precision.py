@@ -14,7 +14,7 @@ from uuid import uuid4
 from . import audio, studio
 from .contracts import convert
 from .gateway import require, check_transform, scenes, by_id, validate_value
-from .legacy import color_management
+from .core import color_management
 from .media import nodes, prepare, media_windows, font_assets
 from .packages import run_audit
 from .storage import Timeline

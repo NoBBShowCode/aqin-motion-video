@@ -1,6 +1,6 @@
 // Visual evidence on a disposable workspace. The test only reads project revisions.
 import {chromium} from 'playwright-core';
-import {chrome} from '../../scripts/chrome.mjs';
+import {chrome} from '../core/chrome.mjs';
 import {spawn} from 'node:child_process';
 import {once} from 'node:events';
 import {createInterface} from 'node:readline';

@@ -2,9 +2,9 @@ import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {resolve,extname} from 'node:path';
 import {chromium} from 'playwright-core';
-import {chrome} from '../scripts/chrome.mjs';
-import {collectAuditFrames,representativeFrames} from '../scripts/audit_macro_project.mjs';
-import {measureTypography} from '../scripts/typography_audit.mjs';
+import {chrome} from './core/chrome.mjs';
+import {collectAuditFrames,representativeFrames} from './core/sampling.mjs';
+import {measureTypography} from './core/typography_audit.mjs';
 import {encode} from './encode.mjs';
 import {timeMap,outputAt,seededRandom,eventsAt,startOffset} from './time.mjs';
 

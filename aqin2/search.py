@@ -34,14 +34,15 @@ def search(library,intentQuery="",layout="portrait",itemCount=None,durationFrame
     bridge=Bridge(library)
     # Reuse verified manifests within one query, recheck the files on the next search.
     bridge.package=lru_cache(maxsize=16)(bridge.package)
-    if not bridge.index.exists():
+    installed = (bridge.root / "references/template-catalog.json").is_file()
+    if installed and not bridge.index.exists():
         bridge.scan()
     results=[]
     def add(fields,**row):
         matched=matches(intentQuery,fields+[SYNONYMS[f] for f in fields if isinstance(f,str) and f in SYNONYMS])
         if matched and row["level"]>=capabilityMin and (not tag or tag in fields):
             results.append(dict(row,matched=matched[:6],effort={"L1":"rebuild","L2":"bind","L3":"edit"}[row["level"]]))
-    for u in bridge.search(layout=layout):
+    for u in bridge.search(layout=layout) if installed else ():
         sid=u["unitId"]
         key=sid.split(":")[0]
         package,_=bridge.package(key)

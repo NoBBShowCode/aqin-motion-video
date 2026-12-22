@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {chromium} from 'playwright-core';
-import {chrome} from '../scripts/chrome.mjs';
+import {chrome} from './core/chrome.mjs';
 const {origin,token,check,motion}=JSON.parse(fs.readFileSync(0,'utf8'));
 const context=await chromium.launchPersistentContext('',{
   executablePath:chrome(),headless:!!check,chromiumSandbox:true,viewport:null,

@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from aqin2.legacy import ROOT, evidence
+from aqin2.core import ROOT, evidence
 from aqin2.storage import Timeline, Workspace
 
 

@@ -5,7 +5,7 @@ from unittest.mock import patch
 from aqin2.audio import pcm
 from aqin2.delivery import submit_export
 from aqin2.jobs import JobCenter
-from aqin2.legacy import digest, verify_delivery
+from aqin2.core import digest, verify_delivery
 from aqin2.storage import read
 from aqin2.tests.fixture import build
 

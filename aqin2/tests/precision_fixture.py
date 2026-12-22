@@ -4,7 +4,7 @@ import subprocess
 import sys
 import numpy as np
 from aqin2.audio import wav
-from aqin2.legacy import evidence
+from aqin2.core import evidence
 from aqin2.polish import compile_scene
 from aqin2.storage import Workspace, Timeline
 

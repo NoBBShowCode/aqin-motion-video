@@ -5,7 +5,7 @@ import sys
 import unittest
 
 from aqin2.gateway import Engine, Refusal, grant
-from aqin2.legacy import ROOT, digest, export_project
+from aqin2.core import ROOT, digest, export_project
 from aqin2.packages import export_motion
 from aqin2.storage import canonical, read
 from aqin2.tests.fixture import build, patch
