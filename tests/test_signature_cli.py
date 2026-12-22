@@ -10,7 +10,9 @@ class SignatureCliTests(unittest.TestCase):
    entry.write_text('<style>body{margin:0}#stage{width:320px;height:180px;background:white}</style><div id=stage></div><script>window.END=15;window.renderAt=t=>{};window.READY=Promise.resolve();</script>')
    before=hashlib.sha256(entry.read_bytes()).hexdigest()
    command=['node',str(ROOT/'scripts/render_project.mjs'),str(entry),'--width','320','--height','180','--times','1,9,10']
-   result=subprocess.run(command+['--stills-dir',str(p/'enabled')],capture_output=True,text=True)
+   # Exercise the unconfigured fallback even when this host has opted out.
+   env=dict(os.environ,LOCALAPPDATA=str(p/'local-app-data'))
+   result=subprocess.run(command+['--stills-dir',str(p/'enabled')],capture_output=True,text=True,env=env)
    self.assertEqual(result.returncode,0,result.stderr)
    data=json.loads(result.stdout);self.assertEqual(data['signature']['duration'],15)
    self.assertEqual(data['signature']['windows'],[dict(start=8,end=13.5,fade=.4)])
@@ -19,7 +21,7 @@ class SignatureCliTests(unittest.TestCase):
    self.assertEqual(hashlib.sha256(entry.read_bytes()).hexdigest(),before)
    self.assertFalse((p/'brand').exists());self.assertFalse((p/'output-signature.json').exists())
    (p/'output-signature.json').write_text(json.dumps(dict(schema='adu-output-signature/1',enabled=False)))
-   result=subprocess.run(command+['--stills-dir',str(p/'disabled')],capture_output=True,text=True)
+   result=subprocess.run(command+['--stills-dir',str(p/'disabled')],capture_output=True,text=True,env=env)
    self.assertEqual(result.returncode,0,result.stderr);self.assertEqual(json.loads(result.stdout)['signature'],dict(enabled=False))
    self.assertNotEqual(next((p/'enabled').glob('frame_000*')).read_bytes(),next((p/'disabled').glob('frame_000*')).read_bytes())
  def test_modified_asset_fails_without_publishing_or_editing_project(self):

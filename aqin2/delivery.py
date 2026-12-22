@@ -6,24 +6,26 @@ import subprocess
 import tempfile
 from uuid import uuid4
 
-from .audio import mix, pcm
+from .audio import asset_path, mix, pcm
+from . import incremental
+from .playback import make_playback
 from .jobs import Step
 from .legacy import color_management, digest, export_project, verify_delivery
 from .media import prepare
 from .packages import run_audit
-from .storage import canonical, sha, write
+from .storage import canonical, read, sha, write
 
 
 def render(project, state, capture=None):
     with tempfile.TemporaryDirectory() as tmp:
-        spec, files, colors = prepare(project, state, Path(tmp), delivery=capture is None)
+        interval = (capture["first"], capture["last"]) if capture and "first" in capture else None
+        spec, files, colors = prepare(project, state, Path(tmp), delivery=capture is None, interval=interval)
         job = dict(project=spec)
         if capture:
-            defaults = state.get("artDirection", {}).get("safeZones", {}).get("signature", {})
             job["capture"] = dict(capture, filter=color_management.export_plan()["filter"],
-                                  signature=state.get("outputSignature", defaults).get("enabled", True))
+                                  signature=incremental.signature_enabled(state))
         try:
-            return run_audit([job], files)[0], colors
+            return run_audit([job], files, production=True)[0], colors
         except subprocess.CalledProcessError as exc:
             raise RuntimeError(exc.stderr[:1200]) from exc
 
@@ -37,7 +39,35 @@ def mux(video, audio, output, interval=None):
     export_project.run([*args, "-movflags", "+faststart", output])
 
 
-def preview(project, before, after, scene_id, padding):
+def preview_mix(project, state, events):
+    """Only a verified delivery with the same audio inputs and resolved cues can supply preview PCM."""
+    for receipt in sorted((project.path/"exports").glob("rev-*/delivery-receipt.json"),reverse=True):
+        root = receipt.parent
+        audio, audit = root/"audio/mix.wav", root/"review-report.json"
+        try:
+            if any(path.resolve()!=path for path in (receipt,audio,audit)):
+                continue
+            data = read(receipt)
+            if data["projectId"]!=state["projectId"] or data["verification"]["status"]!="verified":
+                continue
+            source = project.snapshot(data["revisionId"])
+            if (sha(canonical(source))!=data["revisionSha256"] or
+                    any(source[k]!=state[k] for k in ("editMap","audioPlan","assets")) or
+                    digest(audit)["sha256"]!=data["auditSha256"] or read(audit)["soundEvents"]!=events or
+                    digest(audio)["sha256"]!=data["audio"]["recipe"]["fileSha256"]["mix.wav"]):
+                continue
+            asset_path(project,state["editMap"]["source"])
+            for key in ("music","showAudio"):
+                binding=state["audioPlan"].get(key,{})
+                if "assetId" in binding:
+                    asset_path(project,state["assets"][binding["assetId"]])
+            return audio
+        except (OSError, KeyError, ValueError, TypeError):
+            continue
+    return None
+
+
+def preview(project, before, after, scene_id, padding, *, current_only=False, desktop=False):
     scene = next(s for s in after["scenes"] if s["sceneId"] == scene_id)
     first = max(0, scene["startFrame"] - int(padding*60))
     last = min(after["canvas"]["durationFrames"], scene["endFrame"] + int(padding*60))
@@ -46,7 +76,13 @@ def preview(project, before, after, scene_id, padding):
     root.mkdir(parents=True)
     result = dict(firstFrame=first, endFrameExclusive=last, stillFrame=mid, sceneId=scene_id,
                   headRevisionId=before["revisionId"])
-    for name, state in (("before", before), ("after", after)):
+    versions = [("after", after)] if current_only else [("before", before), ("after", after)]
+    for name, state in versions:
+        if name == "after" and not current_only and before is after:
+            for suffix in (".mp4", ".png"):
+                shutil.copyfile(root/("before"+suffix), root/("after"+suffix))
+            result[name] = dict(video=str(root/"after.mp4"), still=str(root/"after.png"), audio=result["before"]["audio"])
+            continue
         with tempfile.TemporaryDirectory(dir=root) as tmp:
             directory = Path(tmp)
             video, still = root/(name+".mp4"), root/(name+".png")
@@ -55,13 +91,16 @@ def preview(project, before, after, scene_id, padding):
             record, _ = render(project, state, dict(first=first, last=last, output=str(silent),
                                                     still=str(still), stillFrame=mid))
             if audible:
-                mix(project, state, record["soundEvents"], directory)
-                mux(silent, directory/"mix.wav", video, (first, last))
+                audio = preview_mix(project,state,record["soundEvents"]) if desktop else None
+                if audio is None:
+                    mix(project, state, record["soundEvents"], directory)
+                    audio = directory/"mix.wav"
+                mux(silent, audio, video, (first, last))
             result[name] = dict(video=str(video), still=str(still), audio=audible)
     return result
 
 
-def verify(root, video, state, audio):
+def verify(root, video, state, audio, segments=None):
     canvas = state["canvas"]
     count, fps = canvas["durationFrames"], canvas["fps"]
     streams = export_project.verify(video, count, fps, canvas["width"], canvas["height"], True)["streams"]
@@ -71,6 +110,8 @@ def verify(root, video, state, audio):
     if pcm(video) != pcm(audio):
         raise ValueError("mux audio mismatch")
     identity = color_management.fingerprint_file(video)
+    if segments:
+        write(root/"scene-evidence.json", canonical(dict(segments=segments)))
     sources = {str(p.relative_to(root)): digest(p)["sha256"] for p in root.rglob("*")
                if p.is_file() and p != video}
     manifest = dict(schema=export_project.EXPORT_SCHEMA, project=str(root), entry="snapshot.json",
@@ -82,6 +123,9 @@ def verify(root, video, state, audio):
                     verification="complete media decode and PCM comparison", frame_clock=clock,
                     color=color_management.export_plan(), streams=streams,
                     segments=[dict(index=0, first_frame=0, frames=count, end_frame_exclusive=count)])
+    if segments:
+        manifest.update(schema=verify_delivery.SCENE_EXPORT, segments=segments,
+                        reused_segments=any("source_output_sha256" in s for s in segments))
     write(Path(str(video)+".manifest.json"), canonical(manifest))
     return verify_delivery.verify_delivery(root, video)
 
@@ -89,6 +133,8 @@ def verify(root, video, state, audio):
 def submit_export(center, revision_id=None):
     project = center.project
     state = project.snapshot(revision_id)
+    if any(s.get("supportingRefsStatus")=="needs-review" for s in state["scenes"]):
+        raise ValueError("请先在分镜中确认已交换镜头的图文事实")
     if "crew" in state.get("artDirection",{}).get("director",{}):
         from .polish.quality import assert_ready
         assert_ready(project,state)
@@ -109,12 +155,30 @@ def submit_export(center, revision_id=None):
         return center.directory(key.split("/")[0])
 
     def audit(key, done):
-        report, colors = render(project, pinned())
+        current = pinned()
+        plan, prior, graphics = incremental.prepare_plan(project,current)
+        if prior and len(prior["hits"]) == len(plan):
+            from .studio import js
+            report = read(Path(prior["review"]))
+            if sha(canonical(report)) != prior["receipt"]["auditSha256"]:
+                raise ValueError("previous review changed")
+            report["soundEvents"] = js("import {eventsAt} from './aqin2/time.mjs';"
+                                       "console.log(JSON.stringify(eventsAt(data)))",
+                                       dict(scenes=current["scenes"], soundEvents=current["audioPlan"].get("soundEvents",[])))
+            report["visualSourceSha256"] = prior["identity"]
+            colors = prior["receipt"]["inputColors"]
+        else:
+            report, colors = render(project, current)
+            if graphics != report["graphics"]:
+                graphics = report["graphics"]
+                plan = incremental.segments(current, incremental.environment(project,current,graphics))
+                prior = None
         if not report["ok"]:
             raise ValueError("audit-failed: "+str(report["issues"][:2]))
         path = folder(key)/(uuid4().hex+".json")
         write(path, canonical(report))
-        return dict(path=str(path), sha256=digest(path)["sha256"], colors=colors, events=report["soundEvents"])
+        return dict(path=str(path), sha256=digest(path)["sha256"], colors=colors, events=report["soundEvents"],
+                    plan=plan, prior=prior, graphics=graphics)
 
     def audio(key, done):
         directory = folder(key)/uuid4().hex
@@ -124,11 +188,7 @@ def submit_export(center, revision_id=None):
     def capture(key, done):
         job = folder(key)
         path = job/(uuid4().hex+".mp4")
-        record, colors = render(project, pinned(), dict(output=str(path), progress=str(job/"frames"),
-                                                       cancel=str(job/"cancel")))
-        if record["soundEvents"] != done["audit"]["events"] or colors != done["audit"]["colors"]:
-            raise ValueError("capture diverged from audit")
-        return dict(path=str(path), signature=record["signature"], sha256=digest(path)["sha256"])
+        return incremental.capture(project, pinned(), job, path, done["audit"], render)
 
     def deliver(key, done):
         current = pinned()
@@ -149,14 +209,26 @@ def submit_export(center, revision_id=None):
             if (digest(silent)["sha256"] != done["capture"]["sha256"]
                     or digest(review)["sha256"] != done["audit"]["sha256"]):
                 raise ValueError("job artifacts changed")
-            verification = verify(target, video, current, audio)
+            verification = verify(target, video, current, audio, done["capture"].get("segments"))
+            prior = done["audit"].get("prior")
+            previous = None
+            if prior and done["capture"].get("renderedFrames")==0:
+                previous = (Path(prior["video"]).with_name("playback.mp4"),prior["receipt"].get("playback",{}))
+            try:
+                playback = make_playback(video, target/"playback.mp4", previous)
+            except (OSError, RuntimeError, ValueError) as exc:
+                # A proxy failure must never discard a verified lossless export.
+                playback = dict(error=str(exc)[:300])
             receipt = dict(schema="aqin-delivery/2.0", **meta, jobId=key.split("/")[0],
                            projectId=current["projectId"], audio=report, verification=verification,
-                           signature=done["capture"]["signature"], inputColors=done["audit"]["colors"],
+                           signature=done["capture"]["signature"], graphics=done["capture"].get("graphics"),
+                           inputColors=done["audit"]["colors"], playback=playback,
+                           renderedFrames=done["capture"].get("renderedFrames",meta["frames"]),
                            auditSha256=done["audit"]["sha256"], humanReview="pending")
             path = target/"delivery-receipt.json"
             write(path, canonical(receipt))
-            return dict(video=str(video), receipt=str(path), sha256=verification["output_sha256"])
+            return dict(video=str(video), receipt=str(path), sha256=verification["output_sha256"],
+                        playback=str(target/"playback.mp4") if "sha256" in playback else None)
         except Exception:
             # Only the freshly-created, uncommitted output belongs to this invocation.
             shutil.rmtree(target)

@@ -161,13 +161,32 @@ def prepared_media_color(project, hashes):
     return dict(present=True, receipt_sha256=hashes['media_color.json'], entries=results)
 
 
+SCENE_EXPORT = 'aqin-scene-export/v1'
+
+
+def packet_hashes(video, segments):
+    """Identify H.264 samples independently of MP4 offsets, timestamps and audio."""
+    packets = json.loads(run(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
+                              '-show_packets', '-show_data_hash', 'sha256', '-show_entries',
+                              'packet=flags,data_hash', '-of', 'json', video]))['packets']
+    require(len(packets) == sum(s['frames'] for s in segments), 'Scene packet count mismatch')
+    hashes = []
+    for s in segments:
+        a = s['first_frame']
+        part = packets[a:a+s['frames']]
+        require(part and 'K' in part[0]['flags'], 'Scene must begin with an independent keyframe')
+        hashes.append(hashlib.sha256(''.join(p['data_hash'] for p in part).encode('ascii')).hexdigest())
+    return hashes
+
+
 def verify_delivery(project: Path, video: Path) -> dict:
     project, video = Path(project).resolve(), Path(video).resolve()
     require(project.is_dir() and video.is_file(), 'Project directory and output video must exist')
     manifest_path = Path(str(video) + '.manifest.json')
     record = read_object(manifest_path, 'Video export manifest')
     manifest_digest = hashlib.sha256(manifest_path.read_bytes()).hexdigest()
-    require(record.get('schema') in (EXPORT_SCHEMA, 'adu-motion-video-export/v1'),
+    scene_export = record.get('schema') == SCENE_EXPORT
+    require(scene_export or record.get('schema') in (EXPORT_SCHEMA, 'adu-motion-video-export/v1'),
             'Unsupported or missing export manifest schema')
     require(sha(record.get('output_sha256')), 'Export manifest output_sha256 is required; do not relabel an old export as verified')
     require(type(record.get('output_size_bytes')) is int and record['output_size_bytes'] > 0,
@@ -180,7 +199,7 @@ def verify_delivery(project: Path, video: Path) -> dict:
     fps, count = record['fps'], record['frames']
     require(isinstance(record.get('duration'), (int, float)) and math.isfinite(record['duration']) and
             abs(record['duration'] - count / fps) < 1e-6, 'Export manifest duration does not match frames/fps')
-    require('audio' in record and record.get('reused_segments') is False,
+    require('audio' in record and (scene_export or record.get('reused_segments') is False),
             'Export manifest must declare audio and fresh (not reused) segments')
     require(isinstance(record.get('created_utc'), str) and record['created_utc'], 'Export manifest created_utc is required')
     require('complete media decode' in str(record.get('verification', '')), 'Export manifest lacks complete decode evidence')
@@ -194,6 +213,19 @@ def verify_delivery(project: Path, video: Path) -> dict:
         cursor += segment['frames']
         require(segment.get('end_frame_exclusive') == cursor, 'Export segment endpoint disagrees with frame count')
     require(cursor == count, 'Export segment coverage does not match frames')
+    if scene_export:
+        require(record.get('entry') == 'snapshot.json' and
+                record.get('reused_segments') is any('source_output_sha256' in s for s in segments),
+                'Inconsistent scene reuse declaration')
+        require('scene-evidence.json' in record.get('source_sha256', {}) and
+                read_object(project/'scene-evidence.json', 'Scene evidence') == dict(segments=segments),
+                'Scene evidence missing or changed')
+        for s, actual_hash in zip(segments, packet_hashes(video, segments)):
+            require(sha(s.get('input_sha256')) and s.get('packets_sha256') == actual_hash,
+                    'Scene input or packet identity mismatch')
+            if 'source_output_sha256' in s:
+                require(sha(s['source_output_sha256']) and s.get('source_packets_sha256') == actual_hash,
+                        'Copied scene differs from its verified source')
     clock = record.get('frame_clock', {})
     require(isinstance(clock, dict) and clock.get('frames') == count and clock.get('fps') == fps and
             isinstance(clock.get('max_error_seconds'), (int, float)) and 0 <= clock['max_error_seconds'] <= 2e-6,

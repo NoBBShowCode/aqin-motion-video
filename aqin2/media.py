@@ -5,7 +5,7 @@ import re
 import subprocess
 
 from .legacy import color_management, digest
-from .storage import sha
+from .storage import sha, asset_sha
 
 
 def nodes(items):
@@ -41,7 +41,7 @@ def components(state, *, root=None, files=None):
 
 def render_spec(state):
     render = deepcopy({k: state[k] for k in ("canvas", "revisionId", "scenes", "editMap", "seed",
-                                              "minFontSize", "maxCps", "artDirection") if k in state})
+                                              "runtimeCompat", "minFontSize", "maxCps", "artDirection") if k in state})
     render["soundEvents"] = state.get("audioPlan", {}).get("soundEvents", [])
     for scene in render["scenes"]:
         for node in nodes(scene["nodes"]):
@@ -57,7 +57,8 @@ def extract(path, directory, start, stop, color):
     subprocess.run(["ffmpeg","-nostdin","-v","error","-xerror","-i",str(path),"-an",
                     "-vf",vf,"-frames:v",str(stop-start),"-start_number",str(start),
                     "-compression_level","1",str(directory / "%09d.png")],
-                   check=True, capture_output=True, encoding="utf-8")
+                   check=True, capture_output=True, encoding="utf-8",
+                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     for i in range(start, stop):
         frame = directory / f"{i:09d}.png"
         if not frame.is_file():
@@ -65,12 +66,9 @@ def extract(path, directory, start, stop, color):
         yield i, frame
 
 
-def prepare(project, state, tmp, *, delivery=False, still=None):
-    files = components(state, root=project.path)
-    render = render_spec(state)
-    render["assets"] = {}
-    windows, colors = {}, {}
-    for scene in render["scenes"]:
+def media_windows(state, interval=None):
+    windows = {}
+    for scene in state["scenes"]:
         for n in (item for node in nodes(scene["nodes"]) for item in (node,*node.get("motionBindings",[]))):
             key = n.get("assetId")
             if not key:
@@ -83,16 +81,13 @@ def prepare(project, state, tmp, *, delivery=False, still=None):
             hi = min(scene["endFrame"],origin+n.get("outFrame",scene["endFrame"]))
             if hi <= lo:
                 raise ValueError("empty media interval")
-            if still is not None:
-                if not lo <= still < hi:
+            # Clip in edited time before mapping to source frames. Keep the
+            # original node start for media that began before the preview.
+            node_start = lo
+            if interval is not None:
+                lo, hi = max(lo, interval[0]), min(hi, interval[1])
+                if lo >= hi:
                     continue
-                if n["type"] == "presenter-window":
-                    span=next(s for s in state["editMap"]["kept"] if s["editedStartFrame"]<=still<s["editedEndFrame"])
-                    point=still+span["sourceStartFrame"]-span["editedStartFrame"]
-                else:
-                    point=still-lo+n.get("trimStartFrame",0)
-                ranges.append((point,point+1))
-                continue
             if n["type"] == "presenter-window":
                 for k in state["editMap"]["kept"]:
                     a,b = max(lo,k["editedStartFrame"]),min(hi,k["editedEndFrame"])
@@ -100,14 +95,30 @@ def prepare(project, state, tmp, *, delivery=False, still=None):
                     if a < b:
                         ranges.append((a+shift,b+shift))
             else:
-                offset = n.get("trimStartFrame",0)
-                ranges.append((offset,offset+hi-lo))
+                shift = n.get("trimStartFrame",0) - node_start
+                ranges.append((lo+shift,hi+shift))
+    return windows
+
+
+def prepare(project, state, tmp, *, delivery=False, still=None, interval=None):
+    if still is not None:
+        interval = (still, still + 1)
+    files = components(state, root=project.path)
+    render = render_spec(state)
+    render["assets"] = {}
+    render["fonts"]={}
+    for name,path in font_assets(project,state).items():
+        file="font-"+name+".ttf"
+        files[file]=path.read_bytes()
+        render["fonts"][name]="/"+file
+    colors = {}
+    windows = media_windows(state, interval)
     for key, ranges in windows.items():
         if not ranges:
             continue
         asset = state["assets"][key]
         path = (project.path / asset["path"]).resolve(strict=True)
-        if path.parent not in (project.path/"source",project.path/"assets") or digest(path)["sha256"] != asset["sha256"]:
+        if path.parent not in (project.path/"source",project.path/"assets") or asset_sha(path, interactive=still is not None and not delivery) != asset["sha256"]:
             raise ValueError("asset identity mismatch")
         if path.suffix.lower() in {".png",".jpg",".jpeg",".webp"}:
             data = path.read_bytes()
@@ -131,7 +142,25 @@ def prepare(project, state, tmp, *, delivery=False, still=None):
                 name = f"media/{len(files)}.png"
                 files[name] = png
                 frames[str(index)] = "/"+name
-        if digest(path)["sha256"] != asset["sha256"]:
+        if asset_sha(path, interactive=still is not None and not delivery) != asset["sha256"]:
             raise ValueError("asset changed during extraction")
         render["assets"][key] = dict(frames=frames, video=True)
     return render, files, colors
+
+
+def font_assets(project,state):
+    from .legacy import ROOT
+    used={n.get("styleOverrides",{}).get("font") for s in state["scenes"] for n in nodes(s["nodes"])}
+    used.add(state.get("artDirection",{}).get("subtitleStyle",{}).get("font"))
+    result={}
+    if "AqinMono" in used:
+        result["AqinMono"]=ROOT/"assets/fonts/NotoSansMono.ttf"
+    for key in used:
+        if not key or not re.fullmatch(r"font[a-f0-9]{12}",key):
+            continue
+        item=state["assets"].get(key,{})
+        path=(project.path/item.get("path","")).resolve()
+        if (item.get("fontLicense")=="OFL" and path.parent==project.path/"assets" and
+                path.suffix==".ttf" and path.is_file() and asset_sha(path)==item["sha256"]):
+            result[key]=path
+    return result

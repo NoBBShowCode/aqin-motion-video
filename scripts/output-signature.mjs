@@ -196,15 +196,53 @@ export async function createSignature(page, options) {
       window.MOTIONGIT_SIGNATURE_STATE = { time: t, clock, envelope, clockOpacity: 1 - envelope,
         ornamentOpacity: .52 * envelope, corner: 'top-right', tone, diameter, centerX, centerY, clockFontSize: fontSize, rightInset: right, topInset: top, event: event ?? null };
     }
-    window.__motiongitSignature = { before, draw, slot, scene: !!scene, hideSourceClocks };
-  }, { width, height, duration, fps, selector, mode, windows, frames, sourceHud: options.sourceHud ?? null });
+    // Only a native, opaque 1:1 canvas can represent the final composited corner.
+    // Any overlapping layer or effect requires the original viewport sample.
+    function directSample() {
+      if (!data.directSample || scene || devicePixelRatio !== 1 ||
+          !Object.values(slot).every(Number.isInteger)) return null;
+      const {x,y,w,h}=slot;
+      const canvases=[...target.querySelectorAll('canvas')].filter(c=>c.getClientRects().length);
+      if (canvases.length!==1) return null;
+      const c=canvases[0], r=c.getBoundingClientRect();
+      if (c.width!==W || c.height!==H || r.x || r.y || r.width!==W || r.height!==H ||
+          !c.getContext('2d') || c.getContext('2d').getContextAttributes().alpha) return null;
+      for (let el=c;el;el=el.parentElement) {
+        const s=getComputedStyle(el), b=el.getBoundingClientRect();
+        if (s.opacity!=='1'||s.filter!=='none'||s.mixBlendMode!=='normal'||s.visibility!=='visible'||
+            s.clipPath!=='none'||s.maskImage!=='none'||s.borderRadius!=='0px'||!['none','matrix(1, 0, 0, 1, 0, 0)'].includes(s.transform)||
+            s.translate!=='none'||s.rotate!=='none'||s.scale!=='none'||
+            (s.overflowX!=='visible'&&(b.left>x||b.right<x+w))||
+            (s.overflowY!=='visible'&&(b.top>y||b.bottom<y+h))||
+            s.padding!=='0px'||s.borderWidth!=='0px') return null;
+      }
+      for(const el of document.body.querySelectorAll('*')){
+        if(el.contains(c))continue;
+        const b=el.getBoundingClientRect();
+        if(!b.width||!b.height)continue;
+        const s=getComputedStyle(el);
+        if(s.filter!=='none'||s.boxShadow!=='none'||s.backdropFilter!=='none'||
+            (b.left<x+w&&b.right>x&&b.top<y+h&&b.bottom>y))return null;
+      }
+      const crop=document.createElement('canvas');crop.width=w;crop.height=h;
+      crop.getContext('2d').drawImage(c,x,y,w,h,0,0,w,h);
+      return crop.toDataURL('image/png');
+    }
+    window.__motiongitSignature = { before, draw, slot, scene: !!scene, hideSourceClocks, directSample };
+  }, { width, height, duration, fps, selector, mode, windows, frames, sourceHud: options.sourceHud ?? null,
+       directSample: options.directSample === true });
   return {
     before: () => page.evaluate(() => { window.__motiongitSignature.before(); window.__motiongitSignature.hideSourceClocks(); }),
     async draw(time) {
-      const state = await page.evaluate(() => {
-        window.__motiongitSignature.hideSourceClocks();
-        return { scene: window.__motiongitSignature.scene, slot: window.__motiongitSignature.slot };
-      });
+      const state = await page.evaluate(async time => {
+        const sig=window.__motiongitSignature;
+        sig.hideSourceClocks();
+        let sample;
+        try { sample=sig.directSample(); } catch { /* fall through to composited capture */ }
+        if(sample){await sig.draw(time,sample);return null}
+        return {scene:sig.scene,slot:sig.slot};
+      },time);
+      if(!state)return;
       let sample;
       if (!state.scene) {
         sample = 'data:image/png;base64,' + (await page.screenshot({ type: 'png', clip: {

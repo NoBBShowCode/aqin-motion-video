@@ -5,7 +5,6 @@ from pathlib import Path
 import json
 import re
 import shutil
-import subprocess
 import tempfile
 import threading
 from uuid import uuid4
@@ -14,6 +13,8 @@ from . import designs, studio
 from .bridge import Bridge
 from .coordination import transaction
 from .delivery import preview, submit_export
+from .playback import make_playback
+from .render_defaults import signature_enabled
 from .gateway import Engine, Refusal, component_schemas, diff, fingerprint, grant, require, scenes
 from .jobs import JobCenter, Step
 from .legacy import digest
@@ -102,6 +103,7 @@ class Desktop:
         self.library=MotionLibrary(self.ws)
         self.temp=tempfile.TemporaryDirectory(dir=self.ws.root/"cache")
         self.guard=threading.RLock()
+        self.playback_lock=threading.Lock()
         self.centers={}
 
     def close(self):
@@ -173,16 +175,24 @@ class Desktop:
             return proxy
         if q.get("play")=="1" and path.suffix==".mp4":
             # Desktop decoders may lack lossless H.264/ALAC. Never replace the verified master.
-            proxy=Path(self.temp.name)/(digest(path)["sha256"]+".mp4")
-            if not proxy.exists():
+            with self.playback_lock:
+                if path.name=="video.mp4" and (path.parent/"delivery-receipt.json").is_file():
+                    record=read(path.parent/"delivery-receipt.json")
+                    ready=path.parent/"playback.mp4"
+                    if (ready.is_file() and ready.resolve()==ready and
+                            record.get("verification",{}).get("output_sha256")==digest(path)["sha256"] and
+                            record.get("playback",{}).get("sha256")==digest(ready)["sha256"]):
+                        return ready
+                proxy=Path(self.temp.name)/(digest(path)["sha256"]+".mp4")
+                if proxy.exists():
+                    return proxy
                 dest=proxy.with_name(uuid4().hex+".proxy.mp4")
-                subprocess.run(["ffmpeg","-nostdin","-v","error","-xerror","-i",str(path),
-                                "-map","0:v:0","-map","0:a?","-c:v","libx264","-pix_fmt","yuv420p",
-                                "-preset","veryfast","-crf","16","-c:a","aac","-b:a","192k",
-                                "-movflags","+faststart",str(dest)],capture_output=True,check=True,encoding="utf-8")
-                if not proxy.exists():
+                try:
+                    make_playback(path,dest)
                     dest.replace(proxy)
-            return proxy
+                finally:
+                    dest.unlink(missing_ok=True)
+                return proxy
         return path
 
     def project(self,p,rid=None):
@@ -197,7 +207,8 @@ class Desktop:
             response["crewStatus"]=crew_status(p,state)
         eng=Engine(p.path)
         scope=eng.scope()["sceneIds"] if eng.grantfile.exists() else []
-        return dict(response,state=state,schemas=schemas(p,state),grant=scope,
+        return dict(response,state=state,signatureEnabled=signature_enabled(state),
+                    schemas=schemas(p,state),grant=scope,
                     events=studio.validate_timing(deepcopy(state)),drafts=list(review_drafts(eng)))
 
     def api(self,action,d):

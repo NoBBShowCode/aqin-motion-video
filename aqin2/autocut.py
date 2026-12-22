@@ -290,6 +290,7 @@ def main(argv=None):
     parser.add_argument("--workspace",type=Path,required=True)
     parser.add_argument("--srt",type=Path)
     parser.add_argument("--draft-only",action="store_true")
+    parser.add_argument("--no-signature",action="store_true",help="本期关闭右上角时间和 Circle Logo")
     parser.add_argument("--cinema",action="store_true",help="导演精修：本机视觉检索、分层、动作编排与审片")
     parser.add_argument("--quality-target", type=int, default=None, help="导演精修规则分门槛，1 到 100，默认 85")
     parser.add_argument("--standard",action="store_true",help="使用精修接入前的选镜")
@@ -321,6 +322,8 @@ def main(argv=None):
     state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music,polish=not opts.standard,cinema=opts.cinema,
                              qualityTarget=opts.quality_target or 85,
                              subject=opts.subject,sourcePage=opts.source_page,rememberFootage=opts.remember_footage),uploads)
+    if opts.no_signature:
+        state["outputSignature"] = dict(enabled=False)
     p.draft(state,base=None)
     p.accept()
     if opts.cinema:

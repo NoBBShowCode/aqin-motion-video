@@ -4,6 +4,40 @@
 
 本页按 2026-12-21 的代码 `be94405` 整理。12 月 19 日的 [M1 验收报告](M1-acceptance.md)记录当时的范围。后续新增功能与专项测试见[项目进度](../docs/roadmap.md)。
 
+## 离线导出的 GPU 自动检测
+
+### 本机偏好和换机
+
+Windows 的 Aqin 2 从当前用户的 `%LOCALAPPDATA%\Aqin\render-defaults.json` 读取本机设置。没有 `LOCALAPPDATA` 时使用 `~/.config/Aqin/render-defaults.json`。文件保存在工程外，只有 `hostname` 与实际计算机名完全一致时才应用。以下示例把绘制固定为 CPU，开启播放版 QSV 试编码和增量渲染，默认关闭右上角时间与 Circle Logo。
+
+```json
+{
+  "schema": "aqin-render-defaults/1",
+  "hostname": "替换为本机名",
+  "gpu": "off",
+  "encoder": "auto",
+  "incremental": "auto",
+  "signature": false
+}
+```
+
+`AQIN_GPU`、`AQIN_ENCODER`、`AQIN_INCREMENTAL` 各自优先于对应的本机偏好。工程显式设置的 `outputSignature.enabled` 优先于本机角标默认值。已有带配置的旧版模板继续按工程的 `output-signature.json` 输出。
+
+换机时若没有匹配的偏好，恢复下方的硬件能力检测。播放版需要转码时实际试编 QSV，失败则用 x264。自动检测不包括 CPU 与 GPU 的计时对比、画质择优或持久化最优参数。正式画面一致性检查失败时停止交付，不会自动重跑整片。更新渲染代码或切换设备可能导致旧镜头的缓存失效。
+
+### 未配置本机偏好时
+
+本段精确预览、独立抽帧、正式审片和导出默认使用 `AQIN_GPU=auto`。每个渲染进程启动时检查 Chrome 的实际渲染器、Canvas 2D 和 GPU 合成状态。确认硬件可用后沿用该浏览器。遇到软件渲染器、检测异常、硬件启动失败或功能被禁用时，重新以 CPU 模式启动。模板认证仍使用原有的 CPU 基线。
+
+在交付目录的 `delivery-receipt.json` 中查看 `graphics.mode`，值为 `gpu` 或 `cpu`。回退时 `graphics.reason` 记录原因。旧工程命令行渲染的 JSON 输出也有 `graphics`。不同设备的抗锯齿和色彩舍入可能略有差异。如需复现 CPU 画面，在启动工作台前执行 PowerShell 命令 `$env:AQIN_GPU='off'`。恢复自动检测用 `$env:AQIN_GPU='auto'`。
+
+### Aqin 2 正式导出和播放版
+
+- 新建口播工程可给 `python -m aqin2.autocut` 加 `--no-signature`，关闭整片时间和 Circle Logo。已有工程通过新版本的 `outputSignature.enabled` 控制，设成 `true` 可重新开启。开启时，无遮挡、等尺寸、不透明的 2D 画布优先直接取色，其余画面用合成后的角标区域采样。整帧保留 CDP 无损 PNG，最多排队写入三帧。
+- `video.mp4` 仍是 x264 QP 0 与 ALAC 母版。另存的 `playback.mp4` 使用 H.264 与 AAC。播放版默认在真实输入上试编码 QSV，硬编不可用或输出检查失败时回退 libx264，始终保留软件解码。设置 `$env:AQIN_ENCODER='cpu'` 可只用软件编码，`'auto'` 恢复自动选择。回执里的 `playback.encoder`、`playback.fallback` 记录所用编码器及回退原因。播放版生成失败时仍交付已验证母版，错误见 `playback.error`。
+- 正式导出按镜头写入独立关键帧。在同一工程中寻找匹配镜头最多的已验证母版，核对版本、画幅、时间映射、全局视觉素材、字体、运行时、设备、角标设置与各镜头内容。共享素材或时间映射变化可能触发全部重画。旧版母版缺少镜头记录时先完整导出一次。设置 `$env:AQIN_INCREMENTAL='off'` 强制重画，`'auto'` 恢复复用。
+- 只改混音且全部画面一致时，保留上次画面检查结果，重新解析声音事件、混音和封装。播放版仍可用时也直接复制其视频流。回执中的 `renderedFrames` 表示重画帧数。清单 `aqin-scene-export/v1` 及 `scene-evidence.json` 记录每段输入、视频包摘要与复用来源，交付时复核帧时钟、视频包、全片解码及母版 PCM。旧清单仍要求全新片段。
+
 ## 环境准备
 
 以下命令在仓库根目录执行。已装好依赖的机器可直接[启动工作台](#启动桌面工作台)。新环境先准备 Python 3.11–3.14、Node.js 与 npm、Chrome 或 Chromium、FFmpeg 9+ 和 ffprobe。FFmpeg 需支持 libx264，浏览器需可启用进程沙箱。

@@ -1,5 +1,6 @@
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from aqin2.audio import pcm
 from aqin2.delivery import submit_export
@@ -10,7 +11,8 @@ from aqin2.tests.fixture import build
 
 
 class Delivery(unittest.TestCase):
-    def test_fixed_snapshot_follow_and_tail(self):
+    @patch("aqin2.render_defaults.local_defaults", return_value={})
+    def test_fixed_snapshot_follow_and_tail(self, _defaults):
         p,_=build(self)
         with JobCenter(p) as jobs:
             a=submit_export(jobs)
@@ -27,6 +29,7 @@ class Delivery(unittest.TestCase):
                 self.assertEqual(receipt["verification"]["status"],"verified")
                 self.assertEqual(receipt["verification"]["frames"],120)
                 self.assertTrue(receipt["signature"]["enabled"])
+                self.assertIn(receipt["graphics"]["mode"], ("gpu", "cpu"))
                 audio=receipt["audio"]
                 self.assertEqual(audio["recipe"]["filterComplex"].count("sidechaincompress"),2)
                 self.assertLessEqual(audio["metrics"]["truePeakDb"],-1.2)

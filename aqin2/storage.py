@@ -10,6 +10,7 @@ import shutil
 import tempfile
 from uuid import uuid4
 
+from functools import lru_cache
 from .legacy import digest, evidence, narration
 from .coordination import transaction
 
@@ -17,6 +18,18 @@ from .coordination import transaction
 def canonical(obj):
     return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"),
                       allow_nan=False).encode("utf-8")
+
+
+@lru_cache(maxsize=512)
+def _cached_sha(path, mtime_ns, size):
+    return digest(path)["sha256"]
+
+
+def asset_sha(path, *, interactive=False):
+    if not interactive:
+        return digest(path)["sha256"]
+    st = path.stat()
+    return _cached_sha(path.resolve(), st.st_mtime_ns, st.st_size)
 
 
 def sha(data):
@@ -213,7 +226,7 @@ class Project:
             raise ValueError("untrusted-external-mutation")
         return path.relative_to(self.path).as_posix()
 
-    def _validate(self, state):
+    def _validate(self, state, *, interactive=False):
         state = deepcopy(state)
         timeline = Timeline(state["editMap"])
         edit = timeline.data
@@ -250,7 +263,7 @@ class Project:
         for item in [edit["source"], *state.get("assets", {}).values()]:
             if "path" in item:
                 p = (self.path / item["path"]).resolve()
-                if p.parent not in (self.path / "assets", self.path / "source") or digest(p)["sha256"] != item["sha256"]:
+                if p.parent not in (self.path / "assets", self.path / "source") or asset_sha(p, interactive=interactive) != item["sha256"]:
                     raise ValueError("asset identity mismatch")
         from .media import components
         components(state, root=self.path)
@@ -351,7 +364,11 @@ class Project:
     def redo(self):
         return self.restore(action="redo")
 
-    def snapshot(self, rid=None):
+    def snapshot(self, rid=None, *, interactive=False):
+        return self._validate(self._record(rid), interactive=interactive)
+
+    def _record(self, rid):
+        """Verify the immutable record. Media validation remains mandatory before use."""
         info = self.info
         rid = rid or info["headRevision"]
         expected = info["revisions"][rid]
@@ -359,7 +376,7 @@ class Project:
         if sha(canonical(obj)) != expected or read(self.path / obj["clocks"]["narrationEditMapRef"]) != obj["editMap"] or \
                 read(self.path / obj["contentEvidenceRef"]["path"]) != obj["contentEvidence"]:
             raise ValueError("untrusted-external-mutation")
-        return self._validate(obj)
+        return obj
 
     def audit(self, rid=None):
         """Pass a verified snapshot and only the bytes explicitly bound to its media nodes."""

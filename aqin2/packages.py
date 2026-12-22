@@ -191,10 +191,15 @@ def export_motion(path, manifest, files, *, projects, authorized=()):
     return record["replacements"]
 
 
-def run_audit(jobs, files=None):
+def run_audit(jobs, files=None, *, production=False):
     request = dict(jobs=jobs, files={k: base64.b64encode(v).decode("ascii") for k, v in (files or {}).items() if isinstance(v, bytes)},
                    paths={k:str(v) for k,v in (files or {}).items() if isinstance(v, Path)})
-    result = subprocess.run(["node", str(ROOT / "aqin2/audit.mjs")], input=canonical(request).decode(),
+    # Standalone previews/exports use the production renderer. Mixed proof
+    # batches (including a reference still) stay on the fixed CPU worker.
+    production = production or all("capture" in j or "stillFrame" in j for j in jobs)
+    worker = "render.mjs" if production else "audit.mjs"
+    result = subprocess.run(["node", str(ROOT / "aqin2" / worker)], input=canonical(request).decode(),
+                            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                             encoding="utf-8", capture_output=True, timeout=90 if files and any(j.get("demo") for j in jobs)
                             else max(90, sum(j["project"]["canvas"]["durationFrames"] for j in jobs)), check=True)
     return json.loads(result.stdout)

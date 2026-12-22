@@ -12,6 +12,7 @@ import crypto from 'node:crypto';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
 import { chrome } from './chrome.mjs';
+import { launchRenderBrowser } from './render_browser.mjs';
 import {measureTypography} from './typography_audit.mjs';
 
 const HELP = `Usage: node scripts/audit_macro_project.mjs PROJECT [--output NEW.json]
@@ -259,8 +260,9 @@ async function audit(opt) {
   const errors = new Set();
   let browser;
   try {
-    browser = await chromium.launch({ executablePath: chrome(opt.browser), headless: true,
-      args: ['--allow-file-access-from-files', '--force-color-profile=srgb', '--disable-gpu', '--disable-accelerated-2d-canvas'] });
+    ({browser, graphics:report.graphics} = await launchRenderBrowser(chromium, {
+      executablePath:chrome(opt.browser), headless:true, args:['--allow-file-access-from-files', '--force-color-profile=srgb']
+    }));
     const context = await browser.newContext({ viewport: { width: plan.width || 1920, height: plan.height || 1080 },
       deviceScaleFactor: 1, serviceWorkers: 'block' });
     await context.route('**/*', route => {

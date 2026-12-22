@@ -7,6 +7,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { spawn, spawnSync } from 'node:child_process';
 import { chrome } from './chrome.mjs';
+import { launchRenderBrowser, localRenderDefaults } from './render_browser.mjs';
 import { createSignature } from './output-signature.mjs';
 const help = `Usage: node render_project.mjs ENTRY.html [options]
   --output FILE.mp4                 Export a new MP4 (never overwrite)
@@ -105,7 +106,7 @@ function executable(chromium, explicit) {
 
 async function main() {
   const opt = parse(), chromium = await playwright(opt), browserPath = executable(chromium, opt.browser || process.env.CHROME);
-  let browser, ff, ffDone, temporary, report;
+  let browser, graphics, ff, ffDone, temporary, report;
   let color;
   const errors = new Set();
   const check = () => { if (errors.size) throw Error([...errors].join('\n')); };
@@ -117,7 +118,8 @@ async function main() {
       color = JSON.parse(plan.stdout);
     }
     temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'adu-video-render-'));
-    browser = await chromium.launch({ executablePath: browserPath, headless: true, args: ['--allow-file-access-from-files', '--force-color-profile=srgb', '--disable-gpu','--disable-accelerated-2d-canvas'] });
+    ({browser, graphics} = await launchRenderBrowser(chromium, {executablePath:browserPath, headless:true,
+      args:['--allow-file-access-from-files', '--force-color-profile=srgb']}));
     const context = await browser.newContext({ viewport: { width: opt.width, height: opt.height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
     await context.route('**/*', route => {
       if (/^https?:/i.test(route.request().url())) { errors.add('Remote request blocked; local assets are required'); return route.abort(); }
@@ -197,7 +199,8 @@ async function main() {
     const timelineEnd = opt['timeline-end'] ?? end;
     if (!Number.isFinite(timelineEnd) || timelineEnd <= 0 || timelineEnd + 1 / opt.fps < end) throw Error('Invalid whole output --timeline-end');
     const configFile = path.join(path.dirname(opt.entry), 'output-signature.json');
-    const config = fs.existsSync(configFile) ? JSON.parse(fs.readFileSync(configFile, 'utf8')) : { schema: 'adu-output-signature/1', enabled: true };
+    const config = fs.existsSync(configFile) ? JSON.parse(fs.readFileSync(configFile, 'utf8')) :
+      { schema: 'adu-output-signature/1', enabled: localRenderDefaults().signature ?? true };
     if (config.schema !== 'adu-output-signature/1' || typeof config.enabled !== 'boolean') throw Error('Invalid output-signature.json');
     if (config.enabled) {
       const base = path.dirname(opt.entry);
@@ -280,7 +283,7 @@ async function main() {
       clearTimeout(shutdownTimer);
       if (temporary) fs.rmSync(temporary, { recursive: true, force: true });
     }
-    if (report) console.log(JSON.stringify({ ...report, browserShutdownForced: shutdownForced }));
+    if (report) console.log(JSON.stringify({ ...report, graphics, browserShutdownForced: shutdownForced }));
   }
 }
 main().then(() => process.exit(0)).catch(error => {
