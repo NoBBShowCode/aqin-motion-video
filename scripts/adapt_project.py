@@ -208,7 +208,8 @@ def _probe_media_cached(path: Path, expected: str, file_identity: tuple) -> dict
         return {"width": width, "height": height}
     require(bool(shutil.which("ffprobe")), "ffprobe is required to validate media slots; run doctor")
     proc = subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)],
-                          capture_output=True, text=True, check=False)
+                          capture_output=True, text=True, check=False,
+                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     require(proc.returncode == 0, f"Unreadable {expected} media {path}: {proc.stderr.strip()[:280]}")
     try:
         meta = json.loads(proc.stdout)

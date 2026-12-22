@@ -141,8 +141,12 @@ def presenter(w,h,sw,sh,faces,shot):
 
 def bind_music(p,assets,options,uploads,frames):
     if "music" in uploads:
+        if options.get("keepMix") or options.get("noMusic"):
+            raise ValueError("conflicting music modes")
         track=uploads["music"]
-    elif options.get("keepMix") or options.get("noMusic"):
+    elif options.get("keepMix"):
+        return dict(mode="embedded-in-source-mix")
+    elif options.get("noMusic"):
         return dict(mode="none")
     else:
         from .score import score

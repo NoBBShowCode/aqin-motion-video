@@ -132,6 +132,13 @@ def mix(project, explicit_volume=None, voice=None):
                 f'[1:a]volume=1.0[sh0];[sh0][vsc2]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[sh];'
                 f'[2:a]volume={volume}[b];[b][vsc]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=450[bd];'
                 f'[3:a]volume=0.5,highpass=f=60[s];[v][sh][bd][s]amix=inputs=4:normalize=0:duration=longest,atrim=0:{end},alimiter=limit=0.92:level=false,loudnorm=I=-15.5:TP=-1.2:LRA=9,aresample=48000[out]')
+    if 'AQIN_VOICE_DB' in os.environ:
+        gain = float(os.environ['AQIN_VOICE_DB'])
+        if not -18 <= gain <= 6:
+            raise ValueError("voice gain out of range")
+        if gain:
+            fallback = fallback.replace(',asplit=3', f',volume={gain}dB,asplit=3')
+        fallback = fallback.replace('TP=-1.2:LRA=9,aresample=48000', 'TP=-1.5:LRA=9,aresample=48000,alimiter=limit=0.84:level=false:latency=true')
     filter_graph = graph(project, fallback, end, volume, voice, explicit_volume is not None or bool(os.environ.get('VOICE')))
     run(['ffmpeg', '-y', '-loglevel', 'error', *voice_input, *show_input, '-i', project / 'bgm.wav',
          '-i', project / 'sfx.wav', '-filter_complex', filter_graph, '-map', '[out]', '-c:a', 'pcm_s16le', project / 'mix.wav'])

@@ -18,6 +18,7 @@ COLOR_KEYS = ('color_range', 'color_space', 'color_transfer', 'color_primaries')
 EXPORT_COLOR = dict(pix_fmt='yuv420p', color_range='tv', color_space='bt709',
                     color_transfer='bt709', color_primaries='bt709')
 SOURCE_SCHEMA = 'adu-source-color/v1'
+_NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
 
 
 def fingerprint_file(source):
@@ -37,7 +38,7 @@ def fingerprint_file(source):
 @lru_cache(maxsize=1)
 def pixel_depths():
     data = json.loads(subprocess.check_output(
-        ['ffprobe', '-v', 'error', '-show_pixel_formats', '-of', 'json'], text=True))
+        ['ffprobe', '-v', 'error', '-show_pixel_formats', '-of', 'json'], text=True, creationflags=_NO_WINDOW))
     return {p['name']: [c['bit_depth'] for c in p.get('components', [])]
             for p in data.get('pixel_formats', [])}
 
@@ -92,8 +93,8 @@ def validate_review_evidence(color, review):
 
 @lru_cache(maxsize=1)
 def engine():
-    version = subprocess.check_output(['ffmpeg', '-version'], text=True).splitlines()[0]
-    options = subprocess.check_output(['ffmpeg', '-hide_banner', '-h', 'filter=scale'], text=True)
+    version = subprocess.check_output(['ffmpeg', '-version'], text=True, creationflags=_NO_WINDOW).splitlines()[0]
+    options = subprocess.check_output(['ffmpeg', '-hide_banner', '-h', 'filter=scale'], text=True, creationflags=_NO_WINDOW)
     match = re.search(r'ffmpeg version (\d+)', version)
     if not match or int(match[1]) < 9 or not all(x in options for x in ('in_transfer', 'out_primaries', 'perceptual tone mapping')):
         raise ValueError('Color conversion needs FFmpeg 9+ with libswscale color mapping. Install a capable build; HDR cannot be imported by changing tags.')
@@ -103,7 +104,7 @@ def engine():
 
 def image_plan(source):
     streams = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
-                        '-show_streams', '-of', 'json', str(source)], text=True))['streams']
+                        '-show_streams', '-of', 'json', str(source)], text=True, creationflags=_NO_WINDOW))['streams']
     if not streams:
         raise ValueError('Input has no video stream')
     s = streams[0]
