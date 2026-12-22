@@ -116,6 +116,9 @@ def editorial_fields(kind,k):
 
 def convert(project,scene,node):
     module=next(iter(components(dict(scenes=[dict(nodes=[node])]),root=project.path).values()))
+    if node.get("nodeId")=="motion" and b"\nconst units=" in module and b"function createPerformance(" in module:
+        from .catalog_objects import convert as convert_catalog
+        return convert_catalog(project,scene,node,module)
     first,second,body=module.decode().replace('\r\n','\n').split('\n',2)
     if not first.startswith('export const meta=') or not second.startswith('const cfg='):
         raise ValueError("该冻结组件仅整体/参数编辑，尚无匹配的 v2 适配器")

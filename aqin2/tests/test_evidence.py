@@ -72,6 +72,16 @@ class Evidence(unittest.TestCase):
             pixels = Image.open(BytesIO(b64decode(shot["png"]))).convert("RGB")
             colors = {v for n, v in pixels.getcolors(3000000) if n > 100}
             self.assertFalse(set(palette[:9])-colors, "missing real tiles")
+        from aqin2.contracts import convert
+        from aqin2.precision import replace_asset
+        scene=restored["scenes"][0]
+        convert(project,scene,scene["nodes"][0])
+        new=self.root/"new.png"
+        Image.new("RGB",(128,72),(0,0,255)).save(new)
+        replace_asset(project,restored,dict(sceneId="s1",nodeId="motion",slot=9,filename=new.name),new)
+        self.assertEqual(links[9]["entityId"],restored["assets"][links[9]["assetId"]]["sha256"])
+        with self.assertRaisesRegex(Refusal,"主体"):
+            validate(restored)
         links[-2]["entityId"] = "unrelated"
         with self.assertRaisesRegex(Refusal, "主体"):
             validate(restored)

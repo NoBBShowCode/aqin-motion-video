@@ -40,3 +40,17 @@ python -m aqin2.arrange apply segment.json --workspace ws --project ws/projects/
 用 `python -m aqin2.certification --workspace ws` 查询本工作区的 01–06 验收。只在所有者已逐一看听认可后，追加 `--unit 06-A:basic-keyword --layout portrait` 和两组 `--reviewed 导出目录 "approved:验收意见"`。命令复验交付清单、工程、音频、几何报告和两版差异，记录仅留在工作区。仅作用于同一镜头、画幅与渲染版本。请勿对样例或未审核影片签发。
 
 本机 test_certification、test_catalog、test_routing 共 10 项通过。实片验证覆盖竖屏 06-A 关键词，两个独立口播区间分别 180、275 帧。第二段在第 41 帧触发遮挡检查，调整字幕位置后通过完整导出。实片文件、用户反馈与本地凭据不进仓库。未在其他工作区或其他 100 项沿用本次结果。
+
+## P2-1
+
+工作台选择旧目录组件，点“预览升级”，对照后确认。101 个画幅项各重建一份原生组件并检查字段、对象标识和原文件摘要。只对能唯一定位的可见文字提供独立画布变换，回声字视作一组。嵌入图片按槽替换，换素材后重新核对跨镜主体。没有把所有画布、插图或逐字变形拆成图层。02-B 和 03-A 的 10 个画幅项增加 20 个带范围的数字参数。没有改写冻结模板。
+
+```powershell
+python -m aqin2.scene_template extract scene.json --workspace ws --project project_id --scene s1
+python -m aqin2.scene_template build scene.json --workspace ws --project 新工程 --inputs episode.json
+python -m aqin2.scene_template resize 07-A:story-4 --count 3 --workspace ws --project 三柱 --inputs episode.json
+```
+
+提炼针对匹配当前内置 01–06 源码的完整原生镜头链。请选择升级前的原生修订。保留色板、字段、容量、动作、声音与素材要求，去除本期人物、路径、台词和客户数字。输入 JSON 分为 settings 与 uploads，前者包含 motionParams、cueFrames、evidence 及配乐选择，后者提供 voice、srt、music 和 slot_ 开头的本地文件，路径相对输入 JSON。文本参数按提炼出的字段全部重填。导入会比对本机内置版本，不执行外部脚本。变更数量时 07-A 选用实际存在的 2–4 柱构图，07-B 核对条目数，01–06 的固定容量由选镜阶段换组。
+
+验证包含 test_scene_template、test_precision、test_evidence 和 check_catalog_objects。本机 06-A 升级默认画面与原帧一致，移动关键词后出图改变。未逐对象做全程真人实拍验收。 三个 unittest 模块共 15 项通过，另跑 101 项结构检查。修正重复描边命中、数字上界和媒体替换后旧主体标识残留的问题。

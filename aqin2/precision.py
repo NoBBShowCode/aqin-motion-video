@@ -202,6 +202,17 @@ def replace_asset(p,state,d,path):
         if b.get("contour") and old!=key:
             require(d.get("whole") is True,"须确认停用专属分体轮廓，改用整图入场")
             b.update(whole=True,fitMode="contain")
+        if b.get("slotKind") and old!=key:
+            replacement=state["assets"][key]
+            if b["slotKind"]=="video":
+                require("frames" in replacement,"视频槽须用视频替换")
+            if b["slotKind"]=="wall-sprites":
+                require("frames" not in replacement,"图墙须用图片替换")
+            entity=d.get("entityId",replacement["sha256"])
+            require(isinstance(entity,str) and 0<len(entity.strip())<=128,"无效主体标识")
+            b["entityId"]=entity.strip()
+            if "frames" not in replacement:
+                b["trimStartFrame"]=0
         b["assetId"]=key
         if "fitMode" in d:
             require(d["fitMode"] in ("contain","cover"),"裁切模式无效")
