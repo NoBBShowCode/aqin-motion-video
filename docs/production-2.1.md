@@ -54,3 +54,11 @@ python -m aqin2.scene_template resize 07-A:story-4 --count 3 --workspace ws --pr
 提炼针对匹配当前内置 01–06 源码的完整原生镜头链。请选择升级前的原生修订。保留色板、字段、容量、动作、声音与素材要求，去除本期人物、路径、台词和客户数字。输入 JSON 分为 settings 与 uploads，前者包含 motionParams、cueFrames、evidence 及配乐选择，后者提供 voice、srt、music 和 slot_ 开头的本地文件，路径相对输入 JSON。文本参数按提炼出的字段全部重填。导入会比对本机内置版本，不执行外部脚本。变更数量时 07-A 选用实际存在的 2–4 柱构图，07-B 核对条目数，01–06 的固定容量由选镜阶段换组。
 
 验证包含 test_scene_template、test_precision、test_evidence 和 check_catalog_objects。本机 06-A 升级默认画面与原帧一致，移动关键词后出图改变。未逐对象做全程真人实拍验收。 三个 unittest 模块共 15 项通过，另跑 101 项结构检查。修正重复描边命中、数字上界和媒体替换后旧主体标识残留的问题。
+
+## P2-2
+
+在 `python -m aqin2.autocut` 后按需增加 `--repair-basic windows.json`。不提供时保持原时长。文件中的 windows 以秒为单位，每项传 start、end、confirmedNoMeaningfulContent 和 reason，可同时提供 anchors。限定经明确确认且通过全帧黑场、数字静音、字幕和锚点保护的区间。直接绑定原片的帧及采样映射，不生成中间工程。timeline 下保留修剪报告，发生剪切时保留原转写。没有自动删口误、呼吸或普通停顿。
+
+`--ofl-font file.ttf` 表示使用可随工程分发的 OFL 字体。先核对字幕字形覆盖，首选不可用时回退 Noto Sans SC，并在 artDirection.fontPolicy 记录。要求一致时再加 `--exact-font-sha256 摘要`，不匹配则停止。仅作用于口播字幕，不覆盖组件内部排版。
+
+本机 Windows，test_intake、test_domain_repair_talk 和 test_autocut 共 13 项。覆盖原始 240 帧保留与授权删除片头 60 帧、重开后源锚点、完整保留采样、20 秒原声修剪、长短素材越界。20 分钟证据素材是低分辨率 1 fps 合成片，验证最后 3 帧及不足拒绝，不代表 20 分钟全分辨率渲染性能。 初次原生修剪测试发现没有传递 repairMode，修复并重跑 13 项全部通过。

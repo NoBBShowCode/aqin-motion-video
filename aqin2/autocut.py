@@ -13,7 +13,7 @@ from . import director
 from .audio import pcm
 from .core import evidence, color_management, music_policy
 from .setup_asr import HOME, PYTHON, FILES, FACE_SHA, valid
-from .storage import Workspace, Timeline, canonical, write
+from .storage import Workspace, canonical, write
 from .studio import validate_timing
 
 
@@ -163,6 +163,13 @@ def new_episode(p,options,uploads):
     layout="landscape" if sw>sh else "portrait"
     w,h=(1080,1920) if layout=="portrait" else (1920,1080)
     transcript=read_srt(uploads["srt"]) if "srt" in uploads else speech(path)
+    from .intake import repair, subtitle_font
+    review=review_sdr(path,frames)
+    if review:
+        source["reviewEvidence"]=review
+    timeline,transcript,faces=repair(p,source,frames,transcript,face_samples(path,sw,sh),
+                                     options.get("repairPolicy",{}))
+    frames=timeline.data["editedFrames"]
     lines=transcript["lines"]
     if not lines or not any(re.search(r"[\w一-龥]",l["text"]) for l in lines):
         raise ValueError("未识别到有效台词，请检查人声或提供校正 SRT")
@@ -178,7 +185,6 @@ def new_episode(p,options,uploads):
         spans.append(dict(start=len(text),end=len(text)+len(c["text"]),**c))
         text+=c["text"]
     ev=evidence.from_text(text,spans,source_kind=transcript["engine"])
-    faces=face_samples(path,sw,sh)
     cinema=options.get("cinema") is True
     if cinema:
         from .polish import crew, quality
@@ -187,9 +193,6 @@ def new_episode(p,options,uploads):
         target=quality.target(options.get("qualityTarget",85))
     else:
         shots=director.cut(lines,frames,layout,faces)
-    review=review_sdr(path,frames)
-    if review:
-        source["reviewEvidence"]=review
     # The desktop and CLI request the real-world pass by default. Preserve the
     # historical contract for direct API clients that supply no editing mode.
     polish=options.get("polish") is True or cinema
@@ -204,7 +207,7 @@ def new_episode(p,options,uploads):
         start,end=shot["startFrame"],shot["endFrame"]
         owns=[u["id"] for u in ev["units"][shot["first"]:shot["last"]]]
         s=dict(sceneId=sid,startFrame=start,endFrame=end,ownershipRefs=owns,supportingRefs={},
-               productionMode="original",anchors=[dict(cueId="speech",clock="narration-source",frame=start)],
+               productionMode="original",anchors=[dict(cueId="speech",clock="narration-source",frame=timeline.convert(start,inverse=True))],
                nodes=[],directionNote=shot["reason"])
         nodes=s["nodes"]
         y=h-(255 if h>w else 180)
@@ -263,10 +266,13 @@ def new_episode(p,options,uploads):
             plan["crew"]=dict(schema="aqin-crew/1",script=script,target=target)
         plan["polish"]=dict(version=2 if cinema else 1,certified=sorted(proofs),**report)
     state=p._validate(dict(runtimeCompat=2,canvas=dict(width=w,height=h,layout=layout,fps=60,durationFrames=frames),
-        scenes=scenes,assets=assets,editMap=Timeline.create(source,frames).data,contentEvidence=ev,locks=[],
+        scenes=scenes,assets=assets,editMap=timeline.data,contentEvidence=ev,locks=[],
+        repairMode=options.get("repairPolicy",{}).get("mode","off"),
         leadingSilenceFrames=0,designRefs=refs,artDirection=dict(director=plan,
         brandPalette=dict(primary="#ED1015"),fontPolicy=dict(mode="preferred",fallback="Noto Sans SC")),
         audioPlan=dict(voice=dict(sourceAssetId="voice"),music=music,musicVolume=.27,soundEvents=events)))
+    if "fontPolicy" in options or "font" in uploads:
+        subtitle_font(p,state,options.get("fontPolicy",{}),uploads.get("font"))
     validate_timing(state)
     if cinema:
         quality.run(p,state)
@@ -293,6 +299,9 @@ def main(argv=None):
     parser.add_argument("--name")
     parser.add_argument("--workspace",type=Path,required=True)
     parser.add_argument("--srt",type=Path)
+    parser.add_argument("--repair-basic",type=Path,help="已确认无内容的窗口和锚点 JSON，仅本次开启")
+    parser.add_argument("--ofl-font",type=Path,help="本期允许随工程分发的 OFL TrueType 字体")
+    parser.add_argument("--exact-font-sha256",help="必须精确匹配本期 OFL 字体")
     parser.add_argument("--draft-only",action="store_true")
     parser.add_argument("--no-signature",action="store_true",help="本期关闭右上角时间和 Circle Logo")
     parser.add_argument("--cinema",action="store_true",help="导演精修：本机视觉检索、分层、动作编排与审片")
@@ -321,11 +330,21 @@ def main(argv=None):
     if len(opts.cutaway)>32 or (opts.standard and (opts.cutaway or opts.source_page or opts.remember_footage)):
         parser.error("仅精修支持附加素材，每期最多 32 个")
     uploads.update({f"cutaway{i}":path.resolve(strict=True) for i,path in enumerate(opts.cutaway)})
+    extra={}
+    if opts.repair_basic:
+        extra["repairPolicy"]=dict(json.loads(opts.repair_basic.read_bytes()),mode="basic")
+    if opts.ofl_font or opts.exact_font_sha256:
+        if not opts.ofl_font:
+            parser.error("--exact-font-sha256 requires --ofl-font")
+        uploads["font"]=opts.ofl_font
+        extra["fontPolicy"]=dict(license="OFL",mode="preferred")
+        if opts.exact_font_sha256:
+            extra["fontPolicy"].update(mode="exact",sha256=opts.exact_font_sha256)
     p=ws.create(opts.name or opts.video.stem)
     print("PROJECT",p.path,flush=True)
     state=new_episode(p,dict(keepMix=opts.keep_mix,noMusic=opts.no_music,polish=not opts.standard,cinema=opts.cinema,
                              qualityTarget=opts.quality_target or 85,
-                             subject=opts.subject,sourcePage=opts.source_page,rememberFootage=opts.remember_footage),uploads)
+                             subject=opts.subject,sourcePage=opts.source_page,rememberFootage=opts.remember_footage,**extra),uploads)
     if opts.no_signature:
         state["outputSignature"] = dict(enabled=False)
     p.draft(state,base=None)
