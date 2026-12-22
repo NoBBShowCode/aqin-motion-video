@@ -148,19 +148,6 @@ class Workspace:
         index["projects"].append(entry)
         save(self.index, index, replace=True)
 
-    def register_legacy(self, path):
-        path = Path(path).resolve(strict=True)
-        if not path.is_dir() or not any((path / f).is_file() for f in
-                                        ("macro_plan.json", "index.html", "config.js")):
-            raise ValueError("unknown legacy project")
-        for item in self.projects:
-            if item["readOnly"] and Path(item["path"]) == path:
-                return item
-        entry = dict(projectId="legacy-" + uuid4().hex, path=str(path), readOnly=True,
-                     name=path.name, openWith="scripts/pipeline.py")
-        self._register(entry)
-        return entry
-
     def create(self, name):
         slug = re.sub(r"[^\w-]+", "-", name.strip()).strip("-")[:60] or "project"
         stem = f"{date.today():%Y%m%d}-{slug}"
@@ -184,7 +171,7 @@ class Workspace:
     def open(self, project_id):
         item = next(p for p in self.projects if p["projectId"] == project_id)
         if item["readOnly"]:
-            raise PermissionError("legacy project is read-only")
+            raise PermissionError("unavailable external project")
         path = (self.root / item["path"]).resolve()
         if path.parent != self.root / "projects":
             raise ValueError("invalid project path")

@@ -259,7 +259,10 @@ class Desktop:
             projects=[]
             for entry in self.ws.projects:
                 item=dict(entry)
-                if not item["readOnly"]:
+                if item["readOnly"]:
+                    item.pop("openWith", None)
+                    item["unavailable"] = True
+                else:
                     try:
                         p=self.ws.open(item["projectId"])
                         item.update(head=p.info["headRevision"],deliveries=len(deliveries(p)))
@@ -267,9 +270,6 @@ class Desktop:
                         item["unavailable"]=True
                 projects.append(item)
             return dict(projects=projects[::-1],root=str(self.ws.root))
-        if action=="legacy":
-            with self.guard:
-                return self.ws.register_legacy(d["path"])
         if action=="import":
             with self.guard:
                 result=self.library.ingest(self.file(d["upload"]))

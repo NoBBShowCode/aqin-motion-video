@@ -103,13 +103,13 @@ function art(i,label){
 function projects(q=''){
   const filtered=list.filter(x=>x.name.toLowerCase().includes(q.toLowerCase()));
   $('#projects').innerHTML=filtered.map((x,i)=>`<article class="project">
-    <div class="between">${icon('home')}${tag(x.readOnly?'1.0 · 只读':x.head||'未确认',x.readOnly?'warn':'')}</div>
+    <div class="between">${icon('home')}${tag(x.head||'未确认')}</div>
     <div><h3>${h(x.name)}</h3><small>${h(x.path)}</small></div>
-    ${x.readOnly?'<code>scripts/pipeline.py</code>':x.unavailable?tag('目录不可用','warn'):`<div class="between"><small>${x.deliveries} 次交付</small><div>${btn('history','版本','mini',x.projectId)} ${btn('open','打开','mini primary',x.projectId,'arrow')}</div></div>`}
+    ${x.unavailable?tag('目录不可用','warn'):`<div class="between"><small>${x.deliveries} 次交付</small><div>${btn('history','版本','mini',x.projectId)} ${btn('open','打开','mini primary',x.projectId,'arrow')}</div></div>`}
   </article>`).join('')||'<p>未找到匹配的项目</p>';
 }
 async function home(){
-  shell('home',btn('legacy','登记 1.0 工程','link','','home')+btn('new','新建项目','mini','','plus')+
+  shell('home',btn('new','新建项目','mini','','plus')+
     btn('polishShelf','实景精修动效','mini','','motion')+
     btn('autoCut','口播自动成片','primary','','upload'));
   const r=await call('list');list=r.projects;$('#root').textContent=r.root;
@@ -878,8 +878,6 @@ async function handle(b){
   if(a==='cinemaBoard')return cinemaBoard();
   if(a==='cinemaSeek'){close();seek(Number(id));return}
   if(a==='polishShelf')return polishShelf(id);
-  if(a==='legacy')return dialog('只读登记 1.0 工程',input('本机工程目录','legacy')+'<p>保留原目录与工程字节，继续使用 scripts/pipeline.py 打开。</p>'+btn('register','登记','primary mt'));
-  if(a==='register'){await call('legacy',{path:get('legacy')});close();return home()}
   if(a==='open'||a==='history'){
     if(a==='history'&&pid===id)return historyDialog();
     return openProject(id,null,a==='history');

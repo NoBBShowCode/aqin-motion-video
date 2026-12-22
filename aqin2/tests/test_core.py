@@ -39,10 +39,8 @@ class Core(unittest.TestCase):
         old = self.root / "legacy"
         old.mkdir()
         (old / "index.html").write_bytes(b"unchanged")
-        entry = self.ws.register_legacy(old)
-        self.assertEqual(entry, self.ws.register_legacy(old))
-        with self.assertRaises(PermissionError):
-            self.ws.open(entry["projectId"])
+        self.assertFalse(hasattr(self.ws, "register_legacy"))
+        self.assertTrue(all(p["path"] != str(old) for p in self.ws.projects))
         self.assertEqual([p.read_bytes() for p in old.iterdir()], [b"unchanged"])
 
     def test_clocks_and_revision(self):

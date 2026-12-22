@@ -13,7 +13,7 @@ M2.1,aqin2/designs.py,8,旧 Python 导入,ROOT,原生组件、检索、样式板
 M2.1,aqin2/gallery.py,70,桥接或只读登记,from .bridge import Bridge,原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M2.1,aqin2/host.py,13,桥接或只读登记,from .bridge import Bridge,转换完成后移除旧入口，保留原生项目中心和设计库,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.1,aqin2/host.py,20,旧 Python 导入,digest,直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
-M4.2,aqin2/host.py,272,桥接或只读登记,"return self.ws.register_legacy(d[""path""])",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
+M4.2,aqin2/host.py,272,桥接或只读登记,"return self.ws.register_legacy(d[""path""])",转换完成后移除旧入口，保留原生项目中心和设计库,已移除,工作区与桌面停止只读登记，已在独立副本复原，见 M4.md
 M1.3,aqin2/incremental.py,5,旧 Python 导入,"ROOT, color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/incremental.py,18,目录、脚本或资源,"paths += [ROOT/""scripts/render_browser.mjs"", ROOT/""assets/fonts/NotoSansSC.ttf""]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/incremental.py,20,目录、脚本或资源,"paths += [ROOT/""scripts/output-signature.mjs"", *sorted((ROOT/""template/brand"").glob(""*.webm""))]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
@@ -48,8 +48,8 @@ M2.1,aqin2/specimen.py,11,桥接或只读登记,"from .bridge import Bridge, fro
 M2.1,aqin2/specimen.py,12,旧 Python 导入,"ROOT, auto_templates",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M2.1,aqin2/specimen.py,291,目录、脚本或资源,"inputs=[Path(__file__), BOARD.parent/""performance.py"", ROOT/""scripts/macro_runtime.js"",",原生组件、检索、样式板与设计包导入导出,已移出生产调用,aqin2/catalog.py 与 performance.py，物理退役在 M5，见 M2.md
 M1.1,aqin2/storage.py,14,旧 Python 导入,"digest, evidence, narration",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
-M4.2,aqin2/storage.py,151,桥接或只读登记,"def register_legacy(self, path):",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
-M4.2,aqin2/storage.py,160,目录、脚本或资源,"name=path.name, openWith=""scripts/pipeline.py"")",转换完成后移除旧入口，保留原生项目中心和设计库,待排查,
+M4.2,aqin2/storage.py,151,桥接或只读登记,"def register_legacy(self, path):",转换完成后移除旧入口，保留原生项目中心和设计库,已移除,工作区与桌面停止只读登记，已在独立副本复原，见 M4.md
+M4.2,aqin2/storage.py,160,目录、脚本或资源,"name=path.name, openWith=""scripts/pipeline.py"")",转换完成后移除旧入口，保留原生项目中心和设计库,已移除,工作区与桌面停止只读登记，已在独立副本复原，见 M4.md
 M1.1,aqin2/studio.py,12,旧 Python 导入,"ROOT, evidence",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/audit.mjs,5,目录、脚本或资源,import {chrome} from '../scripts/chrome.mjs';,统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/audit.mjs,6,目录、脚本或资源,"import {collectAuditFrames,representativeFrames} from '../scripts/audit_macro_project.mjs';",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md

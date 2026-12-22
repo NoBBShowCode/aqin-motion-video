@@ -528,8 +528,7 @@ test('Owner review | five-second composition, seams, lock, budgets and jobs', {t
     cli(['-m','aqin2.tests.desktop_fixture',tmp]);
     browser=await chromium.launch({headless:true,executablePath:chrome(),chromiumSandbox:true});
     await boot();
-    await click('legacy');await fill('legacy',file('v1'));await click('register');
-    await text('scripts/pipeline.py');
+    assert.equal(await page.locator('[data-act=legacy]').count(),0);
     assert.deepEqual(fs.readdirSync(file('v1')),['index.html']);
     await click('new');let data=await create('动作选段','long.wav','甲，乙');
     await nav('motion');await text('13 套模板');
@@ -587,7 +586,7 @@ test('Owner review | five-second composition, seams, lock, budgets and jobs', {t
     const accepted=await response('accept',()=>click('accept',answer.data.draftId),140000);
     assert.equal(accepted.state.scenes[0].nodes[0].text,'分开处理');
     assert.deepEqual(logs,[]);
-    console.log('PASS read-only v1, five seconds + #02-B, playable seams, cost reconciliation, cancel/retry, lock circuit, draft acceptance');
+    console.log('PASS external files untouched, five seconds + #02-B, playable seams, cost reconciliation, cancel/retry, lock circuit, draft acceptance');
   }catch(e){
     if(page&&!page.isClosed()){await shot('review-failure');console.error((await loc('body').innerText()).slice(-1000),logs)}
     throw e;
