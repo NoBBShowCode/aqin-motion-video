@@ -6,6 +6,9 @@ function createPerformance(container,info,props,inputs={}) {
   const pictures=__PICTURES__;
   const media=path=>{
     if(!path||path.startsWith('data:')||path.startsWith('/media/'))return path;
+    const explicit=inputs.slots?.[path]??inputs.slots?.[path.replace(/f_\d+\.jpg$/, 'f_%04d.jpg')]
+      ??inputs.slots?.[path.split('/')[1]];
+    if(explicit)return explicit;
     if(/noise|grain/i.test(path))return pictures.noise;
     if(/handover/.test(path))return pictures.giver;
     if(/notebook|mirror_cut/.test(path))return pictures.notebook;
@@ -45,7 +48,7 @@ function createPerformance(container,info,props,inputs={}) {
     race:{keys:[0,frameCount/60,frameCount/60+1],labels:['开始','结束']}};
   const MACRO_PLAN={pack,fps:60,end_frame:frameCount,scenes:[{id,sceneId:id,output_start_frame:0,
     output_end_frame:frameCount,time_map:[{source:source.start,output_frame:0},{source:source.end,output_frame:frameCount}]}]};
-  const WALL=info.wall?Array.from({length:389},(_,i)=>['示意 '+(i+1),'']):[];
+  const WALL=info.wall?Array.from({length:inputs.wall?.length||389},(_,i)=>['示意 '+(i+1),'']):[];
   const TALKMAP=[[0,1]], TALKF=['speaker'],FACE={speaker:{f:[0,1],cx:[.5,.5],cy:[.42,.42],h:[.28,.28]}};
   const SUBS=[], PACK_LAYOUT={name:layout,pack,width,height},PACK_NUMBERS=info.numbers;
   const window={CONFIG,MACRO_PLAN,PACK_LAYOUT,PACK_NUMBERS,PACK_BRAND:'Aqin',PACK_BRAND_HTML:'Aqin',

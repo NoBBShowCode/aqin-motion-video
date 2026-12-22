@@ -133,6 +133,8 @@ def verify(root, video, state, audio, segments=None):
 def submit_export(center, revision_id=None):
     project = center.project
     state = project.snapshot(revision_id)
+    from .catalog_media import validate
+    validate(state)
     if any(s.get("supportingRefsStatus")=="needs-review" for s in state["scenes"]):
         raise ValueError("请先在分镜中确认已交换镜头的图文事实")
     if "crew" in state.get("artDirection",{}).get("director",{}):

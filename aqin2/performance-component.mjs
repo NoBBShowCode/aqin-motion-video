@@ -7,12 +7,23 @@ export function mount(container, assets){
   host.style.alignItems='start';
   mediaAssets=assets;
 }
-export async function renderAt(sourceFrame, props, {outputFrame}){
+export async function renderAt(sourceFrame, props, {outputFrame,sourceFrame:voiceFrame,sceneFrame,motionBindings=[]}){
   const frame=Math.max(0,Math.min(units.at(-1).end-1,Math.floor(sourceFrame+1e-6)));
   const unit=units.find(u=>u.end>frame);
   for(const k of ['voice','screen']){
     const a=mediaAssets[k];
-    if(a)inputs[k]=a.frames?.[outputFrame]??a.src;
+    if(a)inputs[k]=a.frames?.[k==='voice'?voiceFrame:sceneFrame]??a.src;
+  }
+  inputs.slots={};inputs.wall=[];
+  for(const b of motionBindings){
+    if(!b.slot || b.part!==unit.id)continue;
+    const a=mediaAssets[b.assetId];
+    if(!a)continue; // partial precision preview
+    const at=b.trimStartFrame+Math.max(0,Math.min(b.outFrame-b.inFrame-1,sceneFrame-b.inFrame));
+    const src=a.frames?.[at]??a.src;
+    if(!src)throw Error('missing-frame:'+b.slot);
+    if(b.wall)inputs.wall[b.order]=src;
+    else inputs.slots[b.source]=src;
   }
   if(activeUnit!==unit||frame<lastFrame||frame>lastFrame+1){
     instance=createPerformance(host,unit,props,inputs);

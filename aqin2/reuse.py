@@ -57,7 +57,8 @@ def player(bridge, uid, layout):
     extra = base-v["sourceFrames"]
     low = max(extra+v["minFrames"], sum(w["endFrame"]-w["startFrame"] for w in fixed))
     spec = describe(key,v,selected)
-    return dict(code=code, controller=(BOARD/"performance.js").read_text(encoding="utf8"),
+    from .catalog_media import slots
+    return dict(code=code, mediaSlots=slots(key, layout, units), selected=sid, controller=(BOARD/"performance.js").read_text(encoding="utf8"),
                 units=units, focus=selected["start"]+round(60*spec["focus"]), rule=spec["rule"],
                 titles=[x["title"] for x in chain], tail=tail, duration=base,
                 minFrames=low if holds else base, maxFrames=extra+v["maxFrames"] if holds else base,
@@ -149,6 +150,9 @@ def new_motion(p, data, uploads, design):
     component = pin(p,scene,{**design.get("defaults",{}),**data.get("motionParams",{})})
     if commercial:
         commerce.bind_media(p,first,uploads,bindings,assets,frames)
+    if not sample and scene.get("mediaSlots"):
+        from .catalog_media import attach
+        attach(p, scene, data, uploads, bindings, assets, frames)
     component["motionBindings"] = bindings
     width,height = first["width"],first["height"]
     items = [component]

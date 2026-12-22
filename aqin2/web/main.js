@@ -245,6 +245,16 @@ function createForm(key=null,reuse=false){
   if(key?.layout)$('[name=layout]').value=key.layout;
   if(reuse){
     $('#lanesForm').remove();
+    if(design.player.mediaSlots?.length){
+      $('[name=screen]').closest('label').remove();
+      const list=design.player.mediaSlots;
+      $('#material').insertAdjacentHTML('beforeend',list.map((s,i)=>
+        `<fieldset><legend>${h(s.slot)} · ${h(s.role)}${s.required?"":"（可用内置纹理）"}</legend>
+        <input type="file" id="ev${i}" ${s.kind==='wall-sprites'?'multiple accept="image/*"':'accept="image/*,video/*"'}>
+        ${s.kind==='wall-sprites'?`<small>至少 ${s.minimum} 张</small>`:'<label>入点帧<input type="number" min="0" id="off'+i+'" value="0"></label>'}
+        <label>主体标识（同一主体跨镜填写相同名称）<input id="ent${i}" maxlength="128"></label></fieldset>`).join(''));
+      $('#newForm .between small').textContent='缺少证据只可试稿。序列可用实拍视频或静帧，视频需覆盖所在镜头。';
+    }
     if(key.packageId==='07-A'){
       $('[name=screen]').closest('label').remove();
       $('#newForm .between small').textContent='全画面三维动效。口播视频仅取音轨，字幕按行初分，请核对时机。';
@@ -270,7 +280,18 @@ function createForm(key=null,reuse=false){
     ev.preventDefault();const f=ev.target;
     run(async()=>{
       const d=Object.fromEntries(new FormData(f));d.uploads={};d.noMusic=!!d.noMusic;
-      if(reuse&&key?.packageId==='07-B'&&!d.silentSample&&f.elements.screen.multiple){
+      if(reuse&&!d.silentSample&&design.player.mediaSlots?.length){
+        d.evidence={};
+        for(const [i,s]of design.player.mediaSlots.entries()){
+          const uploads=[];
+          for(const [j,file]of [...$('#ev'+i).files].entries()){
+            const id='slot_'+i+'_'+j;
+            d.uploads[id]=await upload(file);uploads.push(id);
+          }
+          d.evidence[s.slot]={uploads,entityId:$('#ent'+i).value,offset:Number($('#off'+i)?.value||0)};
+        }
+      }
+      if(reuse&&key?.packageId==='07-B' &&!d.silentSample&&f.elements.screen.multiple){
         const images=Array.from(f.elements.screen.files);
         for(const [i,image] of images.entries())d.uploads['tile'+(i+1)]=await upload(image);
         delete d.screen;

@@ -53,6 +53,11 @@ def factory(entry, layout, variants):
         if code.count(marker) != 1:
             raise ValueError("invalid renderer marker " + marker)
         code = code.replace(marker, value)
+    code = code.replace("e.firstChild.appendChild(d); cells.push(d);",
+                        "if(inputs.wall?.[i]){d.style.backgroundImage='url('+inputs.wall[i]+')';"
+                        "d.style.backgroundSize='cover';d.style.backgroundRepeat='no-repeat';}"
+                        "e.firstChild.appendChild(d); cells.push(d);")
+    code = code.replace("c.style.backgroundPosition =", "if(!inputs.wall?.length)c.style.backgroundPosition =")
     return code, units
 
 
