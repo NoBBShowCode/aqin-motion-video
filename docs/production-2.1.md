@@ -15,3 +15,20 @@ Windows WIN-MFEURP1IOCK。原生工程绑定使用已确认修订、视频资产
 ## P1-1
 
 桌面 Motion 工作室可按段比较整片选镜。aqin CLI 的 `motion plan` 与助手 `aqin_plan_motions` 接收 brief，每段包含 frames、counts 和 intent、text 或 unitId 之一。信息不充分时保留拒绝理由，缺料为 needs-binding，结果需复核。原 07 系列自动精修入口保留。`test_routing`、`test_gateway_edges` 共 6 项通过，覆盖跨入口一致性、27 个依赖项的自动接组、画幅、时长、数量、阶段、条件句和权限。
+
+## P1-2
+
+本机 Windows。使用 `python -m aqin2.arrange` 构建或按镜头重新选型。以下路径只作示例，保存文件需使用新文件名。
+
+```powershell
+python -m aqin2.arrange plan brief.json --workspace ws --out route.json
+python -m aqin2.arrange build brief.json --workspace ws --saved route.json --voice source.mp4 --srt aligned.srt
+python -m aqin2.arrange propose segment.json --workspace ws --project ws/projects/episode --scene s1 --preview comparison --out proposed.json
+python -m aqin2.arrange apply segment.json --workspace ws --project ws/projects/episode --saved proposed.json
+```
+
+整片使用同一口播与全局字幕。每段提供 frames、counts、选择意图或 unitId、params 与 evidence。每路素材通过槽名引用 files 列表及可选 offset、entityId。仅支持在本入口生成且未做删帧的路线中局部改选，保持段长，复核前后镜和重复提示。确认前校验原修订、素材与候选摘要。可在版本历史撤销。
+
+共享的复用和时钟模块发生变更，重新跑完 07-A、07-B、07-P 的原生 proof，分别核验 10、11、12 组。第一次在低内存下超时，延长逐帧作业的时限后重跑，未跳帧。新增 test_proof_health 防止共享引擎变更后继续误报原凭据有效。
+
+首轮跨入口测试还按 5 个工具断言，现逐个验证 6 个工具并实际调用 aqin_plan_motions。复跑 test_proof_health、test_arrange、test_routing、test_engine 和 test_independent 共 14 项通过，包括复验完成后的 07-P 有声工程。

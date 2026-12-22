@@ -142,9 +142,15 @@ class EngineTests(unittest.TestCase):
         hello=rpc(1,"initialize",protocolVersion="2025-11-25")+rpc(None,"notifications/initialized")
         responses=command("aqin-engine",stdin=hello+rpc(2,"tools/list")+call(3,"get_selection_context")+
                           call(4,"search_motions",tag="#01-B")+call(5,"propose_draft_patch",**patch(sid="s2"))+
-                          call(6,"propose_draft_patch",**patch()))
-        self.assertEqual([r["id"] for r in responses],list(range(1,7)))
-        self.assertEqual(len(responses[1]["result"]["tools"]),5)
+                          call(6,"propose_draft_patch",**patch())+
+                          call(7,"plan_motions",brief=dict(layout="portrait",segments=[
+                              dict(unitId="01-B:claim-into-container",counts=3,frames=960)])))
+        self.assertEqual([r["id"] for r in responses],list(range(1,8)))
+        self.assertCountEqual([t["name"] for t in responses[1]["result"]["tools"]],
+                              ["aqin_get_selection_context","aqin_search_motions","aqin_plan_motions",
+                               "aqin_propose_draft_patch","aqin_check_draft","aqin_render_seam_preview"])
+        route=responses[6]["result"]["structuredContent"]["data"]["chosen"]
+        self.assertEqual(route["items"][0]["unitId"],"01-B:claim-into-container")
         self.assertEqual(responses[2]["result"]["structuredContent"],cli)
         self.assertEqual(responses[3]["result"]["structuredContent"]["data"]["total"],2)
         self.assertTrue(responses[4]["result"]["isError"])

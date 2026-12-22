@@ -110,7 +110,7 @@ def sample_voice(p, frames):
         return p.ingest(path,source=True)
 
 
-def new_motion(p, data, uploads, design):
+def new_motion(p, data, uploads, design, *, section_frames=None):
     from .studio import validate_timing
     require(design and design.get("player") and design["ref"]["source"]=="builtin", "invalid-motion-source")
     scene = design["player"]
@@ -129,7 +129,7 @@ def new_motion(p, data, uploads, design):
         lines = [design["ref"]["title"]]
     else:
         require("voice" in uploads,"请选择口播或创建静音样片")
-        frames = len(pcm(uploads["voice"]))//3200
+        frames = len(pcm(uploads["voice"]))//3200 if section_frames is None else section_frames
         require(scene["minFrames"]<=frames<=scene["maxFrames"],
                 f'口播为 {frames} 帧，完整动作需要 {scene["minFrames"]}–{scene["maxFrames"]} 帧。请调整素材或选择视觉改编。')
         source = p.ingest(uploads["voice"],source=True)

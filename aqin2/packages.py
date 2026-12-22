@@ -198,10 +198,12 @@ def run_audit(jobs, files=None, *, production=False):
     # batches (including a reference still) stay on the fixed CPU worker.
     production = production or all("capture" in j or "stillFrame" in j for j in jobs)
     worker = "render.mjs" if production else "audit.mjs"
+    # Allow for memory pressure during full-resolution replay on a busy host.
+    # The timeout still bounds each worker. No audit or frame is skipped.
     result = subprocess.run(["node", str(ROOT / "aqin2" / worker)], input=canonical(request).decode(),
                             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                             encoding="utf-8", capture_output=True, timeout=90 if files and any(j.get("demo") for j in jobs)
-                            else max(90, sum(j["project"]["canvas"]["durationFrames"] for j in jobs)), check=True)
+                            else max(180, 6 * sum(j["project"]["canvas"]["durationFrames"] for j in jobs)), check=True)
     return json.loads(result.stdout)
 
 

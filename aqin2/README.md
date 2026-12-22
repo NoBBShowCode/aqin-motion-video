@@ -75,7 +75,7 @@ Windows 双击 [start.cmd](start.cmd)，或执行 `.\aqin2\start.cmd`。直接�
 3. Motion 工作室可导入包、搜索编号、查阅图层参数与预览。外部演示在独立断网沙箱中渲染，按滑块选帧，修改参数后刷新。内置系列直接播放完整镜头并实时更新参数。借用视觉规则后，可对时长足够的独立原生卡片截取五秒动作。以提炼设计导出的 .motion 位于工程 exports，可下载或重新导入。
 4. 任务与交付面板显示当前项目的预算、异步任务、助手草稿、问题定位与交付结果。点击成片试听播放兼容副本，下载无损原片时直接读取验证过的 MP4。人工结论单独记录在对应输出目录，原回执保持不变。工作区迁移时复制完整目录，指定新位置重启。缺失媒体需选中与记录摘要完全相同的文件。
 
-宿主随机选择 127.0.0.1 端口，每次启动生成独立会话令牌。桌面窗口通过私有管道取得启动信息，请求使用 Authorization 头，不将令牌放入地址、浏览器存储或日志。仅本机持有人可启动桌面会话。不要把 `--serve` 的私有标准输出提供给助手。对外部助手只授予下文五项工具权限。关闭窗口会结束宿主，已开始的作业会等待结束。
+宿主随机选择 127.0.0.1 端口，每次启动生成独立会话令牌。桌面窗口通过私有管道取得启动信息，请求使用 Authorization 头，不将令牌放入地址、浏览器存储或日志。仅本机持有人可启动桌面会话。不要把 `--serve` 的私有标准输出提供给助手。对外部助手只授予下文六项工具权限。关闭窗口会结束宿主，已开始的作业会等待结束。
 
 ## 口播自动成片
 
@@ -228,11 +228,11 @@ $p = "D:/Aqin/projects/示例"
 }
 ```
 
-五个工具与 CLI 的参数定义见 [__main__.py](__main__.py)。`draft patch` 使用 `context get` 的 headRevisionId 作为 baseRevisionId，并可带回 fingerprint。operations 使用 `{"op":"set","sceneId":"s1","nodeId":"card-0","prop":"text","value":"任务甲"}` 形式。可设置已开放的基础属性、tracks.x 等关键帧序列、props 下已声明的组件参数。ownershipRefs 在场景级更新。工具不提供授权、直接写文件、改原声、确认版本或发起正式导出入口。
+六个工具包括读取选区、检索镜头、规划整片、提议草稿修改、校验草稿和渲染接缝预览。整片规划由 `motion plan` 和 `aqin_plan_motions` 接收同一份 brief。工具与 CLI 的参数定义见 [__main__.py](__main__.py)。`draft patch` 使用 `context get` 的 headRevisionId 作为 baseRevisionId，并可带回 fingerprint。operations 使用 `{"op":"set","sceneId":"s1","nodeId":"card-0","prop":"text","value":"任务甲"}` 形式。可设置已开放的基础属性、tracks.x 等关键帧序列、props 下已声明的组件参数。ownershipRefs 在场景级更新。工具不提供授权、直接写文件、改原声、确认版本或发起正式导出入口。
 
 `draft check` 输入 draftId。`draft preview` 另传 sceneId 和可选 paddingSeconds，返回前后两个 MP4 与同帧 PNG。缺配乐绑定时预览标记 audio=false。正式交付必须显式绑定音乐，确实无需配乐可设 mode 为 none。手动确认调用 `engine.accept(draftId)`，对最新版本重新应用操作并复检。跨场景可重新合并，同场景返回 scene-conflict 及 human / draft 并排差异。撤销、重做和恢复通过 `project.undo()`、`project.redo()`、`project.restore(rid)` 各自创建新版本。
 
-外部助手应只获得工具权限。工程文件指纹用于发现意外改写。具有同一系统账号任意文件读写权限的程序仍可重写校验数据，部署时应使用操作系统权限分隔。导入包内的 motion.md 只作资料，搜索解释使用标签、意图词典、容量区间和动作依赖。借用独立原生动作见 [test_composition.py](tests/test_composition.py)，整组合同继续由 Bridge 执行。
+外部助手应只获得工具权限。工程文件指纹用于发现意外改写。具有同一系统账号任意文件读写权限的程序仍可重写校验数据，部署时应使用操作系统权限分隔。导入包内的 motion.md 只作资料，搜索解释使用标签、意图词典、容量区间和动作依赖。借用独立原生动作见 [test_composition.py](tests/test_composition.py)，整组合同由原生 Catalog 和编排器执行。
 
 ## 队列和固定快照导出
 
