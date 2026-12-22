@@ -1,0 +1,2545 @@
+{
+  "pilot": [
+    {
+      "key": "01-B-claim-into-container-landscape",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 12,
+          "module": "5a401c25da5889f5b1bee0daea8cd2668dbed9eb2ca411e59a3c4f01a36b985a",
+          "png": "5c341baf97195d0e9f7ec387dd731fbc4a5ebc5276509d8707966319166c32f9"
+        },
+        {
+          "frames": 945,
+          "events": 12,
+          "module": "0079e39b71c85f563b9f094811c03a31f45aa6f569cea0d5a4dd17971eee3090",
+          "png": "69d3ba60fc0835c1eb95c3284f326346a26bd3e1523875051e8ce86876edb9d0"
+        }
+      ]
+    },
+    {
+      "key": "01-B-claim-into-container-portrait",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 12,
+          "module": "8d06bd1edee85271015af6dc5c1fd2ec10d5cfbef1859809da3a957ea6235202",
+          "png": "856a70a02ceec94622f0bb80ecf15e37d6c1306f0864f493b9b475ac6b65d44b"
+        },
+        {
+          "frames": 945,
+          "events": 12,
+          "module": "06cc9f53525067776087fd49fdd194a3770e1ad09f4b223c222a134bdcc0bec7",
+          "png": "d6f3c5a941e76d1eb8f3f8d45c1d8503287cd07fc30c3995328bd08d2bc77d67"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s02-landscape",
+      "revisions": [
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "ca371a779c1cedf023955ee709db620118081a57f165de99069c7c112a6c7817",
+          "png": "c8bf74058280c2e90e5e146e8ecab0a22872efe047c481a44e8b04e05bb1f02d"
+        },
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "29cd9a8d758963ea8f1392c95cbe003453dd0c22fd15cc365f21f3a4c566e804",
+          "png": "518eab9a125ac0ce6d551fb4c5780751586870076abf95c931f63aff8d03ddb4"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s02-portrait",
+      "revisions": [
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "1a977c3e29b91a6cd459262b1437ef118f77694b155809465ee3e1491e46165d",
+          "png": "f3d21e3757fe1996d26055ce5069e434ec12f3ba86243d43e945d7378e62a4cf"
+        },
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "8b5bd30318440142a3b603cb78b5cb5d91c42a6f79724d27ffd05eb91ba7736e",
+          "png": "7e37e3d3ae0b8a2932a2b122695384c8f1db04bdee512c33f9f5ee6ebface6ae"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s03-landscape",
+      "revisions": [
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "ca371a779c1cedf023955ee709db620118081a57f165de99069c7c112a6c7817",
+          "png": "c8bf74058280c2e90e5e146e8ecab0a22872efe047c481a44e8b04e05bb1f02d"
+        },
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "29cd9a8d758963ea8f1392c95cbe003453dd0c22fd15cc365f21f3a4c566e804",
+          "png": "518eab9a125ac0ce6d551fb4c5780751586870076abf95c931f63aff8d03ddb4"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s03-portrait",
+      "revisions": [
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "1a977c3e29b91a6cd459262b1437ef118f77694b155809465ee3e1491e46165d",
+          "png": "f3d21e3757fe1996d26055ce5069e434ec12f3ba86243d43e945d7378e62a4cf"
+        },
+        {
+          "frames": 1896,
+          "events": 49,
+          "module": "8b5bd30318440142a3b603cb78b5cb5d91c42a6f79724d27ffd05eb91ba7736e",
+          "png": "7e37e3d3ae0b8a2932a2b122695384c8f1db04bdee512c33f9f5ee6ebface6ae"
+        }
+      ]
+    },
+    {
+      "key": "06-A-echo-focus-portrait",
+      "revisions": [
+        {
+          "frames": 198,
+          "events": 2,
+          "module": "6c73e45f401148529841979fbc06a9ac2cd1f49aaf2e635b485decfe38dd05f5",
+          "png": "1df4742c0ff609d5ba3be6d2fda055a4276f460f1739fbbde0495bf544cd16c1"
+        },
+        {
+          "frames": 198,
+          "events": 2,
+          "module": "f19ac8500a51b7b42c24af1fae633465c340bcc5119267f5bb32dadf651ca0fa",
+          "png": "7729187624c6577bb1099e467ee3485287be46fe397b06245b31ef9f05104179"
+        }
+      ]
+    },
+    {
+      "key": "06-A-steps-to-uniformity-portrait",
+      "revisions": [
+        {
+          "frames": 708,
+          "events": 10,
+          "module": "311dc336993fcebce80494771013ef537df83a97bd74dd0bc8a6668d40696568",
+          "png": "b1002ceadff8e6e71e5f8703e92ac797569128db8fa1d296b0c3e79932e4701e"
+        },
+        {
+          "frames": 708,
+          "events": 10,
+          "module": "564dd0e2dd413b6df21626e487959d41c0dbf9070d4782288bdc4720c60be3e7",
+          "png": "4c4396c6a99e9798625305ea5cfe27b9bca087e43cd7c4965a6f74d4c0883416"
+        }
+      ]
+    }
+  ],
+  "first": [
+    {
+      "key": "01-A-claim-into-container-landscape",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 13,
+          "module": "c7fd014591c5da6a6f4a1d8acb36ac82b3a52cd965c942c7ac12f5bc9db10c92",
+          "png": "e625391b9c1d4663f6f33dbfe6b9bb5ce37ef97810a0f3ab08e5c7bf56731eda"
+        },
+        {
+          "frames": 945,
+          "events": 13,
+          "module": "47ef0ba9cb7d793f629b44074b13b9ee33049bbce2b95ab403b0de1f7029cac0",
+          "png": "9daac30edc7f194bb49d3fbd388534a2121bcbce00c8c193fa122c48866d94f4"
+        }
+      ]
+    },
+    {
+      "key": "01-A-claim-into-container-portrait",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 13,
+          "module": "523421374b405cb186e8da81fc2bae8fcfed55ea4ff110154fe6e169db60d522",
+          "png": "ba87d7eac19d524e26f9a2ece90ea96f9e6c6977a122edc0f562b0cf6e84fe7c"
+        },
+        {
+          "frames": 945,
+          "events": 13,
+          "module": "5df30bf996ea8007a6f44575ab840d74b20df126ea4bf55585711adf38d46ca1",
+          "png": "97786d147e87a49067be2edcedfd9ecdaac6668e10508d2d9682853ae74c0efd"
+        }
+      ]
+    },
+    {
+      "key": "01-A-decompose-and-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 12,
+          "module": "5384fd52d0ed0000dc5dd841d5129f9a5023b5d78677b84dcdd0095c60df541f",
+          "png": "f883d0b9cdb8ae936b277b996c4801c2fa3d688de6a4d891f9faa22d73fc4e09"
+        },
+        {
+          "frames": 1059,
+          "events": 12,
+          "module": "4f2fa672121daba9ec037df1e366d1263c2213c81f7c1686f2ebaaa5d413e2dd",
+          "png": "cd91b05319bbd6a8f27c2251a311bb2bc9622d40a9dc1303e45fc473e5662a47"
+        }
+      ]
+    },
+    {
+      "key": "01-A-decompose-and-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 12,
+          "module": "864f47ccd555fb2d63c9827e045517c779a7d2c129efcceb9424c9a908a6e370",
+          "png": "e89cfedd9aad08197e487937ec7fd00362468a850054e929ddb527707fa49024"
+        },
+        {
+          "frames": 1059,
+          "events": 12,
+          "module": "2aca62e97d35b8855e8d935996b421ec3af535f5d0247c75c23839b5dc91a15c",
+          "png": "9291c5e870e4dcc5db1569546af51e91927933c1dc2ce75f67c90ff9d1f03a1d"
+        }
+      ]
+    },
+    {
+      "key": "01-A-evidence-focus-landscape",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 10,
+          "module": "02379062af3e381cab2187678d3eb8eb5413e8544591725b26f31a0d3c3786cd",
+          "png": "aad5be43f40802f13e5f8a81e5cd1a704da25e75b135ab031fff89db1b50e080"
+        },
+        {
+          "frames": 959,
+          "events": 10,
+          "module": "a29067f9b68bd6ebca800e7b442aa77de6f0514ff38b88e35461c42803d84603",
+          "png": "eeb8819dcac01ea7b164b828a5cf4e281f84c10d12f5c5d4de8aa0fc463132d9"
+        }
+      ]
+    },
+    {
+      "key": "01-A-evidence-focus-portrait",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 10,
+          "module": "00b4f204a1fca97ca8085168788f7954d8641a70af68f18523f2810b60cf0b3e",
+          "png": "d5bc96048753869a898cb6405684e194e1cb9195dca812bf3681def1e8a0b1c5"
+        },
+        {
+          "frames": 959,
+          "events": 10,
+          "module": "8dce749fd06f07be24a79a50c0e624e04a80b29df06fe426972e746b49e04a4b",
+          "png": "f88d401e98d70689b1aab21661671bca09f1a46a7f7b813c7caa1f9db52c9610"
+        }
+      ]
+    },
+    {
+      "key": "01-B-decompose-and-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1065,
+          "events": 8,
+          "module": "a0b7e14618166b5edc011bc797d605e51d74d0e00dafc66643e7dfb598058bb8",
+          "png": "d455cf298db58d2398c7c9d5875dd584036430ce2f34baf4cefdbc20d5b65193"
+        },
+        {
+          "frames": 1082,
+          "events": 8,
+          "module": "5238ac28fb4543b50ce2ba61ce15b9ed3dda31376529f119e9a507773d3839c1",
+          "png": "bcff0020eff823837000533dae123139ea09f2633f3f794c02edafd625a251fc"
+        }
+      ]
+    },
+    {
+      "key": "01-B-decompose-and-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1065,
+          "events": 8,
+          "module": "fb762ed30bba3c175dd81be0cde2890af4e9aad5136b418392ba06f1a433a492",
+          "png": "f63b31d72f6dc70583e1b29a3bf308953ffa87a1be6280fdb172345a51253907"
+        },
+        {
+          "frames": 1082,
+          "events": 8,
+          "module": "ceb69c6ad301d0c06b8e95bb53a45d0e96a4c4a735e5bd1e9e4bdcbd5f4da435",
+          "png": "27180514be5007db1bced1b14a6d2921fd8cd82486c035e8e39c2ade5db10153"
+        }
+      ]
+    },
+    {
+      "key": "01-C-claim-and-response-landscape",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 11,
+          "module": "3d233f283841ba92d8420f9645def6a1c9f03d3399ef13b575a3548a6b156d0b",
+          "png": "dec4c01865b7f5fdf5c0c62ba2225b78ab2b18f7ca1db183f023c1249afbb40f"
+        },
+        {
+          "frames": 945,
+          "events": 11,
+          "module": "e63816e26eac1ca2cef95412c3ff96bc2665e35a12fbb5d9e2260c5f981489c2",
+          "png": "898b62e1c58e50bb3dee280eb25ac9dc9328ef967f09be884ca000c95ea4c279"
+        }
+      ]
+    },
+    {
+      "key": "01-C-claim-and-response-portrait",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 11,
+          "module": "b868efb78405bed77e00c5e58bc9e5a1ed8ca66097414c671c9984484e2f61dc",
+          "png": "3d2e69826852feef3599f43cbf493edcd1388aa13ab195bc0453dcf2735cd867"
+        },
+        {
+          "frames": 945,
+          "events": 11,
+          "module": "e9a48872435a5e69179564f1de2b62121868b551f751c20b33a8acffeb7bd638",
+          "png": "3f0a7c4b13621d7f784e22bcd13036107c3ad823bd83a163285d68555130348c"
+        }
+      ]
+    },
+    {
+      "key": "01-C-decompose-and-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "6fd1db312cb20b68fa808934abb1b0e99402aaa00d735b6f2ca5d53938972fb7",
+          "png": "ed8b29fb97ed5d530e155947b32cf0d4f17721d0ad61a433a7e85b7bd75bdf22"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "75a90010574240a7fa005b4b7cf24b38a9ec2c0882efbd70a28a0a661fb002d0",
+          "png": "8ab921705e8a85642f83016d405d7f902b2111b6f1e9999eeb8bcae5d81c0ae2"
+        }
+      ]
+    },
+    {
+      "key": "01-C-decompose-and-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "41d02ae28a647f0dadaa6381c929820c262a1ba3b7a44ffdcb8f2a4f129414f9",
+          "png": "b5fcb55e9e136bc78d396aa48fd8828c29c4edf6b3dda94f9e9b11c7f5f0ace4"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "643febc3890ba2066a4231614de21142fdb888f4869d02baff4d151e3883d7da",
+          "png": "9c215a986799951bbb008147ff9919b3e08de6c02790dacf27247420deb76bc2"
+        }
+      ]
+    },
+    {
+      "key": "01-C-evidence-and-focus-landscape",
+      "revisions": [
+        {
+          "frames": 963,
+          "events": 8,
+          "module": "5a489d786894b28bc544abbd5cb73e2124f9846895442eddb148dc6e4f23367c",
+          "png": "c3e8b804d2577daa7094bc27add1d8beb83ca5beb7a7ab8326d08c22f069f082"
+        },
+        {
+          "frames": 980,
+          "events": 8,
+          "module": "7391b7dc7c563d80656aaff2c7092df3ff2a5afb243479aa28a44a440c9371b4",
+          "png": "fe17c956ad253866a0076f3625980200234764f1711a5e98994bf0f4e00d3fdc"
+        }
+      ]
+    },
+    {
+      "key": "01-C-evidence-and-focus-portrait",
+      "revisions": [
+        {
+          "frames": 963,
+          "events": 8,
+          "module": "7bb62df000b61773083ab6d23e73aa6604f4c7818cee6688368d609f37c2be5b",
+          "png": "4ccf5756ca7fa33e5f3650ea4510bd0d01f548c4d0eaa50d61124e9de1254da9"
+        },
+        {
+          "frames": 980,
+          "events": 8,
+          "module": "54495ce758c456187825f2e07fdbc813b9a5bede6aec9495f160802b5e2c7a3a",
+          "png": "08c8dd6d873ea5046eda92f12e88aeef53cfdb151fac60e7fece2584786d1888"
+        }
+      ]
+    },
+    {
+      "key": "02-A-apparent-tension-to-value-landscape",
+      "revisions": [
+        {
+          "frames": 745,
+          "events": 12,
+          "module": "5c12a11620632d6e08b4c911ba3a5e3d05d5bee3240b9bd4fb13b5d7e07f45d6",
+          "png": "6cabe942a5926c4efbe0798a3d06df8df8e392a99737139811be23923c72aa6f"
+        },
+        {
+          "frames": 762,
+          "events": 12,
+          "module": "e3767c7fa4eee53ccacda908c746f9c298d6d3201bd1a5ae621a488873c99027",
+          "png": "95ff5e69f47c17d2d8db67a89ace6c7528843fcffde7bb0d30bbbbfb8bb2bb93"
+        }
+      ]
+    },
+    {
+      "key": "02-A-apparent-tension-to-value-portrait",
+      "revisions": [
+        {
+          "frames": 745,
+          "events": 12,
+          "module": "dda9ab445703661f5a8b5eb4f436de8e912584e3d697d705fe977ebf07fae1d0",
+          "png": "830e20e03111f24a74e89538b1ffe778efcdca7db6598c0ca508679756d90fba"
+        },
+        {
+          "frames": 762,
+          "events": 12,
+          "module": "e0973f514dc37f19609c87fc973484d4a5362a42c1f4f76bf1b3cc6d2c2235dc",
+          "png": "fe97ed467b1da373eb136ecdc0aa69da34ae3a1f6cf1e4c6e3b198fd8a9f71aa"
+        }
+      ]
+    },
+    {
+      "key": "02-B-calendar-to-delivery-landscape",
+      "revisions": [
+        {
+          "frames": 706,
+          "events": 47,
+          "module": "5faa1078d67f27d9f10eb806a2a51e3a709b2469381299acabdab86c87540151",
+          "png": "a1f854bcab8c809ef5b53c67a2b6494f8c30ae1e776b983796446314cee14898"
+        },
+        {
+          "frames": 723,
+          "events": 47,
+          "module": "ce00bf7885a79d43f111894b321234e0373b49b38de6a9473a2dc7319704ff67",
+          "png": "235b72c8e7a965be3c1000edebd03d49df23e5cbd52a54f0c01d38e95d8afd45"
+        }
+      ]
+    },
+    {
+      "key": "02-B-calendar-to-delivery-portrait",
+      "revisions": [
+        {
+          "frames": 706,
+          "events": 47,
+          "module": "3b67b7237b3cc7f371ef8eabe87befb811eef56ea88272cfe0d66d5bf6907c80",
+          "png": "12223080a174a075da38c48e1fc949ba772a8094516b727092703563868816ec"
+        },
+        {
+          "frames": 723,
+          "events": 47,
+          "module": "ff1c258e81cc39a744cb542b9f8b176b652018d7ef0b657217e818b81306b1ba",
+          "png": "40a8eae950b5c1ca2a11e8795629af260a7e0b69ad5a9894816dbc9c91d95286"
+        }
+      ]
+    },
+    {
+      "key": "02-B-cards-to-network-landscape",
+      "revisions": [
+        {
+          "frames": 307,
+          "events": 41,
+          "module": "efd7fb050cd17ef929014cc2cb3e47ba930de7811da41545b177baa819c3c97b",
+          "png": "409e896c09f056fc33ef6f0a5c86d72d6cbc15d32f38b831d5de4f1955084266"
+        },
+        {
+          "frames": 324,
+          "events": 41,
+          "module": "6327adf3f26b933ca3408a9339d31ee398ce51584533b4eb2a34078ceb7990c6",
+          "png": "0305df041aa3196bb023fa3bf849bc3cbc3c9b69d57513a1d401a7e09ec100a8"
+        }
+      ]
+    },
+    {
+      "key": "02-B-cards-to-network-portrait",
+      "revisions": [
+        {
+          "frames": 307,
+          "events": 41,
+          "module": "efcfecda51ee837e373bed154e551876c709e6555913d8e110c28579c833b60b",
+          "png": "cfdf7d22b22f40afdff7a665a5a2b4e114d43a0447d1180b8bcd8f6074921e6a"
+        },
+        {
+          "frames": 324,
+          "events": 41,
+          "module": "64fed57701efe2f9fb44064239f7ce5d88d2b91d0750c538773809bb136ce0f2",
+          "png": "46781a142943a3b3d9041222fb78d031173fa2739fd3510af280970e20bf9b12"
+        }
+      ]
+    }
+  ],
+  "second": [
+    {
+      "key": "01-D-animated-contents-landscape",
+      "revisions": [
+        {
+          "frames": 444,
+          "events": 6,
+          "module": "33c47a9c9995026848930484697bf15658ef74d921a97e37a50289cd6260d439",
+          "png": "9bba6567de5a85bb37171182515124f958f4c5caaf55f36e9b08b89f2f5ec625"
+        },
+        {
+          "frames": 444,
+          "events": 6,
+          "module": "eaa28c3acb3bb34ea25199cd9fd38efaa7171a6022252778b7882f80b5b371b7",
+          "png": "1166cc8689e0aa16fb2015057d7b73456bbccddb91ab8bd5e7c5d6054287070f"
+        }
+      ]
+    },
+    {
+      "key": "01-D-animated-contents-portrait",
+      "revisions": [
+        {
+          "frames": 444,
+          "events": 6,
+          "module": "0c30d14e4b7516993dbac64ab33e89628d3b96942e74d2ebabf263c71ad57082",
+          "png": "9249dfa381dc91af8fdd40ecd0bad5130eaedefc545120813ec2ec6e7e71c1df"
+        },
+        {
+          "frames": 444,
+          "events": 6,
+          "module": "573cc0895dab5b1268379b8b476f5b7769f1ea28f514e6c785df69d549e6fb5a",
+          "png": "54f7b459e026d5b0dd1ef179bd12fde37a7ace27776287151b8a115538f3877d"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-keyword-landscape",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "2bccab60e9f3f92ec557c30f2d6c96c20a831de860cdff49fabeacbcef8ea419",
+          "png": "95edb1f9d3588bd381c3e5221899533968018a49f4799dcee8727be266d50a1d"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "5868f09e00ad2eea48e44ec9fccc66db512fae35ac642a788e26b16c6400293f",
+          "png": "2f27f7969f79c47ddbd0cb0b68ead32ffa4881789215ee2882ce94757015344d"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-keyword-portrait",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "95bd7ea91235f4b3c8afdac34b71fc1b8fd702a4e4166edf4c3a5931be7370af",
+          "png": "ffa819ac22647c0b024f343235234f5adbb6820bed0f9a7b2ad8024a5ce56c85"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "1f849e073a27014b0356b9813755e9bf18ab7c0a27c56f893a238ec41c624d6a",
+          "png": "6abd1516510a5e2ac129ae93c919138010151ed4d712b889d3743502be600efc"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-points-landscape",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "cd3cfa91e7e35fd627440afad0a8d7e111cd9b3f2f3a13952914e5ff09357abb",
+          "png": "e32d3677f2855e50844b1876f2e68dd3cf121d49f2460d9c9477000d296b3932"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "b5e83c6f519468297809a704d69eabf11ab5c5a12f99817aa291fc4768949823",
+          "png": "6c9522e2b5f5497be0e2bf8bde71bba65da1950b46da31578a52a5fe2f376632"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-points-portrait",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "e468a19acbed42dd22b0a575a46a4194a045efd7e56c60130b86edb52fddbc78",
+          "png": "e27fd2e6e331b9a15a1b9769a98a72cdd5f629ee3400abf37e9842dff38fd3b7"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "f1818285805fa8ac7e367d7b49f797cf34f6658f8d858733c33fe92fb9539080",
+          "png": "88f908707d3f60e38f39f1f1671db8c41ca0e4b08fd24da5e6d7d11672260f4c"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-summary-landscape",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "0700b4d5ea88c00a092f521fc67533062470f1a037ca0af69f26fd22165100b9",
+          "png": "95edb1f9d3588bd381c3e5221899533968018a49f4799dcee8727be266d50a1d"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "51f880664169d4ba111feeeca3556ef1558a22bf69a4a8bb19d4ddc42930c92c",
+          "png": "2f27f7969f79c47ddbd0cb0b68ead32ffa4881789215ee2882ce94757015344d"
+        }
+      ]
+    },
+    {
+      "key": "01-D-basic-summary-portrait",
+      "revisions": [
+        {
+          "frames": 360,
+          "events": 2,
+          "module": "4282168a69314ef9f8184f7db4866f89451849b4adfe90998e77f25948f36fa3",
+          "png": "ffa819ac22647c0b024f343235234f5adbb6820bed0f9a7b2ad8024a5ce56c85"
+        },
+        {
+          "frames": 377,
+          "events": 2,
+          "module": "e29e7b27da463274cd55f25eed0e377ac1d6f925d406d34793c12fc4ef3c2846",
+          "png": "6abd1516510a5e2ac129ae93c919138010151ed4d712b889d3743502be600efc"
+        }
+      ]
+    },
+    {
+      "key": "01-D-claim-and-response-landscape",
+      "revisions": [
+        {
+          "frames": 967,
+          "events": 9,
+          "module": "0287b44e57133e94b2cf897750ad094813a85d550455fe7750dbee7d1f5b255b",
+          "png": "8a7d9709a416e68866d4dbfcc022f31bd355f8be17345c48f2b5e841a9ed2cac"
+        },
+        {
+          "frames": 984,
+          "events": 9,
+          "module": "20de045fd3cae73697f71d1b79cb73d11fd232b2d968a6dfa4afa3aed6f5bfc6",
+          "png": "33cd0c32e0ec8457ca0e8d8eb991bc1018debd104c0f2b511bcc6ea3e773bddc"
+        }
+      ]
+    },
+    {
+      "key": "01-D-claim-and-response-portrait",
+      "revisions": [
+        {
+          "frames": 967,
+          "events": 9,
+          "module": "5ee55a0ed51d25a6f3bab57137f70f8de2873af2d166bca861956407fa36f2e4",
+          "png": "a25f692449b60ff1d0fc768f43f241cf370c5e8d902b0dbed53f4a6fd7dc723c"
+        },
+        {
+          "frames": 984,
+          "events": 9,
+          "module": "d38ac3eb4df973d3b9e813c658db387cdf95a01501a35b0e1afebda144f54839",
+          "png": "55e2b49d0699383f3c5edf42361f5c4f8e1bbb6d4b66119f93c28933b27b788b"
+        }
+      ]
+    },
+    {
+      "key": "01-D-claim-to-evolving-timeline-landscape",
+      "revisions": [
+        {
+          "frames": 1222,
+          "events": 9,
+          "module": "68ba51a99021a8d6a740fbee38accdc14769f5ab5f9c079a4853a8947895f24b",
+          "png": "bb529d257f62c5de3ee6b07d6b7c2e83a3a66f2f2adc85627488d24419afe826"
+        },
+        {
+          "frames": 1222,
+          "events": 9,
+          "module": "81cc7245557c8d9615a1ae973eb8dfecc1fc4daae28120d01ed5fcb6953b4b79",
+          "png": "2a8744d93c2c4b82cb896a89933931b327ead377040dd5640316e539ae3250ce"
+        }
+      ]
+    },
+    {
+      "key": "01-D-claim-to-evolving-timeline-portrait",
+      "revisions": [
+        {
+          "frames": 1222,
+          "events": 9,
+          "module": "89f8b7896a81b8c10f9679df8bb8e02c819b9fddb19b231c610c25cdb96633c6",
+          "png": "ef427749c4736132eadaa53a268bb58e11d3dcef4ac0c1aebf40deef9cad4e73"
+        },
+        {
+          "frames": 1222,
+          "events": 9,
+          "module": "73cacb38b4da303c436f1226b69b504616c5c7894c177d57587652450198f3cb",
+          "png": "c47622687885f4fd2341e8ecbd765bd2a1c25f39bd044c601f048b2c561eed7a"
+        }
+      ]
+    },
+    {
+      "key": "01-D-closing-with-invitation-landscape",
+      "revisions": [
+        {
+          "frames": 858,
+          "events": 8,
+          "module": "a647a0a1a81345b3de57626e78dfb370b184a0b4561623a046476534855c9aff",
+          "png": "65f69db7206cad87f4338d57c97eea78a55c34e1f3e53925dc5176a383a8a0bc"
+        },
+        {
+          "frames": 858,
+          "events": 8,
+          "module": "ee5d11e039ad6e2b77870cf4e2eb7942cd2ce419436ba7c658014c95ca4e1adb",
+          "png": "8d3d0365bc444be99c1ec3394e8d7493acd9be6b85c243b57120493bba93126a"
+        }
+      ]
+    },
+    {
+      "key": "01-D-closing-with-invitation-portrait",
+      "revisions": [
+        {
+          "frames": 858,
+          "events": 8,
+          "module": "ae50c6bd0d68fb9d682844246300de49c022902d53314b70537219f90c5f4b86",
+          "png": "d39ea6ac4f09e7b925d3a3437f1f765a51b2a5dda8bdbb9424331e67c8c170e6"
+        },
+        {
+          "frames": 858,
+          "events": 8,
+          "module": "f884166a3577837852c849aff2e30f467a68c0a296b5edd15cba6cc0295ee226",
+          "png": "47148dd2905b0c3a64f99d5c59950f32aff60272858ebf03cb20ee9c200d65e0"
+        }
+      ]
+    },
+    {
+      "key": "01-D-decompose-and-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "29bc05b1958a2ae6e7c925d7729a775218861f112d5bc2ba29039882f697a3f5",
+          "png": "2b5e66a4f7a1e3d758808c1da77f3fa1e329595762cf5f8f747a601b974bdf1f"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "3053f41a9e30cbcab38fa7f6c3bd024ec79feb476f0e513d55a35119c95a9d2c",
+          "png": "f3b05ff88e65e35f67b4b69edf87d8fc00983880822595c29348eed68c0dae15"
+        }
+      ]
+    },
+    {
+      "key": "01-D-decompose-and-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "beabfdcafd5834c075a40304dd18727f7045dd5abff96176f4193a6196571387",
+          "png": "596e46fb701896b173d154522cf486b59cabd32ffe8b5a4baae8f1653fa80aee"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "712509a66fad9b21a97e413cb98ff50b4cc4dd2bd2088182c12ce5cd8f5985df",
+          "png": "8c0fee7ac960bc317fa9093bec57c9a5275c6947ce2d3eca10fbe9f778b5413a"
+        }
+      ]
+    },
+    {
+      "key": "01-D-evidence-and-focus-landscape",
+      "revisions": [
+        {
+          "frames": 981,
+          "events": 8,
+          "module": "33079b1803f174d2e9739d28c03c02b450cacd60017de8e02c8a37eb85e0ce28",
+          "png": "b62b92b1765ac2c2f4a8f83a47a87092e339c9466766c18bca5801be490db27d"
+        },
+        {
+          "frames": 998,
+          "events": 8,
+          "module": "e9e0dbebb9426b6185c9d8764f590d88668ef5f36980dbc9fdcd806e98464fe4",
+          "png": "dfcf1f779679fe873373accc90e115dc8d33d5e46df197870a0576e39dd0ee0c"
+        }
+      ]
+    },
+    {
+      "key": "01-D-evidence-and-focus-portrait",
+      "revisions": [
+        {
+          "frames": 981,
+          "events": 8,
+          "module": "1e503ec6b10026e2cc8c6b2138f732aeb1a923fd2b6aacd50f9bb4785acad7df",
+          "png": "39868ecce42e360806de226bcce5bb771544e959d690e4ac6e0d8b6ad57d0db4"
+        },
+        {
+          "frames": 998,
+          "events": 8,
+          "module": "fa3f652b530706319e5113d8d0e892ee71f85baaf0210053e3893e142344bc9b",
+          "png": "4cc8374a69cf058f30a668f391df63bee054bf9e7a697aeaeb59555eacc46366"
+        }
+      ]
+    },
+    {
+      "key": "01-D-evidence-to-handbook-landscape",
+      "revisions": [
+        {
+          "frames": 1452,
+          "events": 11,
+          "module": "5ee10fd8dc21040a3ca9d7ea0cba994b89968648f51a5481f1052ab9448f2484",
+          "png": "5705b75a4188a0070d4a99a93f9ffd8602ac98e1abac53cf600846480c6e020e"
+        },
+        {
+          "frames": 1452,
+          "events": 11,
+          "module": "123427030a907223c3d3b74b6cc295c3ce89df11634028b067e91da5418e7fa7",
+          "png": "d45eda169423396e3eee103c8d8b8beb5ea0b34d88bae0f9fa5c7444bdd2f411"
+        }
+      ]
+    },
+    {
+      "key": "01-D-evidence-to-handbook-portrait",
+      "revisions": [
+        {
+          "frames": 1452,
+          "events": 11,
+          "module": "0ead066bcba1ad8d161c76fdc5fa19c625b58e154900796c8b3e01ff14e51a31",
+          "png": "1ecc707be8255b050ba6bee2998db31624e05cd4a711b6596c097411fa2c7fc1"
+        },
+        {
+          "frames": 1452,
+          "events": 11,
+          "module": "e689a511e085f7bfde7476bd2ed4f47e9b3825129a9ae6efe021f3fa89fbc65f",
+          "png": "0ddf007080b923191b4c6009fffaea282604ac4ba26a2d394a5b1da728f815c2"
+        }
+      ]
+    },
+    {
+      "key": "01-D-recap-to-evidence-to-incident-landscape",
+      "revisions": [
+        {
+          "frames": 1056,
+          "events": 8,
+          "module": "daf89c3f5a55803e1281f8cf247ec3e94f44a16cb67c9f8693d5dbad3e1db2dc",
+          "png": "025f57f2a29b851deb2e2295ea2a587e58208130b232c9bb4214e6d0c5eddbe2"
+        },
+        {
+          "frames": 1056,
+          "events": 8,
+          "module": "4e5043b46620e4b8c94d028a94e2bf85971df0bd1267cb8c8318a5fb3c131b06",
+          "png": "aef715953fda71a1a77546eff6d8d8928f2be25629b6f5b15dbacb73225e4212"
+        }
+      ]
+    },
+    {
+      "key": "01-D-recap-to-evidence-to-incident-portrait",
+      "revisions": [
+        {
+          "frames": 1056,
+          "events": 8,
+          "module": "cb31694e718a2413d107d8df08fb44bd89008a79bf5428327cdd6c13f40d13e7",
+          "png": "d1b865db3ca0c772754af91b52032b2eab26d7d374037a8393b3bb1ebaad57f1"
+        },
+        {
+          "frames": 1056,
+          "events": 8,
+          "module": "4a5074a22b8722e9626870f5be0cdc2bb2366efb963386267c9562a7fd5231f4",
+          "png": "f4ab3e906808dd5d8af843498bace3461ff6b8207245adf9375bdda3490296f9"
+        }
+      ]
+    },
+    {
+      "key": "01-D-simplify-and-interrupt-landscape",
+      "revisions": [
+        {
+          "frames": 1007,
+          "events": 11,
+          "module": "3ecb8a78ad3d31a987f9b536c9a93bfde6cd7e6c5571ede3ce1d4b5cbe91e149",
+          "png": "6856b6933ab178d04f2aed9a3b155a9a486d439c9e3d6278f35e738047b5b137"
+        },
+        {
+          "frames": 1007,
+          "events": 11,
+          "module": "2eea3ec2f25fe20a81c7cbd6d8a68a637e985cb48f1e409d9de8768f47c86690",
+          "png": "51c08ecc15c960b136cbea373286f18bc9af69f477659646bd17e6024b12795e"
+        }
+      ]
+    },
+    {
+      "key": "01-D-simplify-and-interrupt-portrait",
+      "revisions": [
+        {
+          "frames": 1007,
+          "events": 11,
+          "module": "122df0985e1d41bcb64f350e0c3290a47e67b606cf2f26df31fbab5911336582",
+          "png": "d199ad585356d8c57697b5d3c47d9b18359eb1f804806708e10336bb4eeff5a0"
+        },
+        {
+          "frames": 1007,
+          "events": 11,
+          "module": "94a39bba8f5e9ba3de62647022cf1a2c4f4ab3635703bc8372afb6f04571e081",
+          "png": "e874e7dfa6363982498c6b6d09f464f62eef1ff5ce7a1637df16e51abce25ee7"
+        }
+      ]
+    },
+    {
+      "key": "01-D-transfer-and-consequence-landscape",
+      "revisions": [
+        {
+          "frames": 910,
+          "events": 9,
+          "module": "0b04bc08a257504deeb961e3fe24c702cbefc0c2923006f025bcdd08eedfdc62",
+          "png": "6c813df70db8ffe6d1755d276344236e4610e853c1adc47b5d40907d885f3618"
+        },
+        {
+          "frames": 910,
+          "events": 9,
+          "module": "b45140e324e5247fd3ef32cdb065798d598933ef415c400d0e78234fb8bcb493",
+          "png": "b6ce3f501131e0e1a27defd9d83797c6d3ee744b38533fd1228ea4386bb570c6"
+        }
+      ]
+    },
+    {
+      "key": "01-D-transfer-and-consequence-portrait",
+      "revisions": [
+        {
+          "frames": 910,
+          "events": 9,
+          "module": "2e715f7ccb84f92038de473f237576a99fd1f0026626deca8efc94dd7c7d1eca",
+          "png": "d0f965f8b98a9f541af5fd632528521b22d3ea7487427f05c92ba0a9a9d369da"
+        },
+        {
+          "frames": 910,
+          "events": 9,
+          "module": "4ab8dd7a900e200dd2629c08092a9bf68e87594280422a09b55fcd97fc0f5659",
+          "png": "08b0c9f2733df00627f11b6b18884809dd8aaf31d1a857bcdd9e7926f8c00d5d"
+        }
+      ]
+    },
+    {
+      "key": "01-E-claim-and-response-landscape",
+      "revisions": [
+        {
+          "frames": 966,
+          "events": 12,
+          "module": "d6df98c734e6fd4ce4d443a0736603c3754f21eadd15bd22584d2bf817869d8e",
+          "png": "2b404c37e3ad35390a9fbf42a612554b1a647fde2def00e6a7429c30d30958aa"
+        },
+        {
+          "frames": 983,
+          "events": 12,
+          "module": "e1db0dd45defe02895217af72b9bb69025ed472de0080ee42595741d325a5102",
+          "png": "0e222a8bd2fe77372127389317fbb0fb7ec312cd66412e955d4f9028309db15b"
+        }
+      ]
+    },
+    {
+      "key": "01-E-claim-and-response-portrait",
+      "revisions": [
+        {
+          "frames": 966,
+          "events": 12,
+          "module": "41bc5f324b9ac17c414d21978bfa62be3f8d5555f59288186d8787c8cce4ad2d",
+          "png": "9585955101095e71fff392bc6641e5dbb2e45f0f2039ef1ed21259542d6a7401"
+        },
+        {
+          "frames": 983,
+          "events": 12,
+          "module": "781253432f2e781530931349d9592e4fce488667cd1bf39d4ee1195763c2f351",
+          "png": "1d89d81b96612635b042257f96a55e866b4680cda20b9fffa3de3ea92c58d620"
+        }
+      ]
+    },
+    {
+      "key": "01-E-decompose-and-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 10,
+          "module": "24ed24b171c1372df4ef89a69d77679f44396bfb1a170c51246dc84e315e4357",
+          "png": "cf908af74b18c0ac5591848741b0ca884482bf2a608a4c942fd23b81af9a5648"
+        },
+        {
+          "frames": 1059,
+          "events": 10,
+          "module": "1e9df2b07d2d0f8bfa8f875d417894b6f79ca5c8ec43a77740c85af720ab6556",
+          "png": "65f15f47b18eea4d8bc8d6daea177a2b02ddcebdaf988a844720c9275e48e30c"
+        }
+      ]
+    },
+    {
+      "key": "01-E-decompose-and-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 10,
+          "module": "8d3b878f4da10441bdf312507b93de3c91902bb66fc05c4156bc745095558181",
+          "png": "3a6aec65e2d80e590531850a57ed7fe7f3b77381285e7bc3122c194fdaaa591c"
+        },
+        {
+          "frames": 1059,
+          "events": 10,
+          "module": "153c1a323c9af37475537427e5c0580ed2124a30cb558e57d6a1e9675e44bd2d",
+          "png": "be4c621d60553ca082f8c1674352ffe8bea5549f05a04c76cbe20bcc2b6ff4d5"
+        }
+      ]
+    },
+    {
+      "key": "01-E-evidence-and-focus-landscape",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 8,
+          "module": "ad3e7ce8e6a6dddeb420c15a9c51ef4be892b80d739997855d5c75c18e7338e8",
+          "png": "e7fa4d00bb41c114eee94b7ed893e4212719696fc633d6cc139943e8f9f60292"
+        },
+        {
+          "frames": 959,
+          "events": 8,
+          "module": "2783784e88931a72b03f14bf657cc9604b08a0a555bf36df63d28acf3acf2742",
+          "png": "e964e88cfa097a4d93aef9818f58897b0837c132c7c5fb7bf2ec6478a2634181"
+        }
+      ]
+    },
+    {
+      "key": "01-E-evidence-and-focus-portrait",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 8,
+          "module": "dd77db36d9c6905cf2e1fc40abc064a4a454d96f5b1938104b83227a470689e0",
+          "png": "21580772bdfa98223981ccf790c4fadf9c46bbbd62316b315970495fb78e8fe5"
+        },
+        {
+          "frames": 959,
+          "events": 8,
+          "module": "0071982e75f6e77eceb7f84ae9508113c7b3a48897d7418e9dc550c590a1a590",
+          "png": "8735ce7d28bbec904982866f1bb991edaa690ed93fc4a636182e7f7f1cf46e4e"
+        }
+      ]
+    },
+    {
+      "key": "01-E-three-items-consolidate-landscape",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "39437e77406782baa9e731c8cb38b25d29c1a758f8f40f70226e85afca8113f5",
+          "png": "f913667e437b2733247cd02941731aecb5adda103c4ebfd88eb149e01efe6027"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "c9632d4989739dd6e95466dba2c6d4e76146cf2850289914b53ea6c02c80b0fb",
+          "png": "9b8c97bef801656015fe4e629f0d0b87f2df4aef481d2a70e015767ebfb7e44f"
+        }
+      ]
+    },
+    {
+      "key": "01-E-three-items-consolidate-portrait",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 9,
+          "module": "2df3883e7916e6c64c2671fe21b91da5eda476f7c9efb7716e8771f7200a5bae",
+          "png": "b47f08641bf9ef65148623aa873770a4545744bdf3cfb6f3200d351f92d33358"
+        },
+        {
+          "frames": 1059,
+          "events": 9,
+          "module": "07eb955558c0d523fe42761747be43f760bba0c6171c1bda595eeb49ac479d67",
+          "png": "1df3948acf154d998586a06f78a8a3e72be1e3b636cb6de22a51b4d0efa505f3"
+        }
+      ]
+    },
+    {
+      "key": "04-A-delivery-reading-complete-landscape",
+      "revisions": [
+        {
+          "frames": 868,
+          "events": 16,
+          "module": "261224f76614e317f84abfbe7651ea640cba74bb92afedb7607d45c8a0e3d984",
+          "png": "1119d62916c72605494471489e9beb5982af79ee5d353d8f22e281150516344f"
+        },
+        {
+          "frames": 885,
+          "events": 16,
+          "module": "9858c2a9382bdc537ec03c6e510ef6b2e68996d89981882304f7385774047a01",
+          "png": "7c5776cdd4d2f40e80ddaf8974998ce76e8ca5e1696004085b6af68a650f6cac"
+        }
+      ]
+    },
+    {
+      "key": "04-A-delivery-reading-complete-portrait",
+      "revisions": [
+        {
+          "frames": 868,
+          "events": 16,
+          "module": "10b868cd6a6382a5db94eeb6276f27416743ff85b4eac7638e33076106a0435a",
+          "png": "1931da1fdb04a30b0509945c6b16ed0d5088b1188f6ffbbd9922e43cfd23d5b5"
+        },
+        {
+          "frames": 885,
+          "events": 16,
+          "module": "b697655e42e37ab77b2d16128cc6088f462fe52739dc0d12c6df9bd6a751baef",
+          "png": "8c69c0c4eb47f592612743942a20e0b2d19c048477f59c7d6df8e702b060b88e"
+        }
+      ]
+    },
+    {
+      "key": "04-A-fusion-success-landscape",
+      "revisions": [
+        {
+          "frames": 279,
+          "events": 8,
+          "module": "f3bbdcbbb4f50ad047321b11ffafed790d9d8641dd266259eb33912fa7434b4f",
+          "png": "29c86fca06bc52241d80d2ccda595fd7f1b3ffb60d3ff2428b4be368f24a262d"
+        },
+        {
+          "frames": 279,
+          "events": 8,
+          "module": "b28d7f7dee6e90851ffe2bbd2542ef3e254f2c5cf9cc46ed1d5002041a3c5bde",
+          "png": "59d5d7d2d8ce45d71c6bc499ab8bded08bd59c4183d1fab899bb3ef0fa7e54d4"
+        }
+      ]
+    },
+    {
+      "key": "04-A-fusion-success-portrait",
+      "revisions": [
+        {
+          "frames": 279,
+          "events": 8,
+          "module": "191b39bfc60a5f0223f41cccb99d5250319c3d1666e953d7dcbb6e76d227cf90",
+          "png": "b317b9a8097840836bf4c91a92b15914ea0d086b6cee537a4e3aea3bba226b9e"
+        },
+        {
+          "frames": 279,
+          "events": 8,
+          "module": "86827a37407e14a7da8e7b44977ed1fba84aeaa86f2c62eb542501fa94046365",
+          "png": "fb0933da2e9c938c6b8f9b51407eaaf73634efb668cb9c988d4b9123d8671584"
+        }
+      ]
+    },
+    {
+      "key": "04-A-manual-agents-delivery-landscape",
+      "revisions": [
+        {
+          "frames": 754,
+          "events": 16,
+          "module": "f6ea24e3e240afd6decb594ce890ca68a7b7098caa93e77725eee0978ac2871b",
+          "png": "b7b6ef4632583a08f23806d13d6281dde569b4f5bb714be3818af1ff2928187b"
+        },
+        {
+          "frames": 754,
+          "events": 16,
+          "module": "45c637b3b33dd09a79221eef6a3d6a87164062e8a818c8a9d2372990e4f574d0",
+          "png": "714ffa61a96e0a71082cfc021b922c16116eecda7afe88c33ef4aeaeece71692"
+        }
+      ]
+    },
+    {
+      "key": "04-A-manual-agents-delivery-portrait",
+      "revisions": [
+        {
+          "frames": 754,
+          "events": 16,
+          "module": "c721133b9e78d5b810bb1a55461dad18238f5ddf88c5b64331a4206b34eda9bb",
+          "png": "542f51ae0a501222b90334c1ecdd474aed21f373458f8f42b54330757d7cdc8c"
+        },
+        {
+          "frames": 754,
+          "events": 16,
+          "module": "6e184305a849db037b7495f9506b697dec075f7879bc8d1273a46e8bf573697f",
+          "png": "8ae4b0b2c3b8fb07f6c26c2bd4c9151131307d666a598d7e344d38a47fffb8b2"
+        }
+      ]
+    },
+    {
+      "key": "04-A-three-step-chat-landscape",
+      "revisions": [
+        {
+          "frames": 676,
+          "events": 10,
+          "module": "cf3344bd5b3b4e886236d2c2a5d9e019780b9f1565eb77f285a3caa369b20798",
+          "png": "289a72d00fadc1c8b1858f3a6402ee9650555e94593e7b4c80b82b9e11c84ead"
+        },
+        {
+          "frames": 676,
+          "events": 10,
+          "module": "595cf76834edcce346e6348887359a68c3f251226ffd3c8a4c255d26e26f4ca3",
+          "png": "9e400a5284606a02730a0b5f0809c1965a4cf3e1244fc7a3328f3cc277c2d850"
+        }
+      ]
+    },
+    {
+      "key": "04-A-three-step-chat-portrait",
+      "revisions": [
+        {
+          "frames": 676,
+          "events": 10,
+          "module": "bcb2efa617f7aaadd5e5c3daabf32fc2ce4d8af6a9b2ea2e3199e3d712ea9260",
+          "png": "7f47fa150c0ddc505dfb6826f8e3721c62ebd7794829bcc7224e9024329cc2c7"
+        },
+        {
+          "frames": 676,
+          "events": 10,
+          "module": "bcf597940ca7e89ab02434372e542a75418bea665bb05fa1433074103e90ea23",
+          "png": "36c79d9d76eb9b15013dc1f410a8b5fa179f93af78a003623c54948ba6609793"
+        }
+      ]
+    },
+    {
+      "key": "05-A-feedback-to-update-landscape",
+      "revisions": [
+        {
+          "frames": 834,
+          "events": 17,
+          "module": "3552b0cfb85380dcf4588a7bff7d538354a7adf5aa87a279fd36a8d50d7006ba",
+          "png": "2c6cca902c9eb94dc437f73c0ca34e2fa393e478ec9eb013f4e6d71438456907"
+        },
+        {
+          "frames": 834,
+          "events": 17,
+          "module": "0a4b3ef2339e88e37e9aec5336048bd147dae342044d63c485412561fcc97ddc",
+          "png": "5dfd546bd8df2645f2a50f55da39391c5b5648231318cc6bb70bcd086b8946a2"
+        }
+      ]
+    },
+    {
+      "key": "05-A-feedback-to-update-natural-end-landscape",
+      "revisions": [
+        {
+          "frames": 440,
+          "events": 8,
+          "module": "e057cccba034a6933740c08db313b881dd4bd8bc2525b48f53ca8bf0fc1ebdc3",
+          "png": "cdf709fabfe56fd1066102c9c07a460ebb3a96b5481836fa3ae5a8e86eb9e61b"
+        },
+        {
+          "frames": 457,
+          "events": 8,
+          "module": "1ab24ffd0a88a8101c9b8c470cbf4f6558d7717b5d6eb1a5862e17810f4b770e",
+          "png": "a1a69d1a122914f4b06d059161bc4e93407bcb131c59bbbe475e9dfc507017aa"
+        }
+      ]
+    },
+    {
+      "key": "05-A-feedback-to-update-natural-end-portrait",
+      "revisions": [
+        {
+          "frames": 440,
+          "events": 8,
+          "module": "1ab129956b77e0b662a559cbb7724e7d0a7921fa10172bec927da382ca8f43fb",
+          "png": "162eacb4de5af6197ec3f29bf84d5750bd00bc34894712cef48d5f0dfdf32954"
+        },
+        {
+          "frames": 457,
+          "events": 8,
+          "module": "17055417927c3f3b789c176011d5e6ed94d2b9d275f9d1e91f0bf803db1042f3",
+          "png": "0c3499402c906107446108d1711dbfdd8343e0ee01a52f9a6e091ddc239ead4a"
+        }
+      ]
+    },
+    {
+      "key": "05-A-feedback-to-update-portrait",
+      "revisions": [
+        {
+          "frames": 834,
+          "events": 17,
+          "module": "4e316e2166a527c649bd766a848f9f06a97dbc756851bc230de4191c4b178116",
+          "png": "cfa086abf4d82b6935e0e30fb8499197baebf540814a75fc06ee0024385c428f"
+        },
+        {
+          "frames": 834,
+          "events": 17,
+          "module": "115972093edbcc616bf836812a38c4bdf89878ad6e070f6949e1d0fb7a0f5fbb",
+          "png": "2edaa4c502466f9da5433f239d74049fb76666b4afca4bac6f71b8e7d126dabd"
+        }
+      ]
+    },
+    {
+      "key": "05-A-keyword-to-conclusion-landscape",
+      "revisions": [
+        {
+          "frames": 484,
+          "events": 9,
+          "module": "1e7cd18c4c1e990e206b3c02b09bee0137f45d60f07b04bd7fd5c916a8a6b734",
+          "png": "a13931b4f51619c96f9935e6f043147a4ad1ef563d3b1ac9f658a0b793f81a70"
+        },
+        {
+          "frames": 484,
+          "events": 9,
+          "module": "6cfdf8ac4ed8c93bc5c74628341ea71212d8bd559f4440eaede8623c3a864f80",
+          "png": "403418ced7e61df14f94c8c25ef417396424616de5d618e772ffba463360e888"
+        }
+      ]
+    },
+    {
+      "key": "05-A-keyword-to-conclusion-portrait",
+      "revisions": [
+        {
+          "frames": 484,
+          "events": 9,
+          "module": "5b183fa891ec6e496744162c9cbf162a981857b74996071986748691732820ef",
+          "png": "20ce0dea6b25e2f52ebd41c90080ee4f449edb2dc79f11790b91305d6a22e441"
+        },
+        {
+          "frames": 484,
+          "events": 9,
+          "module": "8e1357606734384b2e015bc5a123d8e40c2078d285ed3c1d8a6c1fd847eefe11",
+          "png": "784ad2a1069e19f118ae9465152e50e2a7f50e7788e7aa6738edc09d7d4323cf"
+        }
+      ]
+    },
+    {
+      "key": "05-A-prepared-to-reuse-landscape",
+      "revisions": [
+        {
+          "frames": 908,
+          "events": 19,
+          "module": "70de8dec2c59c682da96e39c77e700a51fbe5d1d8d4ad8b4ad91d9e88086eeda",
+          "png": "bfaf363158edb0cf5497699bded447db252e88abf3198abd1fbf10e24969d4f6"
+        },
+        {
+          "frames": 908,
+          "events": 19,
+          "module": "2012602d87fe6bb40615cc4e78910148d11a732847078361b2201747a5c3fd3a",
+          "png": "c5190a2676c11dc00ae9be50addcc301b5a680f281122740604468e27bb70a36"
+        }
+      ]
+    },
+    {
+      "key": "05-A-prepared-to-reuse-natural-end-landscape",
+      "revisions": [
+        {
+          "frames": 514,
+          "events": 10,
+          "module": "2cfe08842e4cb29338361fbb775bd8284c51d14de5fc86b28e3fbb47606b33b0",
+          "png": "c4a053576ce07c16cdfbddc0fd5e34cc3b7f7c8c8a6eb1380a456a6cbcdaa32e"
+        },
+        {
+          "frames": 531,
+          "events": 10,
+          "module": "06870e4a4553ea00052445db2f940e9d1316aaa62838578eb756f0ea06a0c81d",
+          "png": "68a1de5231cd80da528f16d194709fcfcd4a9d57211732fda6ef5d95ffa979df"
+        }
+      ]
+    },
+    {
+      "key": "05-A-prepared-to-reuse-natural-end-portrait",
+      "revisions": [
+        {
+          "frames": 514,
+          "events": 10,
+          "module": "a8c58840a338d4719c04ad7115370b4afaba2acd0a6db5ea183871e965304a6c",
+          "png": "2b7b762a0c5839741fdeaf7e70c958e5ccf2ca7de08beb6364c03abe53fdcf6e"
+        },
+        {
+          "frames": 531,
+          "events": 10,
+          "module": "da9573f3903f322c28abcd05f4f5b16b7b084b47b41d7b38d5a041d65aa74dad",
+          "png": "3a135213ed5f267a6dd4671d2df6337dce608bc5eb0cf398d6dfb277d04d323b"
+        }
+      ]
+    },
+    {
+      "key": "05-A-prepared-to-reuse-portrait",
+      "revisions": [
+        {
+          "frames": 908,
+          "events": 19,
+          "module": "e4d55b34945904ed2743836250882f088bee0a0aefe3b1aa9212d7eb482ddb1f",
+          "png": "b49c1df0bdbf59382f4136740a1177fd0dcd8f16211e0364df45bd51fd38b40c"
+        },
+        {
+          "frames": 908,
+          "events": 19,
+          "module": "1230d7cbd93b849c067917c653dcb8093d7b148eaf98e7ee25604681a6f7db80",
+          "png": "7c8c480c24f7d758db8053efa5d24f5b6fca09f2847d0f118906f743ef3903da"
+        }
+      ]
+    }
+  ],
+  "last": [
+    {
+      "key": "03-A-independent-artifact-review-landscape",
+      "revisions": [
+        {
+          "frames": 840,
+          "events": 6,
+          "module": "b5fa446298102390fcb502f6999788456f768f19de7e96e8e7d70f6f2a6b276e",
+          "png": "ef01a12051b9ef0f8c89ca90446cb3404b4bfe060106062b7900197feedd14d2"
+        },
+        {
+          "frames": 857,
+          "events": 6,
+          "module": "ca6e929afe43e70f00f1ea7cc7d885ddead41437b642038896d22bb9e0e3e3f0",
+          "png": "6f4699833b6034c79700e02ff190571271f876392b97bf9a9069f083d3173e04"
+        }
+      ]
+    },
+    {
+      "key": "03-A-independent-artifact-review-portrait",
+      "revisions": [
+        {
+          "frames": 840,
+          "events": 6,
+          "module": "ac2bbb97d572dbaae72e8e704621ece5ba11480157b82bd18815283414a3e54d",
+          "png": "005ee6f3ca5aa4006e4d02db411f72eb81d8f5148986c6bf3109ebce20a6a05a"
+        },
+        {
+          "frames": 857,
+          "events": 6,
+          "module": "8877daf65990a6831c7ebdf4b4829216c0dbb6f3d963ddc986775a9f2436dd3b",
+          "png": "b585350602b105f84e3163f67c69d91ef37f69dfdb362f37e5c73589ea655040"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s01-landscape",
+      "revisions": [
+        {
+          "frames": 579,
+          "events": 15,
+          "module": "120eeb2e1502569421369c10f25e594273107bb6b298c8be1c857fc8a34bb0a9",
+          "png": "84de1d2344c9d302ce903e2a95214d482f599af9ec7ebe290b7635379ca6273e"
+        },
+        {
+          "frames": 596,
+          "events": 15,
+          "module": "a6b522b65830e3b2476f19c099f243c99eb2d70cd562319a183444f65e63b44f",
+          "png": "4d0bac9921577625e0c6b605d62012d04bb34f481ad18e72a94c2a7e49d94604"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s01-portrait",
+      "revisions": [
+        {
+          "frames": 579,
+          "events": 15,
+          "module": "d66335c6e9b4d719898183484a049360f6c6e715c62afb4873994a6a6561b978",
+          "png": "34fc1c6eac6055f3688a04c138a75d97044a931c7dfb6665237b91593041f985"
+        },
+        {
+          "frames": 596,
+          "events": 15,
+          "module": "70e1edf925be7f332e9ab0726b81aa6e5205b7a832764d4b25a71d9e5bbfa8a4",
+          "png": "f1a112909c8dea6923e092ffad95ed0245e96956ca4b2f659c5b5a14bedba1f6"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s04-landscape",
+      "revisions": [
+        {
+          "frames": 766,
+          "events": 19,
+          "module": "2c4e031c64f47a60138e3e057a75ec7f6836999c2ec79032b5bca091b661cda6",
+          "png": "bfe5b00c82bd25539e2aee69b6300f3674e6e5f2e575923a1d2c98fda5802dec"
+        },
+        {
+          "frames": 783,
+          "events": 19,
+          "module": "87274beadcd9f031519e811dc4aa9c72252126f5315c68c12f59b4d15852998a",
+          "png": "4e2402b0f1799b1968aa8d53191bd48edf4d775ef2ac5d9bf0979ef44769e35d"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s04-portrait",
+      "revisions": [
+        {
+          "frames": 766,
+          "events": 19,
+          "module": "2bc0fb009a32d3aab7820035194057b5ce15092adb9a5afa96a46ff8405a6fef",
+          "png": "803a69f71e333a853e350140dc73ffb46637bd12b19e40dd900b2b44f10e9c56"
+        },
+        {
+          "frames": 783,
+          "events": 19,
+          "module": "2e0cb4d6032b64f6d59585d8351ef51fffb7c3cc4305264b7efa42178862a5cf",
+          "png": "0b733547b810ca024c19b33fe04a749ab31452f6f99a7201fe4c05f996cb3444"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s05-landscape",
+      "revisions": [
+        {
+          "frames": 1050,
+          "events": 17,
+          "module": "6a5a9fb600f81b47a9d8c29702531559d8e308ef632db18e5648f6850d348533",
+          "png": "655e0f35a0535e331cf3f6130b95fbe88c40eab2d3af577941f40a133b965a3c"
+        },
+        {
+          "frames": 1067,
+          "events": 17,
+          "module": "9a8e72cfb76a821f91ccaebe214b82e196e668a3fbb9357296583428b392891d",
+          "png": "18f053ad685be440346395ccb4e1c2945a8084bb6136610e14912858a8088a9b"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s05-portrait",
+      "revisions": [
+        {
+          "frames": 1050,
+          "events": 17,
+          "module": "02f49ca953879aa3b561b9d20b5a02380b48a0c802b795900e3cbb64d5f4f2bf",
+          "png": "68671594d7ebc3003e409d8e19e6f2084d2294f01a9f56d1f54dc4f6d40a6b0e"
+        },
+        {
+          "frames": 1067,
+          "events": 17,
+          "module": "2f54bc05bcb37af59577273b4d813b460859774f65a4e2e3f70d25540329c979",
+          "png": "0a7f2319f75753aa0c8e61bf5e088395f1ec892698c5d9c3634242654668296e"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s06-landscape",
+      "revisions": [
+        {
+          "frames": 573,
+          "events": 29,
+          "module": "d9c3e6da51f0df379dbf6d8f9f6d638967ab43f4be476d110b52d5fff59e60d2",
+          "png": "3bbb8ccd5c96302e29df7e5776f14a1e530c0f24e03aa8488d70daf3c25c63a6"
+        },
+        {
+          "frames": 590,
+          "events": 29,
+          "module": "a54cc3fc2424e040d4b4ab9cf680c2047a4e94e1ee0e806386b1fd4b3e3d073d",
+          "png": "61496fe899fbe1e854112cec94756533d1cab83f57873df81f5aded5e671bc5c"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s06-portrait",
+      "revisions": [
+        {
+          "frames": 573,
+          "events": 29,
+          "module": "1c9985e36165a861abf2b5fc46ee82ee778b1f891d5102d2e67253e18d49118c",
+          "png": "f3784f1f49bebc60d88d2ed896b681cfac65a6e0a83f03ac0a05263615e6734a"
+        },
+        {
+          "frames": 590,
+          "events": 29,
+          "module": "0080c6a1f21ab3646508113311ef508d843b8cb039840247844e724846a69781",
+          "png": "f0711d11ac51fed258fc451fec4a048b96633eb36361be2aad58bbec6531fa51"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s07-landscape",
+      "revisions": [
+        {
+          "frames": 696,
+          "events": 15,
+          "module": "9b07e779644f669031f51fc7510d38111701073b4e6b8c35a60149b9071a1364",
+          "png": "ea405c4d41316135f965194a37261a6a8b3407343534299588962761d9ebc93a"
+        },
+        {
+          "frames": 713,
+          "events": 15,
+          "module": "4ac29a188e6e83bc0528c22cc50cd67dc166487d56ca516b41ab2b744aeaa50c",
+          "png": "04d38c6af39b6e83b8dc4d9edcdeff7c8dda9482efe695aa974ea57dfbcaeee0"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s07-portrait",
+      "revisions": [
+        {
+          "frames": 696,
+          "events": 15,
+          "module": "91ab9967ddc5ccf55df86d3c1d078d412d306c3fea8b2f524b6ddcc807fafb25",
+          "png": "574c93846f8f4ad3bd063916e58c7ab73d10bb966282fe1a085e5abbcdda5dfe"
+        },
+        {
+          "frames": 713,
+          "events": 15,
+          "module": "77c9013151b2ca544288f84ca1ad1d89f20b79611afc86a708a618df7b8f6eb3",
+          "png": "d9bc1060880d610fe59698cebeeb5922f272ba9d392b127a09caf2439fe0a92d"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s08-landscape",
+      "revisions": [
+        {
+          "frames": 888,
+          "events": 23,
+          "module": "d230a633f3c01a467e76d932590dc3636282c9ea579eef622bccc8505374072e",
+          "png": "4d62d58d2ededa7ab810fb14bba4e1f13e4404a58319b0eed90c2f176b632b44"
+        },
+        {
+          "frames": 905,
+          "events": 23,
+          "module": "e2592aea47387e8cbe83a707d6466ba17b9018c743abecef262d71145e9604ca",
+          "png": "02525e3f0599ca5337e29ea0d296de068f5c1bb5f7ff61a8758fa11389b32f11"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s08-portrait",
+      "revisions": [
+        {
+          "frames": 888,
+          "events": 23,
+          "module": "b17ea83396fea11b582f41caed060e0a0a85d4ce981870107bae6bd767f9c6e0",
+          "png": "5d92fe73dd4a34ccb46edde4a065a62d4658e2bf3d9c6bef0366fc2e6dee2454"
+        },
+        {
+          "frames": 905,
+          "events": 23,
+          "module": "9253b88a6e87b09b6619057dbc1aeb52e8ad8d513fbaa2a7251a4b4d3dc4c266",
+          "png": "96d8207f79d8592491aa11579d2552050403e98fd647e5aa3e45bd78e21a8e0b"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s09-landscape",
+      "revisions": [
+        {
+          "frames": 359,
+          "events": 8,
+          "module": "1799a227ad4ee81e9e60c28706c21ffca3fa54494a0b72ee12992e486a0c3244",
+          "png": "cc034c873159f64f42bac0695c8cc09d475e96687d165bf98b60c1985f2e0702"
+        },
+        {
+          "frames": 376,
+          "events": 8,
+          "module": "30a31e04927f3ff456fddbb042211da1677c8a5a6ef1c920bf02ad564f91b0b4",
+          "png": "f79f4cccdd446c81bb30a5de009bd39b4d8c006d14ade61d8707aa3f0aa618a9"
+        }
+      ]
+    },
+    {
+      "key": "03-A-s09-portrait",
+      "revisions": [
+        {
+          "frames": 359,
+          "events": 8,
+          "module": "642d28851bcce094c02278899876d29c1508f26e7f15f023075e835d84b3b1c9",
+          "png": "9a7c0b916f5a56e6c37b9ab269e6e5d064337a3809dd75dc054d505dc1452261"
+        },
+        {
+          "frames": 376,
+          "events": 8,
+          "module": "4a797b93895887039b849259a363a027d03590672e44bf2207e86d0879e227f5",
+          "png": "aee55e6507b94da115cd635f991d8a9b342252bafdc89328e7f5bd343d252fa7"
+        }
+      ]
+    },
+    {
+      "key": "06-A-answer-to-question-portrait",
+      "revisions": [
+        {
+          "frames": 355,
+          "events": 5,
+          "module": "f8a30830bdb039075f82df7413f20143e337e971188b51306b22678d120b7757",
+          "png": "f1d7ec69ab9b54620f8196be30fe3fb4cc92423d71a0b7b48a565556b3eb061f"
+        },
+        {
+          "frames": 355,
+          "events": 5,
+          "module": "b398945317f44e728c0f3246b4f25069dd7451d2c622ffb32922fdfa3e9b9ad8",
+          "png": "141bca327470da99d25c1a1e1bc647f2b34f35733c862005c9641e4364e3f687"
+        }
+      ]
+    },
+    {
+      "key": "06-A-basic-keyword-portrait",
+      "revisions": [
+        {
+          "frames": 180,
+          "events": 2,
+          "module": "0a490ce25bc8bc753bb321f46ca15ff8276f55e052d19de252547d6d19f67667",
+          "png": "45d60873c4875924bcf61a90183ac4bbc104b7adc5c10d0fb2510e991c01f8e2"
+        },
+        {
+          "frames": 197,
+          "events": 2,
+          "module": "69dab93223d24c39500151087a1f1f9ff0700602d4327d693ec555959e11aa3a",
+          "png": "1156a3553203496c64cb13b0f661503cc652a35565ac7c27445c49fad9545d08"
+        }
+      ]
+    },
+    {
+      "key": "06-A-basic-points-portrait",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 3,
+          "module": "272b56666c65f6e0f1ca1f1a49492cb2f9d162f1a7572165ec284cdaccc4bb9a",
+          "png": "28a401ff751d47a9609813c514a19f37bc3c66d99f8268ced6af3f56c806cd99"
+        },
+        {
+          "frames": 257,
+          "events": 3,
+          "module": "d6c14acbb882e81a2685b72db354b56d61626a7b984a4844f75d4f93df7212eb",
+          "png": "fad9df0753b15bc591f871ddbbc2c60479bedf6ccbf002af8cf944455c05f0b2"
+        }
+      ]
+    },
+    {
+      "key": "06-A-basic-summary-portrait",
+      "revisions": [
+        {
+          "frames": 210,
+          "events": 2,
+          "module": "e4df5fe2d33416df55a49f1669c773a94e1e9cbf2c6b6aca351091fd5029e20f",
+          "png": "b12a6ec4d15b3a016155dc1bbe79679d7b962d15e6f6050a9a155d6241037fa5"
+        },
+        {
+          "frames": 227,
+          "events": 2,
+          "module": "650123c172e98c12e6ed6499bd6559a168d3e19841c90854f6225859b7ce4a59",
+          "png": "945d4138b1de8501638354a76e835a5f9c2e02a6bf3f9f9b33c4d159a58b5e8b"
+        }
+      ]
+    },
+    {
+      "key": "06-A-cost-to-verdict-portrait",
+      "revisions": [
+        {
+          "frames": 848,
+          "events": 9,
+          "module": "29b0c7bc5eeda58a41a7b3baa4c304964790f8d112e1bb799eef3c25f9b84ef0",
+          "png": "41c8ab05e18c8e7712e54c5b7375ca52a477ba52ad067d210fbdf5f2031d2092"
+        },
+        {
+          "frames": 848,
+          "events": 9,
+          "module": "5eb7bec09aac2153999c7e86a705660ef75b584fbbd65de7e38dc0037a54307f",
+          "png": "ea787c1e568015be906abfb9639dd584b1d24535317d244b8a13dd3e415533e5"
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "key": "01-D-0.2.2-candidate-landscape-claim-and-response",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "463101b5a9806bf43983152d8a8f1092b196beb1a7ef1cb42929bcaf2e496344",
+          "png": "9c6c7ffa11a9d9f7667a006b35e6754272f1bd2790c9c8f49ea9fc8e7b1ce816"
+        },
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "1399ed6f3673f13f7c1589b851be77a04c6b0c69338417f4d7d8fd3094778c7a",
+          "png": "21cbb8b8fe2f50d86a66cf43df29178396a6537133224c32f0a1bb21ed1464b1"
+        }
+      ]
+    },
+    {
+      "key": "01-D-0.2.2-candidate-landscape-decompose-and-consolidate",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "4265e85c2bcc54e8bcedde908ba931645b0b2639c346e675e9f6e6c11f5556e6",
+          "png": "512de84e5f064d1d1b05179be3363ec185eefb2713d5337892088ea81c7e74a1"
+        },
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "5834d5f810b72e9b43213cf59ccdd65b46369a7b0c355f4025d02b7f184c7504",
+          "png": "d0f85957d2d0045de20e638db84fffbd367ce97f00615b353dd5248268e3e328"
+        }
+      ]
+    },
+    {
+      "key": "01-D-0.2.2-candidate-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "32453383c60120a75c420a0f23dfe7ebacb3fe1fae11fdedde473369ed21f95d",
+          "png": "09287d02c4207751d43c1887c7faca85325c933a62e210f7faa60c2ebaf34ba0"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "3126b9a9525868ebb48c92e32bcbbcf26368348fac1f0cb30430490a646ef039",
+          "png": "40525eec679a84c67df7ae5916aa270c56fd663d49535f9423c4b96ab54fc98e"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.0.0-landscape-claim-and-response",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "463101b5a9806bf43983152d8a8f1092b196beb1a7ef1cb42929bcaf2e496344",
+          "png": "9c6c7ffa11a9d9f7667a006b35e6754272f1bd2790c9c8f49ea9fc8e7b1ce816"
+        },
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "1399ed6f3673f13f7c1589b851be77a04c6b0c69338417f4d7d8fd3094778c7a",
+          "png": "21cbb8b8fe2f50d86a66cf43df29178396a6537133224c32f0a1bb21ed1464b1"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.0.0-landscape-decompose-and-consolidate",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "4265e85c2bcc54e8bcedde908ba931645b0b2639c346e675e9f6e6c11f5556e6",
+          "png": "512de84e5f064d1d1b05179be3363ec185eefb2713d5337892088ea81c7e74a1"
+        },
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "5834d5f810b72e9b43213cf59ccdd65b46369a7b0c355f4025d02b7f184c7504",
+          "png": "d0f85957d2d0045de20e638db84fffbd367ce97f00615b353dd5248268e3e328"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.0.0-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "32453383c60120a75c420a0f23dfe7ebacb3fe1fae11fdedde473369ed21f95d",
+          "png": "09287d02c4207751d43c1887c7faca85325c933a62e210f7faa60c2ebaf34ba0"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "3126b9a9525868ebb48c92e32bcbbcf26368348fac1f0cb30430490a646ef039",
+          "png": "40525eec679a84c67df7ae5916aa270c56fd663d49535f9423c4b96ab54fc98e"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-landscape-claim-and-response",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "463101b5a9806bf43983152d8a8f1092b196beb1a7ef1cb42929bcaf2e496344",
+          "png": "9c6c7ffa11a9d9f7667a006b35e6754272f1bd2790c9c8f49ea9fc8e7b1ce816"
+        },
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "1399ed6f3673f13f7c1589b851be77a04c6b0c69338417f4d7d8fd3094778c7a",
+          "png": "21cbb8b8fe2f50d86a66cf43df29178396a6537133224c32f0a1bb21ed1464b1"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-landscape-decompose-and-consolidate",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "4265e85c2bcc54e8bcedde908ba931645b0b2639c346e675e9f6e6c11f5556e6",
+          "png": "512de84e5f064d1d1b05179be3363ec185eefb2713d5337892088ea81c7e74a1"
+        },
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "5834d5f810b72e9b43213cf59ccdd65b46369a7b0c355f4025d02b7f184c7504",
+          "png": "d0f85957d2d0045de20e638db84fffbd367ce97f00615b353dd5248268e3e328"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "32453383c60120a75c420a0f23dfe7ebacb3fe1fae11fdedde473369ed21f95d",
+          "png": "09287d02c4207751d43c1887c7faca85325c933a62e210f7faa60c2ebaf34ba0"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "3126b9a9525868ebb48c92e32bcbbcf26368348fac1f0cb30430490a646ef039",
+          "png": "40525eec679a84c67df7ae5916aa270c56fd663d49535f9423c4b96ab54fc98e"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-portrait-claim-and-response",
+      "revisions": [
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "e8b4927540b1acb6421966a20827bf982b8127d37c1b528800eaa41a452da303",
+          "png": "2fc468608bb4028e295e58c7a66e096b034b533211dded3b321cd42d5f61595a"
+        },
+        {
+          "frames": 928,
+          "events": 0,
+          "module": "4a09fd41d494fd7081d494255e4ce505daca2037e0fb0da02086295118563446",
+          "png": "10b29c3492e02e8ccb66ef8b535a44dee2d25c791eb6ab392f698e5ee072c9fa"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-portrait-decompose-and-consolidate",
+      "revisions": [
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "dc4631b2c060217cc58b3063f59724fa64971edbc3f1ad857bba2aef721a8397",
+          "png": "0cd2f0faee65fbe769149eba4720d2e12d27196f7c13f70db743766ec01c7de0"
+        },
+        {
+          "frames": 1042,
+          "events": 0,
+          "module": "fdc6cb7ceab109725d32843c906c8c61aadda639c8504df9941ff08de174a7ee",
+          "png": "e7a31996591c4febd901d38b08508c7bd964dfa5b97ef32f68fd2f858117d3ad"
+        }
+      ]
+    },
+    {
+      "key": "01-D-1.1.0-candidate-portrait-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "19a36c57c1437ee056da0ea1676a0525e831402906f11514fab275a8afcaf992",
+          "png": "3674344ed24a9fb91b576a243640dba1a45145e36624a6f90af6adf4de3cf020"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "5b7b6ec4e5c76db2b2181a40e1bfa38db42eee682d59a61de14556401b5e57af",
+          "png": "f472e9e1b95db7085588afa55daf23e7682a97e16d9e2a2082c46025c1be1418"
+        }
+      ]
+    },
+    {
+      "key": "01-E-0.2.2-candidate-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "940319f35a70b4234166548e905f561fd6b3eaecc3b74eb20c01cb1dabc26115",
+          "png": "dec164b0ec7ec2b5faeeb650ca47b4adc05454bf8d1a67b61ab80a1781ca71d4"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "229ca2a139d83bc1595a6fcffdcb423279e97611d8ed42cafeabbee7d8d4f0d9",
+          "png": "e753fa62ae1499253f24653daa5e73d8160d3574e96087866e85ddf7392aa614"
+        }
+      ]
+    },
+    {
+      "key": "01-E-1.0.0-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "940319f35a70b4234166548e905f561fd6b3eaecc3b74eb20c01cb1dabc26115",
+          "png": "dec164b0ec7ec2b5faeeb650ca47b4adc05454bf8d1a67b61ab80a1781ca71d4"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "229ca2a139d83bc1595a6fcffdcb423279e97611d8ed42cafeabbee7d8d4f0d9",
+          "png": "e753fa62ae1499253f24653daa5e73d8160d3574e96087866e85ddf7392aa614"
+        }
+      ]
+    },
+    {
+      "key": "01-E-1.1.0-candidate-landscape-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "940319f35a70b4234166548e905f561fd6b3eaecc3b74eb20c01cb1dabc26115",
+          "png": "dec164b0ec7ec2b5faeeb650ca47b4adc05454bf8d1a67b61ab80a1781ca71d4"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "229ca2a139d83bc1595a6fcffdcb423279e97611d8ed42cafeabbee7d8d4f0d9",
+          "png": "e753fa62ae1499253f24653daa5e73d8160d3574e96087866e85ddf7392aa614"
+        }
+      ]
+    },
+    {
+      "key": "01-E-1.1.0-candidate-portrait-evidence-and-focus",
+      "revisions": [
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "cef7bcf3893b67ca3d152734077afa469ea16af90861ff04110e29316fe58ddb",
+          "png": "3fc1dbf392b3ddac72204e39f3f60c8e2495f081a685e627d9ba2de5218a497b"
+        },
+        {
+          "frames": 942,
+          "events": 0,
+          "module": "72e30959f1e475f0565ee44c848475165c7cd5c4df159a8ef0c5f2fa478c7cab",
+          "png": "08d070ad7687912fedce42ecfe1b5d034a414efbd4deba3554d483fb6c3b8f85"
+        }
+      ]
+    },
+    {
+      "key": "04-A-0.1.1-candidate-landscape-fusion-success",
+      "revisions": [
+        {
+          "frames": 234,
+          "events": 0,
+          "module": "5dba62aa60fb2550cffa92c779e5b413c824632aa79321519fe77f2737c83339",
+          "png": "5654a9f0aba7a2b17fee31bdbe292a8c2302b90b97522a23fe900351662328be"
+        },
+        {
+          "frames": 234,
+          "events": 0,
+          "module": "3650fa4a5b27f9bdb284efdef7481aa1ad0b0b1ba9fd1df8de8d1a114d0d3815",
+          "png": "faa35311195d6b9dd207efe65a1d9a5bc640be449c409742a24b8e38609a4848"
+        }
+      ]
+    },
+    {
+      "key": "04-A-0.1.1-candidate-landscape-manual-agents-delivery",
+      "revisions": [
+        {
+          "frames": 689,
+          "events": 0,
+          "module": "426b8f9cd4e9a93bab6f40876d8162edc7e35cd945866cc749c2e784c51f73de",
+          "png": "997cc5b8dfbb9c8f73bb5726eeac12454f3fdd1e29014b1b5cb0e3ddb3f49bfa"
+        },
+        {
+          "frames": 689,
+          "events": 0,
+          "module": "2311f842a28bed2e620240be20c340756cfa0f411897edea90c0adc976738eae",
+          "png": "f6b9e587afcf0ab83e9f296fe28029530ab269c22768f66f4cac5014279978ef"
+        }
+      ]
+    },
+    {
+      "key": "04-A-0.1.1-candidate-landscape-three-step-chat",
+      "revisions": [
+        {
+          "frames": 544,
+          "events": 0,
+          "module": "87fc8a64210ab92a4df1c5247304844714c72a7e7544be837b686a02bd67c5f6",
+          "png": "66776b471fdf7373bca6bea7e8868dcc0bedaaaaa29d9d636ac1a9db4527999b"
+        },
+        {
+          "frames": 544,
+          "events": 0,
+          "module": "7fc85c97c09d3784a6bd3a4bd99a33f8f453fc72e49e5db2e6ec1ada065d187f",
+          "png": "9615f7b8b8728fc7b8d144237bbfe7de945c73fee1072c97d9a2a8c7e9426285"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-answer-to-question",
+      "revisions": [
+        {
+          "frames": 157,
+          "events": 0,
+          "module": "67c74800e3c0cea6a1aefb2e9cbe39e9e03d5d3e6b0ef36a5693214fc3e3b18f",
+          "png": "6660ad06d35e0a933dcee6879106f00803bc17b1c058d7f69670c1ea646ccb43"
+        },
+        {
+          "frames": 157,
+          "events": 0,
+          "module": "682f72ad75bd5361b4898ef21fdbb54df84fc084ff59211f070bbefa5b3a7319",
+          "png": "e8b6a7ee776a5c1148e518e1ccbf54c77e4b3664c2f3b0391e24c80c153ac0aa"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-basic-keyword",
+      "revisions": [
+        {
+          "frames": 180,
+          "events": 0,
+          "module": "ce70b7cb44a558d3a5cade1ff6c9f6b6980e98737f2c29d5e76e16ed3180a159",
+          "png": "9b169ab65bee25adebca971e0ead97cc93d835d87351d97bc2deea956b2ca5ea"
+        },
+        {
+          "frames": 180,
+          "events": 0,
+          "module": "93c3241905a26b611ad568554d74cca79ad915e1c941528a7b9b22000494010f",
+          "png": "60dcc890d8f7a987899bcc342c238f9e1b8d0b36eba9ae9ad1e1cbc550b10327"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-basic-points",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "ab3f72467d4f8b7c41708fa4f4996440aebab6cb127739f4f0cc6bf9e9340c9d",
+          "png": "204b8a4742c8cddcfd59e2fcc3ebc48504e41c9b1225dfea871e604085abef04"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "96d6ec47b7d69c4daa1b10306c9c38b32da50a84cbd2c1a840f425b11d6e9a7d",
+          "png": "b2c756c9756a23a649d77efa50909f2a7154ae8e4721c66ac9244fa8565b9ad9"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-basic-summary",
+      "revisions": [
+        {
+          "frames": 210,
+          "events": 0,
+          "module": "a2141fc98a2684086ee7b74180bb094ae3777006d900401d9a66c71977e8c7fb",
+          "png": "84b47b81ec093ada8c39e1fb0ff072794ced481a84ec8af326966cf9f0076476"
+        },
+        {
+          "frames": 210,
+          "events": 0,
+          "module": "704982546f2da36e4a59c3003ea4db7fb39b2d2590a81b36697848e297d70e3d",
+          "png": "274bd3313a3aec07089decfdf3f71cbab14b4d5a869b8753364b3ec254efc19c"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-cost-to-verdict",
+      "revisions": [
+        {
+          "frames": 650,
+          "events": 0,
+          "module": "4bf1e32017ef23be97fd7ebdb99003f4e8b690e4888770fd037bfff084063fe6",
+          "png": "d4ded63f5dce1ecbb01d79be0c8e9fed54201df6d89e2e897bb6ed4de8ce3ca2"
+        },
+        {
+          "frames": 650,
+          "events": 0,
+          "module": "180cbb8f96c9fed8a39f4ba52e5141e8351b216860cface409f67292ac31006a",
+          "png": "109617b2f1573b236d42186eb2226d3782d2c8c207415759051c1869d41f7fd1"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-echo-focus",
+      "revisions": [
+        {
+          "frames": 198,
+          "events": 0,
+          "module": "7ce9d6ea4de290de72fa3fedd2655c5f968d8e48148b2287cafef8c317505c40",
+          "png": "ce20770816d0ba3838494d274173d8242472d2c783c51bbdcc318fdfc7627912"
+        },
+        {
+          "frames": 198,
+          "events": 0,
+          "module": "1558442e402f919c32ab3f2c385c2bc594c21871616865404dacd20163ae7021",
+          "png": "188f9f5bf967f42b7c18771b49eab3e140ece40abf32bba075308af2dff3d31e"
+        }
+      ]
+    },
+    {
+      "key": "06-A-0.1.0-candidate-portrait-steps-to-uniformity",
+      "revisions": [
+        {
+          "frames": 510,
+          "events": 0,
+          "module": "a8d03400440ecd17faa7d5f7488cb9d9ac18dc66921b9a25371f418974f53578",
+          "png": "d1f08b4bcfbce1fd67a645a2364d037d00122074f96bff7b2a9c0110801dbec8"
+        },
+        {
+          "frames": 510,
+          "events": 0,
+          "module": "7aa032c023352b5f5dce8e5ea736e8e01b865d92288c22758ddc8984c16e62a8",
+          "png": "c8a0065628ef568ae16f40dabe48b72ac6e84d86431dd72d60b7ee95836c36b1"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s01",
+      "revisions": [
+        {
+          "frames": 198,
+          "events": 0,
+          "module": "2f485f2e9e6d46eb4db4a43bb069085d45bf80b5fb123de4a60b0bf5b4c7ef0f",
+          "png": "f9a7283e74c30e02d486334561af84d2476cb6b51bbe2326fcec3c88d61c195f"
+        },
+        {
+          "frames": 198,
+          "events": 0,
+          "module": "97edf56e8871d405fae3118ffd282a3d50afe37206cda09c085c68dd1ba3bcaa",
+          "png": "d2e72c315a17a7fdf9c3fc7be61748eb5b3e9b6d8263485a8758bb4456786931"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s02",
+      "revisions": [
+        {
+          "frames": 516,
+          "events": 0,
+          "module": "5c31db300104e293a473ba873918a5ca8a300f01fea0a926099455a40534a60f",
+          "png": "daa7c61fd3f996186b4be2c979a1e3affcfa038d03a70d97cd2dafe22911797c"
+        },
+        {
+          "frames": 516,
+          "events": 0,
+          "module": "3a060d4fd8f762329d68e082bb0c76a6708e7e48383e971dc41ff369433c505e",
+          "png": "ba337785f248fab5a55b7af3810dd549ad3cab1e7ae6f359000d7d11d45a557a"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s03",
+      "revisions": [
+        {
+          "frames": 526,
+          "events": 0,
+          "module": "1072b4ecd6930340f4f9de492e83499787870232305ca6e90f6101e505afa958",
+          "png": "aecaccae187183273d1665648e0e2a7572927b3c8747375c6c7e2358c9bec0a9"
+        },
+        {
+          "frames": 526,
+          "events": 0,
+          "module": "659e82b1ee8872afb07e0c42fd824bdf5368f7bd565ee7425e844c09623e5ff8",
+          "png": "f3bb2a6e3eea5462f09fdb10309e0431dba47c465503d3e2824f6830254908b9"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s04",
+      "revisions": [
+        {
+          "frames": 462,
+          "events": 0,
+          "module": "af473225ede2d3c941954a56eca6b6b72e4461e17a23cf8ff8127b7288df0398",
+          "png": "2a694d46ebd67fe6fe94760dd2f4ced14bb2fc31765ff8d1eb6ead5e43b78f81"
+        },
+        {
+          "frames": 462,
+          "events": 0,
+          "module": "77d9c3ee71133de5a9213c368fd1b43eda30d557f8c6409be95a699272ad6ae2",
+          "png": "2468c2d89c6b9c57a1c68f55ba61eed8b303d5f46c759d7be85e2f579269a68e"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s05",
+      "revisions": [
+        {
+          "frames": 506,
+          "events": 0,
+          "module": "0d04e9ada3e91a09b97425929b58fb70f27c083cdf2cd29d411a0b811f73b65d",
+          "png": "10b5d4b49e02bce7786b270ed77566a11d9bcdbab8b8f643bad95f5885dc9e28"
+        },
+        {
+          "frames": 506,
+          "events": 0,
+          "module": "6928b32ed039804705ca16c972e4ec6d9f9f2f381c538d3dffd53e15ce950256",
+          "png": "c1d831db897d14860a7ccf3fdd1a41b01e3093c0736acdd900df2a124db159aa"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s06",
+      "revisions": [
+        {
+          "frames": 464,
+          "events": 0,
+          "module": "0e133fc82ad64724f549dce65fd5b61aa00144314678bfaa9883583e8aa13711",
+          "png": "954a11a35fb2aa5e78ee5e62e97a641b4ea3fcf02fcc80dd0f2a5422ea2d100a"
+        },
+        {
+          "frames": 464,
+          "events": 0,
+          "module": "6844fb74c91d52e4ff21593d1ab08163c5c003ba97223ce4e8f70446b759fd0d",
+          "png": "4362a49c4d95dbed920c55c06ef866a77a5950da2262253e75aaddc6d0687ba6"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s07",
+      "revisions": [
+        {
+          "frames": 668,
+          "events": 0,
+          "module": "b6693365e4ded04926c0a332b99084ccf4983696a2b1578e5e3a6d11300ce4d3",
+          "png": "d5cf165f24d335794f399d83d1cc4282ac32ec5f79edf6f1a40b9b0662436fd0"
+        },
+        {
+          "frames": 668,
+          "events": 0,
+          "module": "b617be83b278e9ddba52b8074844b2f186ebed7f754434838540b94f2417e68c",
+          "png": "17d03be886fa7686d9867ddaeb829f881b183402a02bac7c6ad8f5bad4447e44"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s08",
+      "revisions": [
+        {
+          "frames": 254,
+          "events": 0,
+          "module": "b22a26d9c5044e8a30549fec48a822cc0e35041dc1a7cb3958dcd6f59beb3e9a",
+          "png": "485fb1c54132475602d110f070018d1062377fde6936cec5916a519ad3b105cb"
+        },
+        {
+          "frames": 254,
+          "events": 0,
+          "module": "c71ab626e2dadf9a4f891805459362d98a5133285dc5789364d6f835e488ad7d",
+          "png": "a3dbe1829e6bc8817d937d365d2342593b46214b44314d11cb95a950e8b77896"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s09",
+      "revisions": [
+        {
+          "frames": 186,
+          "events": 0,
+          "module": "95f07a35d97c886531ad72d8d06c6b1d1533c487d6862c2e6a7ab81a110c9b31",
+          "png": "e1708812cbb80abfadf05d64aac80b18d7a8d0816a14c32926c8110d27df364d"
+        },
+        {
+          "frames": 186,
+          "events": 0,
+          "module": "3e21eb2226568e3575f389b1e7ad0c7d029c3f7f913161f2bf2dae4ee80b88a0",
+          "png": "488854b76389b8ad9d92d5649617b6fb738105be679caf23aa55e1ddf41bfd21"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s10",
+      "revisions": [
+        {
+          "frames": 396,
+          "events": 0,
+          "module": "3db145d1f0ab5b6a0a30ac3d1a87b48997d992729c9f4b875b0d3489c904abd6",
+          "png": "5324b3c2a272835fbfabbc666b34a6ed081b81cfde59d26e77f4ff83bd4cc63e"
+        },
+        {
+          "frames": 396,
+          "events": 0,
+          "module": "75eefcb43f4d52a45caed89dc019ac726ab7ba40a274dafe3b39aeb66cf3618c",
+          "png": "4f470ce824f58085329ca68a36d6ddee2c6ff940f9349c6d124ac6050977e191"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s11",
+      "revisions": [
+        {
+          "frames": 219,
+          "events": 0,
+          "module": "1f296ec4b1b7f07e7fd136faa1a008369ae6567a4fefeb589506109f355c24b0",
+          "png": "6a4bb3e1513a216b0933a1f2ec81e464de315fed1425df8a463719134a8c267e"
+        },
+        {
+          "frames": 219,
+          "events": 0,
+          "module": "8fc219bc64f908825247225a1fb2c18e2287c07859b2929e975131bc1c3854af",
+          "png": "50a5fef0a4f58889a59ff597c0f8dc9db5ba092d7fb137ad37af0253289cc40d"
+        }
+      ]
+    },
+    {
+      "key": "cards-experimental-landscape-s12",
+      "revisions": [
+        {
+          "frames": 525,
+          "events": 0,
+          "module": "f36bce54e41d843080014ac8650bffddb187dc1c20df5cee76ba1104a2b8c4d9",
+          "png": "8cccaecc723e6ef5e0ef236c4c970ee40368385e988869986684dd47ffbbe044"
+        },
+        {
+          "frames": 525,
+          "events": 0,
+          "module": "de29a875d30b63b81a888d1d4870dff7b35a4323a31865c73b9fe96ae4ea9707",
+          "png": "779a0fc8d038135fd5ebe7ca48531220175a166399f2cae0aaf11661e9562c0e"
+        }
+      ]
+    },
+    {
+      "key": "detour-0.2.1-candidate-landscape-simplify-plan-disrupt",
+      "revisions": [
+        {
+          "frames": 992,
+          "events": 0,
+          "module": "692604029c8dc656819e3d1a218291ddb7707b0dbf417d0f9cd835e19daa089f",
+          "png": "a403d5b577bceefcefa89bbfd0470d3c5bd1369d1a4a29b67fe158891c68d790"
+        },
+        {
+          "frames": 992,
+          "events": 0,
+          "module": "fb65389330c50823d3696e68b4bf147e07629c4f8f53f94287268cea63259400",
+          "png": "6ff295f005a367460bde4cd85667f61d30c5a4623952a61f81f19d246542f9b1"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-checklist",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "827a40733b51f01684d1ca0b0dd2eb7277b294f937b22f833c4a12bb1bc0428a",
+          "png": "87a08cbda2eec16536dfa6233ffc9d710718a7987cd4f6bbc811c681f4d6dc4c"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "b71ca764f2c1f998921ce49cceed175805abb2132dd94b513fe4a9807e48f66a",
+          "png": "6e3ad03d63f566eb7f3c224e310c153cdb449ce35547a7be4aafbeaea235c8b9"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-compare",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "17115d03c5f921a17173c0a5c76b844aa31d7c908cea8234fd0b3e35d3384b9a",
+          "png": "4ca38d57e5bfc45af3d8332aca801558e0d630b9ca92da714cf423574735636f"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "c0feca0b608c52069df1f86aa121a4ff30a127b8aa63c3eb1dfdad90fb311950",
+          "png": "06300fe217581569727d71a615963de9e0e5759f523434b52bdb1c6d6e234a92"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-demo",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "d68e8a63bf3eb457536a985a5519c34198f1d90b7fd11c6872d8aa271173110a",
+          "png": "10beb64a8683fa35a793937c5f6739054e6e070cc4ad52116af8dbf5d7325581"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "9ea34f37742d7e6d8a13a664c9b8ff1704d5bfa081e41b1982670a774b355ee7",
+          "png": "44f3830373949db6689b52fc65fb05f6bc73384d6db3500c96425aeab2b26dc6"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-hero",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "9609e78dda86b82f2c023fe748f615747e15dabde7c971297a90a9bc20109f7d",
+          "png": "ee0479307de37f58d468e8168858af75212a2ff0528bf3b0bc9ab1098d85b8d6"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "2bae66fb2b959e34b7a5b624167d18c6af86d8e0cbc9bb7a3a78c25375a3ca8c",
+          "png": "bec425d147f44784e8f37b1ce9052f2a4bc1df7cd940f97250478bdc039283f6"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-number",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "27a6bd942185ae536052441d4863bf61de67134f2c3786dff6373aabe965373c",
+          "png": "488feac792c98b999574d36d7dc17c7c82037dafed1efcacf89aa4a6e84fbc76"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "11a7757c9bff2f77aa7164678008775c9b4d33c091f543f66a387d54fb1db260",
+          "png": "9001822799dc8427c5f381d7a02e5d9b2b680de69b51bea82568b22ff8bb2aa4"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-outro",
+      "revisions": [
+        {
+          "frames": 300,
+          "events": 0,
+          "module": "bff3a336fa8badfc6f99c75275103ba6a1063b6a2cf13bc129525fd738f1769d",
+          "png": "81b2076b4f5a94990e383146878ece548f51afef316b05b0fb83e88f4cbc755b"
+        },
+        {
+          "frames": 300,
+          "events": 0,
+          "module": "df61f793df1e62a413921e199f272eded3917af8806d0c22dc8204c3c0adc9da",
+          "png": "c26d6f1891facc4bcf9a7b93237f26c69aa3ae96ae1c0ad64932b7b9d2c55061"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-point",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "13af3e63851e234b260775f0c1eef362c44c20af6e790c4074404d647479b151",
+          "png": "95534aacfb30bacc01e7846327a7f02b16f6f9d3d5c2c90f77874066e7f2c827"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "e7e478a6f049663e4f4f7226890dce5903b4df1aade8a820f8602e41168565b0",
+          "png": "9a4064586c645360a0084a99ea70686cd29b666710e2fbdcc69893e7d7100ecc"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-quote",
+      "revisions": [
+        {
+          "frames": 180,
+          "events": 0,
+          "module": "6177b6d1e89c8c77d509d55a1cf27e0995e0012b2c8ae8b9ca4c12fa711e7dad",
+          "png": "5413d18e534786b13d416339acdf85d90b9e3d30fa9bc480dfdcefe5ab1bbdb4"
+        },
+        {
+          "frames": 180,
+          "events": 0,
+          "module": "87b3eaa62d591971ea3fd8ac4b61770625cc408d464197fe9e402554f2cbf9a8",
+          "png": "10f98a7be1f9c577bdf24d6668ac1493a102ed00462be4d49fa652e41429d662"
+        }
+      ]
+    },
+    {
+      "key": "quick-2-landscape-steps",
+      "revisions": [
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "3b00003020dea097f4a4b0a011d348a1c7b9b857d92941c3fe517a0ffec15f02",
+          "png": "7386fa970302800ff5e24ba26185dbf24d237cb6449908991d076250bbcf04a6"
+        },
+        {
+          "frames": 240,
+          "events": 0,
+          "module": "ed1c7fe0d1dc842c47e2eefdc3cc2d9e3689ab12d83ad725bda4d873197adfe5",
+          "png": "677faaa9f6ce59c816aa942f77fb0ff98bfdf29ff856a2ee49165e04fe0ac71f"
+        }
+      ]
+    }
+  ]
+}

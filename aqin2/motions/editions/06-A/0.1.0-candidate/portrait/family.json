@@ -1,0 +1,1895 @@
+{
+  "art.js": "963691ffc33ee09e8fe0edc92be045c35ce9915c794c3d185794a83bc38c03c6",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "portrait",
+  "layout.js": "af8b6a452c3e4ca85bc2a7451688f2d11fceb5e6ecabf0a55fb7b09eb211f453",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "vibrant-color-performance@0.1.0-candidate",
+  "styleId": "06-A",
+  "theme.css": "e860590a0eb6e32a98196295a8aef8330d76c37f6f6caabb427d3f3e958b7d86",
+  "units": {
+    "answer-to-question": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 61.3,
+            "id": "answer",
+            "kind": "answer",
+            "required": true
+          },
+          {
+            "at": 61.75,
+            "id": "rejection",
+            "kind": "rejection",
+            "required": true
+          },
+          {
+            "at": 62.72,
+            "id": "question",
+            "kind": "question",
+            "required": true
+          }
+        ],
+        "id": "answer-to-question",
+        "inputExample": {
+          "answer": "CLAIM",
+          "chapter": "— THINK FIRST",
+          "grainTexture": "",
+          "question": "先看证据"
+        },
+        "limits": [
+          "No unreviewed reading stretch",
+          "Hard quantities and symbolic meters; not factual data charts",
+          "Source commercial recording excluded"
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 3,
+        "minFrames": 157,
+        "motionWindows": [
+          {
+            "end": 63.82,
+            "id": "complete-authored-performance",
+            "start": 61.2
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(55.95, Object.assign({}, LAY.TRC, { x: 880, y: 1300, w: 240, h: 240, r: 120 }), .6);",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 413,
+            "start": 402
+          },
+          "sourceStatementSha256": "70515648a376007570c8c14486e637524b45bfe1d4c223fff5af60f7ca36e8c7"
+        },
+        "requiresFaceTracking": true,
+        "role": "划掉答案 → 提出问题",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72197,
+                "renderContext": "text",
+                "start": 72183
+              }
+            ],
+            "sourceText": "— ONE QUESTION",
+            "type": "dynamicText"
+          },
+          {
+            "id": "answer",
+            "inputPath": "answer",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72432,
+                "renderContext": "html",
+                "start": 72426
+              }
+            ],
+            "sourceText": "ANSWER",
+            "type": "dynamicText"
+          },
+          {
+            "id": "question",
+            "inputPath": "question",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72659,
+                "renderContext": "html",
+                "start": 72655
+              }
+            ],
+            "sourceText": "只问一句",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 63.82,
+          "start": 61.2
+        },
+        "sourceBlockSha256": "f1b92e5734985177861ab4dd697c456164a524a0101363410d40dfcf95fca23e",
+        "sourceCodeFile": "units/answer-to-question.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "划掉答案 → 提出问题"
+      },
+      "code": "dd91e7bf0725142bfcef3de4108062bb83d199c08c5491c6a67ffc7f4f56090f",
+      "model": {
+        "end": 157,
+        "frameCount": 157,
+        "height": 1920,
+        "id": "answer-to-question",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u1p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— THINK FIRST"
+          },
+          {
+            "inputPath": "answer",
+            "key": "u1p2",
+            "label": "答案",
+            "maxLength": 10,
+            "slot": "answer",
+            "type": "text",
+            "value": "CLAIM"
+          },
+          {
+            "inputPath": "question",
+            "key": "u1p3",
+            "label": "问题",
+            "maxLength": 8,
+            "slot": "question",
+            "type": "text",
+            "value": "先看证据"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 63.82,
+          "start": 61.2
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 0
+    },
+    "basic-keyword": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cues": [
+          {
+            "at": 300.16,
+            "id": "keyword",
+            "kind": "keyword",
+            "required": true
+          },
+          {
+            "at": 300.55,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "id": "basic-keyword",
+        "inputExample": {
+          "chapter": "— ESSENTIAL",
+          "explanation": "把最重要的一点讲清楚",
+          "grainTexture": "",
+          "keyword": "CLEAR"
+        },
+        "limits": [
+          "Up to 10 extra seconds of reviewed reading; never loop animation",
+          "New style-compatible extension, not original source choreography"
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 180,
+        "motionWindows": [
+          {
+            "end": 301.1,
+            "id": "entrance",
+            "start": 300
+          },
+          {
+            "end": 303,
+            "id": "exit",
+            "start": 302.4
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(299, Object.assign({}, LAY.LOW, {x:540,y:1230,w:660,h:550,r:40}), .01);",
+          "origin": "newly-authored-style-extension",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "adapters/vibrant-color/basic-scenes.js",
+          "sourceLines": {
+            "end": 12,
+            "start": 4
+          },
+          "sourceStatementSha256": "e09d878a24fcbcd6143043ee4b514a42b947b2f3e96d475da2aad2c53a869baa"
+        },
+        "requiresFaceTracking": true,
+        "role": "回声关键词与解释",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72123,
+                "renderContext": "html",
+                "start": 72114
+              }
+            ],
+            "sourceText": "— KEYWORD",
+            "type": "dynamicText"
+          },
+          {
+            "id": "keyword",
+            "inputPath": "keyword",
+            "maxChars": 9,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72237,
+                "renderContext": "html",
+                "start": 72230
+              }
+            ],
+            "sourceText": "KEYWORD",
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 48,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72303,
+                "renderContext": "html",
+                "start": 72294
+              }
+            ],
+            "sourceText": "一个需要强调的重点",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 303,
+          "start": 300
+        },
+        "sourceBlockSha256": "cac7cc1460548e56082dbb5506f3a3046892759027fa0a1450b8f4098c85971e",
+        "sourceCodeFile": "units/basic-keyword.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "回声关键词与解释"
+      },
+      "code": "6be793b9c90ac44a71cdab7a0988d2bf9e10f552946738348e39ddf2ed15d7f7",
+      "model": {
+        "end": 1695,
+        "frameCount": 180,
+        "height": 1920,
+        "id": "basic-keyword",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u5p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— ESSENTIAL"
+          },
+          {
+            "inputPath": "keyword",
+            "key": "u5p2",
+            "label": "关键词",
+            "maxLength": 9,
+            "slot": "keyword",
+            "type": "text",
+            "value": "CLEAR"
+          },
+          {
+            "inputPath": "explanation",
+            "key": "u5p3",
+            "label": "说明",
+            "maxLength": 48,
+            "slot": "explanation",
+            "type": "text",
+            "value": "把最重要的一点讲清楚"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 303,
+          "start": 300
+        },
+        "start": 1515,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 4
+    },
+    "basic-points": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cues": [
+          {
+            "at": 310.1,
+            "id": "heading",
+            "kind": "heading",
+            "required": true
+          },
+          {
+            "at": 310.65,
+            "id": "point-0",
+            "kind": "point-0",
+            "required": true
+          },
+          {
+            "at": 311.4,
+            "id": "point-1",
+            "kind": "point-1",
+            "required": true
+          }
+        ],
+        "id": "basic-points",
+        "inputExample": {
+          "chapter": "— PROCESS",
+          "grainTexture": "",
+          "heading": "先做好这两步",
+          "points": [
+            "明确这一段要表达什么",
+            "再选择能承载它的动画"
+          ]
+        },
+        "limits": [
+          "Up to 10 extra seconds of reviewed reading; never loop animation",
+          "New style-compatible extension, not original source choreography"
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 240,
+        "motionWindows": [
+          {
+            "end": 311.95,
+            "id": "entrance",
+            "start": 310
+          },
+          {
+            "end": 314,
+            "id": "exit",
+            "start": 313.4
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(309, Object.assign({}, LAY.LOW, {x:540,y:1290,w:620,h:450,r:40}), .01);",
+          "origin": "newly-authored-style-extension",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "adapters/vibrant-color/basic-scenes.js",
+          "sourceLines": {
+            "end": 23,
+            "start": 14
+          },
+          "sourceStatementSha256": "8e50be15ba32f20a37491e3ba6590af276116c0a162b5f431133cb222c2e4ba9"
+        },
+        "requiresFaceTracking": true,
+        "role": "两项要点逐次出现",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72146,
+                "renderContext": "html",
+                "start": 72134
+              }
+            ],
+            "sourceText": "— TWO POINTS",
+            "type": "dynamicText"
+          },
+          {
+            "id": "heading",
+            "inputPath": "heading",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72255,
+                "renderContext": "html",
+                "start": 72251
+              }
+            ],
+            "sourceText": "两项要点",
+            "type": "dynamicText"
+          },
+          {
+            "id": "point-0",
+            "inputPath": "points.0",
+            "maxChars": 56,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72750,
+                "renderContext": "html",
+                "start": 72745
+              }
+            ],
+            "sourceText": "第一项解释",
+            "type": "dynamicText"
+          },
+          {
+            "id": "point-1",
+            "inputPath": "points.1",
+            "maxChars": 56,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72772,
+                "renderContext": "html",
+                "start": 72767
+              }
+            ],
+            "sourceText": "第二项解释",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 314,
+          "start": 310
+        },
+        "sourceBlockSha256": "f6bfded9e50fad4efd3db8ea2c32a35f8426f5bc1ad2f82c4b73d8d3a94556ba",
+        "sourceCodeFile": "units/basic-points.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "两项要点逐次出现"
+      },
+      "code": "6908202e56b95b88da5ce53c1c785d3bddf5d7e70c68c9828a21873fe5a36fb6",
+      "model": {
+        "end": 1935,
+        "frameCount": 240,
+        "height": 1920,
+        "id": "basic-points",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u6p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— PROCESS"
+          },
+          {
+            "inputPath": "heading",
+            "key": "u6p2",
+            "label": "标题",
+            "maxLength": 16,
+            "slot": "heading",
+            "type": "text",
+            "value": "先做好这两步"
+          },
+          {
+            "inputPath": "points.0",
+            "key": "u6p3",
+            "label": "明确这一段要表达什么",
+            "maxLength": 56,
+            "slot": "point-0",
+            "type": "text",
+            "value": "明确这一段要表达什么"
+          },
+          {
+            "inputPath": "points.1",
+            "key": "u6p4",
+            "label": "再选择能承载它的动画",
+            "maxLength": 56,
+            "slot": "point-1",
+            "type": "text",
+            "value": "再选择能承载它的动画"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 314,
+          "start": 310
+        },
+        "start": 1695,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 5
+    },
+    "basic-summary": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent newly authored native portrait pose",
+          "exit": "Complete deterministic exit with sound support",
+          "mode": "new-style-extension"
+        },
+        "cues": [
+          {
+            "at": 320.16,
+            "id": "summary",
+            "kind": "summary",
+            "required": true
+          },
+          {
+            "at": 320.65,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "id": "basic-summary",
+        "inputExample": {
+          "chapter": "— TAKEAWAY",
+          "explanation": "文字多时增加阅读区，保持入场与退出原速；仍需确认最终字幕和声音。",
+          "grainTexture": "",
+          "summary": "让内容带着动画走"
+        },
+        "limits": [
+          "Up to 10 extra seconds of reviewed reading; never loop animation",
+          "New style-compatible extension, not original source choreography"
+        ],
+        "maxHoldFrames": 600,
+        "minFollowingFrames": 0,
+        "minFrames": 210,
+        "motionWindows": [
+          {
+            "end": 321.2,
+            "id": "entrance",
+            "start": 320
+          },
+          {
+            "end": 323.5,
+            "id": "exit",
+            "start": 322.9
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(319, Object.assign({}, LAY.LOW, {x:540,y:1260,w:680,h:500,r:40}), .01);",
+          "origin": "newly-authored-style-extension",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "adapters/vibrant-color/basic-scenes.js",
+          "sourceLines": {
+            "end": 33,
+            "start": 25
+          },
+          "sourceStatementSha256": "cabbc64afc874cf7cf627d25380a2252ff744be7c2f212a6a3cbfdab6b0f2af6"
+        },
+        "requiresFaceTracking": true,
+        "role": "结论字块与展开说明",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72156,
+                "renderContext": "html",
+                "start": 72147
+              }
+            ],
+            "sourceText": "— SUMMARY",
+            "type": "dynamicText"
+          },
+          {
+            "id": "summary",
+            "inputPath": "summary",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72458,
+                "renderContext": "html",
+                "start": 72454
+              }
+            ],
+            "sourceText": "先给结论",
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 96,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72523,
+                "renderContext": "html",
+                "start": 72512
+              }
+            ],
+            "sourceText": "用一段清晰说明支撑观点",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 323.5,
+          "start": 320
+        },
+        "sourceBlockSha256": "f4b269799b299ae2d95a7e2ddc3d186522bc294cc93d3b17034ba9c8876aeb89",
+        "sourceCodeFile": "units/basic-summary.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "结论字块与展开说明"
+      },
+      "code": "f5d010ce217b781d45243d6e8a89fb741c40ca1b00a99fef8f0350042f6babd0",
+      "model": {
+        "end": 2145,
+        "frameCount": 210,
+        "height": 1920,
+        "id": "basic-summary",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u7p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— TAKEAWAY"
+          },
+          {
+            "inputPath": "summary",
+            "key": "u7p2",
+            "label": "让内容带着动画走",
+            "maxLength": 36,
+            "slot": "summary",
+            "type": "text",
+            "value": "让内容带着动画走"
+          },
+          {
+            "inputPath": "explanation",
+            "key": "u7p3",
+            "label": "说明",
+            "maxLength": 96,
+            "slot": "explanation",
+            "type": "text",
+            "value": "文字多时增加阅读区，保持入场与退出原速；仍需确认最终字幕和声音。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 323.5,
+          "start": 320
+        },
+        "start": 1935,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 6
+    },
+    "cost-to-verdict": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 126.04,
+            "id": "accumulation",
+            "kind": "accumulation",
+            "required": true
+          },
+          {
+            "at": 128.12,
+            "id": "item-0",
+            "kind": "item-0",
+            "required": true
+          },
+          {
+            "at": 128.66,
+            "id": "item-1",
+            "kind": "item-1",
+            "required": true
+          },
+          {
+            "at": 132.1,
+            "id": "item-2",
+            "kind": "item-2",
+            "required": true
+          },
+          {
+            "at": 134.44,
+            "id": "impact",
+            "kind": "impact",
+            "required": true
+          },
+          {
+            "at": 134.88,
+            "id": "verdict",
+            "kind": "verdict",
+            "required": true
+          }
+        ],
+        "id": "cost-to-verdict",
+        "inputExample": {
+          "cardType": "STAGE",
+          "chapter": "— TIME COST",
+          "figure": {
+            "subtitle": "示意强度 · 非统计与报价",
+            "title": "FIG — PRODUCTION COST"
+          },
+          "grainTexture": "",
+          "impact": "TIME",
+          "items": [
+            "策划",
+            "制作",
+            "返工"
+          ],
+          "meterLabel": "规划 / 工时 / 返工",
+          "verdict": "先把流程理顺"
+        },
+        "limits": [
+          "No unreviewed reading stretch",
+          "Hard quantities and symbolic meters; not factual data charts",
+          "Source commercial recording excluded"
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 59,
+        "minFrames": 650,
+        "motionWindows": [
+          {
+            "end": 135.42,
+            "id": "complete-authored-performance",
+            "start": 124.58
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(124.56, Object.assign({}, LAY.TLC, { x: 190, y: 380, w: 220, h: 220, r: 110 }), .6);",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 670,
+            "start": 645
+          },
+          "sourceStatementSha256": "9c7782a4118cc2aad34d64389af5adc0bdb4bf47c64013e3b59243cdbd051d9b"
+        },
+        "requiresFaceTracking": true,
+        "role": "三项成本 → 累积 → 结论",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72184,
+                "renderContext": "text",
+                "start": 72174
+              }
+            ],
+            "sourceText": "— THE COST",
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-title",
+            "inputPath": "figure.title",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72376,
+                "renderContext": "html",
+                "start": 72344
+              }
+            ],
+            "sourceText": "FIG.22 — COST OF A DIGITAL HUMAN",
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-sub",
+            "inputPath": "figure.subtitle",
+            "maxChars": 25,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72399,
+                "renderContext": "html",
+                "start": 72380
+              }
+            ],
+            "sourceText": "示意 · 非报价 · 以各平台官网为准",
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-0",
+            "inputPath": "items.0",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72444,
+                "renderContext": "html",
+                "start": 72436
+              }
+            ],
+            "sourceText": "Seedance",
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-1",
+            "inputPath": "items.1",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72465,
+                "renderContext": "html",
+                "start": 72458
+              }
+            ],
+            "sourceText": "MiniMax",
+            "type": "dynamicText"
+          },
+          {
+            "id": "item-2",
+            "inputPath": "items.2",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72484,
+                "renderContext": "html",
+                "start": 72479
+              }
+            ],
+            "sourceText": "对口型模型",
+            "type": "dynamicText"
+          },
+          {
+            "id": "card-type",
+            "inputPath": "cardType",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72767,
+                "renderContext": "html",
+                "start": 72762
+              }
+            ],
+            "sourceText": "MODEL",
+            "type": "dynamicText"
+          },
+          {
+            "id": "meter-label",
+            "inputPath": "meterLabel",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73523,
+                "renderContext": "html",
+                "start": 73508
+              }
+            ],
+            "sourceText": "TOKEN / 算力 / 时长",
+            "type": "dynamicText"
+          },
+          {
+            "id": "impact",
+            "inputPath": "impact",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73191,
+                "renderContext": "html",
+                "start": 73188
+              }
+            ],
+            "sourceText": "$$$",
+            "type": "dynamicText"
+          },
+          {
+            "id": "verdict",
+            "inputPath": "verdict",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73269,
+                "renderContext": "html",
+                "start": 73263
+              }
+            ],
+            "sourceText": "成本真的不低",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 135.42,
+          "start": 124.58
+        },
+        "sourceBlockSha256": "580b8937e98d7b8882f7c0b07668680ac4bd2ae973be503b051968a87c5a9b54",
+        "sourceCodeFile": "units/cost-to-verdict.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "三项成本 → 累积 → 结论"
+      },
+      "code": "9c4924193021252a0def94731768934d0b1b907fb903a73cca352ac19bd90244",
+      "model": {
+        "end": 1515,
+        "frameCount": 650,
+        "height": 1920,
+        "id": "cost-to-verdict",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u4p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— TIME COST"
+          },
+          {
+            "inputPath": "figure.title",
+            "key": "u4p2",
+            "label": "FIG — PRODUCTIO",
+            "maxLength": 32,
+            "slot": "figure-title",
+            "type": "text",
+            "value": "FIG — PRODUCTION COST"
+          },
+          {
+            "inputPath": "figure.subtitle",
+            "key": "u4p3",
+            "label": "示意强度 · 非统计与报价",
+            "maxLength": 25,
+            "slot": "figure-sub",
+            "type": "text",
+            "value": "示意强度 · 非统计与报价"
+          },
+          {
+            "inputPath": "items.0",
+            "key": "u4p4",
+            "label": "策划",
+            "maxLength": 8,
+            "slot": "item-0",
+            "type": "text",
+            "value": "策划"
+          },
+          {
+            "inputPath": "items.1",
+            "key": "u4p5",
+            "label": "制作",
+            "maxLength": 8,
+            "slot": "item-1",
+            "type": "text",
+            "value": "制作"
+          },
+          {
+            "inputPath": "items.2",
+            "key": "u4p6",
+            "label": "返工",
+            "maxLength": 8,
+            "slot": "item-2",
+            "type": "text",
+            "value": "返工"
+          },
+          {
+            "inputPath": "cardType",
+            "key": "u4p7",
+            "label": "STAGE",
+            "maxLength": 8,
+            "slot": "card-type",
+            "type": "text",
+            "value": "STAGE"
+          },
+          {
+            "inputPath": "meterLabel",
+            "key": "u4p8",
+            "label": "文案",
+            "maxLength": 28,
+            "slot": "meter-label",
+            "type": "text",
+            "value": "规划 · 工时 · 返工"
+          },
+          {
+            "inputPath": "impact",
+            "key": "u4p9",
+            "label": "TIME",
+            "maxLength": 4,
+            "slot": "impact",
+            "type": "text",
+            "value": "TIME"
+          },
+          {
+            "inputPath": "verdict",
+            "key": "u4p10",
+            "label": "先把流程理顺",
+            "maxLength": 10,
+            "slot": "verdict",
+            "type": "text",
+            "value": "先把流程理顺"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 135.42,
+          "start": 124.58
+        },
+        "start": 865,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 3
+    },
+    "echo-focus": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 98.64,
+            "id": "focus",
+            "kind": "focus",
+            "required": true
+          },
+          {
+            "at": 100.1,
+            "id": "explanation",
+            "kind": "explanation",
+            "required": true
+          }
+        ],
+        "id": "echo-focus",
+        "inputExample": {
+          "chapter": "— THE POINT",
+          "explanation": "表达要有自己的重点",
+          "focus": "FOCUS",
+          "grainTexture": ""
+        },
+        "limits": [
+          "No unreviewed reading stretch",
+          "Hard quantities and symbolic meters; not factual data charts",
+          "Source commercial recording excluded"
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 0,
+        "minFrames": 198,
+        "motionWindows": [
+          {
+            "end": 101.3,
+            "id": "complete-authored-performance",
+            "start": 98
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(97.98, Object.assign({}, LAY.LOW, { x: 540, y: 1110, w: 620, h: 720 }), .6);",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 543,
+            "start": 533
+          },
+          "sourceStatementSha256": "74ba713454fb50520e5251e5260106a65fd5e21dff5aef31b27626dd85a0eaa9"
+        },
+        "requiresFaceTracking": true,
+        "role": "回声大字 → 核心解释",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72178,
+                "renderContext": "text",
+                "start": 72168
+              }
+            ],
+            "sourceText": "— THE CORE",
+            "type": "dynamicText"
+          },
+          {
+            "id": "focus",
+            "inputPath": "focus",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72338,
+                "renderContext": "html",
+                "start": 72333
+              }
+            ],
+            "sourceText": "HUMAN",
+            "type": "dynamicText"
+          },
+          {
+            "id": "explanation",
+            "inputPath": "explanation",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72411,
+                "renderContext": "html",
+                "start": 72403
+              }
+            ],
+            "sourceText": "口播最重要的东西",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 101.3,
+          "start": 98
+        },
+        "sourceBlockSha256": "667ad79282f50d83283c75cc25a787afc3ad08307ce3f0c41dfd008179e0785b",
+        "sourceCodeFile": "units/echo-focus.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "回声大字 → 核心解释"
+      },
+      "code": "ccb802a749955d197cfed24404b0600d69af90588d5a3d35b6e93c666583e01d",
+      "model": {
+        "end": 865,
+        "frameCount": 198,
+        "height": 1920,
+        "id": "echo-focus",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u3p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— THE POINT"
+          },
+          {
+            "inputPath": "focus",
+            "key": "u3p2",
+            "label": "焦点",
+            "maxLength": 8,
+            "slot": "focus",
+            "type": "text",
+            "value": "FOCUS"
+          },
+          {
+            "inputPath": "explanation",
+            "key": "u3p3",
+            "label": "说明",
+            "maxLength": 16,
+            "slot": "explanation",
+            "type": "text",
+            "value": "表达要有自己的重点"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 101.3,
+          "start": 98
+        },
+        "start": 667,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 2
+    },
+    "steps-to-uniformity": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent frozen preceding presenter pose; full native portrait scene",
+          "exit": "Source terminal state with generator and reverb tail supported by following output frames",
+          "mode": "complete-original-scene"
+        },
+        "cues": [
+          {
+            "at": 64.98,
+            "id": "step-0",
+            "kind": "step-0",
+            "required": true
+          },
+          {
+            "at": 66.22,
+            "id": "step-1",
+            "kind": "step-1",
+            "required": true
+          },
+          {
+            "at": 66.98,
+            "id": "step-2",
+            "kind": "step-2",
+            "required": true
+          },
+          {
+            "at": 67.64,
+            "id": "step-3",
+            "kind": "step-3",
+            "required": true
+          },
+          {
+            "at": 69.18,
+            "id": "confirmation",
+            "kind": "confirmation",
+            "required": true
+          },
+          {
+            "at": 70.9,
+            "id": "uniformity",
+            "kind": "uniformity",
+            "required": true
+          },
+          {
+            "at": 71.66,
+            "id": "summary",
+            "kind": "summary",
+            "required": true
+          },
+          {
+            "at": 72.0,
+            "id": "consequence",
+            "kind": "consequence",
+            "required": true
+          }
+        ],
+        "id": "steps-to-uniformity",
+        "inputExample": {
+          "chapter": "— SAME OUTPUT",
+          "confirmation": "都完成",
+          "figure": {
+            "subtitle": "PLAN · IMAGE · SOUND · EDIT",
+            "title": "FIG — AUTOMATION"
+          },
+          "grainTexture": "",
+          "result": {
+            "label": "差异",
+            "value": "0"
+          },
+          "steps": [
+            "列大纲",
+            "生成图",
+            "配声音",
+            "剪片子"
+          ],
+          "summary": "SAME LOOK"
+        },
+        "limits": [
+          "No unreviewed reading stretch",
+          "Hard quantities and symbolic meters; not factual data charts",
+          "Source commercial recording excluded"
+        ],
+        "maxHoldFrames": 0,
+        "minFollowingFrames": 75,
+        "minFrames": 510,
+        "motionWindows": [
+          {
+            "end": 72.32,
+            "id": "complete-authored-performance",
+            "start": 63.82
+          }
+        ],
+        "provenance": {
+          "adapter": "adapters/vibrant-color/extract.py",
+          "adapterSha256": "e093a0cc175c09a9f474b7ea877f97cac1f7b15e54e66089f087cfa48753d4e1",
+          "initialTalkKey": "tkKey(63.8, Object.assign({}, LAY.TRC, { x: 880, y: 1340, w: 230, h: 230, r: 115 }), .6);",
+          "ports": [
+            "native portrait private DOM/Canvas state",
+            "output-clock narration/face/HUD progress",
+            "source-clock choreography and beat pulse",
+            "source-native vertical wipe/wipex/circle/flash",
+            "once-only SFX forwarding",
+            "explicit texture/fonts"
+          ],
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 444,
+            "start": 416
+          },
+          "sourceStatementSha256": "b5fe1e98ef8542d624d04e6074012c50090fd0edb2a6812a2a4997949e7d8ca9"
+        },
+        "requiresFaceTracking": true,
+        "role": "四步骤 → 完成确认 → 同质化结果",
+        "slots": [
+          {
+            "id": "chapter",
+            "inputPath": "chapter",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72159,
+                "renderContext": "text",
+                "start": 72148
+              }
+            ],
+            "sourceText": "— FULL AUTO",
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-title",
+            "inputPath": "figure.title",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72430,
+                "renderContext": "html",
+                "start": 72405
+              }
+            ],
+            "sourceText": "FIG.13 — CONTENT PIPELINE",
+            "type": "dynamicText"
+          },
+          {
+            "id": "figure-sub",
+            "inputPath": "figure.subtitle",
+            "maxChars": 38,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72464,
+                "renderContext": "html",
+                "start": 72434
+              }
+            ],
+            "sourceText": "SCRIPT · VISUAL · VOICE · EDIT",
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-0",
+            "inputPath": "steps.0",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72503,
+                "renderContext": "html",
+                "start": 72500
+              }
+            ],
+            "sourceText": "写文案",
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-1",
+            "inputPath": "steps.1",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72519,
+                "renderContext": "html",
+                "start": 72516
+              }
+            ],
+            "sourceText": "生画面",
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-2",
+            "inputPath": "steps.2",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72534,
+                "renderContext": "html",
+                "start": 72532
+              }
+            ],
+            "sourceText": "配音",
+            "type": "dynamicText"
+          },
+          {
+            "id": "step-3",
+            "inputPath": "steps.3",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72550,
+                "renderContext": "html",
+                "start": 72547
+              }
+            ],
+            "sourceText": "做剪辑",
+            "type": "dynamicText"
+          },
+          {
+            "id": "confirmation",
+            "inputPath": "confirmation",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73006,
+                "renderContext": "html",
+                "start": 73003
+              }
+            ],
+            "sourceText": "全搞定",
+            "type": "dynamicText"
+          },
+          {
+            "id": "summary",
+            "inputPath": "summary",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73090,
+                "renderContext": "html",
+                "start": 73083
+              }
+            ],
+            "sourceText": "100% AI",
+            "type": "dynamicText"
+          },
+          {
+            "id": "result-label",
+            "inputPath": "result.label",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 73322,
+                "renderContext": "html",
+                "start": 73320
+              }
+            ],
+            "sourceText": "人味",
+            "type": "dynamicText"
+          },
+          {
+            "id": "result-value",
+            "inputPath": "result.value",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 72814,
+                "renderContext": "html",
+                "start": 72812
+              },
+              {
+                "end": 73377,
+                "renderContext": "html",
+                "start": 73375
+              }
+            ],
+            "sourceText": "0%",
+            "type": "dynamicText"
+          },
+          {
+            "id": "presenter",
+            "required": true,
+            "type": "talk"
+          },
+          {
+            "id": "grainTexture",
+            "inputPath": "grainTexture",
+            "required": true,
+            "sourceAsset": "assets/noise.png",
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 72.32,
+          "start": 63.82
+        },
+        "sourceBlockSha256": "b734c5955b3984fa10723cffb9debf0fb78f85a140cb189295319fedb0901edb",
+        "sourceCodeFile": "units/steps-to-uniformity.js",
+        "sourceRevision": "34894c33a6b26701e405751225e7a70a85210433a479d437e7693911a73c532a",
+        "title": "四步骤 → 完成确认 → 同质化结果"
+      },
+      "code": "128a59ee1d4929d4e015fcaf858fecf9dbd7603a4e661895218a727ffd03754a",
+      "model": {
+        "end": 667,
+        "frameCount": 510,
+        "height": 1920,
+        "id": "steps-to-uniformity",
+        "layout": "portrait",
+        "numbers": {},
+        "pack": "vibrant-color-performance",
+        "params": [
+          {
+            "inputPath": "chapter",
+            "key": "u2p1",
+            "label": "章节",
+            "maxLength": 24,
+            "slot": "chapter",
+            "type": "text",
+            "value": "— SAME OUTPUT"
+          },
+          {
+            "inputPath": "figure.title",
+            "key": "u2p2",
+            "label": "FIG — AUTOMATIO",
+            "maxLength": 36,
+            "slot": "figure-title",
+            "type": "text",
+            "value": "FIG — AUTOMATION"
+          },
+          {
+            "inputPath": "figure.subtitle",
+            "key": "u2p3",
+            "label": "PLAN · IMAGE ·",
+            "maxLength": 38,
+            "slot": "figure-sub",
+            "type": "text",
+            "value": "PLAN · IMAGE · SOUND · EDIT"
+          },
+          {
+            "inputPath": "steps.0",
+            "key": "u2p4",
+            "label": "列大纲",
+            "maxLength": 6,
+            "slot": "step-0",
+            "type": "text",
+            "value": "列大纲"
+          },
+          {
+            "inputPath": "steps.1",
+            "key": "u2p5",
+            "label": "生成图",
+            "maxLength": 6,
+            "slot": "step-1",
+            "type": "text",
+            "value": "生成图"
+          },
+          {
+            "inputPath": "steps.2",
+            "key": "u2p6",
+            "label": "配声音",
+            "maxLength": 6,
+            "slot": "step-2",
+            "type": "text",
+            "value": "配声音"
+          },
+          {
+            "inputPath": "steps.3",
+            "key": "u2p7",
+            "label": "剪片子",
+            "maxLength": 6,
+            "slot": "step-3",
+            "type": "text",
+            "value": "剪片子"
+          },
+          {
+            "inputPath": "confirmation",
+            "key": "u2p8",
+            "label": "都完成",
+            "maxLength": 6,
+            "slot": "confirmation",
+            "type": "text",
+            "value": "都完成"
+          },
+          {
+            "inputPath": "summary",
+            "key": "u2p9",
+            "label": "SAME LOOK",
+            "maxLength": 10,
+            "slot": "summary",
+            "type": "text",
+            "value": "SAME LOOK"
+          },
+          {
+            "inputPath": "result.label",
+            "key": "u2p10",
+            "label": "差异",
+            "maxLength": 4,
+            "slot": "result-label",
+            "type": "text",
+            "value": "差异"
+          },
+          {
+            "inputPath": "result.value",
+            "key": "u2p11",
+            "label": "0",
+            "maxLength": 4,
+            "slot": "result-value",
+            "type": "text",
+            "value": "0"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#E8231E"
+          }
+        ],
+        "source": {
+          "end": 72.32,
+          "start": 63.82
+        },
+        "start": 157,
+        "wall": false,
+        "width": 1080
+      },
+      "order": 1
+    }
+  },
+  "version": "0.1.0-candidate"
+}

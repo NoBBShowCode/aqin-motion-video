@@ -1,0 +1,6350 @@
+{
+  "art.js": "8acf265bea3c135a222bb846aadfb720384fc2d320a151db78fa4714a23e58d0",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "anim3-card-continuity@experimental",
+  "styleId": "cards",
+  "theme.css": "a03c8b1c773687d29e09be71612a50e97315ee26261ecbc0adc1ca6cc3521c23",
+  "units": {
+    "s01": {
+      "bindings": {
+        "assets": [
+          "assets/x_macbook.png"
+        ],
+        "cues": [
+          {
+            "at": 0.6,
+            "id": "question_a",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 0.95,
+            "id": "question_b",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 1.95,
+            "id": "change",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 2.35,
+            "id": "answer_slam",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s01",
+        "maxHoldFrames": 90,
+        "minFrames": 108,
+        "motionWindows": [
+          {
+            "anchorCue": "question_a",
+            "end": 1.4,
+            "id": "opening_voice_card",
+            "start": 0
+          },
+          {
+            "anchorCue": "answer_slam",
+            "end": 3.3,
+            "id": "answer_object_impact",
+            "start": 1.95
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "双行问题入场，人物卡弹入，关键词重击与物件弹起",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 107,
+                "start": 97
+              }
+            ],
+            "sourceText": "// 01 — 开场",
+            "type": "text"
+          },
+          {
+            "id": "context",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 222,
+                "start": 217
+              }
+            ],
+            "sourceText": "AI 时代",
+            "type": "text"
+          },
+          {
+            "id": "question_a",
+            "maxChars": 4,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 278,
+                "start": 275
+              }
+            ],
+            "sourceText": "为什么",
+            "type": "text"
+          },
+          {
+            "id": "question_b",
+            "maxChars": 4,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 299,
+                "start": 296
+              }
+            ],
+            "sourceText": "一定要",
+            "type": "text"
+          },
+          {
+            "id": "change",
+            "maxChars": 5,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 368,
+                "start": 363
+              }
+            ],
+            "sourceText": "让工作进入",
+            "type": "text"
+          },
+          {
+            "id": "answer",
+            "maxChars": 3,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 475,
+                "start": 472
+              }
+            ],
+            "sourceText": "新阶段",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_x_macbook",
+            "required": true,
+            "sourceAsset": "assets/x_macbook.png",
+            "sourceHeight": 948,
+            "sourceWidth": 1400,
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 3.3,
+          "start": 0
+        },
+        "sourceBlockSha256": "d2ea48326061defb2ca4f0af18845c793a06c29fed48a74c371b468c3c440e68",
+        "source_scene_index": 0,
+        "title": "提问开场"
+      },
+      "code": "7c9010cac7a243b7e9584494f586e4399ab978ffa0bf172da1c035648e179b45",
+      "model": {
+        "end": 198,
+        "frameCount": 198,
+        "height": 1080,
+        "id": "s01",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u1p1",
+            "label": "01 — 开场",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "01 — 开场"
+          },
+          {
+            "inputPath": "context",
+            "key": "u1p2",
+            "label": "背景",
+            "maxLength": 8,
+            "slot": "context",
+            "type": "text",
+            "value": "AI 时代"
+          },
+          {
+            "inputPath": "question_a",
+            "key": "u1p3",
+            "label": "为什么",
+            "maxLength": 4,
+            "slot": "question_a",
+            "type": "text",
+            "value": "为什么"
+          },
+          {
+            "inputPath": "question_b",
+            "key": "u1p4",
+            "label": "一定要",
+            "maxLength": 4,
+            "slot": "question_b",
+            "type": "text",
+            "value": "一定要"
+          },
+          {
+            "inputPath": "change",
+            "key": "u1p5",
+            "label": "让工作进入",
+            "maxLength": 5,
+            "slot": "change",
+            "type": "text",
+            "value": "让工作进入"
+          },
+          {
+            "inputPath": "answer",
+            "key": "u1p6",
+            "label": "答案",
+            "maxLength": 3,
+            "slot": "answer",
+            "type": "text",
+            "value": "新阶段"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 3.3,
+          "start": 0
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    },
+    "s02": {
+      "bindings": {
+        "assets": [
+          "assets/x_crt.png",
+          "assets/p_crt_stress.png"
+        ],
+        "cues": [
+          {
+            "at": 3.6,
+            "id": "era",
+            "kind": "counter",
+            "lockFrames": 3
+          },
+          {
+            "at": 5.9,
+            "id": "old_device",
+            "kind": "object",
+            "lockFrames": 3
+          },
+          {
+            "at": 6.4,
+            "id": "warning",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 7.1,
+            "id": "popup_1",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 8.12,
+            "id": "popup_7",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 10.05,
+            "id": "skill_cards",
+            "kind": "state",
+            "lockFrames": 3
+          },
+          {
+            "at": 10.5,
+            "id": "progress",
+            "kind": "progress",
+            "lockFrames": 3
+          }
+        ],
+        "id": "s02",
+        "maxHoldFrames": 90,
+        "minFrames": 283,
+        "motionWindows": [
+          {
+            "anchorCue": "era",
+            "end": 4.8,
+            "id": "year_roll",
+            "start": 3.3
+          },
+          {
+            "anchorCue": "popup_1",
+            "end": 8.6,
+            "id": "crt_alert_swarm",
+            "start": 5.9
+          },
+          {
+            "anchorCue": "progress",
+            "end": 11.9,
+            "id": "skill_progress",
+            "start": 9.8
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "旧界面年份滚动、七个错误弹窗爆发，切换技能卡与进度条",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 148,
+                "start": 135
+              }
+            ],
+            "sourceText": "// 02 — 旧环境演示",
+            "type": "text"
+          },
+          {
+            "id": "era_label",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 314,
+                "start": 305
+              }
+            ],
+            "sourceText": "示意时间轴 · 从",
+            "type": "text"
+          },
+          {
+            "id": "popup_context",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1319,
+                "start": 1305
+              }
+            ],
+            "sourceText": "示意界面 · 通知与错误干扰",
+            "type": "text"
+          },
+          {
+            "id": "skill_label",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1453,
+                "start": 1446
+              }
+            ],
+            "sourceText": "被迫学会的技能",
+            "type": "text"
+          },
+          {
+            "id": "skill_a",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1687,
+                "start": 1685
+              }
+            ],
+            "sourceText": "杀毒",
+            "type": "text"
+          },
+          {
+            "id": "skill_b",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1878,
+                "start": 1874
+              }
+            ],
+            "sourceText": "重装系统",
+            "type": "text"
+          },
+          {
+            "id": "progress_label",
+            "maxChars": 20,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3200,
+                "start": 3192
+              }
+            ],
+            "sourceText": "正在重装系统… ",
+            "type": "text"
+          },
+          {
+            "id": "alert_1",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 611,
+                "start": 607
+              }
+            ],
+            "sourceText": "活动提示",
+            "type": "text"
+          },
+          {
+            "id": "alert_2",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 621,
+                "start": 615
+              }
+            ],
+            "sourceText": "点击查看示例",
+            "type": "text"
+          },
+          {
+            "id": "alert_3",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 629,
+                "start": 627
+              }
+            ],
+            "sourceText": "警告",
+            "type": "text"
+          },
+          {
+            "id": "alert_4",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 639,
+                "start": 633
+              }
+            ],
+            "sourceText": "发现多个错误",
+            "type": "text"
+          },
+          {
+            "id": "alert_5",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 649,
+                "start": 645
+              }
+            ],
+            "sourceText": "系统提示",
+            "type": "text"
+          },
+          {
+            "id": "alert_6",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 659,
+                "start": 653
+              }
+            ],
+            "sourceText": "任务运行缓慢",
+            "type": "text"
+          },
+          {
+            "id": "alert_7",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 669,
+                "start": 665
+              }
+            ],
+            "sourceText": "免费下载",
+            "type": "text"
+          },
+          {
+            "id": "alert_8",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 678,
+                "start": 673
+              }
+            ],
+            "sourceText": "高速下载器",
+            "type": "text"
+          },
+          {
+            "id": "alert_9",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 686,
+                "start": 684
+              }
+            ],
+            "sourceText": "错误",
+            "type": "text"
+          },
+          {
+            "id": "alert_10",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 697,
+                "start": 690
+              }
+            ],
+            "sourceText": "示例程序已停止",
+            "type": "text"
+          },
+          {
+            "id": "alert_11",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 707,
+                "start": 703
+              }
+            ],
+            "sourceText": "安全中心",
+            "type": "text"
+          },
+          {
+            "id": "alert_12",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 716,
+                "start": 711
+              }
+            ],
+            "sourceText": "立即修复！",
+            "type": "text"
+          },
+          {
+            "id": "alert_13",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 724,
+                "start": 722
+              }
+            ],
+            "sourceText": "提醒",
+            "type": "text"
+          },
+          {
+            "id": "alert_14",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 734,
+                "start": 728
+              }
+            ],
+            "sourceText": "请先检查设置",
+            "type": "text"
+          },
+          {
+            "id": "popup_button",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1050,
+                "start": 1048
+              }
+            ],
+            "sourceText": "确定",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_x_crt",
+            "required": true,
+            "sourceAsset": "assets/x_crt.png",
+            "sourceHeight": 1199,
+            "sourceWidth": 1298,
+            "type": "image"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_p_crt_stress",
+            "required": true,
+            "sourceAsset": "assets/p_crt_stress.png",
+            "sourceHeight": 1400,
+            "sourceWidth": 961,
+            "type": "image"
+          },
+          {
+            "binding": "s02.year_from",
+            "demoFallback": 2026,
+            "id": "year_from",
+            "max": 9999,
+            "min": 1000,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s02.year_to",
+            "demoFallback": 1995,
+            "id": "year_to",
+            "max": 9999,
+            "min": 1000,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s02.progress_final",
+            "demoFallback": 87,
+            "id": "progress_final",
+            "max": 100,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "source": {
+          "end": 11.9,
+          "start": 3.3
+        },
+        "sourceBlockSha256": "6cfc2f87c0bc592cd5628d275587128b4eec6e9e43fca9eb60bfd42fec395c96",
+        "source_scene_index": 1,
+        "title": "旧环境与错误"
+      },
+      "code": "f42c21f46cfb3c4102b90d493f2af8945ae5480717f81c987a05ef00ac738d1f",
+      "model": {
+        "end": 714,
+        "frameCount": 516,
+        "height": 1080,
+        "id": "s02",
+        "layout": "landscape",
+        "numbers": {
+          "s02.progress_final": 88,
+          "s02.year_from": 2027,
+          "s02.year_to": 1996
+        },
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u2p1",
+            "label": "02 — 旧环境演示",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "02 — 旧环境演示"
+          },
+          {
+            "inputPath": "era_label",
+            "key": "u2p2",
+            "label": "示意",
+            "maxLength": 14,
+            "slot": "era_label",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "popup_context",
+            "key": "u2p3",
+            "label": "示意",
+            "maxLength": 20,
+            "slot": "popup_context",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "skill_label",
+            "key": "u2p4",
+            "label": "被迫学会的技能",
+            "maxLength": 12,
+            "slot": "skill_label",
+            "type": "text",
+            "value": "被迫学会的技能"
+          },
+          {
+            "inputPath": "skill_a",
+            "key": "u2p5",
+            "label": "杀毒",
+            "maxLength": 8,
+            "slot": "skill_a",
+            "type": "text",
+            "value": "杀毒"
+          },
+          {
+            "inputPath": "skill_b",
+            "key": "u2p6",
+            "label": "重装系统",
+            "maxLength": 8,
+            "slot": "skill_b",
+            "type": "text",
+            "value": "重装系统"
+          },
+          {
+            "inputPath": "progress_label",
+            "key": "u2p7",
+            "label": "正在重装系统…",
+            "maxLength": 20,
+            "slot": "progress_label",
+            "type": "text",
+            "value": "正在重装系统…"
+          },
+          {
+            "inputPath": "alert_1",
+            "key": "u2p8",
+            "label": "活动提示",
+            "maxLength": 12,
+            "slot": "alert_1",
+            "type": "text",
+            "value": "活动提示"
+          },
+          {
+            "inputPath": "alert_2",
+            "key": "u2p9",
+            "label": "示意",
+            "maxLength": 16,
+            "slot": "alert_2",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "alert_3",
+            "key": "u2p10",
+            "label": "警告",
+            "maxLength": 8,
+            "slot": "alert_3",
+            "type": "text",
+            "value": "警告"
+          },
+          {
+            "inputPath": "alert_4",
+            "key": "u2p11",
+            "label": "发现多个错误",
+            "maxLength": 16,
+            "slot": "alert_4",
+            "type": "text",
+            "value": "发现多个错误"
+          },
+          {
+            "inputPath": "alert_5",
+            "key": "u2p12",
+            "label": "系统提示",
+            "maxLength": 8,
+            "slot": "alert_5",
+            "type": "text",
+            "value": "系统提示"
+          },
+          {
+            "inputPath": "alert_6",
+            "key": "u2p13",
+            "label": "任务运行缓慢",
+            "maxLength": 12,
+            "slot": "alert_6",
+            "type": "text",
+            "value": "任务运行缓慢"
+          },
+          {
+            "inputPath": "alert_7",
+            "key": "u2p14",
+            "label": "免费下载",
+            "maxLength": 8,
+            "slot": "alert_7",
+            "type": "text",
+            "value": "免费下载"
+          },
+          {
+            "inputPath": "alert_8",
+            "key": "u2p15",
+            "label": "高速下载器",
+            "maxLength": 12,
+            "slot": "alert_8",
+            "type": "text",
+            "value": "高速下载器"
+          },
+          {
+            "inputPath": "alert_9",
+            "key": "u2p16",
+            "label": "错误",
+            "maxLength": 8,
+            "slot": "alert_9",
+            "type": "text",
+            "value": "错误"
+          },
+          {
+            "inputPath": "alert_10",
+            "key": "u2p17",
+            "label": "示意",
+            "maxLength": 18,
+            "slot": "alert_10",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "alert_11",
+            "key": "u2p18",
+            "label": "安全中心",
+            "maxLength": 8,
+            "slot": "alert_11",
+            "type": "text",
+            "value": "安全中心"
+          },
+          {
+            "inputPath": "alert_12",
+            "key": "u2p19",
+            "label": "立即修复！",
+            "maxLength": 12,
+            "slot": "alert_12",
+            "type": "text",
+            "value": "立即修复！"
+          },
+          {
+            "inputPath": "alert_13",
+            "key": "u2p20",
+            "label": "提醒",
+            "maxLength": 8,
+            "slot": "alert_13",
+            "type": "text",
+            "value": "提醒"
+          },
+          {
+            "inputPath": "alert_14",
+            "key": "u2p21",
+            "label": "请先检查设置",
+            "maxLength": 12,
+            "slot": "alert_14",
+            "type": "text",
+            "value": "请先检查设置"
+          },
+          {
+            "inputPath": "popup_button",
+            "key": "u2p22",
+            "label": "确定",
+            "maxLength": 8,
+            "slot": "popup_button",
+            "type": "text",
+            "value": "确定"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 11.9,
+          "start": 3.3
+        },
+        "start": 198,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 1
+    },
+    "s03": {
+      "bindings": {
+        "assets": [],
+        "cues": [
+          {
+            "at": 12.05,
+            "id": "group_1",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 12.45,
+            "id": "group_2",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 12.85,
+            "id": "group_3",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 14.27,
+            "id": "shared_pain",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 15.9,
+            "id": "pain_1",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 16.97,
+            "id": "pain_2",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 17.87,
+            "id": "pain_3",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 18.77,
+            "id": "lost_time",
+            "kind": "counter",
+            "lockFrames": 3
+          }
+        ],
+        "id": "s03",
+        "maxHoldFrames": 90,
+        "minFrames": 289,
+        "motionWindows": [
+          {
+            "anchorCue": "group_1",
+            "end": 13.4,
+            "id": "generation_words",
+            "start": 11.9
+          },
+          {
+            "anchorCue": "shared_pain",
+            "end": 15.0,
+            "id": "shared_claim",
+            "start": 14.27
+          },
+          {
+            "anchorCue": "pain_1",
+            "end": 20.4,
+            "id": "pain_chain_and_counters",
+            "start": 15.9
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "群体记忆逐词进入，三张痛点卡与两组计数器连锁推进",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 153,
+                "start": 141
+              }
+            ],
+            "sourceText": "// 03 — 共同记忆",
+            "type": "text"
+          },
+          {
+            "id": "group_a",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 234,
+                "start": 229
+              }
+            ],
+            "sourceText": "00 后，",
+            "type": "text"
+          },
+          {
+            "id": "group_b",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 260,
+                "start": 255
+              }
+            ],
+            "sourceText": "90 后，",
+            "type": "text"
+          },
+          {
+            "id": "group_c",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 286,
+                "start": 281
+              }
+            ],
+            "sourceText": "80 后，",
+            "type": "text"
+          },
+          {
+            "id": "shared",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 391,
+                "start": 382
+              }
+            ],
+            "sourceText": "很多人都感受过——",
+            "type": "text"
+          },
+          {
+            "id": "pain_a_label",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 563,
+                "start": 559
+              }
+            ],
+            "sourceText": "资源空间",
+            "type": "text"
+          },
+          {
+            "id": "pain_a",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1028,
+                "start": 1024
+              }
+            ],
+            "sourceText": "空间已满",
+            "type": "text"
+          },
+          {
+            "id": "pain_b_label",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1235,
+                "start": 1221
+              }
+            ],
+            "sourceText": "项目文件_final.doc",
+            "type": "text"
+          },
+          {
+            "id": "pain_b",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1356,
+                "start": 1352
+              }
+            ],
+            "sourceText": "文件崩溃",
+            "type": "text"
+          },
+          {
+            "id": "pain_b_state",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1462,
+                "start": 1457
+              }
+            ],
+            "sourceText": "（未响应）",
+            "type": "text"
+          },
+          {
+            "id": "pain_c",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1647,
+                "start": 1643
+              }
+            ],
+            "sourceText": "重装系统",
+            "type": "text"
+          },
+          {
+            "id": "lost_label",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2093,
+                "start": 2087
+              }
+            ],
+            "sourceText": "浪费掉的时间",
+            "type": "text"
+          },
+          {
+            "id": "lost_unit",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2242,
+                "start": 2239
+              }
+            ],
+            "sourceText": "小时+",
+            "type": "text"
+          },
+          {
+            "id": "count_unit",
+            "maxChars": 4,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1873,
+                "start": 1872
+              }
+            ],
+            "sourceText": "次",
+            "type": "text"
+          },
+          {
+            "binding": "s03.disk_percent",
+            "demoFallback": 99.6,
+            "id": "disk_percent",
+            "max": 100,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s03.restart_total",
+            "demoFallback": 12,
+            "id": "restart_total",
+            "max": 99,
+            "min": 1,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s03.wasted_hours",
+            "demoFallback": 1000,
+            "id": "wasted_hours",
+            "max": 1000000000,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "source": {
+          "end": 20.67,
+          "start": 11.9
+        },
+        "sourceBlockSha256": "48b45ae1ab5f750e9556870b70ba95cae632bd85d9e8926302447b915548127d",
+        "source_scene_index": 2,
+        "title": "痛点计数"
+      },
+      "code": "0deefbc2a6261a4768b2bc178bb536526e8286d29ed701fcf5470b96134144c0",
+      "model": {
+        "end": 1240,
+        "frameCount": 526,
+        "height": 1080,
+        "id": "s03",
+        "layout": "landscape",
+        "numbers": {
+          "s03.disk_percent": 100.6,
+          "s03.restart_total": 13,
+          "s03.wasted_hours": 1001
+        },
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u3p1",
+            "label": "03 — 共同记忆",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "03 — 共同记忆"
+          },
+          {
+            "inputPath": "group_a",
+            "key": "u3p2",
+            "label": "示意",
+            "maxLength": 8,
+            "slot": "group_a",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "group_b",
+            "key": "u3p3",
+            "label": "示意",
+            "maxLength": 8,
+            "slot": "group_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "group_c",
+            "key": "u3p4",
+            "label": "示意",
+            "maxLength": 8,
+            "slot": "group_c",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "shared",
+            "key": "u3p5",
+            "label": "很多人都感受过——",
+            "maxLength": 18,
+            "slot": "shared",
+            "type": "text",
+            "value": "很多人都感受过——"
+          },
+          {
+            "inputPath": "pain_a_label",
+            "key": "u3p6",
+            "label": "资源空间",
+            "maxLength": 18,
+            "slot": "pain_a_label",
+            "type": "text",
+            "value": "资源空间"
+          },
+          {
+            "inputPath": "pain_a",
+            "key": "u3p7",
+            "label": "空间已满",
+            "maxLength": 10,
+            "slot": "pain_a",
+            "type": "text",
+            "value": "空间已满"
+          },
+          {
+            "inputPath": "pain_b_label",
+            "key": "u3p8",
+            "label": "示意",
+            "maxLength": 30,
+            "slot": "pain_b_label",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "pain_b",
+            "key": "u3p9",
+            "label": "文件崩溃",
+            "maxLength": 12,
+            "slot": "pain_b",
+            "type": "text",
+            "value": "文件崩溃"
+          },
+          {
+            "inputPath": "pain_b_state",
+            "key": "u3p10",
+            "label": "（未响应）",
+            "maxLength": 14,
+            "slot": "pain_b_state",
+            "type": "text",
+            "value": "（未响应）"
+          },
+          {
+            "inputPath": "pain_c",
+            "key": "u3p11",
+            "label": "重装系统",
+            "maxLength": 12,
+            "slot": "pain_c",
+            "type": "text",
+            "value": "重装系统"
+          },
+          {
+            "inputPath": "lost_label",
+            "key": "u3p12",
+            "label": "浪费掉的时间",
+            "maxLength": 16,
+            "slot": "lost_label",
+            "type": "text",
+            "value": "浪费掉的时间"
+          },
+          {
+            "inputPath": "lost_unit",
+            "key": "u3p13",
+            "label": "小时+",
+            "maxLength": 8,
+            "slot": "lost_unit",
+            "type": "text",
+            "value": "小时+"
+          },
+          {
+            "inputPath": "count_unit",
+            "key": "u3p14",
+            "label": "次",
+            "maxLength": 4,
+            "slot": "count_unit",
+            "type": "text",
+            "value": "次"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 20.67,
+          "start": 11.9
+        },
+        "start": 714,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 2
+    },
+    "s04": {
+      "bindings": {
+        "assets": [
+          "assets/x_macbook.png",
+          "assets/b_fly.png"
+        ],
+        "cues": [
+          {
+            "at": 20.8,
+            "id": "new_world",
+            "kind": "write",
+            "lockFrames": 3
+          },
+          {
+            "at": 21.4,
+            "id": "migration_intro",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 23.8,
+            "id": "continuity",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 24.0,
+            "id": "devices",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 24.3,
+            "id": "account_move",
+            "kind": "motion",
+            "lockFrames": 3
+          },
+          {
+            "at": 25.8,
+            "id": "preserved",
+            "kind": "impact",
+            "lockFrames": 6
+          },
+          {
+            "at": 26.6,
+            "id": "migration_tag",
+            "kind": "card",
+            "lockFrames": 3
+          }
+        ],
+        "id": "s04",
+        "maxHoldFrames": 90,
+        "minFrames": 254,
+        "motionWindows": [
+          {
+            "anchorCue": "new_world",
+            "end": 22.3,
+            "id": "handwritten_entry",
+            "start": 20.67
+          },
+          {
+            "anchorCue": "account_move",
+            "end": 27.5,
+            "id": "four_device_migration",
+            "start": 23.6
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "手写问候、四代设备迁移时间线，账号卡跳跃与飞行动物",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 149,
+                "start": 135
+              }
+            ],
+            "sourceText": "// 04 — 迁移到新环境",
+            "type": "text"
+          },
+          {
+            "id": "greeting",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 330,
+                "start": 325
+              }
+            ],
+            "sourceText": "hello",
+            "type": "text"
+          },
+          {
+            "id": "intro",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 499,
+                "start": 486
+              }
+            ],
+            "sourceText": "示意流程 · 账号资料迁移",
+            "type": "text"
+          },
+          {
+            "id": "stage_1",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 675,
+                "start": 671
+              }
+            ],
+            "sourceText": "阶段 1",
+            "type": "text"
+          },
+          {
+            "id": "stage_2",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 693,
+                "start": 689
+              }
+            ],
+            "sourceText": "阶段 2",
+            "type": "text"
+          },
+          {
+            "id": "stage_3",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 711,
+                "start": 707
+              }
+            ],
+            "sourceText": "阶段 3",
+            "type": "text"
+          },
+          {
+            "id": "stage_4",
+            "maxChars": 10,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 729,
+                "start": 725
+              }
+            ],
+            "sourceText": "阶段 4",
+            "type": "text"
+          },
+          {
+            "id": "device_1",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 683,
+                "start": 679
+              }
+            ],
+            "sourceText": "设备 A",
+            "type": "text"
+          },
+          {
+            "id": "device_2",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 701,
+                "start": 697
+              }
+            ],
+            "sourceText": "设备 B",
+            "type": "text"
+          },
+          {
+            "id": "device_3",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 719,
+                "start": 715
+              }
+            ],
+            "sourceText": "设备 C",
+            "type": "text"
+          },
+          {
+            "id": "device_4",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 737,
+                "start": 733
+              }
+            ],
+            "sourceText": "设备 D",
+            "type": "text"
+          },
+          {
+            "id": "account_label",
+            "maxChars": 14,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1624,
+                "start": 1618
+              }
+            ],
+            "sourceText": "示例账户资料",
+            "type": "text"
+          },
+          {
+            "id": "account_title",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1700,
+                "start": 1689
+              }
+            ],
+            "sourceText": "示例账户 · 起点 →",
+            "type": "text"
+          },
+          {
+            "id": "account_items",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1792,
+                "start": 1780
+              }
+            ],
+            "sourceText": "照片 · 设置 · 软件",
+            "type": "text"
+          },
+          {
+            "id": "continuity",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1875,
+                "start": 1867
+              }
+            ],
+            "sourceText": "已有的用户资料，",
+            "type": "text"
+          },
+          {
+            "id": "now",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1942,
+                "start": 1940
+              }
+            ],
+            "sourceText": "至今",
+            "type": "text"
+          },
+          {
+            "id": "result",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1985,
+                "start": 1980
+              }
+            ],
+            "sourceText": "完整保存。",
+            "type": "text"
+          },
+          {
+            "id": "migration_tag",
+            "maxChars": 26,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2135,
+                "start": 2120
+              }
+            ],
+            "sourceText": "示意动作 · 资料迁移到新设备",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_x_macbook",
+            "required": true,
+            "sourceAsset": "assets/x_macbook.png",
+            "sourceHeight": 948,
+            "sourceWidth": 1400,
+            "type": "image"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_b_fly",
+            "required": true,
+            "sourceAsset": "assets/b_fly.png",
+            "sourceHeight": 1250,
+            "sourceWidth": 1254,
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 28.37,
+          "start": 20.67
+        },
+        "sourceBlockSha256": "a96010aa44a82aa702c9b8d842023ebefa277834a930af887e6c9da6fc90f15f",
+        "source_scene_index": 3,
+        "title": "迁移时间线"
+      },
+      "code": "22362a7a95d3a5e3b41f3896c06fcfa9e6e76d560018039dfb1c9f19b73b3aba",
+      "model": {
+        "end": 1702,
+        "frameCount": 462,
+        "height": 1080,
+        "id": "s04",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u4p1",
+            "label": "04 — 迁移到新环境",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "04 — 迁移到新环境"
+          },
+          {
+            "inputPath": "greeting",
+            "key": "u4p2",
+            "label": "hello",
+            "maxLength": 12,
+            "slot": "greeting",
+            "type": "text",
+            "value": "hello"
+          },
+          {
+            "inputPath": "intro",
+            "key": "u4p3",
+            "label": "示意",
+            "maxLength": 24,
+            "slot": "intro",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "stage_1",
+            "key": "u4p4",
+            "label": "示意",
+            "maxLength": 10,
+            "slot": "stage_1",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "stage_2",
+            "key": "u4p5",
+            "label": "示意",
+            "maxLength": 10,
+            "slot": "stage_2",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "stage_3",
+            "key": "u4p6",
+            "label": "示意",
+            "maxLength": 10,
+            "slot": "stage_3",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "stage_4",
+            "key": "u4p7",
+            "label": "示意",
+            "maxLength": 10,
+            "slot": "stage_4",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "device_1",
+            "key": "u4p8",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "device_1",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "device_2",
+            "key": "u4p9",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "device_2",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "device_3",
+            "key": "u4p10",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "device_3",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "device_4",
+            "key": "u4p11",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "device_4",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "account_label",
+            "key": "u4p12",
+            "label": "示意",
+            "maxLength": 14,
+            "slot": "account_label",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "account_title",
+            "key": "u4p13",
+            "label": "示意",
+            "maxLength": 20,
+            "slot": "account_title",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "account_items",
+            "key": "u4p14",
+            "label": "照片 · 设置 · 软件",
+            "maxLength": 24,
+            "slot": "account_items",
+            "type": "text",
+            "value": "照片 · 设置 · 软件"
+          },
+          {
+            "inputPath": "continuity",
+            "key": "u4p15",
+            "label": "已有的用户资料，",
+            "maxLength": 20,
+            "slot": "continuity",
+            "type": "text",
+            "value": "已有的用户资料，"
+          },
+          {
+            "inputPath": "now",
+            "key": "u4p16",
+            "label": "至今",
+            "maxLength": 8,
+            "slot": "now",
+            "type": "text",
+            "value": "至今"
+          },
+          {
+            "inputPath": "result",
+            "key": "u4p17",
+            "label": "结果",
+            "maxLength": 12,
+            "slot": "result",
+            "type": "text",
+            "value": "完整保存。"
+          },
+          {
+            "inputPath": "migration_tag",
+            "key": "u4p18",
+            "label": "示意",
+            "maxLength": 26,
+            "slot": "migration_tag",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 28.37,
+          "start": 20.67
+        },
+        "start": 1240,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 3
+    },
+    "s05": {
+      "bindings": {
+        "assets": [],
+        "cues": [
+          {
+            "at": 28.5,
+            "id": "notifications",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 28.45,
+            "id": "claim",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 29.8,
+            "id": "focus",
+            "kind": "impact",
+            "lockFrames": 6
+          },
+          {
+            "at": 30.3,
+            "id": "focus_on",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 31.4,
+            "id": "people",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 32.9,
+            "id": "apps",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 34.6,
+            "id": "blue_transition",
+            "kind": "mask",
+            "lockFrames": 3
+          },
+          {
+            "at": 34.97,
+            "id": "setup",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 36.1,
+            "id": "answer",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s05",
+        "maxHoldFrames": 90,
+        "minFrames": 278,
+        "motionWindows": [
+          {
+            "anchorCue": "focus",
+            "end": 30.7,
+            "id": "notification_orbit_dissolve",
+            "start": 28.37
+          },
+          {
+            "anchorCue": "apps",
+            "end": 34.55,
+            "id": "six_roles_and_app_dock",
+            "start": 31.27
+          },
+          {
+            "anchorCue": "answer",
+            "end": 36.8,
+            "id": "circular_attention_reveal",
+            "start": 34.6
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "通知围绕真人卡并溶解，六张身份卡与应用坞跳动，圆形蓝屏转折",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 151,
+                "start": 141
+              }
+            ],
+            "sourceText": "// 05 — 专注",
+            "type": "text"
+          },
+          {
+            "id": "notification_1",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 237,
+                "start": 228
+              }
+            ],
+            "sourceText": "有 12 条新通知",
+            "type": "text"
+          },
+          {
+            "id": "notification_2",
+            "maxChars": 22,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 268,
+                "start": 259
+              }
+            ],
+            "sourceText": "需要重启以安装更新",
+            "type": "text"
+          },
+          {
+            "id": "notification_3",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 296,
+                "start": 290
+              }
+            ],
+            "sourceText": "磁盘空间不足",
+            "type": "text"
+          },
+          {
+            "id": "notification_4",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 322,
+                "start": 318
+              }
+            ],
+            "sourceText": "弹窗广告",
+            "type": "text"
+          },
+          {
+            "id": "notification_5",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 352,
+                "start": 345
+              }
+            ],
+            "sourceText": "驱动程序已过期",
+            "type": "text"
+          },
+          {
+            "id": "notification_6",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 381,
+                "start": 375
+              }
+            ],
+            "sourceText": "安全软件拦截",
+            "type": "text"
+          },
+          {
+            "id": "claim",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 588,
+                "start": 581
+              }
+            ],
+            "sourceText": "理想工作环境：",
+            "type": "text"
+          },
+          {
+            "id": "setup_a",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 686,
+                "start": 684
+              }
+            ],
+            "sourceText": "让你",
+            "type": "text"
+          },
+          {
+            "id": "focus_word",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 726,
+                "start": 724
+              }
+            ],
+            "sourceText": "专注",
+            "type": "text"
+          },
+          {
+            "id": "setup_b",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 766,
+                "start": 763
+              }
+            ],
+            "sourceText": "工作。",
+            "type": "text"
+          },
+          {
+            "id": "focus_on",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 908,
+                "start": 898
+              }
+            ],
+            "sourceText": "专注模式 · 已开启",
+            "type": "text"
+          },
+          {
+            "id": "people_line",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1510,
+                "start": 1500
+              }
+            ],
+            "sourceText": "博主大牛、商业大佬，",
+            "type": "text"
+          },
+          {
+            "id": "focus_phrase",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1581,
+                "start": 1577
+              }
+            ],
+            "sourceText": "让注意力",
+            "type": "text"
+          },
+          {
+            "id": "focus_result",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1640,
+                "start": 1637
+              }
+            ],
+            "sourceText": "专注。",
+            "type": "text"
+          },
+          {
+            "id": "role_1",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 963,
+                "start": 959
+              }
+            ],
+            "sourceText": "科技博主",
+            "type": "text"
+          },
+          {
+            "id": "role_2",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 970,
+                "start": 967
+              }
+            ],
+            "sourceText": "程序员",
+            "type": "text"
+          },
+          {
+            "id": "role_3",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 977,
+                "start": 974
+              }
+            ],
+            "sourceText": "设计师",
+            "type": "text"
+          },
+          {
+            "id": "role_4",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 984,
+                "start": 981
+              }
+            ],
+            "sourceText": "创业者",
+            "type": "text"
+          },
+          {
+            "id": "role_5",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 991,
+                "start": 988
+              }
+            ],
+            "sourceText": "投资人",
+            "type": "text"
+          },
+          {
+            "id": "role_6",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 998,
+                "start": 995
+              }
+            ],
+            "sourceText": "剪辑师",
+            "type": "text"
+          },
+          {
+            "id": "app_1",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1739,
+                "start": 1726
+              }
+            ],
+            "sourceText": "Final Cut Pro",
+            "type": "text"
+          },
+          {
+            "id": "app_2",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1778,
+                "start": 1769
+              }
+            ],
+            "sourceText": "Logic Pro",
+            "type": "text"
+          },
+          {
+            "id": "app_3",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1813,
+                "start": 1808
+              }
+            ],
+            "sourceText": "Xcode",
+            "type": "text"
+          },
+          {
+            "id": "app_4",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1850,
+                "start": 1844
+              }
+            ],
+            "sourceText": "Motion",
+            "type": "text"
+          },
+          {
+            "id": "app_5",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1887,
+                "start": 1880
+              }
+            ],
+            "sourceText": "Keynote",
+            "type": "text"
+          },
+          {
+            "id": "dock_label",
+            "maxChars": 30,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2507,
+                "start": 2491
+              }
+            ],
+            "sourceText": "示例软件生态 · 按实际项目替换",
+            "type": "text"
+          },
+          {
+            "id": "setup_c",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2687,
+                "start": 2681
+              }
+            ],
+            "sourceText": "他们最清楚：",
+            "type": "text"
+          },
+          {
+            "id": "setup_d",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2791,
+                "start": 2787
+              }
+            ],
+            "sourceText": "最贵的是",
+            "type": "text"
+          },
+          {
+            "id": "answer",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2992,
+                "start": 2989
+              }
+            ],
+            "sourceText": "注意力",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 36.8,
+          "start": 28.37
+        },
+        "sourceBlockSha256": "279ea5965a0a5e8b01ea5438f5f54f1f8e72d8de4c1ecabfee7efd7646b6d9b1",
+        "source_scene_index": 4,
+        "title": "注意力转折"
+      },
+      "code": "2fb7333c9580cbb696bb2e0b2f9b2879ff1031c44b0ecb6d2fc08c16ca61c478",
+      "model": {
+        "end": 2208,
+        "frameCount": 506,
+        "height": 1080,
+        "id": "s05",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u5p1",
+            "label": "05 — 专注",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "05 — 专注"
+          },
+          {
+            "inputPath": "notification_1",
+            "key": "u5p2",
+            "label": "示意",
+            "maxLength": 20,
+            "slot": "notification_1",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "notification_2",
+            "key": "u5p3",
+            "label": "需要重启以安装更新",
+            "maxLength": 22,
+            "slot": "notification_2",
+            "type": "text",
+            "value": "需要重启以安装更新"
+          },
+          {
+            "inputPath": "notification_3",
+            "key": "u5p4",
+            "label": "磁盘空间不足",
+            "maxLength": 16,
+            "slot": "notification_3",
+            "type": "text",
+            "value": "磁盘空间不足"
+          },
+          {
+            "inputPath": "notification_4",
+            "key": "u5p5",
+            "label": "弹窗广告",
+            "maxLength": 16,
+            "slot": "notification_4",
+            "type": "text",
+            "value": "弹窗广告"
+          },
+          {
+            "inputPath": "notification_5",
+            "key": "u5p6",
+            "label": "驱动程序已过期",
+            "maxLength": 18,
+            "slot": "notification_5",
+            "type": "text",
+            "value": "驱动程序已过期"
+          },
+          {
+            "inputPath": "notification_6",
+            "key": "u5p7",
+            "label": "安全软件拦截",
+            "maxLength": 18,
+            "slot": "notification_6",
+            "type": "text",
+            "value": "安全软件拦截"
+          },
+          {
+            "inputPath": "claim",
+            "key": "u5p8",
+            "label": "主张",
+            "maxLength": 18,
+            "slot": "claim",
+            "type": "text",
+            "value": "理想工作环境："
+          },
+          {
+            "inputPath": "setup_a",
+            "key": "u5p9",
+            "label": "让你",
+            "maxLength": 8,
+            "slot": "setup_a",
+            "type": "text",
+            "value": "让你"
+          },
+          {
+            "inputPath": "focus_word",
+            "key": "u5p10",
+            "label": "专注",
+            "maxLength": 8,
+            "slot": "focus_word",
+            "type": "text",
+            "value": "专注"
+          },
+          {
+            "inputPath": "setup_b",
+            "key": "u5p11",
+            "label": "工作。",
+            "maxLength": 10,
+            "slot": "setup_b",
+            "type": "text",
+            "value": "工作。"
+          },
+          {
+            "inputPath": "focus_on",
+            "key": "u5p12",
+            "label": "专注模式 · 已开启",
+            "maxLength": 20,
+            "slot": "focus_on",
+            "type": "text",
+            "value": "专注模式 · 已开启"
+          },
+          {
+            "inputPath": "people_line",
+            "key": "u5p13",
+            "label": "博主大牛、商业大佬，",
+            "maxLength": 20,
+            "slot": "people_line",
+            "type": "text",
+            "value": "博主大牛、商业大佬，"
+          },
+          {
+            "inputPath": "focus_phrase",
+            "key": "u5p14",
+            "label": "让注意力",
+            "maxLength": 12,
+            "slot": "focus_phrase",
+            "type": "text",
+            "value": "让注意力"
+          },
+          {
+            "inputPath": "focus_result",
+            "key": "u5p15",
+            "label": "专注。",
+            "maxLength": 10,
+            "slot": "focus_result",
+            "type": "text",
+            "value": "专注。"
+          },
+          {
+            "inputPath": "role_1",
+            "key": "u5p16",
+            "label": "科技博主",
+            "maxLength": 12,
+            "slot": "role_1",
+            "type": "text",
+            "value": "科技博主"
+          },
+          {
+            "inputPath": "role_2",
+            "key": "u5p17",
+            "label": "程序员",
+            "maxLength": 12,
+            "slot": "role_2",
+            "type": "text",
+            "value": "程序员"
+          },
+          {
+            "inputPath": "role_3",
+            "key": "u5p18",
+            "label": "设计师",
+            "maxLength": 12,
+            "slot": "role_3",
+            "type": "text",
+            "value": "设计师"
+          },
+          {
+            "inputPath": "role_4",
+            "key": "u5p19",
+            "label": "创业者",
+            "maxLength": 12,
+            "slot": "role_4",
+            "type": "text",
+            "value": "创业者"
+          },
+          {
+            "inputPath": "role_5",
+            "key": "u5p20",
+            "label": "投资人",
+            "maxLength": 12,
+            "slot": "role_5",
+            "type": "text",
+            "value": "投资人"
+          },
+          {
+            "inputPath": "role_6",
+            "key": "u5p21",
+            "label": "剪辑师",
+            "maxLength": 12,
+            "slot": "role_6",
+            "type": "text",
+            "value": "剪辑师"
+          },
+          {
+            "inputPath": "app_1",
+            "key": "u5p22",
+            "label": "Final Cut Pro",
+            "maxLength": 18,
+            "slot": "app_1",
+            "type": "text",
+            "value": "Final Cut Pro"
+          },
+          {
+            "inputPath": "app_2",
+            "key": "u5p23",
+            "label": "Logic Pro",
+            "maxLength": 18,
+            "slot": "app_2",
+            "type": "text",
+            "value": "Logic Pro"
+          },
+          {
+            "inputPath": "app_3",
+            "key": "u5p24",
+            "label": "Xcode",
+            "maxLength": 12,
+            "slot": "app_3",
+            "type": "text",
+            "value": "Xcode"
+          },
+          {
+            "inputPath": "app_4",
+            "key": "u5p25",
+            "label": "Motion",
+            "maxLength": 12,
+            "slot": "app_4",
+            "type": "text",
+            "value": "Motion"
+          },
+          {
+            "inputPath": "app_5",
+            "key": "u5p26",
+            "label": "Keynote",
+            "maxLength": 12,
+            "slot": "app_5",
+            "type": "text",
+            "value": "Keynote"
+          },
+          {
+            "inputPath": "dock_label",
+            "key": "u5p27",
+            "label": "示意",
+            "maxLength": 30,
+            "slot": "dock_label",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "setup_c",
+            "key": "u5p28",
+            "label": "他们最清楚：",
+            "maxLength": 16,
+            "slot": "setup_c",
+            "type": "text",
+            "value": "他们最清楚："
+          },
+          {
+            "inputPath": "setup_d",
+            "key": "u5p29",
+            "label": "最贵的是",
+            "maxLength": 12,
+            "slot": "setup_d",
+            "type": "text",
+            "value": "最贵的是"
+          },
+          {
+            "inputPath": "answer",
+            "key": "u5p30",
+            "label": "答案",
+            "maxLength": 8,
+            "slot": "answer",
+            "type": "text",
+            "value": "注意力"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 36.8,
+          "start": 28.37
+        },
+        "start": 1702,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 4
+    },
+    "s06": {
+      "bindings": {
+        "assets": [],
+        "cues": [
+          {
+            "at": 36.85,
+            "id": "thesis",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 37.85,
+            "id": "operator",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 37.9,
+            "id": "center",
+            "kind": "face",
+            "lockFrames": 3
+          },
+          {
+            "at": 38.3,
+            "id": "agents",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 40.45,
+            "id": "tool",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 41.1,
+            "id": "hub",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 42.2,
+            "id": "powerdown",
+            "kind": "state",
+            "lockFrames": 3
+          },
+          {
+            "at": 42.35,
+            "id": "stop",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s06",
+        "maxHoldFrames": 90,
+        "minFrames": 255,
+        "motionWindows": [
+          {
+            "anchorCue": "powerdown",
+            "end": 44.53,
+            "id": "continuous_agent_network_and_shutdown",
+            "start": 36.8
+          }
+        ],
+        "requireMotionWindows": true,
+        "requiresFaceTracking": true,
+        "role": "中心人物联通六个任务节点，数据包沿曲线流动，停机时整网灰化",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 149,
+                "start": 138
+              }
+            ],
+            "sourceText": "// 06 — 指挥部",
+            "type": "text"
+          },
+          {
+            "id": "center_label",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 207,
+                "start": 203
+              }
+            ],
+            "sourceText": "// 你",
+            "type": "text"
+          },
+          {
+            "id": "role_1",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 319,
+                "start": 316
+              }
+            ],
+            "sourceText": "写代码",
+            "type": "text"
+          },
+          {
+            "id": "role_2",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 339,
+                "start": 336
+              }
+            ],
+            "sourceText": "做设计",
+            "type": "text"
+          },
+          {
+            "id": "role_3",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 359,
+                "start": 356
+              }
+            ],
+            "sourceText": "写文案",
+            "type": "text"
+          },
+          {
+            "id": "role_4",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 379,
+                "start": 376
+              }
+            ],
+            "sourceText": "做调研",
+            "type": "text"
+          },
+          {
+            "id": "role_5",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 399,
+                "start": 396
+              }
+            ],
+            "sourceText": "剪视频",
+            "type": "text"
+          },
+          {
+            "id": "role_6",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 419,
+                "start": 416
+              }
+            ],
+            "sourceText": "跑数据",
+            "type": "text"
+          },
+          {
+            "id": "thesis",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1787,
+                "start": 1776
+              }
+            ],
+            "sourceText": "AI 时代，更是这样。",
+            "type": "text"
+          },
+          {
+            "id": "operator",
+            "maxChars": 26,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1891,
+                "start": 1878
+              }
+            ],
+            "sourceText": "你，指挥一群 AI 干活。",
+            "type": "text"
+          },
+          {
+            "id": "tool",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1989,
+                "start": 1982
+              }
+            ],
+            "sourceText": "电脑，就是你的",
+            "type": "text"
+          },
+          {
+            "id": "hub",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2042,
+                "start": 2038
+              }
+            ],
+            "sourceText": "指挥部。",
+            "type": "text"
+          },
+          {
+            "id": "stop_a",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2243,
+                "start": 2239
+              }
+            ],
+            "sourceText": "你一停，",
+            "type": "text"
+          },
+          {
+            "id": "stop_b",
+            "maxChars": 26,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2322,
+                "start": 2307
+              }
+            ],
+            "sourceText": "整支 AI 队伍都得停下来等你",
+            "type": "text"
+          },
+          {
+            "id": "waiting",
+            "maxChars": 12,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3802,
+                "start": 3799
+              }
+            ],
+            "sourceText": "等待中",
+            "type": "text"
+          },
+          {
+            "id": "done",
+            "maxChars": 10,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3860,
+                "start": 3856
+              }
+            ],
+            "sourceText": "✓ 完成",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 44.53,
+          "start": 36.8
+        },
+        "sourceBlockSha256": "e6630e5da3ed7b90be285e2c9d5a528a0eb191311b00ec33eef7177061238b6c",
+        "source_scene_index": 5,
+        "title": "指挥网络"
+      },
+      "code": "8be8dd02b47d1c2591004260d8e1936d8fe43124e4ca55a08f0843c13a9ba2fb",
+      "model": {
+        "end": 2672,
+        "frameCount": 464,
+        "height": 1080,
+        "id": "s06",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u6p1",
+            "label": "06 — 指挥部",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "06 — 指挥部"
+          },
+          {
+            "inputPath": "center_label",
+            "key": "u6p2",
+            "label": "你",
+            "maxLength": 10,
+            "slot": "center_label",
+            "type": "text",
+            "value": "你"
+          },
+          {
+            "inputPath": "role_1",
+            "key": "u6p3",
+            "label": "写代码",
+            "maxLength": 12,
+            "slot": "role_1",
+            "type": "text",
+            "value": "写代码"
+          },
+          {
+            "inputPath": "role_2",
+            "key": "u6p4",
+            "label": "做设计",
+            "maxLength": 12,
+            "slot": "role_2",
+            "type": "text",
+            "value": "做设计"
+          },
+          {
+            "inputPath": "role_3",
+            "key": "u6p5",
+            "label": "写文案",
+            "maxLength": 12,
+            "slot": "role_3",
+            "type": "text",
+            "value": "写文案"
+          },
+          {
+            "inputPath": "role_4",
+            "key": "u6p6",
+            "label": "做调研",
+            "maxLength": 12,
+            "slot": "role_4",
+            "type": "text",
+            "value": "做调研"
+          },
+          {
+            "inputPath": "role_5",
+            "key": "u6p7",
+            "label": "剪视频",
+            "maxLength": 12,
+            "slot": "role_5",
+            "type": "text",
+            "value": "剪视频"
+          },
+          {
+            "inputPath": "role_6",
+            "key": "u6p8",
+            "label": "跑数据",
+            "maxLength": 12,
+            "slot": "role_6",
+            "type": "text",
+            "value": "跑数据"
+          },
+          {
+            "inputPath": "thesis",
+            "key": "u6p9",
+            "label": "AI 时代，更是这样。",
+            "maxLength": 24,
+            "slot": "thesis",
+            "type": "text",
+            "value": "AI 时代，更是这样。"
+          },
+          {
+            "inputPath": "operator",
+            "key": "u6p10",
+            "label": "你，指挥一群 AI 干活。",
+            "maxLength": 26,
+            "slot": "operator",
+            "type": "text",
+            "value": "你，指挥一群 AI 干活。"
+          },
+          {
+            "inputPath": "tool",
+            "key": "u6p11",
+            "label": "电脑，就是你的",
+            "maxLength": 20,
+            "slot": "tool",
+            "type": "text",
+            "value": "电脑，就是你的"
+          },
+          {
+            "inputPath": "hub",
+            "key": "u6p12",
+            "label": "指挥部。",
+            "maxLength": 10,
+            "slot": "hub",
+            "type": "text",
+            "value": "指挥部。"
+          },
+          {
+            "inputPath": "stop_a",
+            "key": "u6p13",
+            "label": "你一停，",
+            "maxLength": 12,
+            "slot": "stop_a",
+            "type": "text",
+            "value": "你一停，"
+          },
+          {
+            "inputPath": "stop_b",
+            "key": "u6p14",
+            "label": "整支 AI 队伍都得停下来等你",
+            "maxLength": 26,
+            "slot": "stop_b",
+            "type": "text",
+            "value": "整支 AI 队伍都得停下来等你"
+          },
+          {
+            "inputPath": "waiting",
+            "key": "u6p15",
+            "label": "等待中",
+            "maxLength": 12,
+            "slot": "waiting",
+            "type": "text",
+            "value": "等待中"
+          },
+          {
+            "inputPath": "done",
+            "key": "u6p16",
+            "label": "✓ 完成",
+            "maxLength": 10,
+            "slot": "done",
+            "type": "text",
+            "value": "✓ 完成"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 44.53,
+          "start": 36.8
+        },
+        "start": 2208,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 5
+    },
+    "s07": {
+      "bindings": {
+        "assets": [],
+        "cues": [
+          {
+            "at": 44.6,
+            "id": "versions",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 45.75,
+            "id": "gap_intro",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 45.8,
+            "id": "version_a",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 46.9,
+            "id": "gap",
+            "kind": "progress",
+            "lockFrames": 3
+          },
+          {
+            "at": 48.1,
+            "id": "version_b",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 48.6,
+            "id": "twist",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 50.35,
+            "id": "surprise",
+            "kind": "impact",
+            "lockFrames": 6
+          },
+          {
+            "at": 52.4,
+            "id": "race",
+            "kind": "motion",
+            "lockFrames": 3
+          },
+          {
+            "at": 54.6,
+            "id": "difference",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s07",
+        "maxHoldFrames": 90,
+        "minFrames": 367,
+        "motionWindows": [
+          {
+            "anchorCue": "gap",
+            "end": 48.6,
+            "id": "version_timeline",
+            "start": 44.53
+          },
+          {
+            "anchorCue": "surprise",
+            "end": 51.9,
+            "id": "relationship_reveal",
+            "start": 48.6
+          },
+          {
+            "anchorCue": "race",
+            "end": 55.67,
+            "id": "two_lane_race",
+            "start": 52.0
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "两版发布时间差可视化、关系反转、双赛道竞速与机会结论",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 158,
+                "start": 142
+              }
+            ],
+            "sourceText": "// 07 — 版本发布时间对比",
+            "type": "text"
+          },
+          {
+            "id": "intro",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 203,
+                "start": 195
+              }
+            ],
+            "sourceText": "两个版本的发布，",
+            "type": "text"
+          },
+          {
+            "id": "setup",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 272,
+                "start": 268
+              }
+            ],
+            "sourceText": "可以看出",
+            "type": "text"
+          },
+          {
+            "id": "gap_title",
+            "maxChars": 22,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 319,
+                "start": 310
+              }
+            ],
+            "sourceText": "版本发布时间对比。",
+            "type": "text"
+          },
+          {
+            "id": "timeline_start",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 591,
+                "start": 584
+              }
+            ],
+            "sourceText": "2024.05",
+            "type": "text"
+          },
+          {
+            "id": "timeline_tick_2",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 597,
+                "start": 595
+              }
+            ],
+            "sourceText": "06",
+            "type": "text"
+          },
+          {
+            "id": "timeline_tick_3",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 603,
+                "start": 601
+              }
+            ],
+            "sourceText": "07",
+            "type": "text"
+          },
+          {
+            "id": "timeline_tick_4",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 609,
+                "start": 607
+              }
+            ],
+            "sourceText": "08",
+            "type": "text"
+          },
+          {
+            "id": "timeline_tick_5",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 615,
+                "start": 613
+              }
+            ],
+            "sourceText": "09",
+            "type": "text"
+          },
+          {
+            "id": "timeline_end",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 626,
+                "start": 619
+              }
+            ],
+            "sourceText": "2024.10",
+            "type": "text"
+          },
+          {
+            "id": "version_a",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1231,
+                "start": 1222
+              }
+            ],
+            "sourceText": "版本 A · 示意",
+            "type": "text"
+          },
+          {
+            "id": "version_b",
+            "maxChars": 18,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1394,
+                "start": 1385
+              }
+            ],
+            "sourceText": "版本 B · 示意",
+            "type": "text"
+          },
+          {
+            "id": "gap",
+            "maxChars": 16,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1547,
+                "start": 1540
+              }
+            ],
+            "sourceText": "晚了 5 个月",
+            "type": "text"
+          },
+          {
+            "id": "twist_label",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1883,
+                "start": 1881
+              }
+            ],
+            "sourceText": "反转",
+            "type": "text"
+          },
+          {
+            "id": "twist_setup",
+            "maxChars": 30,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1984,
+                "start": 1971
+              }
+            ],
+            "sourceText": "还有一个值得注意的关联——",
+            "type": "text"
+          },
+          {
+            "id": "twist_a",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2102,
+                "start": 2099
+              }
+            ],
+            "sourceText": "就是 ",
+            "type": "text"
+          },
+          {
+            "id": "twist_b",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2134,
+                "start": 2130
+              }
+            ],
+            "sourceText": "方案 B",
+            "type": "text"
+          },
+          {
+            "id": "twist_c",
+            "maxChars": 28,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2221,
+                "start": 2210
+              }
+            ],
+            "sourceText": "具体关系请填写真实资料",
+            "type": "text"
+          },
+          {
+            "id": "race_intro",
+            "maxChars": 26,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2458,
+                "start": 2446
+              }
+            ],
+            "sourceText": "别人第一天就用上新工具，",
+            "type": "text"
+          },
+          {
+            "id": "race_a",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2527,
+                "start": 2524
+              }
+            ],
+            "sourceText": "你还在",
+            "type": "text"
+          },
+          {
+            "id": "race_b",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2579,
+                "start": 2575
+              }
+            ],
+            "sourceText": "等适配。",
+            "type": "text"
+          },
+          {
+            "id": "lane_a",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3120,
+                "start": 3111
+              }
+            ],
+            "sourceText": "方案 A · 示意",
+            "type": "text"
+          },
+          {
+            "id": "lane_b",
+            "maxChars": 20,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3176,
+                "start": 3167
+              }
+            ],
+            "sourceText": "方案 B · 示意",
+            "type": "text"
+          },
+          {
+            "id": "result_a",
+            "maxChars": 18,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4324,
+                "start": 4313
+              }
+            ],
+            "sourceText": "✓ 已上手 · 已产出",
+            "type": "text"
+          },
+          {
+            "id": "result_b",
+            "maxChars": 14,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 4390,
+                "start": 4386
+              }
+            ],
+            "sourceText": "等待适配",
+            "type": "text"
+          },
+          {
+            "id": "difference_a",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3238,
+                "start": 3235
+              }
+            ],
+            "sourceText": "差的是",
+            "type": "text"
+          },
+          {
+            "id": "difference_b",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3282,
+                "start": 3276
+              }
+            ],
+            "sourceText": "一整轮机会。",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 55.67,
+          "start": 44.53
+        },
+        "sourceBlockSha256": "f666a185164eaa0a4866c484cf66d4436b29d94e1ed0df92ff35c35da06d886a",
+        "source_scene_index": 6,
+        "title": "时间差与双赛道"
+      },
+      "code": "16d9014534fa1c3c7de301bed52b5b027d0277e9e1d9ea8e641c2977db6c8898",
+      "model": {
+        "end": 3340,
+        "frameCount": 668,
+        "height": 1080,
+        "id": "s07",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u7p1",
+            "label": "07 — 版本发布时间对",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "07 — 版本发布时间对比"
+          },
+          {
+            "inputPath": "intro",
+            "key": "u7p2",
+            "label": "两个版本的发布，",
+            "maxLength": 20,
+            "slot": "intro",
+            "type": "text",
+            "value": "两个版本的发布，"
+          },
+          {
+            "inputPath": "setup",
+            "key": "u7p3",
+            "label": "可以看出",
+            "maxLength": 12,
+            "slot": "setup",
+            "type": "text",
+            "value": "可以看出"
+          },
+          {
+            "inputPath": "gap_title",
+            "key": "u7p4",
+            "label": "版本发布时间对比。",
+            "maxLength": 22,
+            "slot": "gap_title",
+            "type": "text",
+            "value": "版本发布时间对比。"
+          },
+          {
+            "inputPath": "timeline_start",
+            "key": "u7p5",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_start",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "timeline_tick_2",
+            "key": "u7p6",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_tick_2",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "timeline_tick_3",
+            "key": "u7p7",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_tick_3",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "timeline_tick_4",
+            "key": "u7p8",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_tick_4",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "timeline_tick_5",
+            "key": "u7p9",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_tick_5",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "timeline_end",
+            "key": "u7p10",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "timeline_end",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "version_a",
+            "key": "u7p11",
+            "label": "示意",
+            "maxLength": 18,
+            "slot": "version_a",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "version_b",
+            "key": "u7p12",
+            "label": "示意",
+            "maxLength": 18,
+            "slot": "version_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "gap",
+            "key": "u7p13",
+            "label": "示意",
+            "maxLength": 16,
+            "slot": "gap",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "twist_label",
+            "key": "u7p14",
+            "label": "反转",
+            "maxLength": 10,
+            "slot": "twist_label",
+            "type": "text",
+            "value": "反转"
+          },
+          {
+            "inputPath": "twist_setup",
+            "key": "u7p15",
+            "label": "还有一个值得注意的关联——",
+            "maxLength": 30,
+            "slot": "twist_setup",
+            "type": "text",
+            "value": "还有一个值得注意的关联——"
+          },
+          {
+            "inputPath": "twist_a",
+            "key": "u7p16",
+            "label": "就是",
+            "maxLength": 8,
+            "slot": "twist_a",
+            "type": "text",
+            "value": "就是"
+          },
+          {
+            "inputPath": "twist_b",
+            "key": "u7p17",
+            "label": "方案 B",
+            "maxLength": 10,
+            "slot": "twist_b",
+            "type": "text",
+            "value": "方案 B"
+          },
+          {
+            "inputPath": "twist_c",
+            "key": "u7p18",
+            "label": "示意",
+            "maxLength": 28,
+            "slot": "twist_c",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "race_intro",
+            "key": "u7p19",
+            "label": "别人第一天就用上新工具，",
+            "maxLength": 26,
+            "slot": "race_intro",
+            "type": "text",
+            "value": "别人第一天就用上新工具，"
+          },
+          {
+            "inputPath": "race_a",
+            "key": "u7p20",
+            "label": "你还在",
+            "maxLength": 12,
+            "slot": "race_a",
+            "type": "text",
+            "value": "你还在"
+          },
+          {
+            "inputPath": "race_b",
+            "key": "u7p21",
+            "label": "等适配。",
+            "maxLength": 12,
+            "slot": "race_b",
+            "type": "text",
+            "value": "等适配。"
+          },
+          {
+            "inputPath": "lane_a",
+            "key": "u7p22",
+            "label": "示意",
+            "maxLength": 20,
+            "slot": "lane_a",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "lane_b",
+            "key": "u7p23",
+            "label": "示意",
+            "maxLength": 20,
+            "slot": "lane_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "result_a",
+            "key": "u7p24",
+            "label": "✓ 已上手 · 已产出",
+            "maxLength": 18,
+            "slot": "result_a",
+            "type": "text",
+            "value": "✓ 已上手 · 已产出"
+          },
+          {
+            "inputPath": "result_b",
+            "key": "u7p25",
+            "label": "等待适配",
+            "maxLength": 14,
+            "slot": "result_b",
+            "type": "text",
+            "value": "等待适配"
+          },
+          {
+            "inputPath": "difference_a",
+            "key": "u7p26",
+            "label": "差的是",
+            "maxLength": 10,
+            "slot": "difference_a",
+            "type": "text",
+            "value": "差的是"
+          },
+          {
+            "inputPath": "difference_b",
+            "key": "u7p27",
+            "label": "一整轮机会。",
+            "maxLength": 16,
+            "slot": "difference_b",
+            "type": "text",
+            "value": "一整轮机会。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 55.67,
+          "start": 44.53
+        },
+        "start": 2672,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 6
+    },
+    "s08": {
+      "bindings": {
+        "assets": [
+          "assets/p_gamepad.png"
+        ],
+        "cues": [
+          {
+            "at": 55.8,
+            "id": "negative",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 56.0,
+            "id": "character",
+            "kind": "character",
+            "lockFrames": 3
+          },
+          {
+            "at": 57.7,
+            "id": "turn",
+            "kind": "impact",
+            "lockFrames": 6
+          },
+          {
+            "at": 57.9,
+            "id": "data_card",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 58.2,
+            "id": "bar_a",
+            "kind": "progress",
+            "lockFrames": 3
+          },
+          {
+            "at": 58.5,
+            "id": "bar_b",
+            "kind": "progress",
+            "lockFrames": 3
+          },
+          {
+            "at": 59.5,
+            "id": "end",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s08",
+        "maxHoldFrames": 90,
+        "minFrames": 139,
+        "motionWindows": [
+          {
+            "anchorCue": "negative",
+            "end": 57.3,
+            "id": "weakness_and_prop",
+            "start": 55.67
+          },
+          {
+            "anchorCue": "bar_b",
+            "end": 59.9,
+            "id": "pivot_and_two_bar_comparison",
+            "start": 57.37
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "负面卡退场，双数值横条竞争与知识点强调",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 148,
+                "start": 137
+              }
+            ],
+            "sourceText": "// 08 — 公道话",
+            "type": "text"
+          },
+          {
+            "id": "negative_label",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 258,
+                "start": 256
+              }
+            ],
+            "sourceText": "缺点",
+            "type": "text"
+          },
+          {
+            "id": "negative_a",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 364,
+                "start": 361
+              }
+            ],
+            "sourceText": "旧目标",
+            "type": "text"
+          },
+          {
+            "id": "negative_b",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 415,
+                "start": 409
+              }
+            ],
+            "sourceText": "旧方案更合适",
+            "type": "text"
+          },
+          {
+            "id": "pivot_a",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 554,
+                "start": 552
+              }
+            ],
+            "sourceText": "但，",
+            "type": "text"
+          },
+          {
+            "id": "pivot_b",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 610,
+                "start": 603
+              }
+            ],
+            "sourceText": "AI 时代了。",
+            "type": "text"
+          },
+          {
+            "id": "data_label",
+            "maxChars": 22,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 781,
+                "start": 771
+              }
+            ],
+            "sourceText": "知识点 · 统一内存",
+            "type": "text"
+          },
+          {
+            "id": "data_explain",
+            "maxChars": 34,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 885,
+                "start": 869
+              }
+            ],
+            "sourceText": "本地跑大模型，先看能装进多少内存",
+            "type": "text"
+          },
+          {
+            "id": "bar_a",
+            "maxChars": 22,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1072,
+                "start": 1061
+              }
+            ],
+            "sourceText": "旗舰游戏显卡 · 显存",
+            "type": "text"
+          },
+          {
+            "id": "bar_b",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1463,
+                "start": 1452
+              }
+            ],
+            "sourceText": "设备 B · 示意容量",
+            "type": "text"
+          },
+          {
+            "id": "bar_unit",
+            "maxChars": 3,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2206,
+                "start": 2204
+              }
+            ],
+            "sourceText": "GB",
+            "type": "text"
+          },
+          {
+            "id": "bottom",
+            "maxChars": 68,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1893,
+                "start": 1852
+              }
+            ],
+            "sourceText": "CPU · GPU · 神经网络引擎 共用同一池内存 · 超大模型可以整个放进本机",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_p_gamepad",
+            "required": true,
+            "sourceAsset": "assets/p_gamepad.png",
+            "sourceHeight": 1400,
+            "sourceWidth": 654,
+            "type": "image"
+          },
+          {
+            "binding": "s08.bar_a_value",
+            "demoFallback": 32,
+            "id": "bar_a_value",
+            "max": 999,
+            "min": 1,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s08.bar_b_value",
+            "demoFallback": 512,
+            "id": "bar_b_value",
+            "max": 999,
+            "min": 1,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "source": {
+          "end": 59.9,
+          "start": 55.67
+        },
+        "sourceBlockSha256": "2df4927128aaa7447b2bdb4102b399319f42e81aaa6f47f7e203bdc5ad91372e",
+        "source_scene_index": 7,
+        "title": "容量对比"
+      },
+      "code": "aa2e31e46a131ee5a4a392db3f92b5e54e4f89eaeec0047923a649f811e95c68",
+      "model": {
+        "end": 3594,
+        "frameCount": 254,
+        "height": 1080,
+        "id": "s08",
+        "layout": "landscape",
+        "numbers": {
+          "s08.bar_a_value": 33,
+          "s08.bar_b_value": 513
+        },
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u8p1",
+            "label": "08 — 公道话",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "08 — 公道话"
+          },
+          {
+            "inputPath": "negative_label",
+            "key": "u8p2",
+            "label": "缺点",
+            "maxLength": 10,
+            "slot": "negative_label",
+            "type": "text",
+            "value": "缺点"
+          },
+          {
+            "inputPath": "negative_a",
+            "key": "u8p3",
+            "label": "旧目标",
+            "maxLength": 12,
+            "slot": "negative_a",
+            "type": "text",
+            "value": "旧目标"
+          },
+          {
+            "inputPath": "negative_b",
+            "key": "u8p4",
+            "label": "旧方案更合适",
+            "maxLength": 18,
+            "slot": "negative_b",
+            "type": "text",
+            "value": "旧方案更合适"
+          },
+          {
+            "inputPath": "pivot_a",
+            "key": "u8p5",
+            "label": "但，",
+            "maxLength": 8,
+            "slot": "pivot_a",
+            "type": "text",
+            "value": "但，"
+          },
+          {
+            "inputPath": "pivot_b",
+            "key": "u8p6",
+            "label": "AI 时代了。",
+            "maxLength": 14,
+            "slot": "pivot_b",
+            "type": "text",
+            "value": "AI 时代了。"
+          },
+          {
+            "inputPath": "data_label",
+            "key": "u8p7",
+            "label": "知识点 · 统一内存",
+            "maxLength": 22,
+            "slot": "data_label",
+            "type": "text",
+            "value": "知识点 · 统一内存"
+          },
+          {
+            "inputPath": "data_explain",
+            "key": "u8p8",
+            "label": "本地跑大模型，先看能装进多少内",
+            "maxLength": 34,
+            "slot": "data_explain",
+            "type": "text",
+            "value": "本地跑大模型，先看能装进多少内存"
+          },
+          {
+            "inputPath": "bar_a",
+            "key": "u8p9",
+            "label": "旗舰游戏显卡 · 显存",
+            "maxLength": 22,
+            "slot": "bar_a",
+            "type": "text",
+            "value": "旗舰游戏显卡 · 显存"
+          },
+          {
+            "inputPath": "bar_b",
+            "key": "u8p10",
+            "label": "示意",
+            "maxLength": 24,
+            "slot": "bar_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "bar_unit",
+            "key": "u8p11",
+            "label": "GB",
+            "maxLength": 3,
+            "slot": "bar_unit",
+            "type": "text",
+            "value": "GB"
+          },
+          {
+            "inputPath": "bottom",
+            "key": "u8p12",
+            "label": "CPU · GPU · 神经网",
+            "maxLength": 68,
+            "slot": "bottom",
+            "type": "text",
+            "value": "CPU · GPU · 神经网络引擎 共用同一池内存 · 超大模型可以整个放进本机"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 59.9,
+          "start": 55.67
+        },
+        "start": 3340,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 7
+    },
+    "s09": {
+      "bindings": {
+        "assets": [
+          "assets/p_typing_excited.png"
+        ],
+        "cues": [
+          {
+            "at": 59.95,
+            "id": "tool_a",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 60.2,
+            "id": "tool_b",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 60.3,
+            "id": "command_a",
+            "kind": "typing",
+            "lockFrames": 3
+          },
+          {
+            "at": 60.8,
+            "id": "result_a",
+            "kind": "check",
+            "lockFrames": 3
+          },
+          {
+            "at": 61.2,
+            "id": "command_b",
+            "kind": "typing",
+            "lockFrames": 3
+          },
+          {
+            "at": 61.9,
+            "id": "result_b",
+            "kind": "check",
+            "lockFrames": 3
+          },
+          {
+            "at": 62.3,
+            "id": "result_c",
+            "kind": "check",
+            "lockFrames": 3
+          }
+        ],
+        "id": "s09",
+        "maxHoldFrames": 90,
+        "minFrames": 102,
+        "motionWindows": [
+          {
+            "anchorCue": "command_a",
+            "end": 63.0,
+            "id": "continuous_terminal_typing",
+            "start": 59.9
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "终端窗口逐行敲字，工具名切换，角色姿态弹入",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 144,
+                "start": 133
+              }
+            ],
+            "sourceText": "// 09 — 试试看",
+            "type": "text"
+          },
+          {
+            "id": "lead",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 183,
+                "start": 181
+              }
+            ],
+            "sourceText": "试试",
+            "type": "text"
+          },
+          {
+            "id": "tool_a",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 232,
+                "start": 228
+              }
+            ],
+            "sourceText": "工具 A",
+            "type": "text"
+          },
+          {
+            "id": "joiner",
+            "maxChars": 6,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 266,
+                "start": 265
+              }
+            ],
+            "sourceText": "或",
+            "type": "text"
+          },
+          {
+            "id": "tool_b",
+            "maxChars": 12,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 314,
+                "start": 310
+              }
+            ],
+            "sourceText": "工具 B",
+            "type": "text"
+          },
+          {
+            "id": "tab_a",
+            "maxChars": 22,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1533,
+                "start": 1516
+              }
+            ],
+            "sourceText": "Terminal — tool-a",
+            "type": "text"
+          },
+          {
+            "id": "tab_b",
+            "maxChars": 22,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1511,
+                "start": 1494
+              }
+            ],
+            "sourceText": "Terminal — tool-b",
+            "type": "text"
+          },
+          {
+            "id": "command_a",
+            "maxChars": 28,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1159,
+                "start": 1147
+              }
+            ],
+            "sourceText": "❯ 帮我做一个作品集网站",
+            "type": "text"
+          },
+          {
+            "id": "result_a",
+            "maxChars": 30,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1196,
+                "start": 1181
+              }
+            ],
+            "sourceText": "✓ 已生成页面 · 已部署上线",
+            "type": "text"
+          },
+          {
+            "id": "command_b",
+            "maxChars": 30,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1233,
+                "start": 1219
+              }
+            ],
+            "sourceText": "❯ 把这期视频剪好，配上字幕",
+            "type": "text"
+          },
+          {
+            "id": "result_b",
+            "maxChars": 18,
+            "renderContext": "text",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1261,
+                "start": 1255
+              }
+            ],
+            "sourceText": "✓ 粗剪完成",
+            "type": "text"
+          },
+          {
+            "id": "result_c",
+            "maxChars": 18,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1293,
+                "start": 1286
+              }
+            ],
+            "sourceText": "✓ 字幕已生成",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_p_typing_excited",
+            "required": true,
+            "sourceAsset": "assets/p_typing_excited.png",
+            "sourceHeight": 1400,
+            "sourceWidth": 987,
+            "type": "image"
+          }
+        ],
+        "source": {
+          "end": 63.0,
+          "start": 59.9
+        },
+        "sourceBlockSha256": "8d2a8461c01abe839c8cdfa77987d8d0258f920402a62a6838b1a9d20f5a0988",
+        "source_scene_index": 8,
+        "title": "终端演示"
+      },
+      "code": "1c841c2e4dfaef3170994e4164a87709b24ee65f48a145d596e92b43077824f4",
+      "model": {
+        "end": 3780,
+        "frameCount": 186,
+        "height": 1080,
+        "id": "s09",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u9p1",
+            "label": "09 — 试试看",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "09 — 试试看"
+          },
+          {
+            "inputPath": "lead",
+            "key": "u9p2",
+            "label": "试试",
+            "maxLength": 8,
+            "slot": "lead",
+            "type": "text",
+            "value": "试试"
+          },
+          {
+            "inputPath": "tool_a",
+            "key": "u9p3",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "tool_a",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "joiner",
+            "key": "u9p4",
+            "label": "或",
+            "maxLength": 6,
+            "slot": "joiner",
+            "type": "text",
+            "value": "或"
+          },
+          {
+            "inputPath": "tool_b",
+            "key": "u9p5",
+            "label": "示意",
+            "maxLength": 12,
+            "slot": "tool_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "tab_a",
+            "key": "u9p6",
+            "label": "Terminal — tool",
+            "maxLength": 22,
+            "slot": "tab_a",
+            "type": "text",
+            "value": "Terminal — tool-a"
+          },
+          {
+            "inputPath": "tab_b",
+            "key": "u9p7",
+            "label": "Terminal — tool",
+            "maxLength": 22,
+            "slot": "tab_b",
+            "type": "text",
+            "value": "Terminal — tool-b"
+          },
+          {
+            "inputPath": "command_a",
+            "key": "u9p8",
+            "label": "❯ 帮我做一个作品集网站",
+            "maxLength": 28,
+            "slot": "command_a",
+            "type": "text",
+            "value": "❯ 帮我做一个作品集网站"
+          },
+          {
+            "inputPath": "result_a",
+            "key": "u9p9",
+            "label": "✓ 已生成页面 · 已部署上线",
+            "maxLength": 30,
+            "slot": "result_a",
+            "type": "text",
+            "value": "✓ 已生成页面 · 已部署上线"
+          },
+          {
+            "inputPath": "command_b",
+            "key": "u9p10",
+            "label": "❯ 把这期视频剪好，配上字幕",
+            "maxLength": 30,
+            "slot": "command_b",
+            "type": "text",
+            "value": "❯ 把这期视频剪好，配上字幕"
+          },
+          {
+            "inputPath": "result_b",
+            "key": "u9p11",
+            "label": "✓ 粗剪完成",
+            "maxLength": 18,
+            "slot": "result_b",
+            "type": "text",
+            "value": "✓ 粗剪完成"
+          },
+          {
+            "inputPath": "result_c",
+            "key": "u9p12",
+            "label": "✓ 字幕已生成",
+            "maxLength": 18,
+            "slot": "result_c",
+            "type": "text",
+            "value": "✓ 字幕已生成"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 63.0,
+          "start": 59.9
+        },
+        "start": 3594,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 8
+    },
+    "s10": {
+      "bindings": {
+        "assets": [
+          "assets/b_squawk.png"
+        ],
+        "cues": [
+          {
+            "at": 63.0,
+            "id": "create_a",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 63.2,
+            "id": "works",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 64.1,
+            "id": "create_b",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 65.5,
+            "id": "balance",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 66.3,
+            "id": "tip",
+            "kind": "motion",
+            "lockFrames": 3
+          },
+          {
+            "at": 66.35,
+            "id": "bird",
+            "kind": "character",
+            "lockFrames": 3
+          },
+          {
+            "at": 67.37,
+            "id": "feedback",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 67.5,
+            "id": "stats",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 68.4,
+            "id": "payoff",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s10",
+        "maxHoldFrames": 90,
+        "minFrames": 217,
+        "motionWindows": [
+          {
+            "anchorCue": "works",
+            "end": 65.3,
+            "id": "six_creation_cards",
+            "start": 63.0
+          },
+          {
+            "anchorCue": "tip",
+            "end": 67.2,
+            "id": "tilting_scale_and_bird",
+            "start": 65.5
+          },
+          {
+            "anchorCue": "stats",
+            "end": 69.6,
+            "id": "three_feedback_counters",
+            "start": 67.37
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "六个作品卡、倾斜天平、三张指标计数器与飞鸟",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 170,
+                "start": 160
+              }
+            ],
+            "sourceText": "// 10 — 创造",
+            "type": "text"
+          },
+          {
+            "id": "create_a",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 214,
+                "start": 207
+              }
+            ],
+            "sourceText": "制造一些东西，",
+            "type": "text"
+          },
+          {
+            "id": "create_b",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 241,
+                "start": 234
+              }
+            ],
+            "sourceText": "创造一些内容，",
+            "type": "text"
+          },
+          {
+            "id": "work_1",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 319,
+                "start": 315
+              }
+            ],
+            "sourceText": "个人网站",
+            "type": "text"
+          },
+          {
+            "id": "work_2",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 326,
+                "start": 323
+              }
+            ],
+            "sourceText": "小程序",
+            "type": "text"
+          },
+          {
+            "id": "work_3",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 333,
+                "start": 330
+              }
+            ],
+            "sourceText": "短视频",
+            "type": "text"
+          },
+          {
+            "id": "work_4",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 342,
+                "start": 337
+              }
+            ],
+            "sourceText": "公众号文章",
+            "type": "text"
+          },
+          {
+            "id": "work_5",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 350,
+                "start": 346
+              }
+            ],
+            "sourceText": "效率工具",
+            "type": "text"
+          },
+          {
+            "id": "work_6",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 358,
+                "start": 354
+              }
+            ],
+            "sourceText": "原创音乐",
+            "type": "text"
+          },
+          {
+            "id": "balance_a",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 755,
+                "start": 750
+              }
+            ],
+            "sourceText": "它的乐趣，",
+            "type": "text"
+          },
+          {
+            "id": "balance_b",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 781,
+                "start": 775
+              }
+            ],
+            "sourceText": "远大于游戏。",
+            "type": "text"
+          },
+          {
+            "id": "left_pan_label",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1345,
+                "start": 1340
+              }
+            ],
+            "sourceText": "// 创造",
+            "type": "text"
+          },
+          {
+            "id": "right_pan_label",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1618,
+                "start": 1613
+              }
+            ],
+            "sourceText": "// 游戏",
+            "type": "text"
+          },
+          {
+            "id": "left_pan",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1457,
+                "start": 1453
+              }
+            ],
+            "sourceText": "🛠 创造",
+            "type": "text"
+          },
+          {
+            "id": "right_pan",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1712,
+                "start": 1708
+              }
+            ],
+            "sourceText": "🎮 游戏",
+            "type": "text"
+          },
+          {
+            "id": "feedback_a",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1919,
+                "start": 1911
+              }
+            ],
+            "sourceText": "而且，能产生很多",
+            "type": "text"
+          },
+          {
+            "id": "feedback_b",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2027,
+                "start": 2022
+              }
+            ],
+            "sourceText": "正面回馈。",
+            "type": "text"
+          },
+          {
+            "id": "metric_1",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2119,
+                "start": 2117
+              }
+            ],
+            "sourceText": "点赞",
+            "type": "text"
+          },
+          {
+            "id": "metric_2",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2168,
+                "start": 2166
+              }
+            ],
+            "sourceText": "评论",
+            "type": "text"
+          },
+          {
+            "id": "metric_3",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2216,
+                "start": 2213
+              }
+            ],
+            "sourceText": "新粉丝",
+            "type": "text"
+          },
+          {
+            "id": "bubble",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2695,
+                "start": 2692
+              }
+            ],
+            "sourceText": "好玩！",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_b_squawk",
+            "required": true,
+            "sourceAsset": "assets/b_squawk.png",
+            "sourceHeight": 1234,
+            "sourceWidth": 1234,
+            "type": "image"
+          },
+          {
+            "binding": "s10.metric_1_value",
+            "demoFallback": 12480,
+            "id": "metric_1_value",
+            "max": 999999,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s10.metric_2_value",
+            "demoFallback": 864,
+            "id": "metric_2_value",
+            "max": 999999,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s10.metric_3_value",
+            "demoFallback": 2315,
+            "id": "metric_3_value",
+            "max": 999999,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "source": {
+          "end": 69.6,
+          "start": 63.0
+        },
+        "sourceBlockSha256": "3ac4e071fc809b444f7f85f0427482a4bbbe7d263d8a9fce5248b35c3d837ab3",
+        "source_scene_index": 9,
+        "title": "创作反馈"
+      },
+      "code": "bede9ed1c51570b2eb532cedfef11a04641698fb304df6fe5e01350e133a3e77",
+      "model": {
+        "end": 4176,
+        "frameCount": 396,
+        "height": 1080,
+        "id": "s10",
+        "layout": "landscape",
+        "numbers": {
+          "s10.metric_1_value": 12481,
+          "s10.metric_2_value": 865,
+          "s10.metric_3_value": 2316
+        },
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u10p1",
+            "label": "10 — 创造",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "10 — 创造"
+          },
+          {
+            "inputPath": "create_a",
+            "key": "u10p2",
+            "label": "制造一些东西，",
+            "maxLength": 20,
+            "slot": "create_a",
+            "type": "text",
+            "value": "制造一些东西，"
+          },
+          {
+            "inputPath": "create_b",
+            "key": "u10p3",
+            "label": "创造一些内容，",
+            "maxLength": 20,
+            "slot": "create_b",
+            "type": "text",
+            "value": "创造一些内容，"
+          },
+          {
+            "inputPath": "work_1",
+            "key": "u10p4",
+            "label": "个人网站",
+            "maxLength": 12,
+            "slot": "work_1",
+            "type": "text",
+            "value": "个人网站"
+          },
+          {
+            "inputPath": "work_2",
+            "key": "u10p5",
+            "label": "小程序",
+            "maxLength": 12,
+            "slot": "work_2",
+            "type": "text",
+            "value": "小程序"
+          },
+          {
+            "inputPath": "work_3",
+            "key": "u10p6",
+            "label": "短视频",
+            "maxLength": 12,
+            "slot": "work_3",
+            "type": "text",
+            "value": "短视频"
+          },
+          {
+            "inputPath": "work_4",
+            "key": "u10p7",
+            "label": "公众号文章",
+            "maxLength": 12,
+            "slot": "work_4",
+            "type": "text",
+            "value": "公众号文章"
+          },
+          {
+            "inputPath": "work_5",
+            "key": "u10p8",
+            "label": "效率工具",
+            "maxLength": 12,
+            "slot": "work_5",
+            "type": "text",
+            "value": "效率工具"
+          },
+          {
+            "inputPath": "work_6",
+            "key": "u10p9",
+            "label": "原创音乐",
+            "maxLength": 12,
+            "slot": "work_6",
+            "type": "text",
+            "value": "原创音乐"
+          },
+          {
+            "inputPath": "balance_a",
+            "key": "u10p10",
+            "label": "它的乐趣，",
+            "maxLength": 16,
+            "slot": "balance_a",
+            "type": "text",
+            "value": "它的乐趣，"
+          },
+          {
+            "inputPath": "balance_b",
+            "key": "u10p11",
+            "label": "远大于游戏。",
+            "maxLength": 16,
+            "slot": "balance_b",
+            "type": "text",
+            "value": "远大于游戏。"
+          },
+          {
+            "inputPath": "left_pan_label",
+            "key": "u10p12",
+            "label": "创造",
+            "maxLength": 12,
+            "slot": "left_pan_label",
+            "type": "text",
+            "value": "创造"
+          },
+          {
+            "inputPath": "right_pan_label",
+            "key": "u10p13",
+            "label": "游戏",
+            "maxLength": 12,
+            "slot": "right_pan_label",
+            "type": "text",
+            "value": "游戏"
+          },
+          {
+            "inputPath": "left_pan",
+            "key": "u10p14",
+            "label": "🛠 创造",
+            "maxLength": 12,
+            "slot": "left_pan",
+            "type": "text",
+            "value": "🛠 创造"
+          },
+          {
+            "inputPath": "right_pan",
+            "key": "u10p15",
+            "label": "🎮 游戏",
+            "maxLength": 12,
+            "slot": "right_pan",
+            "type": "text",
+            "value": "🎮 游戏"
+          },
+          {
+            "inputPath": "feedback_a",
+            "key": "u10p16",
+            "label": "而且，能产生很多",
+            "maxLength": 20,
+            "slot": "feedback_a",
+            "type": "text",
+            "value": "而且，能产生很多"
+          },
+          {
+            "inputPath": "feedback_b",
+            "key": "u10p17",
+            "label": "正面回馈。",
+            "maxLength": 14,
+            "slot": "feedback_b",
+            "type": "text",
+            "value": "正面回馈。"
+          },
+          {
+            "inputPath": "metric_1",
+            "key": "u10p18",
+            "label": "点赞",
+            "maxLength": 10,
+            "slot": "metric_1",
+            "type": "text",
+            "value": "点赞"
+          },
+          {
+            "inputPath": "metric_2",
+            "key": "u10p19",
+            "label": "评论",
+            "maxLength": 10,
+            "slot": "metric_2",
+            "type": "text",
+            "value": "评论"
+          },
+          {
+            "inputPath": "metric_3",
+            "key": "u10p20",
+            "label": "新粉丝",
+            "maxLength": 10,
+            "slot": "metric_3",
+            "type": "text",
+            "value": "新粉丝"
+          },
+          {
+            "inputPath": "bubble",
+            "key": "u10p21",
+            "label": "好玩！",
+            "maxLength": 10,
+            "slot": "bubble",
+            "type": "text",
+            "value": "好玩！"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 69.6,
+          "start": 63.0
+        },
+        "start": 3780,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 9
+    },
+    "s11": {
+      "bindings": {
+        "assets": [],
+        "cues": [
+          {
+            "at": 69.7,
+            "id": "conclusion",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 69.9,
+            "id": "reason_1",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 70.3,
+            "id": "reason_2",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 70.7,
+            "id": "reason_3",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 71.1,
+            "id": "reason_4",
+            "kind": "card",
+            "lockFrames": 3
+          },
+          {
+            "at": 72.0,
+            "id": "action_a",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 72.3,
+            "id": "action_b",
+            "kind": "impact",
+            "lockFrames": 6
+          }
+        ],
+        "id": "s11",
+        "maxHoldFrames": 90,
+        "minFrames": 120,
+        "motionWindows": [
+          {
+            "anchorCue": "reason_1",
+            "end": 71.6,
+            "id": "four_checklist_cards",
+            "start": 69.6
+          },
+          {
+            "anchorCue": "action_b",
+            "end": 73.25,
+            "id": "closing_slam",
+            "start": 72.0
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "四张结论卡依次勾选，末尾关键词砸屏",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 151,
+                "start": 141
+              }
+            ],
+            "sourceText": "// 11 — 结论",
+            "type": "text"
+          },
+          {
+            "id": "reason_1",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 173,
+                "start": 171
+              }
+            ],
+            "sourceText": "专注",
+            "type": "text"
+          },
+          {
+            "id": "reason_1_body",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 186,
+                "start": 177
+              }
+            ],
+            "sourceText": "资料与任务清楚归档",
+            "type": "text"
+          },
+          {
+            "id": "reason_2",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 194,
+                "start": 192
+              }
+            ],
+            "sourceText": "首发",
+            "type": "text"
+          },
+          {
+            "id": "reason_2_body",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 207,
+                "start": 198
+              }
+            ],
+            "sourceText": "按实际版本记录比较",
+            "type": "text"
+          },
+          {
+            "id": "reason_3",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 215,
+                "start": 213
+              }
+            ],
+            "sourceText": "内存",
+            "type": "text"
+          },
+          {
+            "id": "reason_3_body",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 228,
+                "start": 219
+              }
+            ],
+            "sourceText": "按实际设备容量选择",
+            "type": "text"
+          },
+          {
+            "id": "reason_4",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 236,
+                "start": 234
+              }
+            ],
+            "sourceText": "生态",
+            "type": "text"
+          },
+          {
+            "id": "reason_4_body",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 249,
+                "start": 240
+              }
+            ],
+            "sourceText": "按实际需求组织工具",
+            "type": "text"
+          },
+          {
+            "id": "conclusion",
+            "maxChars": 34,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 986,
+                "start": 966
+              }
+            ],
+            "sourceText": "所以 AI 时代，想跟上进程——第一件事",
+            "type": "text"
+          },
+          {
+            "id": "action_a",
+            "maxChars": 14,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1045,
+                "start": 1040
+              }
+            ],
+            "sourceText": "让工作进入",
+            "type": "text"
+          },
+          {
+            "id": "action_b",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1152,
+                "start": 1149
+              }
+            ],
+            "sourceText": "专注。",
+            "type": "text"
+          }
+        ],
+        "source": {
+          "end": 73.25,
+          "start": 69.6
+        },
+        "sourceBlockSha256": "b1c95ab957b4f6118b81d10fd47e8556dd713b480799be73b673d46b69bbe9af",
+        "source_scene_index": 10,
+        "title": "结论清单"
+      },
+      "code": "64fbea75381629ab0f0ff5b487fc09a4ba5ad2f6a7ce3143b272015246adeddc",
+      "model": {
+        "end": 4395,
+        "frameCount": 219,
+        "height": 1080,
+        "id": "s11",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u11p1",
+            "label": "11 — 结论",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "11 — 结论"
+          },
+          {
+            "inputPath": "reason_1",
+            "key": "u11p2",
+            "label": "专注",
+            "maxLength": 10,
+            "slot": "reason_1",
+            "type": "text",
+            "value": "专注"
+          },
+          {
+            "inputPath": "reason_1_body",
+            "key": "u11p3",
+            "label": "资料与任务清楚归档",
+            "maxLength": 24,
+            "slot": "reason_1_body",
+            "type": "text",
+            "value": "资料与任务清楚归档"
+          },
+          {
+            "inputPath": "reason_2",
+            "key": "u11p4",
+            "label": "首发",
+            "maxLength": 10,
+            "slot": "reason_2",
+            "type": "text",
+            "value": "首发"
+          },
+          {
+            "inputPath": "reason_2_body",
+            "key": "u11p5",
+            "label": "按实际版本记录比较",
+            "maxLength": 24,
+            "slot": "reason_2_body",
+            "type": "text",
+            "value": "按实际版本记录比较"
+          },
+          {
+            "inputPath": "reason_3",
+            "key": "u11p6",
+            "label": "内存",
+            "maxLength": 10,
+            "slot": "reason_3",
+            "type": "text",
+            "value": "内存"
+          },
+          {
+            "inputPath": "reason_3_body",
+            "key": "u11p7",
+            "label": "按实际设备容量选择",
+            "maxLength": 24,
+            "slot": "reason_3_body",
+            "type": "text",
+            "value": "按实际设备容量选择"
+          },
+          {
+            "inputPath": "reason_4",
+            "key": "u11p8",
+            "label": "生态",
+            "maxLength": 10,
+            "slot": "reason_4",
+            "type": "text",
+            "value": "生态"
+          },
+          {
+            "inputPath": "reason_4_body",
+            "key": "u11p9",
+            "label": "按实际需求组织工具",
+            "maxLength": 24,
+            "slot": "reason_4_body",
+            "type": "text",
+            "value": "按实际需求组织工具"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u11p10",
+            "label": "结论",
+            "maxLength": 34,
+            "slot": "conclusion",
+            "type": "text",
+            "value": "所以 AI 时代，想跟上进程——第一件事"
+          },
+          {
+            "inputPath": "action_a",
+            "key": "u11p11",
+            "label": "让工作进入",
+            "maxLength": 14,
+            "slot": "action_a",
+            "type": "text",
+            "value": "让工作进入"
+          },
+          {
+            "inputPath": "action_b",
+            "key": "u11p12",
+            "label": "专注。",
+            "maxLength": 10,
+            "slot": "action_b",
+            "type": "text",
+            "value": "专注。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 73.25,
+          "start": 69.6
+        },
+        "start": 4176,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 10
+    },
+    "s12": {
+      "bindings": {
+        "assets": [
+          "assets/c_a.png",
+          "assets/b_fly.png"
+        ],
+        "cues": [
+          {
+            "at": 73.3,
+            "id": "invite",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 74.0,
+            "id": "comments",
+            "kind": "cascade",
+            "lockFrames": 3
+          },
+          {
+            "at": 74.9,
+            "id": "reply",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 77.6,
+            "id": "myth",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 78.45,
+            "id": "strike",
+            "kind": "motion",
+            "lockFrames": 3
+          },
+          {
+            "at": 78.55,
+            "id": "stamp",
+            "kind": "impact",
+            "lockFrames": 6
+          },
+          {
+            "at": 79.3,
+            "id": "outro_slide",
+            "kind": "transition",
+            "lockFrames": 6
+          },
+          {
+            "at": 80.1,
+            "id": "name",
+            "kind": "word",
+            "lockFrames": 3
+          },
+          {
+            "at": 80.95,
+            "id": "goodbye",
+            "kind": "word",
+            "lockFrames": 3
+          }
+        ],
+        "id": "s12",
+        "maxHoldFrames": 90,
+        "minFrames": 288,
+        "motionWindows": [
+          {
+            "anchorCue": "comments",
+            "end": 75.6,
+            "id": "three_comments",
+            "start": 73.25
+          },
+          {
+            "anchorCue": "stamp",
+            "end": 79.3,
+            "id": "myth_strike_and_stamp",
+            "start": 75.8
+          },
+          {
+            "anchorCue": "name",
+            "end": 82.0,
+            "id": "outro_card_and_character",
+            "start": 79.3
+          }
+        ],
+        "requireMotionWindows": true,
+        "role": "三条评论滑入、误区划掉盖章、整屏名片上推与角色结尾",
+        "slots": [
+          {
+            "id": "section_tag",
+            "maxChars": 24,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 167,
+                "start": 156
+              }
+            ],
+            "sourceText": "// 12 — 你呢？",
+            "type": "text"
+          },
+          {
+            "id": "invite",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 222,
+                "start": 214
+              }
+            ],
+            "sourceText": "如果你也有经验，",
+            "type": "text"
+          },
+          {
+            "id": "channel",
+            "maxChars": 10,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 315,
+                "start": 312
+              }
+            ],
+            "sourceText": "评论区",
+            "type": "text"
+          },
+          {
+            "id": "reply",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 367,
+                "start": 363
+              }
+            ],
+            "sourceText": "聊一聊。",
+            "type": "text"
+          },
+          {
+            "id": "comment_1",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 462,
+                "start": 447
+              }
+            ],
+            "sourceText": "示例评论：整理后更容易找到资料",
+            "type": "text"
+          },
+          {
+            "id": "comment_2",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 512,
+                "start": 499
+              }
+            ],
+            "sourceText": "示例评论：新的工作区更清晰",
+            "type": "text"
+          },
+          {
+            "id": "comment_3",
+            "maxChars": 36,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 562,
+                "start": 549
+              }
+            ],
+            "sourceText": "示例评论：希望增加更多比较",
+            "type": "text"
+          },
+          {
+            "id": "time",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1119,
+                "start": 1116
+              }
+            ],
+            "sourceText": "现在，",
+            "type": "text"
+          },
+          {
+            "id": "myth_intro",
+            "maxChars": 16,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1144,
+                "start": 1139
+              }
+            ],
+            "sourceText": "还有人觉得",
+            "type": "text"
+          },
+          {
+            "id": "myth",
+            "maxChars": 20,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1326,
+                "start": 1319
+              }
+            ],
+            "sourceText": "只有一种选择？",
+            "type": "text"
+          },
+          {
+            "id": "stamp",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1645,
+                "start": 1641
+              }
+            ],
+            "sourceText": "误区 ✕",
+            "type": "text"
+          },
+          {
+            "id": "outro_a",
+            "maxChars": 8,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1904,
+                "start": 1902
+              }
+            ],
+            "sourceText": "来自",
+            "type": "text"
+          },
+          {
+            "id": "outro_b",
+            "maxChars": 8,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1933,
+                "start": 1931
+              }
+            ],
+            "sourceText": "示例",
+            "type": "text"
+          },
+          {
+            "id": "outro_name",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 1980,
+                "start": 1977
+              }
+            ],
+            "sourceText": "创作者",
+            "type": "text"
+          },
+          {
+            "id": "goodbye",
+            "maxChars": 12,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2065,
+                "start": 2061
+              }
+            ],
+            "sourceText": "下期见。",
+            "type": "text"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_c_a",
+            "required": true,
+            "sourceAsset": "assets/c_a.png",
+            "sourceHeight": 1521,
+            "sourceWidth": 953,
+            "type": "image"
+          },
+          {
+            "alpha": true,
+            "aspect": "preserve",
+            "id": "image_b_fly",
+            "required": true,
+            "sourceAsset": "assets/b_fly.png",
+            "sourceHeight": 1250,
+            "sourceWidth": 1254,
+            "type": "image"
+          },
+          {
+            "binding": "s12.like_1",
+            "demoFallback": 328,
+            "id": "like_1",
+            "max": 1000000000,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s12.like_2",
+            "demoFallback": 215,
+            "id": "like_2",
+            "max": 1000000000,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          },
+          {
+            "binding": "s12.like_3",
+            "demoFallback": 196,
+            "id": "like_3",
+            "max": 1000000000,
+            "min": 0,
+            "mustChange": true,
+            "required": true,
+            "type": "number"
+          }
+        ],
+        "source": {
+          "end": 82.0,
+          "start": 73.25
+        },
+        "sourceBlockSha256": "20db6a55bd0e297308198603d3748ed8e7e770110e1fed5afd8454589dd84588",
+        "source_scene_index": 11,
+        "title": "评论与名片"
+      },
+      "code": "e37098eb5d45a5674a972224e359cb2e83070062367f1c1157e5fa6dc5518d51",
+      "model": {
+        "end": 4920,
+        "frameCount": 525,
+        "height": 1080,
+        "id": "s12",
+        "layout": "landscape",
+        "numbers": {
+          "s12.like_1": 329,
+          "s12.like_2": 216,
+          "s12.like_3": 197
+        },
+        "pack": "anim3-card-continuity",
+        "params": [
+          {
+            "inputPath": "section_tag",
+            "key": "u12p1",
+            "label": "12 — 你呢？",
+            "maxLength": 24,
+            "slot": "section_tag",
+            "type": "text",
+            "value": "12 — 你呢？"
+          },
+          {
+            "inputPath": "invite",
+            "key": "u12p2",
+            "label": "如果你也有经验，",
+            "maxLength": 20,
+            "slot": "invite",
+            "type": "text",
+            "value": "如果你也有经验，"
+          },
+          {
+            "inputPath": "channel",
+            "key": "u12p3",
+            "label": "评论区",
+            "maxLength": 10,
+            "slot": "channel",
+            "type": "text",
+            "value": "评论区"
+          },
+          {
+            "inputPath": "reply",
+            "key": "u12p4",
+            "label": "聊一聊。",
+            "maxLength": 12,
+            "slot": "reply",
+            "type": "text",
+            "value": "聊一聊。"
+          },
+          {
+            "inputPath": "comment_1",
+            "key": "u12p5",
+            "label": "示意",
+            "maxLength": 36,
+            "slot": "comment_1",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "comment_2",
+            "key": "u12p6",
+            "label": "示意",
+            "maxLength": 36,
+            "slot": "comment_2",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "comment_3",
+            "key": "u12p7",
+            "label": "示意",
+            "maxLength": 36,
+            "slot": "comment_3",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "time",
+            "key": "u12p8",
+            "label": "现在，",
+            "maxLength": 16,
+            "slot": "time",
+            "type": "text",
+            "value": "现在，"
+          },
+          {
+            "inputPath": "myth_intro",
+            "key": "u12p9",
+            "label": "还有人觉得",
+            "maxLength": 16,
+            "slot": "myth_intro",
+            "type": "text",
+            "value": "还有人觉得"
+          },
+          {
+            "inputPath": "myth",
+            "key": "u12p10",
+            "label": "只有一种选择？",
+            "maxLength": 20,
+            "slot": "myth",
+            "type": "text",
+            "value": "只有一种选择？"
+          },
+          {
+            "inputPath": "stamp",
+            "key": "u12p11",
+            "label": "误区 ✕",
+            "maxLength": 12,
+            "slot": "stamp",
+            "type": "text",
+            "value": "误区 ✕"
+          },
+          {
+            "inputPath": "outro_a",
+            "key": "u12p12",
+            "label": "来自",
+            "maxLength": 8,
+            "slot": "outro_a",
+            "type": "text",
+            "value": "来自"
+          },
+          {
+            "inputPath": "outro_b",
+            "key": "u12p13",
+            "label": "示意",
+            "maxLength": 8,
+            "slot": "outro_b",
+            "type": "text",
+            "value": "示意"
+          },
+          {
+            "inputPath": "outro_name",
+            "key": "u12p14",
+            "label": "创作者",
+            "maxLength": 12,
+            "slot": "outro_name",
+            "type": "text",
+            "value": "创作者"
+          },
+          {
+            "inputPath": "goodbye",
+            "key": "u12p15",
+            "label": "下期见。",
+            "maxLength": 12,
+            "slot": "goodbye",
+            "type": "text",
+            "value": "下期见。"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 82.0,
+          "start": 73.25
+        },
+        "start": 4395,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 11
+    }
+  },
+  "version": "experimental"
+}

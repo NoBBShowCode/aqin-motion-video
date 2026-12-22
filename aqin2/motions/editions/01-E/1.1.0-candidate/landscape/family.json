@@ -1,0 +1,460 @@
+{
+  "art.js": "fb143a3b4786f65b8fb163e99fd8594e1f095b1a4551710babb36e3f4254c429",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "kinetic-performance@1.1.0-candidate",
+  "styleId": "01-E",
+  "theme.css": "1176faecf1bcdf533cdc5c17579fedad98d6cdaecf21b61b8b3161d81f42648b",
+  "units": {
+    "evidence-and-focus": {
+      "bindings": {
+        "boundaries": {
+          "entry": "Independent source initial state, output-clock presenter, original layer relationships",
+          "exit": "Original response/read/fold retained; next scene establishes its own state",
+          "mode": "complete-original-scene",
+          "review": "Source closure retained; continuous source/new AV still requires owner review"
+        },
+        "cues": [
+          {
+            "at": 69.2,
+            "id": "overview",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 72.2,
+            "id": "detail",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 74.966,
+            "id": "result",
+            "kind": "semantic",
+            "required": true
+          },
+          {
+            "at": 78.133,
+            "id": "focus",
+            "kind": "semantic",
+            "required": true
+          }
+        ],
+        "hasProgressRail": false,
+        "id": "evidence-and-focus",
+        "inputExample": {
+          "chapter": "01",
+          "conclusion": "留下了依据",
+          "context": "本期过程 · 真实记录",
+          "entry": "这次实践",
+          "evidence": {
+            "detail": null,
+            "overview": null,
+            "result": null,
+            "resultTitle": "本期结果 · 实际记录",
+            "title": "本期实践 · 实际记录"
+          },
+          "label": "从尝试到方法",
+          "observations": [
+            "准备",
+            "尝试",
+            "回顾"
+          ],
+          "result": "过程"
+        },
+        "limits": [
+          "Different new narration and final encoded AV required before promotion",
+          "Candidate text capacities are conservative director bounds, not proof that every maximum fits",
+          "Original source transitions retained; new neighboring scenes still need continuous review"
+        ],
+        "maxHoldFrames": 360,
+        "minFrames": 702,
+        "motionWindows": [
+          {
+            "end": 70.0,
+            "id": "action-01",
+            "start": 68.6
+          },
+          {
+            "end": 75.9,
+            "id": "action-02",
+            "start": 72.2
+          },
+          {
+            "end": 84.1,
+            "id": "action-03",
+            "start": 77.7
+          }
+        ],
+        "provenance": {
+          "helperSha256": "1798b4ddc4aea288c261f94874a4fb1e78f3a3d02a25fcdbaea4c6d315f2af42",
+          "sourceFile": "scenes.js",
+          "sourceLines": {
+            "end": 133,
+            "start": 111
+          },
+          "sourceStatementSha256": "165db074d96d531a763875b76dafcecf27a1ca7c654a6522d78be4d6cbd566d1"
+        },
+        "requiresFaceTracking": true,
+        "role": "实际材料 → 本期结果 → 三处观察 → 归纳",
+        "slots": [
+          {
+            "id": "text-entry",
+            "inputPath": "entry",
+            "maxChars": 6,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2410,
+                "renderContext": "html",
+                "start": 2406
+              }
+            ],
+            "sourceText": "阿杜导演",
+            "type": "text"
+          },
+          {
+            "id": "text-context",
+            "inputPath": "context",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2466,
+                "renderContext": "html",
+                "start": 2450
+              }
+            ],
+            "sourceText": "AI 自动剪辑 · 真实软件录屏",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-title",
+            "inputPath": "evidence.title",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2534,
+                "renderContext": "html",
+                "start": 2520
+              },
+              {
+                "end": 3961,
+                "renderContext": "text",
+                "start": 3947
+              }
+            ],
+            "sourceText": "阿杜导演 · AI 自动剪辑",
+            "type": "text"
+          },
+          {
+            "id": "text-evidence-resultTitle",
+            "inputPath": "evidence.resultTitle",
+            "maxChars": 24,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2709,
+                "renderContext": "html",
+                "start": 2695
+              },
+              {
+                "end": 3978,
+                "renderContext": "text",
+                "start": 3964
+              }
+            ],
+            "sourceText": "上一集画面 · 创作效果回看",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-0",
+            "inputPath": "observations.0",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2747,
+                "renderContext": "html",
+                "start": 2745
+              }
+            ],
+            "sourceText": "排版",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-1",
+            "inputPath": "observations.1",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2752,
+                "renderContext": "html",
+                "start": 2750
+              }
+            ],
+            "sourceText": "动效",
+            "type": "text"
+          },
+          {
+            "id": "text-observations-2",
+            "inputPath": "observations.2",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2757,
+                "renderContext": "html",
+                "start": 2755
+              }
+            ],
+            "sourceText": "音效",
+            "type": "text"
+          },
+          {
+            "id": "text-result",
+            "inputPath": "result",
+            "maxChars": 4,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3062,
+                "renderContext": "html",
+                "start": 3060
+              }
+            ],
+            "sourceText": "细节",
+            "type": "text"
+          },
+          {
+            "id": "text-conclusion",
+            "inputPath": "conclusion",
+            "maxChars": 7,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 3110,
+                "renderContext": "html",
+                "start": 3105
+              }
+            ],
+            "sourceText": "决定完成度",
+            "type": "text"
+          },
+          {
+            "id": "text-chapterLabel",
+            "inputTemplate": "// {chapter} — {label}",
+            "maxChars": 32,
+            "mustChange": true,
+            "renderContext": "html",
+            "required": true,
+            "sourceSpans": [
+              {
+                "end": 2343,
+                "renderContext": "html",
+                "start": 2328
+              }
+            ],
+            "sourceText": "// 05 — 创作，回到细节",
+            "type": "text"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-overview",
+            "inputPath": "evidence.overview",
+            "playback": {
+              "end": 72.2,
+              "fps": 30,
+              "rate": 1,
+              "start": 69.2,
+              "terminalHoldSeconds": 0
+            },
+            "sourceAsset": "soft_match",
+            "type": "video"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-detail",
+            "inputPath": "evidence.detail",
+            "playback": {
+              "end": 74.966,
+              "fps": 30,
+              "rate": 2.4,
+              "start": 72.2,
+              "terminalHoldSeconds": 0
+            },
+            "sourceAsset": "soft_tpl",
+            "type": "video"
+          },
+          {
+            "aspect": "16:9",
+            "id": "video-result",
+            "inputPath": "evidence.result",
+            "playback": {
+              "end": 84.3,
+              "fps": 30,
+              "rate": 1,
+              "start": 74.966,
+              "terminalHoldSeconds": 1.34
+            },
+            "sourceAsset": "prev",
+            "type": "video"
+          },
+          {
+            "id": "presenter",
+            "type": "talk"
+          }
+        ],
+        "source": {
+          "end": 84.3,
+          "start": 68.6
+        },
+        "sourceBlockSha256": "7f05ca91f4fa3773c2befbffb21fa54ad01ad8e22e890b6a01fcbe6bf5220a24",
+        "sourceCodeFile": "units/evidence-and-focus.js",
+        "sourceRevision": "3866a1ee5e39b39bbfd4847bd977657e8ca4241c80fc546024f3eec288e7c2a4",
+        "title": "实际材料 → 本期结果 → 三处观察 → 归纳"
+      },
+      "code": "c3cf2c063855b4a38ea1751affbb0648d3f3363e69a5f759af5587e764f51c1a",
+      "model": {
+        "end": 942,
+        "frameCount": 942,
+        "height": 1080,
+        "id": "evidence-and-focus",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "kinetic-performance",
+        "params": [
+          {
+            "inputPath": "entry",
+            "key": "u2p1",
+            "label": "引入",
+            "maxLength": 6,
+            "slot": "text-entry",
+            "type": "text",
+            "value": "这次实践"
+          },
+          {
+            "inputPath": "context",
+            "key": "u2p2",
+            "label": "背景",
+            "maxLength": 24,
+            "slot": "text-context",
+            "type": "text",
+            "value": "本期过程 · 真实记录"
+          },
+          {
+            "inputPath": "evidence.title",
+            "key": "u2p3",
+            "label": "本期实践 · 实际记录",
+            "maxLength": 24,
+            "slot": "text-evidence-title",
+            "type": "text",
+            "value": "本期实践 · 实际记录"
+          },
+          {
+            "inputPath": "evidence.resultTitle",
+            "key": "u2p4",
+            "label": "本期结果 · 实际记录",
+            "maxLength": 24,
+            "slot": "text-evidence-resultTitle",
+            "type": "text",
+            "value": "本期结果 · 实际记录"
+          },
+          {
+            "inputPath": "observations.0",
+            "key": "u2p5",
+            "label": "准备",
+            "maxLength": 4,
+            "slot": "text-observations-0",
+            "type": "text",
+            "value": "准备"
+          },
+          {
+            "inputPath": "observations.1",
+            "key": "u2p6",
+            "label": "尝试",
+            "maxLength": 4,
+            "slot": "text-observations-1",
+            "type": "text",
+            "value": "尝试"
+          },
+          {
+            "inputPath": "observations.2",
+            "key": "u2p7",
+            "label": "回顾",
+            "maxLength": 4,
+            "slot": "text-observations-2",
+            "type": "text",
+            "value": "回顾"
+          },
+          {
+            "inputPath": "result",
+            "key": "u2p8",
+            "label": "结果",
+            "maxLength": 4,
+            "slot": "text-result",
+            "type": "text",
+            "value": "过程"
+          },
+          {
+            "inputPath": "conclusion",
+            "key": "u2p9",
+            "label": "结论",
+            "maxLength": 7,
+            "slot": "text-conclusion",
+            "type": "text",
+            "value": "留下了依据"
+          },
+          {
+            "inputPath": "text-chapterLabel",
+            "key": "u2p10",
+            "label": "01 — 从尝试到方法",
+            "maxLength": 32,
+            "slot": "text-chapterLabel",
+            "type": "text",
+            "value": "01 — 从尝试到方法"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 84.3,
+          "start": 68.6
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    }
+  },
+  "version": "1.1.0-candidate"
+}

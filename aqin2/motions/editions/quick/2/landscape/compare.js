@@ -1,0 +1,1 @@
+recipes.compare({ race:false,t0: 12, t1: 16, left: { title: aText("compare1"), items: [aText("compare2"), aText("compare3")] }, right: { title: aText("compare4"), items: [aText("compare5"), aText("compare6")] }, leftAt: 12.2, rightAt: 13.0, strikeAt: 14.0, stamp: aText("compare7") });

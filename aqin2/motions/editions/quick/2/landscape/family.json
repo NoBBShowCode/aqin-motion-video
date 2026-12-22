@@ -1,0 +1,555 @@
+{
+  "art.js": "1943e700f2e3db09e9899af92ed31a1503707f1952756e6f74ab86afc4efa25c",
+  "assets": {},
+  "illustrations.json": "9cfb7f9e2fe6528dc097441009736aa19c92d40d301a80a041c51e59812fb6e8",
+  "layout": "landscape",
+  "layout.js": "566340f995f14147f397ffaeddb703e5fb98a707463717652974109d858d7c40",
+  "license": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+  "schema": "aqin-motion-family/2",
+  "selection": "quick@2",
+  "styleId": "quick",
+  "theme.css": "4aeda4e11b8585cd2e66d7e355658b2335d52814dc6a38a19af17ec1b2cd87fa",
+  "units": {
+    "checklist": {
+      "bindings": {
+        "id": "checklist",
+        "title": "发布前检查"
+      },
+      "code": "0c1961420aa948e2e744080f3387a09398177fd0c23b346cf6bf7d30212d3406",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "checklist",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "checklist1",
+            "label": "发布前检查",
+            "maxLength": 6,
+            "type": "text",
+            "value": "发布前检查"
+          },
+          {
+            "key": "checklist2",
+            "label": "16:9 · 60fps",
+            "maxLength": 12,
+            "type": "text",
+            "value": "16:9 · 60fps"
+          },
+          {
+            "key": "checklist3",
+            "label": "字幕逐字跟随",
+            "maxLength": 6,
+            "type": "text",
+            "value": "字幕逐字跟随"
+          },
+          {
+            "key": "checklist4",
+            "label": "响度 -15 LUFS",
+            "maxLength": 11,
+            "type": "text",
+            "value": "响度 -15 LUFS"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 31,
+          "start": 27
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 7
+    },
+    "compare": {
+      "bindings": {
+        "id": "compare",
+        "title": "以前"
+      },
+      "code": "0483926273876d39d6460fccf733bd381fb759c2b39a38b30bd57391a89a827b",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "compare",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "compare1",
+            "label": "以前",
+            "maxLength": 6,
+            "type": "text",
+            "value": "以前"
+          },
+          {
+            "key": "compare2",
+            "label": "逐帧手调",
+            "maxLength": 6,
+            "type": "text",
+            "value": "逐帧手调"
+          },
+          {
+            "key": "compare3",
+            "label": "改一处重来",
+            "maxLength": 6,
+            "type": "text",
+            "value": "改一处重来"
+          },
+          {
+            "key": "compare4",
+            "label": "现在",
+            "maxLength": 6,
+            "type": "text",
+            "value": "现在"
+          },
+          {
+            "key": "compare5",
+            "label": "套模板",
+            "maxLength": 6,
+            "type": "text",
+            "value": "套模板"
+          },
+          {
+            "key": "compare6",
+            "label": "按时间改参数",
+            "maxLength": 6,
+            "type": "text",
+            "value": "按时间改参数"
+          },
+          {
+            "key": "compare7",
+            "label": "淘汰",
+            "maxLength": 6,
+            "type": "text",
+            "value": "淘汰"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 16,
+          "start": 12
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 3
+    },
+    "demo": {
+      "bindings": {
+        "id": "demo",
+        "title": "Demo.app"
+      },
+      "code": "ece2cc8a2ca5efd76b2b0e9bb37d02d8e2c3abaf51eee3e6fbc5fb73de1beb26",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "demo",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "demo1",
+            "label": "Demo.app",
+            "maxLength": 8,
+            "type": "text",
+            "value": "Demo.app"
+          },
+          {
+            "key": "demo2",
+            "label": "一键导入",
+            "maxLength": 6,
+            "type": "text",
+            "value": "一键导入"
+          },
+          {
+            "key": "demo3",
+            "label": "自动对齐",
+            "maxLength": 6,
+            "type": "text",
+            "value": "自动对齐"
+          },
+          {
+            "key": "demo4",
+            "label": "逐帧导出",
+            "maxLength": 6,
+            "type": "text",
+            "value": "逐帧导出"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 27,
+          "start": 23
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 6
+    },
+    "hero": {
+      "bindings": {
+        "id": "hero",
+        "title": "把想法"
+      },
+      "code": "0a1ed4ca35df010dfbdf1def4db0a6aefcf4b1bd2eadf45d4b395a4fba9cf004",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "hero",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "hero1",
+            "label": "把想法",
+            "maxLength": 6,
+            "type": "text",
+            "value": "把想法"
+          },
+          {
+            "key": "hero2",
+            "label": "做成*画面",
+            "maxLength": 6,
+            "type": "text",
+            "value": "做成*画面*"
+          },
+          {
+            "key": "hero3",
+            "label": "一小时出一条能发的视频",
+            "maxLength": 14,
+            "type": "text",
+            "value": "// 一小时出一条能发的视频"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 4,
+          "start": 0
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 0
+    },
+    "number": {
+      "bindings": {
+        "id": "number",
+        "title": "平均每条耗时"
+      },
+      "code": "b3ee5c0af81adfd4b95c127becc7a208faae8f71f3461cea2ed37987fcb43af7",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "number",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "number1",
+            "label": "平均每条耗时",
+            "maxLength": 6,
+            "type": "text",
+            "value": "平均每条耗时"
+          },
+          {
+            "key": "number2",
+            "label": "分钟",
+            "maxLength": 6,
+            "type": "text",
+            "value": "分钟"
+          },
+          {
+            "key": "number3",
+            "label": "示意数据，不是真实统计",
+            "maxLength": 11,
+            "type": "text",
+            "value": "示意数据，不是真实统计"
+          },
+          {
+            "key": "target",
+            "label": "目标数字",
+            "maxLength": 5,
+            "type": "text",
+            "value": "60"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 12,
+          "start": 8
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 2
+    },
+    "outro": {
+      "bindings": {
+        "id": "outro",
+        "title": "本期制作"
+      },
+      "code": "6c0737781f1fc56c870eb38aa6928d585f330404364e152eabbe956ed3ce9d9f",
+      "model": {
+        "end": 300,
+        "frameCount": 300,
+        "height": 1080,
+        "id": "outro",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "outro1",
+            "label": "本期制作",
+            "maxLength": 6,
+            "type": "text",
+            "value": "本期制作"
+          },
+          {
+            "key": "outro2",
+            "label": "工作室",
+            "maxLength": 6,
+            "type": "text",
+            "value": "工作室"
+          },
+          {
+            "key": "outro3",
+            "label": "欢迎下期再见",
+            "maxLength": 6,
+            "type": "text",
+            "value": "欢迎下期再见"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 36,
+          "start": 31
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 8
+    },
+    "point": {
+      "bindings": {
+        "id": "point",
+        "title": "清楚表达"
+      },
+      "code": "5821492d0678f616c204b7f4711b51df519b4363f11729f9496c8f5f71122bf2",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "point",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "point1",
+            "label": "清楚表达",
+            "maxLength": 6,
+            "type": "text",
+            "value": "清楚表达"
+          },
+          {
+            "key": "point2",
+            "label": "每个重点。",
+            "maxLength": 7,
+            "type": "text",
+            "value": "*每个重点。*"
+          },
+          {
+            "key": "point3",
+            "label": "先讲清楚",
+            "maxLength": 6,
+            "type": "text",
+            "value": "先讲清楚"
+          },
+          {
+            "key": "point4",
+            "label": "再给证据",
+            "maxLength": 6,
+            "type": "text",
+            "value": "再给证据"
+          },
+          {
+            "key": "point5",
+            "label": "最后结论",
+            "maxLength": 6,
+            "type": "text",
+            "value": "最后结论"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 8,
+          "start": 4
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 1
+    },
+    "quote": {
+      "bindings": {
+        "id": "quote",
+        "title": "好内容"
+      },
+      "code": "7bfbf9c81a306a192bbe069e8b770b3f8e2d5f508ccd6f064a1e3303b07b8034",
+      "model": {
+        "end": 180,
+        "frameCount": 180,
+        "height": 1080,
+        "id": "quote",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "quote1",
+            "label": "好内容",
+            "maxLength": 6,
+            "type": "text",
+            "value": "好内容"
+          },
+          {
+            "key": "quote2",
+            "label": "值得*好动效",
+            "maxLength": 7,
+            "type": "text",
+            "value": "值得*好动效*"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 23,
+          "start": 20
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 5
+    },
+    "steps": {
+      "bindings": {
+        "id": "steps",
+        "title": "三步出片"
+      },
+      "code": "678125f67dad262a53438f43e87165217e6794e21a84b8ef787f9593cd8763c7",
+      "model": {
+        "end": 240,
+        "frameCount": 240,
+        "height": 1080,
+        "id": "steps",
+        "layout": "landscape",
+        "numbers": {},
+        "pack": "quick",
+        "params": [
+          {
+            "key": "steps1",
+            "label": "三步出片",
+            "maxLength": 6,
+            "type": "text",
+            "value": "三步出片"
+          },
+          {
+            "key": "steps2",
+            "label": "导入口播",
+            "maxLength": 6,
+            "type": "text",
+            "value": "导入口播"
+          },
+          {
+            "key": "steps3",
+            "label": "选模板",
+            "maxLength": 6,
+            "type": "text",
+            "value": "选模板"
+          },
+          {
+            "key": "steps4",
+            "label": "导出 MP4",
+            "maxLength": 6,
+            "type": "text",
+            "value": "导出 MP4"
+          },
+          {
+            "key": "accent",
+            "label": "强调色",
+            "type": "color",
+            "value": "#2462EA"
+          }
+        ],
+        "source": {
+          "end": 20,
+          "start": 16
+        },
+        "start": 0,
+        "wall": false,
+        "width": 1920
+      },
+      "order": 4
+    }
+  },
+  "version": "2"
+}
