@@ -1,6 +1,6 @@
-# Motion 工作室 · 1.0 镜头组复用验收
+# Motion 工作室 · 原生镜头组
 
-本表按 1.0 的完整镜头组去重。2.0 原生的 07-A 与 07-B 单独维护，工作室检索全部竖屏时会同时显示。每个系列的横竖屏有各自的画布、原生布局脚本、演示和可编辑参数。
+本表按完整镜头组去重。07-A、07-B、07-P 另行维护，另有 48 个显式选择的基础预设与实验变体。
 
 | 编号 | 风格 | 竖屏 | 横屏 |
 | --- | --- | ---: | ---: |
@@ -21,7 +21,7 @@
 
 在 [桌面工作台](start.cmd) 进入 Motion 工作室。首页展示 13 套内置模板，含上表 11 套、07-A 暗色立体品牌屋和 07-B 商品与经营。竖屏合计 75 个单元，横屏 47 个。点击卡片进入模板详情页，选择“整套连播”或点击左侧某段单独预览。右侧可试改该段开放参数。点“用本段创作”，选择静音样片或提供口播。在视频工作室选中“原版镜头”继续编辑并保存到新版本。
 
-默认工作区位于用户主目录下的 `Aqin`。直接用浏览器打开工作区里的 `library/motions/builtin-1.0-bridge/boards/index.html` 也可以试播。离线页面的参数只对本页有效。每个画幅目录保留带指纹的版本，入口页仅列出当前版本。
+默认工作区位于用户主目录下的 `Aqin`。直接用浏览器打开工作区里的 `library/motions/aqin-motions-2/boards/index.html` 也可以试播。离线页面的参数只对本页有效。每个画幅目录保留带指纹的版本，入口页仅列出当前版本。
 
 - 系列或单段均可在 Motion 工作室导出。项目内的“导出本段设计”读取所选快照中的开放参数。分享前请确认文案可公开。
 - 设计包随附 `motion.md`、`manifest.json`、`style.json`、`timeline.json`、`tracks.json`、`preview.html`、演示代码与参考图。预览代码按本机原版代码及布局生成，工作室使用隔离帧。外部包回导后，仅在代码摘要与本机模板相符时可还原到原版组件。
@@ -36,16 +36,3 @@
 | 隔离与跳帧 | 21 个系列演示和 101 个单段演示在断网浏览器中比较跳帧与全新加载。722 次比较均为零差异像素。比较范围限于同一演示在不同播放顺序下的可重复性。 |
 | 项目复用 | 101 个镜头版本分别创建临时工程、保存快照、读取固定组件并渲染代表帧。06-A 另测 180 帧静音样片的 MP4 导出和完整解码。 |
 | 导出回读 | 21 个画幅版本临时导出并解包。核对清单、段落数量和说明文件。工作室实测 01-B 系列导出、回导去重和 06-A 二次改稿后单段导出。 |
-
-本机 Windows 回归通过 40 项 2.0 Python 测试与 13 项 Node / Playwright 测试。1.0 通过 245 项，另有 1 项限 macOS 浏览器及系统字体的几何测试按平台跳过。1.0 的 packs、adaptation-profiles 与 template-catalog.json 未改动。
-
-从仓库根目录执行以下命令。完整的依赖环境和回归入口见 [README](README.md)。
-
-```powershell
-.\.venv\Scripts\python.exe -X utf8 -m aqin2.specimen --all
-node aqin2/tests/check_guides.mjs
-.\.venv\Scripts\python.exe -X utf8 -m unittest aqin2.tests.test_catalog aqin2.tests.test_packages -v
-node --test --test-name-pattern="Catalog motion|specimen board" aqin2/tests/desktop.test.mjs
-```
-
-技术验证不代替在同一输入下对原片与新版连续看听。本轮未逐组验收本期口播、跨镜头音效或私有证据的一致性。

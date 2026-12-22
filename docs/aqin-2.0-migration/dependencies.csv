@@ -17,20 +17,20 @@ M4.2,aqin2/host.py,272,桥接或只读登记,"return self.ws.register_legacy(d["
 M1.3,aqin2/incremental.py,5,旧 Python 导入,"ROOT, color_management, digest, export_project, verify_delivery",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/incremental.py,18,目录、脚本或资源,"paths += [ROOT/""scripts/render_browser.mjs"", ROOT/""assets/fonts/NotoSansSC.ttf""]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/incremental.py,20,目录、脚本或资源,"paths += [ROOT/""scripts/output-signature.mjs"", *sorted((ROOT/""template/brand"").glob(""*.webm""))]",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
-M5.2,aqin2/legacy.py,9,旧模块入口,import adaptation,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,10,旧模块入口,import auto_templates,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,11,旧模块入口,import content_evidence as evidence,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,12,旧模块入口,import narration_edit_map as narration,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,13,旧模块入口,import pack_layout,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,14,旧模块入口,import color_management,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,15,旧模块入口,import audiolib,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,16,旧模块入口,import mix_recipe,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,17,旧模块入口,import music_policy,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,18,旧模块入口,import export_project,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,19,旧模块入口,import verify_delivery,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,20,旧模块入口,"from build_macro_project import bind_authored_block, scene_parts",拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,21,旧模块入口,from adapt_project import frame_of,拆分到各域，清空调用后移除中转层,待排查,
-M5.2,aqin2/legacy.py,22,旧模块入口,from source_registry import digest,拆分到各域，清空调用后移除中转层,待排查,
+M5.2,aqin2/legacy.py,9,旧模块入口,import adaptation,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,10,旧模块入口,import auto_templates,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,11,旧模块入口,import content_evidence as evidence,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,12,旧模块入口,import narration_edit_map as narration,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,13,旧模块入口,import pack_layout,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,14,旧模块入口,import color_management,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,15,旧模块入口,import audiolib,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,16,旧模块入口,import mix_recipe,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,17,旧模块入口,import music_policy,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,18,旧模块入口,import export_project,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,19,旧模块入口,import verify_delivery,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,20,旧模块入口,"from build_macro_project import bind_authored_block, scene_parts",拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,21,旧模块入口,from adapt_project import frame_of,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
+M5.2,aqin2/legacy.py,22,旧模块入口,from source_registry import digest,拆分到各域，清空调用后移除中转层,已退役,独立运行服务见 aqin2/core，M5.md
 M1.3,aqin2/live.py,12,旧 Python 导入,"ROOT, color_management, audiolib",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.3,aqin2/live.py,252,目录、脚本或资源,"source=""""""import {createSignature} from './scripts/output-signature.mjs';",统一浏览器、审片、资源定位和交付,已解耦,aqin2/core 与原生服务，见 M1.md
 M1.1,aqin2/media.py,7,旧 Python 导入,"color_management, digest",直接使用 2.0 领域模块,已解耦,aqin2/core 与原生服务，见 M1.md

@@ -3,8 +3,8 @@ from pathlib import Path
 from aqin2.storage import Workspace
 from aqin2.packages import MotionLibrary
 from aqin2.specimen import source_for,choreography,SERIES
-try:from aqin2.catalog import Catalog
-except ModuleNotFoundError:from aqin2.bridge import Bridge as Catalog
+from aqin2.catalog import Catalog
+# Replay original samples from the M0 revision when the source catalog is needed.
 out=Path(__file__).parent/sys.argv[1]
 out.mkdir(exist_ok=True)
 c=Catalog(MotionLibrary(Workspace(out/'ws')))

@@ -2,8 +2,6 @@
 
 从[口播自动成片](#口播自动成片)开始，或在 [Motion 工作室](motion-catalog.md)按模板创作。已有工程可从项目中心继续编辑。开发者可使用 Python、ESM、aqin CLI 及 aqin-engine 本地 stdio 服务。
 
-本页按 2026-12-21 的代码 `be94405` 整理。12 月 19 日的 [M1 验收报告](M1-acceptance.md)记录当时的范围。后续新增功能与专项测试见[项目进度](../docs/roadmap.md)。
-
 ## 离线导出的 GPU 自动检测
 
 ### 本机偏好和换机
@@ -50,16 +48,19 @@ Windows 的 Aqin 2 从当前用户的 `%LOCALAPPDATA%\Aqin\render-defaults.json`
 
 在下方时间轴拖动字幕、叠加素材的两端或中部，拖动主画面接缝调整边界，点击“主画面”拆分或合并。点击“换样式”可交换视觉样式，完成后需在“分镜”复核图文依据。时间轴百分比控制缩放，轨道左侧的锁防止本次操作误拖，持久锁定请使用对象锁。口播时序锁定，静音和独听只影响试听。点击音效块可设置固定帧或跟随动作，在音效面板单独选择导出静音或片尾淡出。
 
-本版仍需创作者连续看听。技术验证记录见[精修验收](../docs/aqin-2.0-studio-acceptance.md)及[Gate 0 基准](../docs/aqin-2.0-studio-gate0.md)。
+本版仍需创作者连续看听。
 
 ## 环境准备
 
 以下命令在仓库根目录执行。已装好依赖的机器可直接[启动工作台](#启动桌面工作台)。新环境先准备 Python 3.11–3.14、Node.js 与 npm、Chrome 或 Chromium、FFmpeg 9+ 和 ffprobe。FFmpeg 需支持 libx264，浏览器需可启用进程沙箱。
 
-Windows PowerShell 首次配置可运行以下两条命令。第一条安装仓库依赖并检查环境。第二条为自动转写单独安装运行环境、语音模型和人脸检测模型，需要联网。
+Windows PowerShell 首次配置可执行下列命令。最后一条为可选联网转写环境安装。
 
 ```powershell
-python scripts/pipeline.py setup
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-runtime.txt
+npm ci
+.\.venv\Scripts\python.exe check_install.py
 .\.venv\Scripts\python.exe -X utf8 -m aqin2.setup_asr
 ```
 
@@ -119,9 +120,9 @@ Windows 双击 [start.cmd](start.cmd)，或执行 `.\aqin2\start.cmd`。直接�
 2. 绑定实际口播时选择对应时长的音视频，逐字稿每行一句，提供配乐或明确无配乐。模板为全屏动效，视频输入提供口播原声，字幕按行初分。需要保留真人画面时应另外安排真人分镜。单独章节可用 105–480 帧，品牌屋总览可用 131–480 帧，完整解说可用 459–1920 帧、564–2400 帧或 669–2880 帧，分别对应两柱、三柱、四柱，均按 60 fps。
 3. 新项目保存可编辑组件、参数、时间窗与来源摘要。可以导出整体或单段样式板。重新导入时仅识别与本地版本一致且经过参数校验的实现，运行工作室自带的代码。
 
-当前为 0.2.0-candidate，样式板预览为 L2，10 个单元按本机验证记录独立判定 L3。运行 `python -m aqin2.brandhouse.proof` 对 14 个去除客户素材的样例逐帧复查，覆盖实际立柱和章节数量、单行与双行标题、文字残留、几何、跳帧重渲染。导入包仅在内置代码与经验证的两份 Scene IR 和参数合同匹配时认可单元级验证。引擎或样例变动后重新验证。支持 WebGL 的 Chrome 可以离线打开解压后的 preview.html。此系列与 1.0 冻结包分开维护。
+当前为 0.2.0-candidate，样式板预览为 L2，10 个单元按本机验证记录独立判定 L3。运行 `python -m aqin2.brandhouse.proof` 对 14 个去除客户素材的样例逐帧复查，覆盖实际立柱和章节数量、单行与双行标题、文字残留、几何、跳帧重渲染。导入包仅在内置代码与经验证的两份 Scene IR 和参数合同匹配时认可单元级验证。引擎或样例变动后重新验证。支持 WebGL 的 Chrome 可以离线打开解压后的 preview.html。
 
-## 1.0 目录的交互样式板
+## 原生目录的交互样式板
 
 查看[完整组数量、可编辑范围与验收说明](motion-catalog.md)。
 
@@ -132,7 +133,7 @@ Windows 双击 [start.cmd](start.cmd)，或执行 `.\aqin2\start.cmd`。直接�
 3. 数量和时长应遵循每组合同。保护窗按原速播放，只有停留段可伸缩。搜索条件超出容量时走视觉规则改编。真实口播落在可用范围外时需要重新选择段落或调整素材。
 4. 平时直接使用本地文件。只有点击“导出整套模板”或“导出本段”才会在工作区 `exports/` 新建 `*.motion.md.zip`。工作室会带上本次试改的参数。进入项目继续修改后，也可在原版镜头的属性面板点击“导出本段设计”。该操作保留本段文案和强调色，排除项目字幕、口播和录屏。单段导出只包含选中的原子组，前后依赖仍写在合同中。完整解压后打开 `preview.html`，可切换预设、点击参考帧和查看 `motion.md`。离线页面的修改仅供试播。
 
-从仓库根目录可预生成全部画幅，直接打开工作区的 `library/motions/builtin-1.0-bridge/boards/index.html` 浏览。仅在需要导出时指定目标文件名。以下命令也接受 `--workspace`。
+从仓库根目录可预生成全部画幅，直接打开工作区的 `library/motions/aqin-motions-2/boards/index.html` 浏览。仅在需要导出时指定目标文件名。以下命令也接受 `--workspace`。
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m aqin2.specimen --all
@@ -147,27 +148,18 @@ node aqin2/tests/check_guides.mjs
 
 ## 本机复验
 
-运行前先将本机 FFmpeg 9+ 和 ffprobe 所在目录加入 PATH，确保 FFmpeg 支持 libx264。
+在准备好依赖的仓库根目录运行以下命令。复验组件文件本身可使用 `python check_install.py --catalog-only`。
 
-```powershell
-$env:PYTHONUTF8 = "1"
-$env:PYTHONIOENCODING = "utf-8"
-$env:PATH = "$PWD\.venv\Scripts;$env:PATH"
-.\.venv\Scripts\python.exe -X utf8 scripts/pipeline.py doctor
-.\.venv\Scripts\python.exe -X utf8 aqin2/verify_legacy.py
-.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s aqin2/tests -p 'test_*.py' -v
-node --test aqin2/tests/runtime.test.mjs
+```sh
+python check_install.py
+python -m unittest discover -s aqin2/tests -p "test_*.py"
+npm run check
 node --test aqin2/tests/desktop.test.mjs
-.\.venv\Scripts\python.exe -X utf8 -m aqin2.desktop --check
 ```
-
-原目录的基线命令为 `python -X utf8 -m unittest discover -s tests -p 'test_*.py' -v`。本机 Git 签出 CRLF 会使 1.0 按字节核对的冻结文件失败。兼容复验入口复制当前 Git 跟踪文件到临时目录，只将索引标识 LF 且签出为 CRLF 的副本恢复为 LF。Windows 上用 WSL Ubuntu-24.04 执行含 POSIX 路径断言的 test_adaptation_intake，依赖 bash 的三个模块从 Git Bash 所在目录运行，其余使用本机虚拟环境。仅在 NTFS 对合成 JPEG 硬链接返回 1142 时复制相同字节。原断言、平台跳过条件与 1.0 文件保持不变。
-
-macOS / Linux 可用 `python3 -X utf8` 替代 Windows 虚拟环境解释器，Node 命令相同。Windows 上的上述 WSL 和 Git Bash 要求仅用于旧版兼容复验。
 
 ## 工程存储
 
-`Workspace(root)` 创建目录与索引。`create(name)` 返回可写 Project，`register_legacy(path)` 保存只读原位引用。工作区由单写入进程管理。新稿用 `project.draft(state, base=None)`，修改时传实际基线版本，`project.accept()` 生成版本号。通过 `project.snapshot(rid)` 重新校验快照、时间映射、原文与已绑定素材。过期草稿需另行比较。快照内嵌 Scene IR 和原文，时间轴文件首版使用固定名称，内容有变化时按哈希另存。
+`Workspace(root)` 创建目录与索引。`create(name)` 返回可写 Project，工作区由单写入进程管理。
 
 `Timeline.create(source, frames)` 默认不剪。经确认后可传 `cuts=[(0,120)], mode="basic"`。锚点的 frame 为整数、区间左闭右开。asset-source 使用 trimStartFrame，出现时刻由独立的 appearance 锚点描述。工程状态和口播归属样例见 [test_core.py](tests/test_core.py)。
 
@@ -177,25 +169,25 @@ macOS / Linux 可用 `python3 -X utf8` 替代 Windows 虚拟环境解释器，No
 
 `project.audit(rid)` 从确认快照重验并加载绑定媒体。Node 端用 `launch()` 后可重复调用 `audit(browser, project, options)`，最后关闭浏览器。options.files 仅接受内存字节表，options.onFrame 接收抽样帧号与 PNG。几何逐帧扫描，像素对比抽样覆盖时间映射节点前后帧、区间中点、场景首尾和关键帧。预览只读本次提供的虚拟资源。沙箱禁止外部请求、任意本机文件、Service Worker、自跑时间和随机全局量。技术审计不覆盖人工连续声画验收。
 
-## Motion 库与桥接
+## Motion 库与原生目录
 
 ```python
 from aqin2.storage import Workspace
 from aqin2.packages import MotionLibrary
-from aqin2.bridge import Bridge
+from aqin2.catalog import Catalog
 
 workspace = Workspace("aqin2/work/library-demo")
 library = MotionLibrary(workspace)
-bridge = Bridge(library)
-bridge.scan()
-unit = next(bridge.search("#01-B"))
-direct = bridge.select(unit["unitId"], 3, unit["sourceFrames"], style="#02-A")
-adapt = bridge.select(unit["unitId"], 5, unit["sourceFrames"])
+catalog = Catalog(library)
+catalog.scan()
+unit = next(catalog.search("#01-B"))
+direct = catalog.select(unit["unitId"], 3, unit["sourceFrames"], style="#02-A")
+adapt = catalog.select(unit["unitId"], 5, unit["sourceFrames"])
 ```
 
-多种实体数量应用字典分别绑定，如 `{"parts":3,"receivers":3}`。select 返回复用合同或 L1 改编依据。bind 用新 inputs、绝对帧 cues 和素材目录调用 1.0 的输入、槽位及动作窗校验，产生完整场景时间计划。跨镜仍需满足前后状态、同实体及音尾条件。17 个历史稳定组在 stableLandscape 中保留原选择，横屏可显式传 stable=True。候选沿用原验证范围，桥接没有把历史组提升为新 L3。
+多种实体数量应用字典分别绑定，如 `{"parts":3,"receivers":3}`。select 返回复用合同或 L1 改编依据。bind 校验命名输入、绝对帧 cues、素材、跨镜实体和动作窗，产生场景时间计划。历史稳定画幅通过 stable=True 显式选择，候选保留原验证范围。
 
-`bridge.export(unitId, path)` 导出单组交互样式板与受控演示代码。原片私有素材由示意内容替代。没有独立合同的动作片段不能作为单元导出。
+`catalog.export(unitId, path)` 导出单组交互样式板与受控演示代码。原片私有素材由示意内容替代。没有独立合同的动作片段不能作为单元导出。
 
 `library.ingest(path)` 识别 ZIP 容器，校验路径、文件类型、大小、清单和摘要。返回 imported、duplicate 或 quarantined。失败包不解压，入库的脚本为只读字节。受保护的 MotionGit personal-download-v1 只核对发布内容摘要并登记公开模板元数据，不解封内容。设计参考的演示通过独立断网跳帧后可到 L2。L3 按单元判定。通用卡片场景比较 sceneIR 与 validationSample，要求数量和文案发生变化，两份均通过跳帧、几何与残留文字复验。07-A 和 07-B 分别验证实体模型、章节及商业组件。未经验证的能力声明不参与定级。
 

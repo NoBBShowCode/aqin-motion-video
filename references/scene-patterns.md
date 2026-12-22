@@ -1,7 +1,5 @@
 # DOM/SVG 场景配方
 
-示例文件：`SHOWCASE=examples/showcase-scenes.js`，`CARD=examples/card-layout-scenes.js`
-读取方式：先用 `rg -n "S1|hero|buildWall" examples/showcase-scenes.js` 定位，再读对应函数。下列行号是辅助索引，修改后以场景编号或变量名为准。两份文件是需要媒体和运行时的源码配方，不是可独立出片的模板。
 
 | 配方 | 用途 | 源码 |
 |---|---|---|

@@ -6,26 +6,8 @@
 
 [handdrawn-continuity.html](../examples/handdrawn-continuity.html) 是 **8 秒、1920×1080、60fps** 的独立教学动画：角色收拢散页、用力攥紧、捧出成果卡、慢慢停稳。下载后用现代浏览器打开，点击画面或按空格播放。没有配音；画上的文字是动作说明，不是语音识别结果。
 
-它是本仓库原创的 **Canvas2D 示例**，不依赖 p5、WebGL、图片、第三方字体或网络。它演示连续动作和时间契约；已有 p5.brush 工程应继续使用原笔刷与合成管线。字体使用系统中文字体，跨平台的字形和像素结果可能不同。
 
-安装运行环境后，在终端将 `SKILL_DIR` 设为实际 skill 目录（安装见仓库 README），从任意可写输出目录执行：
-
-```bash
-node "$SKILL_DIR/scripts/render_project.mjs" \
-  "$SKILL_DIR/examples/handdrawn-continuity.html" --probe
-
-node "$SKILL_DIR/scripts/render_project.mjs" \
-  "$SKILL_DIR/examples/handdrawn-continuity.html" \
-  --stills-dir "handdrawn-frames-v1" --times 0,2.8,4.4,5.3,7.5
-
-node "$SKILL_DIR/scripts/render_project.mjs" \
-  "$SKILL_DIR/examples/handdrawn-continuity.html" \
-  --output "handdrawn-demo-v1.mp4" --fps 60 --width 1920 --height 1080
-```
-
-输出目标必须不存在；这个例子应得到 **480 帧、8 秒、无声** 的 MP4。没有 Playwright 或 Chromium 时先完成 README 的环境安装，不应把缺依赖说成动画故障。已有自定义安装可加 `--playwright-module 路径`、`--browser 路径`。
-
-修改入口：文件顶部的 `C` 是色板，`phase` 是分段文字和起止点，`hero()` 是角色及手部锚点，`papers` 是原有道具位置。`window.renderAt(t)` 接受秒，`window.END` 和 `window.READY` 供本仓库导出器读取。预览播放不会改变离线导出状态。
+独立 HTML 示范在浏览器中打开。需要交付时，在可编辑工程中按绝对帧重建组件，再通过工作台导出。
 
 ## 从上一镜延伸，而不是重新摆场
 
