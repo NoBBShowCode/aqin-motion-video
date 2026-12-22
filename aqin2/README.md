@@ -2,6 +2,23 @@
 
 从[口播自动成片](#口播自动成片)开始，或在 [Motion 工作室](motion-catalog.md)按模板创作。已有工程可从项目中心继续编辑。开发者可使用 Python、ESM、aqin CLI 及 aqin-engine 本地 stdio 服务。
 
+## 2.1 工作流
+
+完整命令与逐项验收范围见[生产能力记录](../docs/production-2.1.md)。以下是可用于 `python -m aqin2.arrange plan` 的 brief 示例，两段分别为 16 秒和 6 秒。按本期内容另填文字、媒体和关键词帧。仅试排不需要上传口播，正式构建要求素材、原声和 SRT 与分段匹配。
+
+```json
+{
+  "layout": "portrait",
+  "noMusic": true,
+  "segments": [
+    {"unitId": "01-B:claim-into-container", "counts": 3, "frames": 960},
+    {"unitId": "02-B:cards-to-network", "counts": 6, "frames": 360}
+  ]
+}
+```
+
+“试听成片混音”会先按当前修订生成与导出相同的混音再播放。需要分轨静音、独听或试调音量时用“播放当前编辑版（实时）”。两种模式都保留画面代理，正式交付前仍需完整解码和连续看听。
+
 ## 离线导出的 GPU 自动检测
 
 ### 本机偏好和换机
@@ -21,11 +38,11 @@ Windows 的 Aqin 2 从当前用户的 `%LOCALAPPDATA%\Aqin\render-defaults.json`
 
 `AQIN_GPU`、`AQIN_ENCODER`、`AQIN_INCREMENTAL` 各自优先于对应的本机偏好。工程显式设置的 `outputSignature.enabled` 优先于本机角标默认值。已有带配置的旧版模板继续按工程的 `output-signature.json` 输出。
 
-换机时若没有匹配的偏好，恢复下方的硬件能力检测。播放版需要转码时实际试编 QSV，失败则用 x264。自动检测不包括 CPU 与 GPU 的计时对比、画质择优或持久化最优参数。正式画面一致性检查失败时停止交付，不会自动重跑整片。更新渲染代码或切换设备可能导致旧镜头的缓存失效。
+换机时若没有匹配的偏好，恢复下方的硬件能力检测。播放版需要转码时实际试编 QSV，失败则用 x264。没有明确的 GPU 设置时，首次识别到硬件加速会比较本机 CPU 与 GPU 的合成场景。要求 PNG 摘要相同且 7 帧耗时中位数降低超过 10%，才采用 GPU。结果保存在本机设置目录内的 benchmark.json。运行 `node aqin2/tune.mjs` 可单独测试，不覆盖偏好。正式画面一致性检查失败时停止交付，不会自动重跑整片。更新渲染代码或切换设备可能导致旧镜头的缓存失效。
 
 ### 未配置本机偏好时
 
-本段精确预览、独立抽帧、正式审片和导出默认使用 `AQIN_GPU=auto`。每个渲染进程启动时检查 Chrome 的实际渲染器、Canvas 2D 和 GPU 合成状态。确认硬件可用后沿用该浏览器。遇到软件渲染器、检测异常、硬件启动失败或功能被禁用时，重新以 CPU 模式启动。模板认证仍使用原有的 CPU 基线。
+本段精确预览、独立抽帧、正式审片和导出默认使用 `AQIN_GPU=auto`。每个渲染进程启动时检查 Chrome 的实际渲染器、Canvas 2D 和 GPU 合成状态。硬件可用时按上述本机测速结果选择。显式指定 auto 时沿用通过硬件检测的浏览器。遇到软件渲染器、检测异常、硬件启动失败或功能被禁用时，重新以 CPU 模式启动。模板认证仍使用原有的 CPU 基线。
 
 在交付目录的 `delivery-receipt.json` 中查看 `graphics.mode`，值为 `gpu` 或 `cpu`。回退时 `graphics.reason` 记录原因。旧工程命令行渲染的 JSON 输出也有 `graphics`。不同设备的抗锯齿和色彩舍入可能略有差异。如需复现 CPU 画面，在启动工作台前执行 PowerShell 命令 `$env:AQIN_GPU='off'`。恢复自动检测用 `$env:AQIN_GPU='auto'`。
 

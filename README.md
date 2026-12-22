@@ -2,6 +2,8 @@
 
 用本地口播生成可编辑工程，支持时间线、动效、修改历史、样式板和 MP4 导出。
 
+[2.1 生产能力与验证范围](docs/production-2.1.md)包含整片编排、局部重配、逐组验收、对象编辑、修剪、字体、试听与换机测速。2.0 工程和交付格式继续可读。
+
 ## 准备
 
 在工程根目录创建 Python 虚拟环境并激活，安装 Node.js、Chrome、FFmpeg 和 ffprobe。下面命令使用已经激活的 Python。Windows 可用 `py -3 -m venv .venv` 和 `.\.venv\Scripts\Activate.ps1`。macOS 和 Linux 可用 `python3 -m venv .venv` 和 `source .venv/bin/activate`。

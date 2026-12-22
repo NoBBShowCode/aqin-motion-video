@@ -13,7 +13,7 @@ run = export_project.run
 
 def environment(project, state, graphics):
     paths = [ROOT/"aqin2"/name for name in (
-        "audit.mjs", "render.mjs", "encode.mjs", "runtime.mjs", "signal.mjs", "time.mjs", "media.py",
+        "audit.mjs", "render.mjs", "tune.mjs", "encode.mjs", "runtime.mjs", "signal.mjs", "time.mjs", "media.py",
         "incremental.py")]
     paths += [ROOT/"aqin2/core/render_browser.mjs", ROOT/"assets/fonts/NotoSansSC.ttf"]
     if signature_enabled(state):

@@ -2,13 +2,14 @@
 import fs from 'node:fs';
 import {chromium} from 'playwright-core';
 import {chrome} from './core/chrome.mjs';
-import {launchRenderBrowser,localRenderDefaults} from './core/render_browser.mjs';
+import {localRenderDefaults} from './core/render_browser.mjs';
 import {audit} from './audit.mjs';
+import {tunedBrowser} from './tune.mjs';
 
 const request = JSON.parse(fs.readFileSync(0, 'utf8'));
 const files = new Map(Object.entries(request.files ?? {}).map(([key, data]) => [key, Buffer.from(data, 'base64')]));
 for (const [key, path] of Object.entries(request.paths ?? {})) files.set(key, () => fs.readFileSync(path));
-const {browser, graphics} = await launchRenderBrowser(chromium, {
+const {browser, graphics} = await tunedBrowser(chromium, {
   executablePath:chrome(), headless:true, chromiumSandbox:true,
   args:['--force-color-profile=srgb', '--disable-background-networking', '--host-resolver-rules=MAP * ~NOTFOUND']
 });

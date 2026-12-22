@@ -531,6 +531,7 @@ function paint(){
     <input type="number" aria-label="当前帧" name="frame" min="0" max="${c.durationFrames-1}" value="${frame}" style="width:86px;padding:4px 8px">
     ${btn('playLive','播放当前编辑版（实时）','mini primary','','play')}
     ${btn('loopLive','循环本段','mini')}
+    ${btn('playMaster','试听成片混音','mini')}
     ${btn('playScene','本段精确预览','mini')}
     ${btn('seam','接缝对比','mini')}
     <span id="exportStatus"></span></div></div>
@@ -991,6 +992,7 @@ async function handle(b){
   if(a==='resetTransform')return edit('set',{nodeId:id,subObjectId:subId,prop:'transformOverride',value:null});
   if(a==='view'){view=id;return paintPanels()}
   if(a==='retryLive')return editor();
+  if(a==='playMaster')return transport.master().catch(e=>transport.message('混音试听失败 · '+e.message));
   if(a==='playLive'||a==='loopLive')return transport.play(a==='loopLive').catch(e=>transport.fail(e));
   if(a==='node')return select(id,b.dataset.sub||null);
   if(a==='jump')return seek(+id);

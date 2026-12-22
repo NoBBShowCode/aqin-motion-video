@@ -374,6 +374,9 @@ class Desktop:
             from .live import signature
             canvas=p.snapshot(rid,interactive=True)["canvas"]
             return signature(canvas["width"],canvas["height"],canvas["durationFrames"])
+        if action=="masterPreview":
+            state=p.snapshot(rid)
+            return self.live.master(p,state,studio.validate_timing(deepcopy(state)))
         if action=="live":
             state=p.snapshot(rid,interactive=True)
             return self.live.manifest(p,state,studio.validate_timing(deepcopy(state)))

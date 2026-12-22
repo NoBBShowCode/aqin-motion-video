@@ -159,7 +159,27 @@ class LiveStage {
     $('[data-act=playLive]').textContent='播放当前编辑版（实时）';
     if(this.lastBoxes)showHits(this.lastBoxes);
   }
-  async play(loop=false){
+  async master(){
+    if(!this.warm||this.preparingMaster)return;
+    this.stop();
+    this.preparingMaster=true;
+    this.message('正在按导出配方混音');
+    try{
+      if(!this.masterTrack){
+        const info=await call('masterPreview',this.revision);
+        if(!this.active)return;
+        const bytes=await (await this.resource(info.file)).arrayBuffer();
+        const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+        if([...hash].map(b=>b.toString(16).padStart(2,'0')).join('')!==info.sha256)throw Error('混音文件已改变');
+        const buffer=await this.audio.decodeAudioData(bytes);
+        if(buffer.sampleRate!==48000||buffer.length!==info.samples)throw Error('混音采样时钟不匹配');
+        this.masterTrack={at:0,buffer};
+        this.screen.dataset.masterDigest=info.sha256;
+      }
+      if(this.active&&!this.playing)await this.play(false,true);
+    }finally{this.preparingMaster=false}
+  }
+  async play(loop=false,master=false){
     if(this.playing){this.stop();this.request(frame,true);return}
     if(!this.warm){if(!this.failed)this.message('正在准备试听和代理');return}
     this.playing=true;
@@ -170,14 +190,15 @@ class LiveStage {
     const scene=current(),end=loop?scene.endFrame:state.canvas.durationFrames;
     const first=loop?scene.startFrame:(frame===end-1?0:frame);
     const start=this.audio.currentTime+.025;
-    for(const t of this.data.tracks){
+    this.message(master?'成片混音 · 画面为代理':'分轨试听 · 画面为代理');
+    for(const t of master?[this.masterTrack]:this.data.tracks){
       const offset=Math.max(0,(first-t.at)/60);
       if(t.at>=end||offset>=t.buffer.duration)continue;
       const source=this.audio.createBufferSource(),gain=this.audio.createGain();
       source.buffer=t.buffer;
-      gain.gain.value=auditionGain(t);
+      gain.gain.value=master?1:auditionGain(t);
       t.output=gain;
-      source.connect(gain).connect(this.limiter);
+      source.connect(gain).connect(master?this.audio.destination:this.limiter);
       source.start(start+Math.max(0,(t.at-first)/60),offset,(end-Math.max(first,t.at))/60);
       this.sources.push(source);
     }

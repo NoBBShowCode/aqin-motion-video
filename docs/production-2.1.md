@@ -62,3 +62,17 @@ python -m aqin2.scene_template resize 07-A:story-4 --count 3 --workspace ws --pr
 `--ofl-font file.ttf` 表示使用可随工程分发的 OFL 字体。先核对字幕字形覆盖，首选不可用时回退 Noto Sans SC，并在 artDirection.fontPolicy 记录。要求一致时再加 `--exact-font-sha256 摘要`，不匹配则停止。仅作用于口播字幕，不覆盖组件内部排版。
 
 本机 Windows，test_intake、test_domain_repair_talk 和 test_autocut 共 13 项。覆盖原始 240 帧保留与授权删除片头 60 帧、重开后源锚点、完整保留采样、20 秒原声修剪、长短素材越界。20 分钟证据素材是低分辨率 1 fps 合成片，验证最后 3 帧及不足拒绝，不代表 20 分钟全分辨率渲染性能。 初次原生修剪测试发现没有传递 repairMode，修复并重跑 13 项全部通过。
+
+## P2-3
+
+工作台的“试听成片混音”用当前修订的导出混音图生成 48 kHz 双声道 WAV，校验摘要与样本数后播放，绕过分轨试听的实时压限器。它仍使用代理画面，不能代替成片连续看听。分轨试听也传递 motionSeed、soundFamily 与 n，避免动作声种子丢失。
+
+新机器没有本机 GPU 偏好且没有 AQIN_GPU 环境覆盖时，首次实际导出自动检查 Chrome 硬件可用性。硬件可用才做本地合成场景测速，比较 7 帧中位数以及无损 PNG 摘要。仅在摘要一致且中位耗时降低超过 10% 时选 GPU。记录保存在本机 Aqin/benchmark.json，按主机、系统、架构、浏览器与渲染器变化重评。显式设置始终优先。使用 `node aqin2/tune.mjs` 可单独重测，不写入偏好。只比较绘制与采集，H.264 无损母版和观看副本是独立步骤。兼容副本仍使用现有 QSV 探测和 CPU 回退。
+
+本次 WIN-MFEURP1IOCK，Intel UHD Graphics 630，单次实测 CPU 中位 74.04 ms，GPU 中位 77.48 ms，PNG 摘要不同，选择 CPU。未改写操作者手动配置，不能据此推断整片加速比例。
+
+## 回归范围
+
+在 Windows 3.14.7 环境按模块运行 unittest，核对 39 个 test_*.py 中 161 个唯一用例，全部至少一次通过，无跳过。首轮 78 项组合测试中有声 07-P 在认证恢复前未命中，另 77 项通过。凭据恢复后在 34 项生产回归和 14 项跨入口回归中分别重跑该用例，两轮均成功。增量测试全量、单镜和只改音频分别渲染 36、18 和 0 帧。
+
+Node 的 runtime.test.mjs 与 tune.test.mjs 共 15 项通过。desktop.test.mjs 定向执行 Live Stage 1 项，验证剪后播放、试听混音摘要、定位、重开与修订隔离。首次试听推进时间轴，调整测试顺序后通过。未跑全部桌面端到端场景。Windows 的 check_install.py 已验证目录和桌面启动，WSL Ubuntu 24.04 的 Python 3.12.3 通过 --catalog-only，两端均读取 54 竖屏、47 横屏和 48 个变体。Linux 完整渲染、macOS 和其他 GPU 型号待验。

@@ -625,6 +625,11 @@ test('Live Stage | cut voice, revision separation, playback and seek without off
     await page.waitForFunction(()=>+document.querySelector('#screen').dataset.frame>=64);
     await click('playLive');
     assert.ok(await seekBar.evaluate(el=>el.isConnected));
+    await click('playMaster');
+    await loc('#screen[data-master-digest]').waitFor({timeout:60000});
+    assert.match(await loc('#screen').getAttribute('data-master-digest'),/^[0-9a-f]{64}$/);
+    // The master also advances the clock. Finish playback before the existing seek/restore test.
+    await page.waitForFunction(()=>document.querySelector('[data-act=playLive]').textContent!=='暂停');
     await seekBar.evaluate(el=>{
       for(let n=0;n<20;n++){
         el.value=(n*31)%120;

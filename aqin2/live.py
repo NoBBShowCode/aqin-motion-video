@@ -135,6 +135,19 @@ class LiveCache:
             raise ValueError("invalid live resource")
         return path
 
+    def master(self,project,state,events):
+        # Use the same 48 kHz stereo mix, including ducking, as delivery. The
+        # editable stems and their Web Audio gains remain a separate preview.
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory(dir=self.root) as tmp:
+            report=audio.mix(project,state,events,Path(tmp))
+            path=Path(tmp)/"mix.wav"
+            digest=asset_sha(path)
+            name=self.resource(["master",digest],".wav",lambda dst:shutil.copyfile(path,dst))
+            if asset_sha(self.resolve(name))!=digest:
+                raise ValueError("master-preview-cache-mismatch")
+        return dict(file=name,sha256=digest,samples=report["samples"],revisionId=state["revisionId"])
+
     def tracks(self, project, state, events):
         edit, plan = state["editMap"], state["audioPlan"]
         samples = edit["editedFrames"] * 800
@@ -160,7 +173,7 @@ class LiveCache:
             if e.get("mute"):
                 continue
             # The generator also uses eventId and pan. Gain is applied in Web Audio.
-            recipe = {k: e[k] for k in ("soundId", "type", "generatorSeed", "eventId", "pan", "d", "wet") if k in e}
+            recipe = {k: e[k] for k in ("soundId", "type", "generatorSeed", "eventId", "pan", "d", "wet", "motionSeed", "soundFamily", "n") if k in e}
             recipe.update(fadeTail=e.get("fadeTail"),outputFrame=e["outputFrame"])
             file = self.resource(["sfx", recipe,edit["editedFrames"]], ".wav",
                                  lambda dst, cue=recipe: audiolib.write_wav(str(dst), audio.timed_samples(cue,edit["editedFrames"])))
