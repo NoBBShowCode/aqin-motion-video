@@ -17,7 +17,7 @@
 ```python
 import json, sys
 from pathlib import Path
-sys.path.insert(0, '/已安装的/adu-motion-video/scripts')
+sys.path.insert(0, '/已安装的/aqin-motion-video/scripts')
 from rematch import spec_digest
 
 spec = json.loads(Path('/本期/规划/spec.json').read_text())

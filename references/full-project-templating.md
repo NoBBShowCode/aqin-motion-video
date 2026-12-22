@@ -116,7 +116,7 @@ bash "$PL" check /已有目录/新片_v1.mp4
 
 ## 验收门槛
 
-![检查连续动作时看首、中、末帧及接缝](../assets/tutorials/03-continuity.png)
+![检查连续动作时看首、中、末帧及接缝](../assets/tutorials/03-continuity.svg)
 
 | 项目 | 应检查什么 |
 | --- | --- |

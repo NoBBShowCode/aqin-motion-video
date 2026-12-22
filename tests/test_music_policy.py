@@ -151,7 +151,7 @@ class MusicTests(unittest.TestCase):
         source = (ROOT / 'template/audio.py').read_text()
         file = project / 'audio.py'
         file.write_text(source)
-        env = dict(os.environ, ADU_MOTION_VIDEO_ROOT=str(ROOT))
+        env = dict(os.environ, AQIN_MOTION_VIDEO_ROOT=str(ROOT), ADU_MOTION_VIDEO_ROOT='')
         result = subprocess.run([sys.executable, str(file)], env=env, capture_output=True, text=True)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('music.path', result.stderr)

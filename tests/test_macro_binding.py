@@ -70,7 +70,9 @@ class MacroBindingTests(unittest.TestCase):
             write_project_audio(stage,{'mode':'none'})
             self.assertTrue((stage/'audio_runtime/macro_audio.py').is_file())
             self.assertTrue((stage/'audio_runtime/audiolib.py').is_file())
-            self.assertNotIn('ADU_MOTION_VIDEO_ROOT',(stage/'audio.py').read_text())
+            audio = (stage/'audio.py').read_text()
+            self.assertNotIn('AQIN_MOTION_VIDEO_ROOT', audio)
+            self.assertNotIn('ADU_MOTION_VIDEO_ROOT', audio)
 
     def test_media_names_do_not_collide_after_unicode_normalization(self):
         from build_macro_project import safe_name

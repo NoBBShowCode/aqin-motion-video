@@ -1,11 +1,11 @@
 ---
-name: adu-motion-video
+name: aqin-motion-video
 description: 使用完整动画工程包，把新口播、文案与自有素材制作成可编辑动效视频和 60fps MP4；也支持轻量 TPL、手绘续接、字幕与改旧片。支持 Windows、macOS、Linux，以及 Codex、Claude Code、豆包、DeepSeek、WorkBuddy 等可读写文件并运行命令的助手。
 metadata:
   version: "3.14.2-rc.1"
 ---
 
-# adu-motion-video
+# aqin-motion-video
 
 当前为 **3.14.2-rc.1 导出提速候选**（在 3.14.1-rc.1 角标更新上只改逐帧截图方式），实际默认映射以 template-catalog.json 为准。新增候选接入横竖屏选型，旧版本可显式使用，稳定验收不追认到新增组；读[升级范围与验收](references/quality-upgrade.md)。最终效果待用户同视频 A/B 确认。
 
@@ -13,7 +13,7 @@ metadata:
 
 ## 引导用户开始创作
 
-用户说“加载这个 skill，引导我开始创作”“加载 adu-motion-video Skill，引导我开始创作”或询问怎样开始时，读[开始创作引导](references/start-creating.md)，在读取成功后发送简短的素材引导：先发已有口播/文案/音频、视频方向及横竖屏；SRT、录屏、图片、Logo、配乐有则一起发，模板未选时由助手推荐。清楚说明附件/本地路径的提供方式及最终 MP4/可编辑工程交付。已有输入直接检查推进，缺项逐步补齐，不强制用户一次填完技术表格；修剪仍默认 off。
+用户说“加载这个 skill，引导我开始创作”“加载 aqin-motion-video Skill，引导我开始创作”或询问怎样开始时，读[开始创作引导](references/start-creating.md)，在读取成功后发送简短的素材引导：先发已有口播/文案/音频、视频方向及横竖屏；SRT、录屏、图片、Logo、配乐有则一起发，模板未选时由助手推荐。清楚说明附件/本地路径的提供方式及最终 MP4/可编辑工程交付。已有输入直接检查推进，缺项逐步补齐，不强制用户一次填完技术表格；修剪仍默认 off。
 
 ## 平台与助手
 

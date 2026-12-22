@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 import numpy as np
 HERE = Path(__file__).resolve().parent
-skill_root = os.environ.get('ADU_MOTION_VIDEO_ROOT')
+skill_root = os.environ.get('AQIN_MOTION_VIDEO_ROOT') or os.environ.get('ADU_MOTION_VIDEO_ROOT')
 if skill_root:
     sys.path.insert(0, str(Path(skill_root) / 'scripts'))
 try:
@@ -15,7 +15,7 @@ try:
     from music_policy import selection, POLICY, sha
     from macro_audio import load_track
 except ModuleNotFoundError as exc:
-    raise SystemExit('Use pipeline.sh audio, or set ADU_MOTION_VIDEO_ROOT to the installed skill directory.') from exc
+    raise SystemExit('Use pipeline.sh audio, or set AQIN_MOTION_VIDEO_ROOT to the installed skill directory.') from exc
 
 # Choose the episode's registered/licensed track and measured start.
 # Explicit MUSIC=dict(mode='none') omits background only; action SFX remain.

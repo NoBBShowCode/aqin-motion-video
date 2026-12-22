@@ -14,4 +14,4 @@ TPL.steps({ t0: 16, t1: 20, title: '三步出片', steps: [['导入口播', 16.4
 TPL.quote({ t0: 20, t1: 23, at: 20.2, lines: ['好内容', '值得*好动效*'] });
 TPL.demo({ t0: 23, t1: 27, title: 'Demo.app', features: [['一键导入', 23.6], ['自动对齐', 24.3], ['逐帧导出', 25.0]] });
 TPL.checklist({ t0: 27, t1: 31, title: '发布前检查', items: [['16:9 · 60fps', 27.4], ['字幕逐字跟随', 28.0], ['响度 -15 LUFS', 28.6]] });
-TPL.outro({ t0: 31, t1: CONFIG.end, lines: ['本视频由 AI 编程助手制作', '使用 adu-motion-video 模板'], prompt: '用 adu-motion-video 把我的口播做成 16:9 动效视频' });
+TPL.outro({ t0: 31, t1: CONFIG.end, lines: ['本视频由 AI 编程助手制作', '使用 aqin-motion-video 模板'], prompt: '用 aqin-motion-video 把我的口播做成 16:9 动效视频' });

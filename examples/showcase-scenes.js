@@ -720,9 +720,9 @@ function raceAt(e, t, o = 1) {
   const T = tags(sc, '// 09 — 制作说明', '', true);
   const head = words(sc.el, [{ h: '制作工具：&nbsp;', t: 103.15 }, { h: '示例方案 A', t: 103.45, st: 'color:#6d9bff' }, { h: '&nbsp;制作', t: 103.85 }], 146, 170, 'h2', { style: 'color:#fff' });
   const chips = mk(sc.el, `<div style="display:flex;gap:14px">
-     <div class="chip" style="background:var(--blue);color:#fff;font-size:28px">adu-motion-video</div>
+     <div class="chip" style="background:var(--blue);color:#fff;font-size:28px">aqin-motion-video</div>
      <div class="chip" style="background:#1d1d1d;color:#ddd;border:1.5px solid #333;font-size:28px">动画 · 配乐 · 音效 全部由代码生成</div></div>`, 150, 300);
-  const PROMPT = '使用 adu-motion-video，根据提供的文案、口播与素材制作横屏视频。选择现代图文动效，按语义编排动作，保留清楚的中英字幕，先检查短片再导出成片。';
+  const PROMPT = '使用 aqin-motion-video，根据提供的文案、口播与素材制作横屏视频。选择现代图文动效，按语义编排动作，保留清楚的中英字幕，先检查短片再导出成片。';
   const term = mk(sc.el, `<div class="glassD" style="width:1628px;padding:30px 40px 36px">
      <div style="display:flex;align-items:center;gap:9px;margin-bottom:22px"><i style="width:13px;height:13px;border-radius:50%;background:#ff5f57;display:block"></i><i style="width:13px;height:13px;border-radius:50%;background:#febc2e;display:block"></i><i style="width:13px;height:13px;border-radius:50%;background:#28c840;display:block"></i>
        <span class="mono" style="margin-left:16px;font-size:20px;color:#777">// 核心提示词 · prompt</span></div>

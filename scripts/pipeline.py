@@ -32,7 +32,8 @@ def venv_python(root=ROOT, windows=None):
 
 def environment():
     env = os.environ.copy()
-    env.update(PYTHONUTF8='1', PYTHONIOENCODING='utf-8', ADU_MOTION_VIDEO_ROOT=str(ROOT),
+    env.update(PYTHONUTF8='1', PYTHONIOENCODING='utf-8', AQIN_MOTION_VIDEO_ROOT=str(ROOT),
+               ADU_MOTION_VIDEO_ROOT=str(ROOT),  # Audio scripts in existing projects.
                ADU_PYTHON=str(venv_python() or sys.executable))
     env['NODE_PATH'] = str(ROOT / 'node_modules') + (os.pathsep + env['NODE_PATH'] if env.get('NODE_PATH') else '')
     return env

@@ -14,10 +14,11 @@ ENV = []
 HITS = {'crash': [], 'drop': [], 'riser': []}
 DARK = []
 
-skill = Path(os.environ.get('ADU_MOTION_VIDEO_ROOT', Path(__file__).resolve().parents[1]))
+skill = Path(os.environ.get('AQIN_MOTION_VIDEO_ROOT') or os.environ.get('ADU_MOTION_VIDEO_ROOT')
+             or Path(__file__).resolve().parents[1])
 source = skill / 'template/audio.py'
 if not source.is_file():
-    raise SystemExit('Point ADU_MOTION_VIDEO_ROOT to the actual installed skill.')
+    raise SystemExit('Point AQIN_MOTION_VIDEO_ROOT to the actual installed skill.')
 # Execute the owned shared recipe with this episode's variables and directory;
 # replacement music validation happens before any output is written.
 code = source.read_text()
@@ -28,5 +29,5 @@ for assignment, value in [('MUSIC = dict(mode=\'track\', path=\'\', offset=None)
     if code.count(assignment) != 1:
         raise SystemExit('Shared audio example changed; review the episode adapter.')
     code = code.replace(assignment, assignment.split(' = ', 1)[0] + ' = ' + repr(value))
-os.environ['ADU_MOTION_VIDEO_ROOT'] = str(skill)
+os.environ['AQIN_MOTION_VIDEO_ROOT'] = str(skill)
 exec(compile(code, str(source), 'exec'), {'__file__': __file__, '__name__': '__main__'})
