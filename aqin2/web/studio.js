@@ -36,10 +36,30 @@ async function motion(q='',restore=false){
       <div>${input('实体数量','count',shelf.count||'','number','min="1"')+input('时长（帧）','length',shelf.length||'','number','min="1"')}
       <div class="between">${btn('clearFilter','重置','link mini')+btn('filter','应用','primary mini')}</div></div>
     </details></div></div>
+    <details class="mt"><summary>整片选镜 · 比较单风格与混搭</summary>
+      <label>每行一段，填写帧数、实体数量、中文台词、语义意图或镜头编号，用空格隔开。没有数量约束时填 0。
+      <textarea id="routeBrief" placeholder="928 3 claim-method-proof-response"></textarea></label>
+      <button id="choosePlan" class="primary" type="button">比较选镜</button>
+      <div id="routes" role="status"></div>
+    </details>
     <input type="file" id="import" hidden accept=".motion,.zip">
     <div id="drop" hidden>松开鼠标，导入 .motion 或 .zip 模板</div>
     <div id="importState" role="status"></div><div id="library"></div>`;
   $('[name=orientation]').value=shelf.orientation;
+  $('#choosePlan').onclick=()=>run(async()=>{
+    const segments=$('#routeBrief').value.trim().split(/\n+/).map(line=>{
+      const [n,c,key]=line.trim().split(/\s+/);
+      return {frames:Number(n),counts:Number(c)||{},[key?.includes(':')?'unitId':/[一-龥]/.test(key)?'text':'intent']:key};
+    });
+    const brief={layout:$('[name=orientation]').value,segments};
+    const result=await call('planMotion',{brief});
+    const describe=(label,route)=>route?label+' · '+route.items.map(r=>r.unitId+
+      (r.missing.length?' 待补 '+r.missing.join('、'):'')+
+      (r.pendingCues.length?' 待对齐 '+r.pendingCues.join('、'):'')).join(' → '):label+' · 无可用组合';
+    $('#routes').innerText=[describe('推荐复核',result.chosen),describe('单风格',result.single),
+      describe('混搭可选',result.mixed),...result.rejected.slice(0,10).map(r=>
+        '第 '+(r.segment+1)+' 段 '+(r.unitId||'')+' '+r.reasons.join('、'))].join('\n');
+  });
   main.ondragover=e=>{if(!$('#drop'))return;e.preventDefault();$('#drop').hidden=false};
   main.ondragleave=e=>{if($('#drop')&&!main.contains(e.relatedTarget))$('#drop').hidden=true};
   main.ondrop=e=>{if(!$('#drop'))return;e.preventDefault();$('#drop').hidden=true;run(()=>ingest(e.dataTransfer.files[0]))};

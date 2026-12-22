@@ -10,6 +10,8 @@ IDS={"type":"array","items":STRING}
 INT={"type":"integer"}
 TOOLS={
     "context get":("aqin_get_selection_context","Read authorized scenes, evidence, assets and locks.",{},[]),
+    "motion plan":("aqin_plan_motions","Rank atomic scenes across the complete native catalog.",
+                   dict(brief=dict(type="object")),["brief"]),
     "motion search":("aqin_search_motions","Match intent and reuse capacity against local Motion assets.",
         dict(intentQuery=STRING,layout={"enum":["portrait","landscape"]},itemCount={"type":["integer","object"]},
              durationFrames=INT,limit=INT,tag=STRING,capabilityMin=STRING,followingFrames=INT,

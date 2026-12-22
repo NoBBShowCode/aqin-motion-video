@@ -244,6 +244,9 @@ class Desktop:
                     events=studio.validate_timing(deepcopy(state)),drafts=list(review_drafts(eng)))
 
     def api(self,action,d):
+        if action=="planMotion":
+            from .routing import plan
+            return plan(self.library, d["brief"])
         if action=="polishCatalog":
             from .polish import UNITS, HOME, contract
             from .polish.proof import certified

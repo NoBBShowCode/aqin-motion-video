@@ -380,6 +380,11 @@ class Engine:
                     locks=[l for l in obj.get("locks",[]) if l.get("sceneId") in [None,*scope["sceneIds"]]],
                     transcript=[dict(id=u["id"],text=u["text"]) for u in obj["contentEvidence"]["units"] if u["id"] in refs])
 
+    def plan_motion(self, brief):
+        self.scope()
+        from .routing import plan
+        return plan(self.library, brief)
+
     def search(self,**query):
         self.scope()
         from .search import search
@@ -520,7 +525,7 @@ class Engine:
                     reason=reason,report=report,**draft)
 
     def call(self,name,params):
-        handlers=dict(aqin_get_selection_context=self.context,aqin_search_motions=self.search,
+        handlers=dict(aqin_plan_motions=self.plan_motion,aqin_get_selection_context=self.context,aqin_search_motions=self.search,
                       aqin_propose_draft_patch=self.patch,aqin_check_draft=self.check,aqin_render_seam_preview=self.preview)
         try:
             require(name in handlers,"unknown-tool")
